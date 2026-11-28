@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Blender recovery/autosave files
+*.blend1
+*.blend2
+*.blend3
+
+# Temporary files and logs
+.tmp/
+tmp/
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db

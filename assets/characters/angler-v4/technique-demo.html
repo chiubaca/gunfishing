@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Angler — cel shading techniques</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2e323f; }
+  canvas { display: block; touch-action: none; }
+  #ui {
+    position: fixed; top: 14px; left: 14px; width: 340px; max-height: calc(100vh - 28px);
+    overflow: auto; padding: 16px 18px; border-radius: 12px;
+    background: rgba(18, 22, 31, .93); border: 1px solid #465063;
+    color: #f4e6d1; font: 13px/1.45 system-ui, -apple-system, Segoe UI, sans-serif;
+    box-shadow: 0 12px 40px rgba(0,0,0,.35);
+  }
+  h1 { margin: 0 0 2px; font-size: 16px; letter-spacing: .04em; }
+  .sub { color: #9ab9c7; font-size: 11px; margin-bottom: 12px; }
+  .row { display: flex; gap: 9px; align-items: flex-start; margin: 10px 0; }
+  .row input { margin: 2px 0 0; width: 15px; height: 15px; accent-color: #87c9d6; flex: none; }
+  .row b { font-weight: 600; font-size: 12.5px; }
+  .row small { display: block; color: #9ab9c7; font-size: 11px; line-height: 1.35; margin-top: 1px; }
+  hr { border: 0; border-top: 1px solid #414b5d; margin: 13px 0; }
+  label.slider { display: block; font-size: 12px; color: #cfdae0; margin: 10px 0 0; }
+  input[type=range] { width: 100%; accent-color: #87c9d6; }
+  #notes {
+    margin-top: 13px; padding: 10px 11px; border-radius: 8px;
+    background: #202a38; border-left: 3px solid #87c9d6;
+    color: #d6e3e8; font-size: 11.5px; line-height: 1.5;
+  }
+  #notes p { margin: 0 0 7px; }
+  #notes p:last-child { margin: 0; }
+  #loading, #err {
+    position: fixed; inset: 0; display: grid; place-items: center;
+    color: #f4e6d1; font: 14px system-ui, sans-serif; background: #2e323f; z-index: 5;
+  }
+  #loading[hidden], #err[hidden] { display: none; }
+  #err { color: #ffb4a8; padding: 40px; text-align: center; }
+  #hint {
+    position: fixed; right: 16px; bottom: 14px; color: #9ab9c7;
+    font: 11px system-ui, sans-serif; pointer-events: none;
+  }
+  .tag { color: #87c9d6; }
+  #panelBtn {
+    position: fixed; top: 10px; right: 10px; z-index: 4;
+    padding: 8px 12px; border-radius: 9px; cursor: pointer;
+    background: rgba(18,22,31,.92); color: #87c9d6;
+    border: 1px solid #465063; font: 600 12px system-ui, sans-serif;
+  }
+  #ui.collapsed { transform: translateY(calc(100% + 24px)); pointer-events: none; }
+  @media (max-width: 700px), (pointer: coarse) {
+    #ui {
+      top: auto; left: 8px; right: 8px; bottom: 8px; width: auto;
+      max-height: 48vh; padding: 12px 14px; border-radius: 14px;
+      transition: transform .22s ease;
+    }
+    h1 { font-size: 14px; }
+    .sub { margin-bottom: 8px; font-size: 10.5px; }
+    .row { gap: 11px; margin: 8px 0; }
+    .row input { width: 18px; height: 18px; }
+    .row b { font-size: 12px; }
+    .row small { font-size: 10.5px; line-height: 1.3; }
+    #notes { font-size: 10.5px; margin-top: 9px; padding: 8px 9px; }
+    #hint { display: none; }
+    #panelBtn { padding: 9px 13px; }
+  }
+</style>
+</head>
+<body>
+<div id="loading">Loading <span class="tag">angler-v4.glb</span> and three.js…</div>
+<div id="err" hidden></div>
+
+<div id="ui" hidden>
+  <h1>THE ANGLER · TECHNIQUE ISOLATOR</h1>
+  <div class="sub">Switch each layer on/off to see exactly what it contributes.</div>
+
+  <label class="row"><input type="checkbox" id="atlas" checked><span><b>Baked cel atlas</b><small>The 4K painted texture: base colours, painted shadows, cel steps, eyes and emblems. Off = flat palette per part.</small></span></label>
+  <label class="row"><input type="checkbox" id="unlit" checked><span><b>Unlit display (MeshBasic)</b><small>Ignore scene lights, so the baked painting is shown untouched. Off = real PBR lighting on top of baked shadows.</small></span></label>
+  <label class="row"><input type="checkbox" id="toon"><span><b>Toon material + 3-step ramp</b><small>The Three.js equivalent of Eevee’s Shader-to-RGB. Lighting-driven cel bands — watch it double up with the baked atlas.</small></span></label>
+  <label class="row"><input type="checkbox" id="rim"><span><b>Fresnel rim light</b><small>Warm edge highlight injected into the shader. Replaces the Eevee rim, which cannot be exported to GLB.</small></span></label>
+  <label class="row"><input type="checkbox" id="outlines" checked><span><b>Screen-space outlines</b><small>Post-process edge detection on depth + normals. Replaces Eevee Freestyle lines, which are not in the GLB.</small></span></label>
+  <label class="row"><input type="checkbox" id="equipment"><span><b>Fishing equipment</b><small>Separate back net and six-bone flexible rod. Hidden by default in the source file.</small></span></label>
+  <label class="row"><input type="checkbox" id="spin"><span><b>Auto-rotate view</b><small>Slowly orbit the camera to see how each layer behaves through the turn.</small></span></label>
+
+  <hr>
+  <label class="slider">Key light intensity <span id="lightVal">2.2</span>
+    <input type="range" id="light" min="0" max="5" step="0.1" value="2.2">
+  </label>
+  <div id="notes"></div>
+</div>
+<div id="hint">Drag to orbit · scroll to zoom · right-drag to pan</div>
+<button id="panelBtn" type="button" aria-label="Toggle controls">Hide controls</button>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { OutlinePass } from 'three/addons/postprocessing/OutlinePass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const $ = (id) => document.getElementById(id);
+const mobile = matchMedia('(pointer: coarse)').matches || innerWidth < 700;
+const pixelRatio = mobile ? 1 : Math.min(devicePixelRatio, 2);
+const state = {
+  atlas: true, unlit: true, toon: false, rim: false,
+  outlines: true, equipment: false, spin: false, light: 2.2
+};
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x2e323f);
+
+const camera = new THREE.PerspectiveCamera(30, innerWidth / innerHeight, 0.1, 100);
+camera.position.set(2.8, 3.0, 9.6); // Three.js is Y-up; GLB was exported Y-up
+function fitCamera() {
+  // Portrait screens need a wider vertical view to keep the arms and boots in frame.
+  camera.aspect = innerWidth / innerHeight;
+  camera.fov = camera.aspect < 0.85 ? 46 : 30;
+  camera.updateProjectionMatrix();
+}
+fitCamera();
+
+const renderer = new THREE.WebGLRenderer({ antialias: !mobile, powerPreference: 'high-performance' });
+renderer.setPixelRatio(pixelRatio);
+renderer.setSize(innerWidth, innerHeight);
+renderer.toneMapping = THREE.NoToneMapping; // match Blender's Standard view transform
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 2.2, 0);
+controls.enableDamping = true;
+controls.minDistance = 3;
+controls.maxDistance = 18;
+controls.autoRotateSpeed = 1.1;
+
+const hemi = new THREE.HemisphereLight(0xdce9ff, 0x303844, 0.85);
+const key = new THREE.DirectionalLight(0xffffff, state.light);
+key.position.set(-3.5, 4.5, 6);
+scene.add(hemi, key);
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const outline = new OutlinePass(new THREE.Vector2(innerWidth, innerHeight), scene, camera);
+outline.edgeStrength = 3.0;
+outline.edgeGlow = 0;
+outline.edgeThickness = mobile ? 0.75 : 1.0;
+outline.visibleEdgeColor.set('#241c1b');
+outline.hiddenEdgeColor.set('#241c1b');
+composer.addPass(outline);
+composer.addPass(new OutputPass());
+composer.setPixelRatio(pixelRatio);
+
+const colors = new Uint8Array([66, 132, 200, 255]);
+const ramp = new THREE.DataTexture(colors, colors.length, 1, THREE.RedFormat);
+ramp.minFilter = ramp.magFilter = THREE.NearestFilter;
+ramp.generateMipmaps = false;
+ramp.needsUpdate = true;
+
+function lineage(mesh) {
+  let s = mesh.name, p = mesh.parent;
+  while (p) { s += ' ' + p.name; p = p.parent; }
+  return s;
+}
+function palette(name) {
+  const n = name.toLowerCase();
+  if (n.includes('hair')) return 0x30242a;
+  if (/cap|visor|strap|snapback/.test(n)) return 0xf4dcb4;
+  if (n.includes('eye')) return 0xffffff;
+  if (/head|skin|arm|leg|knee|digit|thumb|tip/.test(n)) return 0xefa66e;
+  if (/hood|vest/.test(n)) return 0x365c7d;
+  if (/short|seat|inseam/.test(n)) return 0x263b52;
+  if (/shirt|sleeve|sock|cloth|roll/.test(n)) return 0xf4e6d1;
+  if (/boot|sole/.test(n)) return 0x6b4a35;
+  if (n.includes('glove')) return 0x292a32;
+  if (/pouch|belt|sheath|tackle|case|hanger/.test(n)) return 0x875735;
+  if (/rod|net|reel/.test(n)) return 0x8b5a2b;
+  return 0xc8c8c8;
+}
+
+function withRim(mat) {
+  if (!state.rim) return mat;
+  mat.onBeforeCompile = (shader) => {
+    shader.vertexShader = shader.vertexShader
+      .replace('#include <common>', '#include <common>\nvarying vec3 vRimN;\nvarying vec3 vRimV;')
+      .replace('#include <begin_vertex>',
+        '#include <begin_vertex>\nvRimN = normalize(normalMatrix * normal);\nvec4 mv = modelViewMatrix * vec4(transformed, 1.0);\nvRimV = normalize(-mv.xyz);');
+    const rim = 'float rf = pow(1.0 - abs(dot(normalize(vRimN), normalize(vRimV))), 3.0);\n' +
+                'gl_FragColor.rgb += vec3(1.0, 0.82, 0.62) * rf * 0.55;';
+    const frag = shader.fragmentShader
+      .replace('#include <common>', '#include <common>\nvarying vec3 vRimN;\nvarying vec3 vRimV;');
+    const anchor = frag.includes('#include <dithering_fragment>') ? '#include <dithering_fragment>'
+                 : frag.includes('#include <colorspace_fragment>') ? '#include <colorspace_fragment>' : null;
+    shader.fragmentShader = anchor ? frag.replace(anchor, rim + '\n' + anchor) : frag;
+  };
+  mat.customProgramCacheKey = () => 'angler-rim-' + mat.type;
+  return mat;
+}
+
+let meshes = [];
+function applyMaterials() {
+  for (const m of meshes) {
+    const src = m.userData.srcMat;
+    const map = state.atlas ? src.map : null;
+    // Textured parts must stay white so the atlas is not tinted. Solid-colour
+    // parts (equipment, hardware) keep their exported base colour instead.
+    const color = state.atlas
+      ? (src.map ? new THREE.Color(0xffffff) : (src.color ? src.color.clone() : new THREE.Color(0xffffff)))
+      : new THREE.Color(palette(lineage(m)));
+    let mat;
+    if (state.toon) {
+      mat = new THREE.MeshToonMaterial({ map, color, gradientMap: ramp });
+    } else if (state.unlit) {
+      mat = new THREE.MeshBasicMaterial({ map, color });
+    } else {
+      mat = new THREE.MeshStandardMaterial({ map, color, roughness: 0.86, metalness: 0.0 });
+    }
+    const old = m.material;
+    m.material = withRim(mat);
+    if (old && old !== mat) old.dispose();
+  }
+  outline.selectedObjects = meshes.filter(m => m.visible);
+}
+
+function updateEquipment() {
+  for (const m of meshes) {
+    const n = lineage(m).toLowerCase();
+    if (/net|rod|reel/.test(n)) m.visible = state.equipment;
+  }
+  outline.selectedObjects = meshes.filter(m => m.visible);
+}
+
+function notes() {
+  const out = [];
+  out.push(state.atlas
+    ? '<p><b>Baked atlas:</b> the painted texture supplies colour, cel steps, the eyes, emblems and contact shadows.</p>'
+    : '<p><b>Baked atlas OFF:</b> only flat palette colour per body part remains — all painted detail is gone.</p>');
+  if (state.toon) {
+    out.push('<p><b>Toon lighting:</b> a 3-step gradient quantises the real light. With the atlas still on you can see the baked shadows <i>plus</i> new lit bands — the double shading we avoid in the final asset.</p>');
+  } else if (state.unlit) {
+    out.push('<p><b>Unlit:</b> scene lights are ignored. The move-the-light slider does nothing here — proof that the shading is in the texture.</p>');
+  } else {
+    out.push('<p><b>PBR lit:</b> real lighting is applied over the already-painted shadows. Notice how the crisp cel edges soften and darken.</p>');
+  }
+  out.push(state.rim
+    ? '<p><b>Rim:</b> a Fresnel term adds the warm edge that Eevee created in the source file.</p>'
+    : '<p><b>Rim OFF:</b> no edge light — compare against the Eevee renders.</p>');
+  out.push(state.outlines
+    ? '<p><b>Outlines:</b> a screen-space pass redraws the dark contours Freestyle produced in Blender.</p>'
+    : '<p><b>Outlines OFF:</b> silhouettes lose their ink line.</p>');
+  $('notes').innerHTML = out.join('');
+}
+
+function sync() {
+  for (const k of ['atlas','unlit','toon','rim','outlines','equipment','spin']) state[k] = $(k).checked;
+  state.light = parseFloat($('light').value);
+  $('lightVal').textContent = state.light.toFixed(1);
+  key.intensity = state.light;
+  outline.enabled = state.outlines;
+  controls.autoRotate = state.spin;
+  updateEquipment();
+  applyMaterials();
+  notes();
+}
+for (const id of ['atlas','unlit','toon','rim','outlines','equipment','spin','light']) {
+  $(id).addEventListener('input', sync);
+}
+
+function onResize() {
+  fitCamera();
+  renderer.setSize(innerWidth, innerHeight);
+  composer.setSize(innerWidth, innerHeight); // also resizes each pass at the set pixel ratio
+}
+addEventListener('resize', onResize);
+visualViewport?.addEventListener('resize', onResize); // mobile browser chrome appearing/disappearing
+
+$('panelBtn').addEventListener('click', () => {
+  const hidden = $('ui').classList.toggle('collapsed');
+  $('panelBtn').textContent = hidden ? 'Controls' : 'Hide controls';
+});
+if (mobile) $('hint').textContent = 'Drag to orbit · pinch to zoom';
+
+new GLTFLoader().load('./angler-v4.glb', (gltf) => {
+  gltf.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    o.userData.srcMat = (Array.isArray(o.material) ? o.material[0] : o.material).clone();
+    meshes.push(o);
+  });
+  scene.add(gltf.scene);
+  sync();
+  window.__angler = { scene, meshes, state }; // debug hook
+  $('loading').hidden = true;
+  $('ui').hidden = false;
+  if (mobile) { $('ui').classList.add('collapsed'); $('panelBtn').textContent = 'Controls'; }
+}, undefined, (e) => {
+  $('loading').hidden = true;
+  $('err').hidden = false;
+  $('err').textContent = 'Could not load the GLB: ' + (e && e.message ? e.message : e) +
+    '. Serve this folder over http:// (for example: python3 -m http.server).';
+});
+
+function loop() {
+  requestAnimationFrame(loop);
+  controls.update();
+  composer.render();
+}
+loop();
+</script>
+</body>
+</html>
