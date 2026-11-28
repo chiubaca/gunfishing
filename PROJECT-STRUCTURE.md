@@ -2,7 +2,7 @@
 
 ## Overview
 
-Gunfishing uses a Blender → Python → GLB → Three.js pipeline for the Angler character. Files are organised by **production stage**, not by file type alone, so each asset version keeps its editable source, runtime export, textures, review evidence, demo, and delivery files together.
+Gunfishing uses a Blender → Python → GLB → Three.js pipeline for the Angler character. Files are organised by **production stage**, not by file type alone, so each asset version keeps its editable source, runtime export, textures, review evidence, and delivery files together. Standalone web demos live in the top-level `demos/` directory.
 
 The current accepted character is `angler-v4`. Locomotion is versioned separately as `angler-locomotion`. Earlier character iterations are preserved under `archive/` rather than mixed into the active asset directories.
 
@@ -27,6 +27,11 @@ gunfishing/
 ├── opencode.jsonc
 ├── package.json
 ├── package-lock.json
+├── vite.config.js
+├── demos/
+│   ├── README.md
+│   └── angler-v4/
+│       └── technique-demo.html
 ├── tools/
 └── assets/
     └── characters/
@@ -49,7 +54,6 @@ gunfishing/
         │   ├── export/
         │   ├── textures/
         │   ├── review/
-        │   ├── demo/
         │   ├── delivery/
         │   ├── README.md
         │   ├── checksums.sha256
@@ -121,11 +125,13 @@ Contains lightweight animation presentation files:
 
 Preview files communicate motion without requiring the recipient to open the Blender source.
 
-### `demo/`
+### Top-level `demos/`
 
-Contains the Three.js presentation layer.
+Contains standalone Three.js demos, kept separate from versioned character assets.
 
-The V4 technique demo loads the GLB from `../export/` and exposes the baked atlas, unlit display, toon ramp, rim light, outlines, equipment, auto-rotate, and light controls.
+Every demo must be a Vite HTML entry and use Three.js. To add one, create an HTML file under `demos/<demo-name>/` and import `three` from its module script. `vite.config.js` discovers `demos/**/*.html` automatically alongside `index.html`. Reference assets loaded from JavaScript with `new URL(relativePath, import.meta.url)` using a literal relative path so Vite can include them in the build.
+
+The [V4 technique demo](demos/angler-v4/technique-demo.html) loads its GLB from `../../assets/characters/angler-v4/export/angler-v4.glb` and exposes the baked atlas, unlit display, toon ramp, rim light, outlines, equipment, auto-rotate, and light controls.
 
 ### `delivery/`
 
@@ -139,7 +145,7 @@ The existing delivery ZIP is preserved as shipped. Its internal layout is histor
 
 - Asset name and semantic version
 - Blender version
-- Source/export/texture/demo/review paths
+- Source/export/texture/review paths
 - Important triangle and bone counts
 - Every file's relative path, byte size, and SHA-256
 
@@ -216,10 +222,13 @@ git lfs fsck
 # Run the development demo
 npm run dev -- --port 5173
 
-# Build the Vite entry point
+# Build the root page and all demos
 npm run build
+
+# Verify the production build
+npm run preview
 ```
 
 ## Current packaging note
 
-The Vite development server correctly serves the reorganised demo and GLB. The current production build emits only `dist/index.html`; copying the demo, GLB, and other static assets into a deployable production bundle is a separate packaging task.
+Deploy the full `dist/` directory. It contains the root redirect, demo HTML at its original URL path, and Vite-generated JavaScript and runtime assets, including the V4 GLB.

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Angler — cel shading techniques</title>
+<link rel="icon" href="data:,">
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
@@ -283,7 +284,8 @@ $('panelBtn').addEventListener('click', () => {
 });
 if (mobile) $('hint').textContent = 'Drag to orbit · pinch to zoom';
 
-new GLTFLoader().load('../export/angler-v4.glb', (gltf) => {
+const modelUrl = new URL('../../assets/characters/angler-v4/export/angler-v4.glb', import.meta.url).href;
+new GLTFLoader().load(modelUrl, (gltf) => {
   gltf.scene.traverse((o) => {
     if (!o.isMesh) return;
     o.userData.srcMat = (Array.isArray(o.material) ? o.material[0] : o.material).clone();

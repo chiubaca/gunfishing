@@ -116,7 +116,7 @@ Character geometry: **17,507 triangles** excluding equipment.
 
 ## 6. Interactive technique demo
 
-`assets/characters/angler-v4/demo/technique-demo.html` loads the actual GLB and isolates every technique with a toggle:
+`demos/angler-v4/technique-demo.html` loads the actual GLB and isolates every technique with a toggle:
 
 | Toggle | What it demonstrates |
 |---|---|
@@ -136,7 +136,7 @@ export PATH=$HOME/.nvm/versions/node/v22.21.1/bin:$PATH
 npm run dev -- --port 5173
 ```
 
-Then open `http://localhost:5173/assets/characters/angler-v4/demo/technique-demo.html`.
+Then open `http://localhost:5173/demos/angler-v4/technique-demo.html`.
 
 **Mobile:** the controls become a bottom sheet that starts collapsed; the canvas uses DPR 1, no MSAA, a thinner outline, touch orbit/pinch zoom and a wider portrait FOV.
 

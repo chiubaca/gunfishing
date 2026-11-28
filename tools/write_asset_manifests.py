@@ -12,7 +12,6 @@ ASSETS = {
             'source': 'source/angler-v4.blend',
             'export': 'export/angler-v4.glb',
             'texture': 'textures/angler-v4-atlas.png',
-            'demo': 'demo/technique-demo.html',
             'review': 'review/review.md',
             'delivery': 'delivery/angler-v4-delivery.zip',
         },

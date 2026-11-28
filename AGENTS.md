@@ -10,7 +10,7 @@ Build and refine the Gunfishing Angler assets through a repeatable Blender → P
 - Project organisation and rationale: `PROJECT-STRUCTURE.md`
 - Editable character: `assets/characters/angler-v4/source/angler-v4.blend`
 - Game export: `assets/characters/angler-v4/export/angler-v4.glb`
-- Interactive demo: `assets/characters/angler-v4/demo/technique-demo.html`
+- Interactive demo: `demos/angler-v4/technique-demo.html`
 - Animation source: `assets/characters/angler-locomotion/source/angler-locomotion.blend`
 - Asset tools: `tools/*.py`
 - Visual review record: `assets/characters/angler-v4/review/review.md`
