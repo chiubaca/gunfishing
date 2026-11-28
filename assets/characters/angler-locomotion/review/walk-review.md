@@ -1,6 +1,6 @@
 # Casual walk · animation review
 
-[Watch four cycles from two angles](casual-walk.mp4) · [Compare the key poses](walk-poses.jpg)
+[Watch four cycles from two angles](../preview/casual-walk.mp4) · [Compare the key poses](../preview/walk-poses.jpg)
 
 The same two animation-review agents evaluated successive renders using a fixed rubric: weight and contact (30), arcs and timing (30), relaxed posing (25), and silhouette and loop (15). Scores are visual judgments; the export and planted-foot checks are separate.
 

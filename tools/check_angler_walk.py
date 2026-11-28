@@ -6,7 +6,7 @@ import numpy as np
 from mathutils import Vector
 
 folder=Path(__file__).resolve().parents[1]/'assets/characters/angler-locomotion'
-b.ops.wm.open_mainfile(filepath=str(folder/'angler-locomotion.blend'))
+b.ops.wm.open_mainfile(filepath=str(folder/'source/angler-locomotion.blend'))
 s=b.context.scene
 a=b.data.objects['Angler | skeleton']
 a.animation_data.action=b.data.actions['Walk']
@@ -25,7 +25,7 @@ for side,offset in [('L',0),('R',16)]:
     print('Boot',side,'max longitudinal contact drift:',round(max(errors),4))
     assert max(errors)<.01
 
-raw=(folder/'angler-locomotion.glb').read_bytes()
+raw=(folder/'export/angler-locomotion.glb').read_bytes()
 size=struct.unpack_from('<I',raw,12)[0]
 g=json.loads(raw[20:20+size])
 buf=raw[28+size:]

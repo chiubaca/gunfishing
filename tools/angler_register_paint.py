@@ -106,7 +106,7 @@ def register(a,b,mask,tmask,name):
    dx=np.clip(dx,-25,25);dy=np.clip(dy,-13,13)
  return xx+dx,yy+dy
 for name,cx,x0,x1 in views:
- rgb=np.asarray(Image.open(root/('assets/characters/angler-v3/'+name+'.png')).convert('RGB')).astype('f')
+ rgb=np.asarray(Image.open(root/'assets/characters/archive/angler-v3/review'/(name+'.png')).convert('RGB')).astype('f')
  yy,xx=np.mgrid[0:480,0:460].astype('f');mref=np.full((480,460,3),[46,50,64],np.float32)
  X=(xx+cx-230).astype(int);valid=(X>=x0)&(X<=x1);mref[valid]=ref[yy[valid].astype(int),X[valid]]
  # Pixel scale is fixed by the orthographic camera and 1 cm art-unit geometry.

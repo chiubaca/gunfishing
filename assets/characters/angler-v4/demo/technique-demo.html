@@ -283,7 +283,7 @@ $('panelBtn').addEventListener('click', () => {
 });
 if (mobile) $('hint').textContent = 'Drag to orbit · pinch to zoom';
 
-new GLTFLoader().load('./angler-v4.glb', (gltf) => {
+new GLTFLoader().load('../export/angler-v4.glb', (gltf) => {
   gltf.scene.traverse((o) => {
     if (!o.isMesh) return;
     o.userData.srcMat = (Array.isArray(o.material) ? o.material[0] : o.material).clone();
@@ -299,7 +299,7 @@ new GLTFLoader().load('./angler-v4.glb', (gltf) => {
   $('loading').hidden = true;
   $('err').hidden = false;
   $('err').textContent = 'Could not load the GLB: ' + (e && e.message ? e.message : e) +
-    '. Serve this folder over http:// (for example: python3 -m http.server).';
+    '. Run npm run dev from the repository root to serve the demo and its export.';
 });
 
 function loop() {

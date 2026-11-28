@@ -3,8 +3,8 @@
 A stylised action-fishing boy built as a rig-ready, cel-shaded 3D character for a colourful adventure game. The visual target combines chibi proportions, an expressive anime face and chunky indie-game silhouettes.
 
 Reference: `assets/characters/reference/angler-concept.jpg`
-Final model: `assets/characters/angler-v4/angler-v4.blend`
-Game export: `assets/characters/angler-v4/angler-v4.glb`
+Final model: `assets/characters/angler-v4/source/angler-v4.blend`
+Game export: `assets/characters/angler-v4/export/angler-v4.glb`
 
 ---
 
@@ -116,7 +116,7 @@ Character geometry: **17,507 triangles** excluding equipment.
 
 ## 6. Interactive technique demo
 
-`assets/characters/angler-v4/technique-demo.html` loads the actual GLB and isolates every technique with a toggle:
+`assets/characters/angler-v4/demo/technique-demo.html` loads the actual GLB and isolates every technique with a toggle:
 
 | Toggle | What it demonstrates |
 |---|---|
@@ -136,7 +136,7 @@ export PATH=$HOME/.nvm/versions/node/v22.21.1/bin:$PATH
 npm run dev -- --port 5173
 ```
 
-Then open `http://localhost:5173/assets/characters/angler-v4/technique-demo.html`.
+Then open `http://localhost:5173/assets/characters/angler-v4/demo/technique-demo.html`.
 
 **Mobile:** the controls become a bottom sheet that starts collapsed; the canvas uses DPR 1, no MSAA, a thinner outline, touch orbit/pinch zoom and a wider portrait FOV.
 
@@ -144,4 +144,4 @@ Then open `http://localhost:5173/assets/characters/angler-v4/technique-demo.html
 
 ## 7. Review history
 
-Two independent reviewers compared the renders with the original sheet using a 25/30/25/20 rubric (silhouette, face/hair, outfit, style). The score moved from **67–73** for the first model to **94–95** for the final version. The last deductions were mostly subtle shading differences and small hair-tip shapes rather than missing costume or proportion errors. See `assets/characters/angler-v4/review.md`.
+Two independent reviewers compared the renders with the original sheet using a 25/30/25/20 rubric (silhouette, face/hair, outfit, style). The score moved from **67–73** for the first model to **94–95** for the final version. The last deductions were mostly subtle shading differences and small hair-tip shapes rather than missing costume or proportion errors. See `assets/characters/angler-v4/review/review.md`.

@@ -6,8 +6,9 @@ from mathutils import Vector as V, Quaternion as Q, Matrix
 
 root = Path(__file__).resolve().parents[1]
 out = root/'assets/characters/angler-locomotion'
-out.mkdir(exist_ok=True)
-b.ops.wm.open_mainfile(filepath=str(root/'assets/characters/angler-v4/angler-v4.blend'))
+for folder in ('source','export'):
+    (out/folder).mkdir(parents=True,exist_ok=True)
+b.ops.wm.open_mainfile(filepath=str(root/'assets/characters/angler-v4/source/angler-v4.blend'))
 s = b.context.scene
 a = b.data.objects['Angler | skeleton']
 b.context.view_layer.objects.active = a
@@ -227,7 +228,7 @@ cam.location = (-10,-1.9,2.9)
 cam.rotation_euler = (V((0,-.16,2.02))-cam.location).to_track_quat('-Z','Y').to_euler()
 cam.data.ortho_scale = 5.15
 b.context.preferences.filepaths.save_version = 0
-b.ops.wm.save_as_mainfile(filepath=str(out/'angler-locomotion.blend'),compress=True)
+b.ops.wm.save_as_mainfile(filepath=str(out/'source/angler-locomotion.blend'),compress=True)
 
 # Only the moving character goes into the runtime asset.
 batches = {}
@@ -252,6 +253,6 @@ for mat in b.data.materials:
     bs = next((n for n in ns if n.type=='BSDF_PRINCIPLED'),None)
     end = next((n for n in ns if n.type=='OUTPUT_MATERIAL'),None)
     if bs and end: mat.node_tree.links.new(bs.outputs[0],end.inputs['Surface'])
-b.ops.export_scene.gltf(filepath=str(out/'angler-locomotion.glb'),use_selection=True,
+b.ops.export_scene.gltf(filepath=str(out/'export/angler-locomotion.glb'),use_selection=True,
                          export_animation_mode='ACTIONS',export_frame_range=False,
                          export_anim_single_armature=True,export_anim_slide_to_zero=True)

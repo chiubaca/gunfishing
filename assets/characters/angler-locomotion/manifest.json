@@ -1,0 +1,57 @@
+{
+  "asset": "angler-locomotion",
+  "version": "1.0.0",
+  "blender_version": "4.5",
+  "paths": {
+    "source": "source/angler-locomotion.blend",
+    "export": "export/angler-locomotion.glb",
+    "preview": "preview",
+    "review": "review/walk-review.md"
+  },
+  "counts": {
+    "hero_triangles": 17507,
+    "hero_bones": 31
+  },
+  "files": [
+    {
+      "path": "export/angler-locomotion.glb",
+      "size": 3945116,
+      "sha256": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4"
+    },
+    {
+      "path": "preview/casual-walk.mp4",
+      "size": 414089,
+      "sha256": "e7e203610e44df5b677c6c1c85e16d4a2862c1f54f37fe33b0a9890e287e97de"
+    },
+    {
+      "path": "preview/casual-walk.webp",
+      "size": 623298,
+      "sha256": "30f58a479743c3b8b51860272f75312b24c3b4f8f83cfbaa90cd7b0fc81d1a37"
+    },
+    {
+      "path": "preview/run-and-sprint.mp4",
+      "size": 555160,
+      "sha256": "1787b37ab3cfabf5db25cce6cbab827eb41211774e9fc64f8d01e03ed2b79e51"
+    },
+    {
+      "path": "preview/run-and-sprint.webp",
+      "size": 978320,
+      "sha256": "3d9b23c502a82015530e320f9eee4df2a59eb4017c6540d36ef87d3b7bff1033"
+    },
+    {
+      "path": "preview/walk-poses.jpg",
+      "size": 100723,
+      "sha256": "cccecb637b5f1c14dc426ef463569b08009de3fa26b288aec2d42b6c2f50d032"
+    },
+    {
+      "path": "review/walk-review.md",
+      "size": 2645,
+      "sha256": "09a55ce59486e7296a116c05f2ddbcdf8374016dcfff12be6759ccd6e4c08290"
+    },
+    {
+      "path": "source/angler-locomotion.blend",
+      "size": 2703968,
+      "sha256": "6404d911520c75e918bf673fb210b412ee2cf46d9618d045d67979e87c90c1fd"
+    }
+  ]
+}

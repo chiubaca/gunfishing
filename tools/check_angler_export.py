@@ -4,7 +4,7 @@ import bpy
 from mathutils import Vector,Quaternion
 root=Path(__file__).resolve().parents[1]
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.import_scene.gltf(filepath=str(root/'assets/characters/angler-v4/angler-v4.glb'))
+bpy.ops.import_scene.gltf(filepath=str(root/'assets/characters/angler-v4/export/angler-v4.glb'))
 rig=next(o for o in bpy.data.objects if o.type=='ARMATURE' and 'upper_arm.L' in o.data.bones)
 rod=next(o for o in bpy.data.objects if o.type=='ARMATURE' and 'flex.4' in o.data.bones)
 objects=[o for o in bpy.data.objects if o.type=='MESH' and any(m.type=='ARMATURE' and m.object==rig for m in o.modifiers)]

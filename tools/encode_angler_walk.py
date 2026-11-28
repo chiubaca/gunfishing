@@ -3,7 +3,8 @@ from pathlib import Path
 import bpy as b
 
 p=Path('/tmp/opencode/angler-loops')
-out=Path(__file__).resolve().parents[1]/'assets/characters/angler-locomotion'
+out=Path(__file__).resolve().parents[1]/'assets/characters/angler-locomotion/preview'
+out.mkdir(parents=True,exist_ok=True)
 s=b.context.scene
 seq=s.sequence_editor_create()
 for col,(name,x) in enumerate([('QuarterWalk',-176),('Walk',176)],1):

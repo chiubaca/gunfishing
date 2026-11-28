@@ -394,10 +394,11 @@ for a in b.context.screen.areas:
  if a.type=='VIEW_3D':
   sp=a.spaces.active;sp.region_3d.view_rotation=cam.rotation_euler.to_quaternion();sp.region_3d.view_distance=7.35;sp.region_3d.view_location=(0,0,2.31);sp.region_3d.view_perspective='ORTHO';sp.shading.color_type='MATERIAL';sp.overlay.show_overlays=False
 b.ops.object.select_all(action='DESELECT')
-out=os.path.abspath('assets/characters/angler-v2');os.makedirs(out,exist_ok=True)
-s.render.filepath='//portrait.png'
+out=os.path.abspath('assets/characters/archive/angler-v2')
+for folder in ('source','export','review'):os.makedirs(out+'/'+folder,exist_ok=True)
+s.render.filepath='//../review/portrait.png'
 b.context.preferences.filepaths.save_version=0
-b.ops.wm.save_as_mainfile(filepath=out+'/angler-v2.blend')
+b.ops.wm.save_as_mainfile(filepath=out+'/source/angler-v2.blend')
 # Export a portable base-colour rendition; the native file retains Eevee light ramps.
 for m in b.data.materials:
  if not m.use_nodes:continue
@@ -405,8 +406,8 @@ for m in b.data.materials:
  if bs and outn:m.node_tree.links.new(bs.outputs[0],outn.inputs[0])
 b.ops.object.select_all(action='DESELECT')
 for o in hero+[rig]+list(b.data.collections['08 • Detachable equipment'].objects):o.select_set(True)
-b.ops.export_scene.gltf(filepath=out+'/angler-v2.glb',use_selection=True,export_animations=False,export_yup=True)
-b.ops.wm.open_mainfile(filepath=out+'/angler-v2.blend')
+b.ops.export_scene.gltf(filepath=out+'/export/angler-v2.glb',use_selection=True,export_animations=False,export_yup=True)
+b.ops.wm.open_mainfile(filepath=out+'/source/angler-v2.blend')
 s=b.context.scene;cam=s.camera
 for title,pos in [('portrait',(3.8,-11,4.04)),('front',(0,-11,2.31)),('side',(11,0,2.31)),('back',(0,11,2.31)),('loadout',(2.6,-11,3.45))]:
  cam.location=pos;aim(cam,(0,0,2.31));cam.data.ortho_scale=5.63
@@ -415,4 +416,4 @@ for title,pos in [('portrait',(3.8,-11,4.04)),('front',(0,-11,2.31)),('side',(11
  else:
   for o in b.data.objects['Rod | grip socket'].children_recursive:o.hide_render=False
   aim(cam,(.31,0,2.31));cam.data.ortho_scale=5.74
- s.render.filepath=out+'/'+title+'.png';b.ops.render.render(write_still=True)
+ s.render.filepath=out+'/review/'+title+'.png';b.ops.render.render(write_still=True)

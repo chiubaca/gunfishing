@@ -4,7 +4,7 @@ import bpy as b
 import sys
 from mathutils import Vector
 
-p = Path(__file__).resolve().parents[1]/'assets/characters/angler-locomotion'
+p = Path(__file__).resolve().parents[1]/'assets/characters/angler-locomotion/source'
 b.ops.wm.open_mainfile(filepath=str(p/'angler-locomotion.blend'))
 s = b.context.scene
 a = b.data.objects['Angler | skeleton']

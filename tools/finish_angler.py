@@ -3,9 +3,10 @@ from pathlib import Path
 import sys,subprocess,math, shutil,json
 import bpy as b, numpy as np
 from mathutils import Vector,Matrix
-root=Path(__file__).resolve().parents[1];src=root/'assets/characters/angler-v3';out=root/'assets/characters/angler-v4';out.mkdir(exist_ok=True)
+root=Path(__file__).resolve().parents[1];src=root/'assets/characters/archive/angler-v3/source/angler-v3.blend';out=root/'assets/characters/angler-v4'
+for folder in ('source','export','textures','review'):(out/folder).mkdir(parents=True,exist_ok=True)
 tmp=Path('/tmp/opencode/angler-uv-study');tmp.mkdir(parents=True,exist_ok=True)
-b.ops.wm.open_mainfile(filepath=str(src/'angler-v3.blend'))
+b.ops.wm.open_mainfile(filepath=str(src))
 s=b.context.scene;cam=s.camera
 shots=[('front',(0,-10,2.22),0),('portrait',(-10.4,-8.1,2.86),-12),('cheek-quarter',(6,-10,3.04),0),('side',(10,0,2.22),0),('side-study',(10,-.35,2.40),12),('back',(0,10,2.22),0),('rear-quarter',(9,5.6,2.80),0),('loadout',(3.1,-11,3.3),0)]
 def frame(pos,yaw,load=False):
@@ -68,14 +69,15 @@ if '--reuse' not in sys.argv:
   frame(pos,yaw);s.render.filepath=str(tmp/(name+'.exr'));b.ops.render.render(write_still=True);im=b.data.images.load(s.render.filepath);w,h=im.size
   a=np.empty(w*h*4,np.float32);im.pixels.foreach_get(a);np.save(tmp/(name+'.npy'),a.reshape(h,w,4)[::-1]);b.data.images.remove(im);Path(s.render.filepath).unlink()
 subprocess.run(['/usr/bin/python3',str(root/'tools/angler_register_paint.py'),str(tmp),str(tmp/'finish.png')],check=True)
-b.ops.wm.open_mainfile(filepath=str(src/'angler-v3.blend'))
+b.ops.wm.open_mainfile(filepath=str(src))
 s=b.context.scene;cam=s.camera;mat=b.data.materials['Character • illustrated colour'];nt=mat.node_tree;tex=next(n for n in nt.nodes if n.type=='TEX_IMAGE')
 old=tex.image;im=b.data.images.load(str(tmp/'finish.png'));im.name='Angler • final painted atlas';im.pack();tex.image=im
 if old.users==0:b.data.images.remove(old)
 # Save a neutral bind pose in both deliverables. Only the presentation studies
 # turn the head; no changes in silhouette are baked into the orthographic images.
-frame((-7.5,-10,3.18),0);s.render.filepath='//portrait.png';b.context.preferences.filepaths.save_version=0
-b.ops.wm.save_as_mainfile(filepath=str(out/'angler-v4.blend'),compress=True)
+frame((-7.5,-10,3.18),0);s.render.filepath='//../review/portrait.png';b.context.preferences.filepaths.save_version=0
+b.ops.wm.save_as_mainfile(filepath=str(out/'source/angler-v4.blend'),compress=True)
+(out/'textures/angler-v4-atlas.png').write_bytes(im.packed_file.data)
 eq=b.data.collections['08 • Detachable equipment'];eq.hide_render=False;eq.hide_viewport=False
 for m in b.data.materials:
  if not m.use_nodes:continue
@@ -109,10 +111,10 @@ b.ops.object.select_all(action='DESELECT')
 for col in b.data.collections:
  if col.name[:2] in [f'0{i}' for i in range(9)]:
   for o in col.objects:o.select_set(True)
-b.ops.export_scene.gltf(filepath=str(out/'angler-v4.glb'),use_selection=True,export_animations=False)
-b.ops.wm.open_mainfile(filepath=str(out/'angler-v4.blend'));s=b.context.scene;cam=s.camera
+b.ops.export_scene.gltf(filepath=str(out/'export/angler-v4.glb'),use_selection=True,export_animations=False)
+b.ops.wm.open_mainfile(filepath=str(out/'source/angler-v4.blend'));s=b.context.scene;cam=s.camera
 for name,pos,yaw in shots:
  frame(pos,yaw,name=='loadout')
  b.data.collections['08 • Detachable equipment'].hide_render=name!='loadout'
- s.render.filepath=str(out/(name+'.png'));b.ops.render.render(write_still=True)
+ s.render.filepath=str(out/'review'/(name+'.png'));b.ops.render.render(write_still=True)
 subprocess.run(['/usr/bin/python3',str(root/'tools/angler_turnaround.py'),'angler-v4'],check=True)

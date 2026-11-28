@@ -1,0 +1,115 @@
+{
+  "asset": "angler-v4",
+  "version": "4.0.0",
+  "blender_version": "4.5",
+  "paths": {
+    "source": "source/angler-v4.blend",
+    "export": "export/angler-v4.glb",
+    "texture": "textures/angler-v4-atlas.png",
+    "demo": "demo/technique-demo.html",
+    "review": "review/review.md",
+    "delivery": "delivery/angler-v4-delivery.zip"
+  },
+  "counts": {
+    "hero_triangles": 17507,
+    "hero_bones": 30,
+    "rod_bones": 6
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "size": 1906,
+      "sha256": "30846d0083f412380b2e2da4a32dfaae3a26a0e31ee432708224cb29a3b3b788"
+    },
+    {
+      "path": "checksums.sha256",
+      "size": 1575,
+      "sha256": "1d6beeb910a30caede21809e7b61c85871cfd6ee3e9479e1d2c150d371c3565a"
+    },
+    {
+      "path": "delivery/angler-v4-delivery.zip",
+      "size": 12090345,
+      "sha256": "dbb9ce113e4c8622896e7200b6815dc517286e411f5b65b27abff4163f1feb45"
+    },
+    {
+      "path": "demo/technique-demo.html",
+      "size": 14492,
+      "sha256": "229f4a6ed158d5d257c93245a9068887ccc3dc587426ac46dd9a54c7895e2abb"
+    },
+    {
+      "path": "export/angler-v4.glb",
+      "size": 4122436,
+      "sha256": "ad1c5f1d4fcb58e8d17f167facb6c58bcaed669b704696c7319741045160d62b"
+    },
+    {
+      "path": "review/back.png",
+      "size": 777487,
+      "sha256": "f7e90b39a9b7d3140e62ca786cb099768f9e4374796f5813f9392362fc91f6d4"
+    },
+    {
+      "path": "review/cheek-quarter.png",
+      "size": 825438,
+      "sha256": "275c77ea78496e4535c567c15e1b361edf7aba4dcba273cc6ace43e365778fbb"
+    },
+    {
+      "path": "review/comparison.jpg",
+      "size": 489959,
+      "sha256": "d98959149db5c26f3e9ae99495671fbc34813759001b702ca26aae3c3d2e47f5"
+    },
+    {
+      "path": "review/demo-screenshot.png",
+      "size": 299652,
+      "sha256": "07be73d3b8635dd1f6cbb69357e9950c8407073eaba344852c621580479271cd"
+    },
+    {
+      "path": "review/front.png",
+      "size": 819512,
+      "sha256": "bd40dce427894b38ab26be6ae4c50a49dec9c3c3f254e836edb83948f032c1f6"
+    },
+    {
+      "path": "review/loadout.png",
+      "size": 819709,
+      "sha256": "502e2fd17ca6dc5c8fdedb51073ad87ff34312fba94711db2c37995972cf0418"
+    },
+    {
+      "path": "review/portrait.png",
+      "size": 816191,
+      "sha256": "2c4d8f02f72dd224098a9937e548fe478f0b1960fe339b13d05be42d40240b1a"
+    },
+    {
+      "path": "review/rear-quarter.png",
+      "size": 777270,
+      "sha256": "3c4ee7c2e22bfed4fae11070ef4207e5f19960adf7fe9d502a9548fd737aa832"
+    },
+    {
+      "path": "review/review.md",
+      "size": 2042,
+      "sha256": "883ccdadb245b4196e40a28ec49ae25dbc35ac3e3834d828677f63bfb47c63b8"
+    },
+    {
+      "path": "review/side-study.png",
+      "size": 780596,
+      "sha256": "7cd6215b8b78f54686ef3260d345213e19fcdb64d64782d8d7fab6b5f1120cb6"
+    },
+    {
+      "path": "review/side.png",
+      "size": 772914,
+      "sha256": "c78d983b5c2b4d58e1960a966395c39b4aa81effeab5a92402b4fc8c4f20dff7"
+    },
+    {
+      "path": "review/turnaround.png",
+      "size": 236772,
+      "sha256": "e2aba18d0035462364936ebb5def12fde04c1f198c27976f30cf5d06ed1b2084"
+    },
+    {
+      "path": "source/angler-v4.blend",
+      "size": 2577487,
+      "sha256": "e333ba05c9f9aedece16a7f144716b0740f79bd181fd73bdfab930ce7ea456af"
+    },
+    {
+      "path": "textures/angler-v4-atlas.png",
+      "size": 1993153,
+      "sha256": "558860e3ac2e8f165333771c803a709e45015e303e44a1008c48cf6b7e578031"
+    }
+  ]
+}

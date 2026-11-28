@@ -4,9 +4,10 @@ import bpy as b, math, os, sys, json, tempfile, subprocess
 from mathutils import Vector,Matrix
 from math import sin,cos,pi,sqrt
 from pathlib import Path
-root=Path(__file__).resolve().parents[1];out=root/'assets/characters/angler-v3';out.mkdir(parents=True,exist_ok=True)
+root=Path(__file__).resolve().parents[1];archive=root/'assets/characters/archive';out=archive/'angler-v3'
+for folder in ('source','export','review'):(out/folder).mkdir(parents=True,exist_ok=True)
 ref=Path(sys.argv[sys.argv.index('--')+1]).resolve()
-b.ops.wm.open_mainfile(filepath=str(root/'assets/characters/angler-v2/angler-v2.blend'))
+b.ops.wm.open_mainfile(filepath=str(archive/'angler-v2/source/angler-v2.blend'))
 s=b.context.scene;rig=b.data.objects['Angler | skeleton'];eq=b.data.collections['08 • Detachable equipment']
 for c in list(b.data.collections):
  if c.name[:2] in ('01','02','03','04','05','06','07'):
@@ -632,9 +633,9 @@ tris=sum(sum(len(f.vertices)-2 for f in o.data.polygons) for o in hero);print('V
 ground=next(n for n in s.world.node_tree.nodes if n.type=='BACKGROUND');ground.inputs[0].default_value=(.033,.041,.064,1);ground.inputs[1].default_value=1
 b.data.texts.new('Artist paint regions.json').write(json.dumps(specs))
 eq.hide_render=True;eq.hide_viewport=True
-s.render.filepath='//portrait.png';b.context.preferences.filepaths.save_version=0
+s.render.filepath='//../review/portrait.png';b.context.preferences.filepaths.save_version=0
 b.ops.object.select_all(action='DESELECT');b.context.view_layer.objects.active=rig
-b.ops.wm.save_as_mainfile(filepath=str(out/'angler-v3.blend'))
+b.ops.wm.save_as_mainfile(filepath=str(out/'source/angler-v3.blend'))
 # Export portable base colour; studio ramps remain in the native file.
 link(bs,0,outn,0);eq.hide_render=False;eq.hide_viewport=False
 for m in b.data.materials:
@@ -643,8 +644,8 @@ for m in b.data.materials:
  if bs0 and on:m.node_tree.links.new(bs0.outputs[0],on.inputs[0])
 b.ops.object.select_all(action='DESELECT')
 for obj in hero+[rig]+list(eq.objects):obj.select_set(True)
-b.ops.export_scene.gltf(filepath=str(out/'angler-v3.glb'),use_selection=True,export_animations=False)
-b.ops.wm.open_mainfile(filepath=str(out/'angler-v3.blend'))
+b.ops.export_scene.gltf(filepath=str(out/'export/angler-v3.glb'),use_selection=True,export_animations=False)
+b.ops.wm.open_mainfile(filepath=str(out/'source/angler-v3.blend'))
 s=b.context.scene;cam=s.camera;rig=b.data.objects['Angler | skeleton'];pb=rig.pose.bones['head']
 for name,pos,headyaw in [('front',(0,-10,2.22),0),('portrait',(-10.4,-8.1,2.86),-12),('cheek-quarter',(6,-10,3.04),0),('side',(10,0,2.22),0),('side-study',(10,-.35,2.40),12),('back',(0,10,2.22),0),('rear-quarter',(9,5.6,2.80),0),('loadout',(3.1,-11,3.3),0)]:
  # Reference studies turn the head independently of the torso. The source file,
@@ -659,4 +660,4 @@ for name,pos,headyaw in [('front',(0,-10,2.22),0),('portrait',(-10.4,-8.1,2.86),
  aim(pos)
  if name=='loadout':
   b.data.collections['08 • Detachable equipment'].hide_render=False;aim(pos,(.30,0,2.22),5.72)
- s.render.filepath=str(out/(name+'.png'));b.ops.render.render(write_still=True)
+ s.render.filepath=str(out/'review'/(name+'.png'));b.ops.render.render(write_still=True)

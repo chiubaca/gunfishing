@@ -7,13 +7,13 @@ Build and refine the Gunfishing Angler assets through a repeatable Blender → P
 ## Source of truth
 
 - Character brief and style: `ART-STYLE.md`
-- Editable character: `assets/characters/angler-v4/angler-v4.blend`
-- Game export: `assets/characters/angler-v4/angler-v4.glb`
-- Interactive demo: `assets/characters/angler-v4/technique-demo.html`
-- Animation source: `assets/characters/angler-locomotion/angler-locomotion.blend`
+- Editable character: `assets/characters/angler-v4/source/angler-v4.blend`
+- Game export: `assets/characters/angler-v4/export/angler-v4.glb`
+- Interactive demo: `assets/characters/angler-v4/demo/technique-demo.html`
+- Animation source: `assets/characters/angler-locomotion/source/angler-locomotion.blend`
 - Asset tools: `tools/*.py`
-- Visual review record: `assets/characters/angler-v4/review.md`
-- Animation review record: `assets/characters/angler-locomotion/walk-review.md`
+- Visual review record: `assets/characters/angler-v4/review/review.md`
+- Animation review record: `assets/characters/angler-locomotion/review/walk-review.md`
 
 ## Non-negotiable invariants
 
@@ -108,14 +108,17 @@ A task is complete only when:
 ## Common commands
 
 ```bash
-# Build the character source
-blender -b assets/characters/angler-v4/angler-v4.blend --python tools/build_angler_v3.py -- assets/characters/reference/angler-concept.jpg
+# Rebuild archived V3 from the archived V2 source (checkpoint outputs first)
+blender -b --python tools/build_angler_v3.py -- assets/characters/reference/angler-concept.jpg
 
 # Validate the exported GLB
-python tools/check_angler_export.py
+blender -b assets/characters/angler-v4/source/angler-v4.blend --python tools/check_angler_export.py
 
 # Validate locomotion and foot drift
-python tools/check_angler_walk.py
+blender -b assets/characters/angler-locomotion/source/angler-locomotion.blend --python tools/check_angler_walk.py
+
+# Regenerate asset manifests and V4 checksums
+python3 tools/write_asset_manifests.py
 
 # Run the web demo
 npm run dev -- --port 5173
