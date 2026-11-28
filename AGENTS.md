@@ -7,6 +7,7 @@ Build and refine the Gunfishing Angler assets through a repeatable Blender → P
 ## Source of truth
 
 - Character brief and style: `ART-STYLE.md`
+- Project organisation and rationale: `PROJECT-STRUCTURE.md`
 - Editable character: `assets/characters/angler-v4/source/angler-v4.blend`
 - Game export: `assets/characters/angler-v4/export/angler-v4.glb`
 - Interactive demo: `assets/characters/angler-v4/demo/technique-demo.html`
