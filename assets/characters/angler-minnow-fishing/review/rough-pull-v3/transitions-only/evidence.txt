@@ -1,0 +1,92 @@
+step 0.0625 certified minimum depth cutoff 2e-06 scope {'timing': True, 'protected_curve_hash': True, 'Cast_action_hash_matches': True, 'Reel_action_hash_matches': True, 'Pull_action_hash_matches': False, 'Cast_eval_hash_matches': True, 'Reel_eval_hash_matches': True, 'load_bitwise_matches': True, 'outer_nonleft_pose_right_gear_ankle_hash_matches': True, 'outer_changed_frames': []}
+
+ baseline d55d9be6af156578e89f46f3527092951bdd7ba8ae64bd2cdd097d33e2b1a75d {'sample_count': 705, 'fields_per_frame': 567, 'sha256': 'a4af47999b50799de4993f7eafa775532525d6e24e14106a5a9da5ad36591405', 'changed_frames': [], 'changed_fields': {}} 177 outer protected fields {'glove_vs_rod': 341, 'left_cuff_palm_vs_clothing': 54, 'left_sleeve_forearm_vs_clothing': 36, 'left_side_vs_carried_gear': 364, 'left_construction_joins': 9}
+(245, 250) speed/bend/pads {'kinematics': {'wrist_bend_deg': [37.574096643196164, 247.5625], 'elbow_bend_deg': [107.50215734696074, 248.3125], 'wrist_BU_s': [6.849575855182899, 247.5], 'elbow_BU_s': [9.37523342572125, 247.6875], 'relative_wrist_deg_s': [770.8276916485619, 248.8125], 'elbow_accel_BU_s2': [579.1325655170696, 248.0]}, 'pads': {'Digit 0 • tip.001': {'contact_windows': [[245.0, 247.125]], 'near_tangent_samples': [], 'deepest_and_furthest': [[-0.00025559545611031353, 246.75], [0.10313846170902252, 249.0625]]}, 'Thumb • exposed tip.001': {'contact_windows': [[245.0, 247.125]], 'near_tangent_samples': [], 'deepest_and_furthest': [[-0.0029798075556755066, 247.0625], [0.15302972495555878, 248.8125]]}}}
+opposition range and poses (150.3482140482067, 246.8125) (151.9078877451791, 247.125) 35
+Digit 0 • tip.001 count 35
+transition signed, depth, pairs: [(245.0, {'signed_BU': -0.00023781094932928681, 'triangle_pairs': 10, 'containment': [], 'depth_resolved': True}), (247.125, {'signed_BU': -5.7362780353287235e-05, 'triangle_pairs': 8, 'containment': [], 'depth_resolved': True}), (247.1875, {'signed_BU': 0.002402582671493292, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (250, {'signed_BU': 0.07911289483308792, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False})]
+Thumb • exposed tip.001 count 35
+transition signed, depth, pairs: [(245.0, {'signed_BU': -0.0029322742484509945, 'triangle_pairs': 18, 'containment': [], 'depth_resolved': True}), (247.125, {'signed_BU': -0.0011021338868886232, 'triangle_pairs': 10, 'containment': [], 'depth_resolved': True}), (247.1875, {'signed_BU': 0.0018062663730233908, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (250, {'signed_BU': 0.07129383087158203, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False})]
+(294, 303) speed/bend/pads {'kinematics': {'wrist_bend_deg': [28.956224986243047, 297.0625], 'elbow_bend_deg': [103.1489840907773, 294.0], 'wrist_BU_s': [2.5996874225057924, 298.375], 'elbow_BU_s': [4.2529910340466905, 297.5], 'relative_wrist_deg_s': [734.4168443534764, 296.6875], 'elbow_accel_BU_s2': [195.41493505213634, 297.625]}, 'pads': {'Digit 0 • tip.001': {'contact_windows': [[298.125, 298.375], [298.75, 303.0]], 'near_tangent_samples': [298.375, 298.75, 299.8125], 'deepest_and_furthest': [[-0.011440643109381199, 300.6875], [0.08230423927307129, 294.625]]}, 'Thumb • exposed tip.001': {'contact_windows': [[300.3125, 303.0]], 'near_tangent_samples': [300.3125], 'deepest_and_furthest': [[-0.008567096665501595, 300.9375], [0.2160729318857193, 297.375]]}}}
+opposition range and poses (138.17217241860837, 302.6875) (166.33727708385635, 301.5) 43
+Digit 0 • tip.001 count 74
+transition signed, depth, pairs: [(294, {'signed_BU': 0.07011477649211884, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (298.0625, {'signed_BU': 0.0011658318107947707, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (298.125, {'signed_BU': -0.003311455948278308, 'triangle_pairs': 16, 'containment': [], 'depth_resolved': True}), (298.375, {'signed_BU': 0.0, 'triangle_pairs': 18, 'containment': [], 'depth_resolved': False}), (298.4375, {'signed_BU': 0.0005920059629715979, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (303, {'signed_BU': -0.00023781094932928681, 'triangle_pairs': 10, 'containment': [], 'depth_resolved': True})]
+transition signed, depth, pairs: [(294, {'signed_BU': 0.07011477649211884, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (298.6875, {'signed_BU': 0.001213190727867186, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (298.75, {'signed_BU': 0.0, 'triangle_pairs': 10, 'containment': [], 'depth_resolved': False}), (303.0, {'signed_BU': -0.00023781094932928681, 'triangle_pairs': 10, 'containment': [], 'depth_resolved': True})]
+Thumb • exposed tip.001 count 44
+transition signed, depth, pairs: [(294, {'signed_BU': 0.13011102378368378, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (300.25, {'signed_BU': 0.0018771934555843472, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (300.3125, {'signed_BU': 0.0, 'triangle_pairs': 6, 'containment': [], 'depth_resolved': False}), (303.0, {'signed_BU': -0.0029322742484509945, 'triangle_pairs': 18, 'containment': [], 'depth_resolved': True})]
+wrist >=45° []
+crank abs max 0.0
+soles [('Sole • moulded arch notch .R', (0.001988840151578188, 300.75), (7.065099234062253e-06, 245.625)), ('Sole • moulded arch notch .L', (0.0019848252199590206, 247.375), (3.7792588118833187e-06, 299.75))]
+glove_vs_rod union [[245.0, 247.125], [298.125, 298.375], [298.6875, 303.0]] unique poses 110
+  Digit 0 • glove sleeve.001 × Single winding knob.001 [[298.6875, 302.75]] 66 [300.6875, 33] contain-only []
+  Digit 0 • tip.001 × Single winding knob.001 [[245.0, 247.125], [298.125, 298.375], [298.75, 303.0]] 109 [298.9375, 32] contain-only []
+  Digit 1 • glove sleeve.001 × Single winding knob.001 [[300.875, 301.3125]] 8 [300.9375, 8] contain-only []
+  Single winding knob.001 × Thumb • exposed tip.001 [[245.0, 247.125], [300.3125, 303.0]] 79 [301.0625, 30] contain-only []
+left_cuff_palm_vs_clothing union [[245.0, 248.375], [301.125, 303.0]] unique poses 86
+  Fingerless palm.001 × Vest • brass fry [[247.875, 248.375]] 9 [247.9375, 13] contain-only []
+  Fingerless palm.001 × Vest • left leaf [[247.9375, 248.375]] 8 [248.0625, 14] contain-only []
+  Glove • squared gauntlet.001 × Undershirt • fitted linen [[247.4375, 247.75]] 6 [247.5625, 22] contain-only []
+  Glove • squared gauntlet.001 × Vest • brass fry [[245.0, 246.625], [301.125, 303.0]] 58 [302.75, 44] contain-only []
+  Glove • squared gauntlet.001 × Vest • left leaf [[245.0, 248.0], [302.625, 303.0]] 56 [247.5625, 32] contain-only []
+  Glove • squared gauntlet.001 × Vest • slanted welt.001 [[247.625, 248.0625]] 8 [247.8125, 22] contain-only []
+  Glove • squared gauntlet.001 × Welt • topstitch.001 [[247.625, 247.9375]] 6 [247.9375, 16] contain-only []
+left_sleeve_forearm_vs_clothing union [[245.0, 250.0], [294.0, 303.0]] unique poses 226
+  Arm • bending loops.001 × Undershirt • fitted linen [[245.0, 250.0], [294.0, 303.0]] 226 [245.0, 90] contain-only []
+  Arm • bending loops.001 × Vest • brass fry [[245.0, 246.0], [301.4375, 303.0]] 43 [245.4375, 20] contain-only []
+  Arm • bending loops.001 × Vest • left leaf [[245.0, 250.0], [294.0, 303.0]] 226 [245.625, 95] contain-only []
+  Arm • bending loops.001 × Vest • slanted welt.001 [[245.0, 247.875], [298.5, 303.0]] 120 [298.8125, 40] contain-only [[247.3125, 247.375]]
+  Arm • bending loops.001 × Welt • topstitch.001 [[245.0, 247.8125], [298.6875, 303.0]] 116 [298.6875, 22] contain-only [[245.625, 247.625], [299.1875, 301.5625]]
+  Hood • rolled throat 1 × Sleeve • folded cotton.001 [[248.625, 250.0], [294.0, 294.125]] 26 [248.875, 16] contain-only []
+  Sleeve • folded cotton.001 × Undershirt • fitted linen [[245.0, 250.0], [294.0, 303.0]] 226 [299.0, 78] contain-only []
+  Sleeve • folded cotton.001 × Vest • left leaf [[245.0, 250.0], [294.0, 303.0]] 226 [246.0, 99] contain-only []
+  Sleeve • folded cotton.001 × Vest • slanted welt.001 [[247.4375, 247.875], [297.75, 299.4375]] 36 [298.125, 28] contain-only []
+left_side_vs_carried_gear union [[245.0, 250.0], [294.0, 303.0]] unique poses 226
+  Tackle case • bevelled leather × Turned cream cuff.001 [[245.0, 250.0], [294.0, 303.0]] 226 [249.5, 18] contain-only []
+left_construction_joins union [[245.0, 250.0], [294.0, 303.0]] unique poses 226
+  Arm • bending loops.001 × Fingerless palm.001 [[245.0, 250.0], [294.0, 303.0]] 226 [294.5, 34] contain-only []
+  Arm • bending loops.001 × Glove • squared gauntlet.001 [[245.0, 250.0], [294.0, 303.0]] 226 [248.5625, 72] contain-only []
+  Fingerless palm.001 × Glove • squared gauntlet.001 [[245.0, 250.0], [294.0, 303.0]] 226 [294.0, 45] contain-only []
+  Glove • squared gauntlet.001 × Sleeve • folded cotton.001 [[247.4375, 250.0], [294.0, 298.4375]] 114 [248.0625, 38] contain-only []
+worst measured disjoint clothing [248.4375, 0.0001785069180186838, ['Fingerless palm.001', 'Vest • left leaf']]
+
+ candidate 017a9c53a6fd32677986034ecfe79d2a9ffbd792a9c0f85cf8081522ae41911d {'sample_count': 705, 'fields_per_frame': 567, 'sha256': 'a4af47999b50799de4993f7eafa775532525d6e24e14106a5a9da5ad36591405', 'changed_frames': [], 'changed_fields': {}} 177 outer protected fields {'glove_vs_rod': 341, 'left_cuff_palm_vs_clothing': 54, 'left_sleeve_forearm_vs_clothing': 36, 'left_side_vs_carried_gear': 364, 'left_construction_joins': 9}
+(245, 250) speed/bend/pads {'kinematics': {'wrist_bend_deg': [44.240197348588524, 247.25], 'elbow_bend_deg': [103.87380376549906, 250.0], 'wrist_BU_s': [7.257959542976639, 247.5], 'elbow_BU_s': [8.002819180147474, 247.625], 'relative_wrist_deg_s': [1080.5078383939085, 248.75], 'elbow_accel_BU_s2': [602.1385557594126, 247.125]}, 'pads': {'Digit 0 • tip.001': {'contact_windows': [[245.0, 247.125]], 'near_tangent_samples': [], 'deepest_and_furthest': [[-0.0008043103152886033, 245.125], [0.10293801128864288, 249.0625]]}, 'Thumb • exposed tip.001': {'contact_windows': [[245.0, 247.125]], 'near_tangent_samples': [], 'deepest_and_furthest': [[-0.0030342547688633204, 245.0], [0.15372633934020996, 248.8125]]}}}
+opposition range and poses (150.78896615534762, 246.875) (163.65474760809053, 247.125) 35
+Digit 0 • tip.001 count 35
+transition signed, depth, pairs: [(245.0, {'signed_BU': -0.000794306630268693, 'triangle_pairs': 8, 'containment': [], 'depth_resolved': True}), (247.125, {'signed_BU': -0.0005151022924110293, 'triangle_pairs': 8, 'containment': [], 'depth_resolved': True}), (247.1875, {'signed_BU': 0.001865387661382556, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (250, {'signed_BU': 0.07911289483308792, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False})]
+Thumb • exposed tip.001 count 35
+transition signed, depth, pairs: [(245.0, {'signed_BU': -0.0030342547688633204, 'triangle_pairs': 14, 'containment': [], 'depth_resolved': True}), (247.125, {'signed_BU': -0.0013072886504232883, 'triangle_pairs': 10, 'containment': [], 'depth_resolved': True}), (247.1875, {'signed_BU': 0.0020813983865082264, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (250, {'signed_BU': 0.07129383087158203, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False})]
+(294, 303) speed/bend/pads {'kinematics': {'wrist_bend_deg': [40.24401075956497, 300.1875], 'elbow_bend_deg': [103.1489840907773, 294.0], 'wrist_BU_s': [2.4110736584736325, 298.1875], 'elbow_BU_s': [5.013093987133441, 297.25], 'relative_wrist_deg_s': [845.8387698542828, 297.125], 'elbow_accel_BU_s2': [255.51434369519137, 297.625]}, 'pads': {'Digit 0 • tip.001': {'contact_windows': [[302.375, 303.0]], 'near_tangent_samples': [], 'deepest_and_furthest': [[-0.0008818940259516239, 302.6875], [0.0822838768362999, 294.625]]}, 'Thumb • exposed tip.001': {'contact_windows': [[301.0, 303.0]], 'near_tangent_samples': [], 'deepest_and_furthest': [[-0.0030370464082807302, 302.1875], [0.18216641247272491, 297.125]]}}}
+opposition range and poses (162.7176183332081, 302.4375) (162.73306822111067, 302.875) 11
+Digit 0 • tip.001 count 11
+transition signed, depth, pairs: [(294, {'signed_BU': 0.07011477649211884, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (302.3125, {'signed_BU': 0.00028029855457134545, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (302.375, {'signed_BU': -7.786377682350576e-05, 'triangle_pairs': 6, 'containment': [], 'depth_resolved': True}), (303.0, {'signed_BU': -0.0007943356758914888, 'triangle_pairs': 8, 'containment': [], 'depth_resolved': True})]
+Thumb • exposed tip.001 count 33
+transition signed, depth, pairs: [(294, {'signed_BU': 0.13011102378368378, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (300.9375, {'signed_BU': 8.751894347369671e-05, 'triangle_pairs': 0, 'containment': [], 'depth_resolved': False}), (301.0, {'signed_BU': -0.00026212347438558936, 'triangle_pairs': 4, 'containment': [], 'depth_resolved': True}), (303.0, {'signed_BU': -0.003033960238099098, 'triangle_pairs': 14, 'containment': [], 'depth_resolved': True})]
+wrist >=45° []
+crank abs max 0.0
+soles [('Sole • moulded arch notch .R', (0.001988840151578188, 300.75), (7.065099234062253e-06, 245.625)), ('Sole • moulded arch notch .L', (0.0019848252199590206, 247.375), (3.7792588118833187e-06, 299.75))]
+glove_vs_rod union [[245.0, 247.125], [301.0, 303.0]] unique poses 68
+  Digit 0 • tip.001 × Single winding knob.001 [[245.0, 247.125], [302.375, 303.0]] 46 [246.625, 10] contain-only []
+  Single winding knob.001 × Thumb • exposed tip.001 [[245.0, 247.125], [301.0, 303.0]] 68 [245.0, 14] contain-only []
+left_sleeve_forearm_vs_clothing union [[245.0, 250.0], [294.0, 303.0]] unique poses 226
+  Arm • bending loops.001 × Undershirt • fitted linen [[245.0, 250.0], [294.0, 303.0]] 226 [247.1875, 76] contain-only []
+  Arm • bending loops.001 × Vest • left leaf [[245.0, 250.0], [294.0, 303.0]] 226 [246.9375, 88] contain-only []
+  Arm • bending loops.001 × Vest • slanted welt.001 [[245.0, 247.75], [297.5, 303.0]] 134 [247.5, 28] contain-only []
+  Arm • bending loops.001 × Welt • topstitch.001 [[245.0, 247.75], [297.5, 303.0]] 134 [297.5625, 16] contain-only [[245.0, 247.375], [298.5625, 303.0]]
+  Hood • rolled throat 1 × Sleeve • folded cotton.001 [[249.375, 250.0], [294.0, 294.125]] 14 [249.6875, 12] contain-only []
+  Sleeve • folded cotton.001 × Undershirt • fitted linen [[245.0, 250.0], [294.0, 303.0]] 226 [247.5, 78] contain-only []
+  Sleeve • folded cotton.001 × Vest • left leaf [[245.0, 250.0], [294.0, 303.0]] 226 [245.8125, 92] contain-only []
+  Sleeve • folded cotton.001 × Vest • slanted welt.001 [[247.3125, 248.125], [297.125, 299.1875]] 48 [297.4375, 26] contain-only []
+left_side_vs_carried_gear union [[245.0, 250.0], [294.0, 303.0]] unique poses 226
+  Tackle case • bevelled leather × Turned cream cuff.001 [[245.0, 250.0], [294.0, 303.0]] 226 [249.5, 18] contain-only []
+left_construction_joins union [[245.0, 250.0], [294.0, 303.0]] unique poses 226
+  Arm • bending loops.001 × Fingerless palm.001 [[245.0, 250.0], [294.0, 303.0]] 226 [245.75, 34] contain-only []
+  Arm • bending loops.001 × Glove • squared gauntlet.001 [[245.0, 250.0], [294.0, 303.0]] 226 [246.8125, 68] contain-only []
+  Fingerless palm.001 × Glove • squared gauntlet.001 [[245.0, 250.0], [294.0, 303.0]] 226 [294.0, 45] contain-only []
+  Glove • squared gauntlet.001 × Sleeve • folded cotton.001 [[247.75, 250.0], [294.0, 297.0625], [297.1875, 297.375]] 91 [249.5, 34] contain-only []
+worst measured disjoint clothing [247.875, 0.007072080858051777, ['Glove • squared gauntlet.001', 'Welt • topstitch.001']]
+new timings glove_vs_rod []
+new timings left_cuff_palm_vs_clothing []
+new timings left_sleeve_forearm_vs_clothing [('Arm • bending loops.001 × Vest • slanted welt.001', [[297.5, 298.4375]]), ('Arm • bending loops.001 × Welt • topstitch.001', [[297.5, 298.625]]), ('Sleeve • folded cotton.001 × Vest • slanted welt.001', [[247.3125, 247.375], [247.9375, 248.125], [297.125, 297.6875]])]
+new timings left_side_vs_carried_gear []
+new timings left_construction_joins []

@@ -1,0 +1,2110 @@
+{
+  "blender": "4.5.16 LTS",
+  "test": "in-memory mute, no saved change",
+  "candidate_sha256": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+  "sample_frames": [
+    253.75,
+    254.0,
+    254.28125,
+    256.25,
+    259.0,
+    259.75,
+    264.34375,
+    268.46875,
+    269.25,
+    270.0,
+    272.625,
+    280.0,
+    285.5,
+    287.0,
+    288.625,
+    290.0
+  ],
+  "variants": {
+    "paired": {
+      "samples": 16,
+      "crossing_samples": 16,
+      "no_crossing_but_contains_samples": 0,
+      "skin_hood_witnesses": 2226,
+      "skin_hood_exterior_witnesses": 0,
+      "skin_hood_segments_exiting_cotton": 0,
+      "min_skin_hood_witness_to_cotton_f_BU": [
+        269.25,
+        0.0016842740587890148
+      ],
+      "min_patch_vertex_to_skin_f_BU": [
+        259.0,
+        0.010166852734982967
+      ],
+      "peaks_f_value": {
+        "cotton_hood_triangle_pairs": [
+          253.75,
+          66
+        ],
+        "cotton_hood_seam_BU": [
+          288.625,
+          0.9040737031565992
+        ],
+        "skin_hood_triangle_pairs": [
+          269.25,
+          72
+        ],
+        "sampled_hood_burial_in_cotton_BU": [
+          285.5,
+          0.12540806829929352
+        ],
+        "max_exterior_skin_hood_witness_BU": [
+          253.75,
+          0.0
+        ],
+        "cotton_self": [
+          264.34375,
+          12
+        ],
+        "hood_self": [
+          253.75,
+          0
+        ],
+        "hood_burial_witness": [
+          [
+            54,
+            55,
+            44
+          ],
+          [
+            1,
+            1,
+            4
+          ]
+        ]
+      },
+      "views": {
+        "Rough | full figure oblique": {
+          "mean_BU": 0.11260587828279998,
+          "peak_f_BU": [
+            253.75,
+            0.3551289160492349
+          ],
+          "exposed_samples": 14
+        },
+        "06 • Gameplay scale": {
+          "mean_BU": 0.0004505855919525072,
+          "peak_f_BU": [
+            269.25,
+            0.003839603951650695
+          ],
+          "exposed_samples": 2
+        },
+        "V3 • Gameplay": {
+          "mean_BU": 0.08578517758658989,
+          "peak_f_BU": [
+            288.625,
+            0.3775008293620132
+          ],
+          "exposed_samples": 10
+        },
+        "V3 • Front": {
+          "mean_BU": 0.07374617515428948,
+          "peak_f_BU": [
+            269.25,
+            0.16229978946488297
+          ],
+          "exposed_samples": 11
+        }
+      },
+      "frames": {
+        "253.75": {
+          "cotton_hood_triangle_pairs": 66,
+          "cotton_hood_seam_BU": 0.8949714916824999,
+          "skin_hood_triangle_pairs": 38,
+          "skin_hood_witnesses": 114,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.032929062843322754,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.010929592885077,
+          "sampled_hood_burial_in_cotton_BU": 0.12237869203090668,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            3,
+            1,
+            2
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 66,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.3551289160492349,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.06355868112357711,
+            "V3 • Front": 0.0
+          }
+        },
+        "254.0": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.8201919519129346,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.0312166977673769,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011230380274355412,
+          "sampled_hood_burial_in_cotton_BU": 0.12131480127573013,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            5,
+            0,
+            1
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.06387430429458618,
+            "Arm • bending loops.001": -0.023596078157424927
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.2850693466973712,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0770210537341857,
+            "V3 • Front": 0.0
+          }
+        },
+        "254.28125": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.7918428653240198,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.030369333922863007,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011756755411624908,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.2798841048150834,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.12213897487155197,
+            "V3 • Front": 0.0
+          }
+        },
+        "256.25": {
+          "cotton_hood_triangle_pairs": 66,
+          "cotton_hood_seam_BU": 0.8196502453800033,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.030672729015350342,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011678121984004974,
+          "sampled_hood_burial_in_cotton_BU": 0.12062095105648041,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            0,
+            5
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.21384032082252935,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.18291068479936765,
+            "V3 • Front": 0.0
+          }
+        },
+        "259.0": {
+          "cotton_hood_triangle_pairs": 58,
+          "cotton_hood_seam_BU": 0.7857469871265128,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.02248983271420002,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 4,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.010166852734982967,
+          "sampled_hood_burial_in_cotton_BU": 0.12068625539541245,
+          "deepest_hood_triangle": [
+            43,
+            54,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            0,
+            3,
+            3
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.06432083249092102,
+            "Arm • bending loops.001": -0.02565806172788143
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 56,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 79,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.18254595694965509,
+            "V3 • Front": 0.07430348294512455
+          }
+        },
+        "259.75": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.7769482264487967,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.026231270283460617,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01021757535636425,
+          "sampled_hood_burial_in_cotton_BU": 0.12049905210733414,
+          "deepest_hood_triangle": [
+            54,
+            65,
+            55
+          ],
+          "deepest_hood_barycentric_over_6": [
+            6,
+            0,
+            0
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 56,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 78,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.041692577321493486,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.1758287673462733,
+            "V3 • Front": 0.07157276670500218
+          }
+        },
+        "264.34375": {
+          "cotton_hood_triangle_pairs": 60,
+          "cotton_hood_seam_BU": 0.7151895441388837,
+          "skin_hood_triangle_pairs": 56,
+          "skin_hood_witnesses": 168,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.01985100284218788,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011179426684975624,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 62,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 73,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.14031564391842452,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.10281604772341534
+          }
+        },
+        "268.46875": {
+          "cotton_hood_triangle_pairs": 62,
+          "cotton_hood_seam_BU": 0.7200601388520393,
+          "skin_hood_triangle_pairs": 70,
+          "skin_hood_witnesses": 210,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.004936168901622295,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011543869972229004,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 61,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 80,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.08928365827936312,
+            "06 • Gameplay scale": 0.0033697655195894195,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.15572257886604474
+          }
+        },
+        "269.25": {
+          "cotton_hood_triangle_pairs": 66,
+          "cotton_hood_seam_BU": 0.7245790903705068,
+          "skin_hood_triangle_pairs": 72,
+          "skin_hood_witnesses": 216,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.0016842740587890148,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01185421273112297,
+          "sampled_hood_burial_in_cotton_BU": 0.11017608642578125,
+          "deepest_hood_triangle": [
+            54,
+            65,
+            55
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            5,
+            0
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 80,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.08564930865994856,
+            "06 • Gameplay scale": 0.003839603951650695,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.16229978946488297
+          }
+        },
+        "270.0": {
+          "cotton_hood_triangle_pairs": 66,
+          "cotton_hood_seam_BU": 0.719767072210487,
+          "skin_hood_triangle_pairs": 70,
+          "skin_hood_witnesses": 210,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.004518505651503801,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011667472310364246,
+          "sampled_hood_burial_in_cotton_BU": 0.11090106517076492,
+          "deepest_hood_triangle": [
+            54,
+            65,
+            55
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            5,
+            0
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.0832618847489357,
+            "Arm • bending loops.001": -0.0505739189684391
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 62,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 80,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.08476429430940759,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.16138199086994354
+          }
+        },
+        "272.625": {
+          "cotton_hood_triangle_pairs": 58,
+          "cotton_hood_seam_BU": 0.7351672768312019,
+          "skin_hood_triangle_pairs": 54,
+          "skin_hood_witnesses": 162,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.012310538440942764,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.013289614580571651,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 69,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0759908119244414,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.12752218748918037
+          }
+        },
+        "280.0": {
+          "cotton_hood_triangle_pairs": 56,
+          "cotton_hood_seam_BU": 0.7598988823320838,
+          "skin_hood_triangle_pairs": 50,
+          "skin_hood_witnesses": 150,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.012880839407444,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01462837215512991,
+          "sampled_hood_burial_in_cotton_BU": 0.1237882450222969,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            1,
+            4
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.10153167694807053,
+            "Arm • bending loops.001": -0.06280001997947693
+          },
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 10,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 76,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.03797515202416154,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.022363344499959775,
+            "V3 • Front": 0.07435559398719413
+          }
+        },
+        "285.5": {
+          "cotton_hood_triangle_pairs": 58,
+          "cotton_hood_seam_BU": 0.7364100121996279,
+          "skin_hood_triangle_pairs": 54,
+          "skin_hood_witnesses": 162,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.014759616926312447,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01650317944586277,
+          "sampled_hood_burial_in_cotton_BU": 0.12540806829929352,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            1,
+            4
+          ],
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 6,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.03210011936230918,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.07109437637692714,
+            "V3 • Front": 0.08830089297773004
+          }
+        },
+        "287.0": {
+          "cotton_hood_triangle_pairs": 58,
+          "cotton_hood_seam_BU": 0.7530536914627091,
+          "skin_hood_triangle_pairs": 52,
+          "skin_hood_witnesses": 156,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.012368602678179741,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.013831265270709991,
+          "sampled_hood_burial_in_cotton_BU": 0.12289635837078094,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            2,
+            2,
+            2
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.10120298713445663,
+            "Arm • bending loops.001": -0.07169977575540543
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.020759156136627085,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0976001723219273,
+            "V3 • Front": 0.08491909580898241
+          }
+        },
+        "288.625": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.9040737031565992,
+          "skin_hood_triangle_pairs": 26,
+          "skin_hood_witnesses": 78,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.04044400155544281,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 1,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.017218226566910744,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 66,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 78,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.059240642204404184,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.3775008293620132,
+            "V3 • Front": 0.07674437563113118
+          }
+        },
+        "290.0": {
+          "cotton_hood_triangle_pairs": 20,
+          "cotton_hood_seam_BU": 0.3108689453063662,
+          "skin_hood_triangle_pairs": 0,
+          "skin_hood_witnesses": 0,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": null,
+          "cotton_patch_skin_triangle_pairs": [
+            [
+              112,
+              119
+            ],
+            [
+              113,
+              116
+            ],
+            [
+              113,
+              119
+            ],
+            [
+              136,
+              116
+            ],
+            [
+              136,
+              117
+            ],
+            [
+              137,
+              117
+            ]
+          ],
+          "cotton_self": 0,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.014281279407441616,
+          "sampled_hood_burial_in_cotton_BU": 0.01908193901181221,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            0,
+            5,
+            1
+          ],
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 32,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 52,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 70,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.0
+          }
+        }
+      }
+    },
+    "cotton_off": {
+      "samples": 16,
+      "crossing_samples": 16,
+      "no_crossing_but_contains_samples": 0,
+      "skin_hood_witnesses": 2226,
+      "skin_hood_exterior_witnesses": 0,
+      "skin_hood_segments_exiting_cotton": 0,
+      "min_skin_hood_witness_to_cotton_f_BU": [
+        269.25,
+        0.0016842740587890148
+      ],
+      "min_patch_vertex_to_skin_f_BU": [
+        259.0,
+        0.010338145308196545
+      ],
+      "peaks_f_value": {
+        "cotton_hood_triangle_pairs": [
+          256.25,
+          66
+        ],
+        "cotton_hood_seam_BU": [
+          288.625,
+          0.9162110671729881
+        ],
+        "skin_hood_triangle_pairs": [
+          269.25,
+          72
+        ],
+        "sampled_hood_burial_in_cotton_BU": [
+          285.5,
+          0.12540806829929352
+        ],
+        "max_exterior_skin_hood_witness_BU": [
+          253.75,
+          0.0
+        ],
+        "cotton_self": [
+          264.34375,
+          12
+        ],
+        "hood_self": [
+          253.75,
+          0
+        ],
+        "hood_burial_witness": [
+          [
+            54,
+            55,
+            44
+          ],
+          [
+            1,
+            1,
+            4
+          ]
+        ]
+      },
+      "views": {
+        "Rough | full figure oblique": {
+          "mean_BU": 0.10984347415948253,
+          "peak_f_BU": [
+            253.75,
+            0.31968765003294447
+          ],
+          "exposed_samples": 14
+        },
+        "06 • Gameplay scale": {
+          "mean_BU": 0.03304129473153243,
+          "peak_f_BU": [
+            268.46875,
+            0.1489327851381802
+          ],
+          "exposed_samples": 4
+        },
+        "V3 • Gameplay": {
+          "mean_BU": 0.0887317232849715,
+          "peak_f_BU": [
+            288.625,
+            0.42464556053611907
+          ],
+          "exposed_samples": 10
+        },
+        "V3 • Front": {
+          "mean_BU": 0.07374617515428948,
+          "peak_f_BU": [
+            269.25,
+            0.16229978946488297
+          ],
+          "exposed_samples": 11
+        }
+      },
+      "frames": {
+        "253.75": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.8654222648484604,
+          "skin_hood_triangle_pairs": 38,
+          "skin_hood_witnesses": 114,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.04255986586213112,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011063475161790848,
+          "sampled_hood_burial_in_cotton_BU": 0.12237869203090668,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            3,
+            1,
+            2
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 66,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.31968765003294447,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.06355868112357711,
+            "V3 • Front": 0.0
+          }
+        },
+        "254.0": {
+          "cotton_hood_triangle_pairs": 62,
+          "cotton_hood_seam_BU": 0.7918354717758487,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.042588040232658386,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011375383473932743,
+          "sampled_hood_burial_in_cotton_BU": 0.12131480127573013,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            5,
+            0,
+            1
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.0767107754945755,
+            "Arm • bending loops.001": -0.023596078157424927
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 76,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.25377173833973476,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0770210537341857,
+            "V3 • Front": 0.0
+          }
+        },
+        "254.28125": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.7728656822968768,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.04231257364153862,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011899647302925587,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 81,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.26146061908193174,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.12213897487155197,
+            "V3 • Front": 0.0
+          }
+        },
+        "256.25": {
+          "cotton_hood_triangle_pairs": 66,
+          "cotton_hood_seam_BU": 0.7886140598320474,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.04266771674156189,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011819694191217422,
+          "sampled_hood_burial_in_cotton_BU": 0.12062095105648041,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            0,
+            5
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.25480421495652866,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.18291068479936765,
+            "V3 • Front": 0.0
+          }
+        },
+        "259.0": {
+          "cotton_hood_triangle_pairs": 56,
+          "cotton_hood_seam_BU": 0.7776946743032237,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.033790599554777145,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 4,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.010338145308196545,
+          "sampled_hood_burial_in_cotton_BU": 0.12068625539541245,
+          "deepest_hood_triangle": [
+            43,
+            54,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            0,
+            3,
+            3
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.07356235384941101,
+            "Arm • bending loops.001": -0.02565806172788143
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 56,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 78,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.18254595694965509,
+            "V3 • Front": 0.07430348294512455
+          }
+        },
+        "259.75": {
+          "cotton_hood_triangle_pairs": 62,
+          "cotton_hood_seam_BU": 0.7754965828425286,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.037580009549856186,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01038368884474039,
+          "sampled_hood_burial_in_cotton_BU": 0.12049905210733414,
+          "deepest_hood_triangle": [
+            54,
+            65,
+            55
+          ],
+          "deepest_hood_barycentric_over_6": [
+            6,
+            0,
+            0
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 56,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 78,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.041692577321493486,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.1758287673462733,
+            "V3 • Front": 0.07157276670500218
+          }
+        },
+        "264.34375": {
+          "cotton_hood_triangle_pairs": 60,
+          "cotton_hood_seam_BU": 0.7155250374770976,
+          "skin_hood_triangle_pairs": 56,
+          "skin_hood_witnesses": 168,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.022712217643857002,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011333071626722813,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 62,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.14031564391842452,
+            "06 • Gameplay scale": 0.12487982470652961,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.10281604772341534
+          }
+        },
+        "268.46875": {
+          "cotton_hood_triangle_pairs": 62,
+          "cotton_hood_seam_BU": 0.7256996245471671,
+          "skin_hood_triangle_pairs": 70,
+          "skin_hood_witnesses": 210,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.004936168901622295,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011701841838657856,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 63,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 80,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.08928365827936312,
+            "06 • Gameplay scale": 0.1489327851381802,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.15572257886604474
+          }
+        },
+        "269.25": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.7309304819932033,
+          "skin_hood_triangle_pairs": 72,
+          "skin_hood_witnesses": 216,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.0016842740587890148,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.012010009959340096,
+          "sampled_hood_burial_in_cotton_BU": 0.11017608642578125,
+          "deepest_hood_triangle": [
+            54,
+            65,
+            55
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            5,
+            0
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 58,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 76,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.08564930865994856,
+            "06 • Gameplay scale": 0.142170854291465,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.16229978946488297
+          }
+        },
+        "270.0": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.7260187419012534,
+          "skin_hood_triangle_pairs": 70,
+          "skin_hood_witnesses": 210,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.004518505651503801,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011827454902231693,
+          "sampled_hood_burial_in_cotton_BU": 0.11090106517076492,
+          "deepest_hood_triangle": [
+            54,
+            65,
+            55
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            5,
+            0
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.0832618847489357,
+            "Arm • bending loops.001": -0.0505739189684391
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 76,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.08476429430940759,
+            "06 • Gameplay scale": 0.11267725156834406,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.16138199086994354
+          }
+        },
+        "272.625": {
+          "cotton_hood_triangle_pairs": 58,
+          "cotton_hood_seam_BU": 0.7368581070598854,
+          "skin_hood_triangle_pairs": 54,
+          "skin_hood_witnesses": 162,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.020224474370479584,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.013451213017106056,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 69,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0759908119244414,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.12752218748918037
+          }
+        },
+        "280.0": {
+          "cotton_hood_triangle_pairs": 56,
+          "cotton_hood_seam_BU": 0.7582297363042076,
+          "skin_hood_triangle_pairs": 50,
+          "skin_hood_witnesses": 150,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.020099829882383347,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01478525809943676,
+          "sampled_hood_burial_in_cotton_BU": 0.1237882450222969,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            1,
+            4
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.10815450549125671,
+            "Arm • bending loops.001": -0.06280001997947693
+          },
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 10,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 76,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.03797515202416154,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.022363344499959775,
+            "V3 • Front": 0.07435559398719413
+          }
+        },
+        "285.5": {
+          "cotton_hood_triangle_pairs": 58,
+          "cotton_hood_seam_BU": 0.7353198704542193,
+          "skin_hood_triangle_pairs": 54,
+          "skin_hood_witnesses": 162,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.01968822441995144,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.0166598092764616,
+          "sampled_hood_burial_in_cotton_BU": 0.12540806829929352,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            1,
+            4
+          ],
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 6,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.03210011936230918,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.07109437637692714,
+            "V3 • Front": 0.08830089297773006
+          }
+        },
+        "287.0": {
+          "cotton_hood_triangle_pairs": 58,
+          "cotton_hood_seam_BU": 0.7534111468764052,
+          "skin_hood_triangle_pairs": 52,
+          "skin_hood_witnesses": 156,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.020212063565850258,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01399513054639101,
+          "sampled_hood_burial_in_cotton_BU": 0.12289635837078094,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            2,
+            2,
+            2
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.10120298713445663,
+            "Arm • bending loops.001": -0.07169977575540543
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.020759156136627085,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0976001723219273,
+            "V3 • Front": 0.08491909580898241
+          }
+        },
+        "288.625": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.9162110671729881,
+          "skin_hood_triangle_pairs": 26,
+          "skin_hood_witnesses": 78,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.04375743493437767,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 1,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.017264051362872124,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 66,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 78,
+            "Hood • rolled throat 1 × Vest • left leaf": 9
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.059240642204404184,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.42464556053611907,
+            "V3 • Front": 0.07674437563113118
+          }
+        },
+        "290.0": {
+          "cotton_hood_triangle_pairs": 20,
+          "cotton_hood_seam_BU": 0.3108689453063662,
+          "skin_hood_triangle_pairs": 0,
+          "skin_hood_witnesses": 0,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": null,
+          "cotton_patch_skin_triangle_pairs": [
+            [
+              112,
+              119
+            ],
+            [
+              113,
+              116
+            ],
+            [
+              113,
+              119
+            ],
+            [
+              136,
+              116
+            ],
+            [
+              136,
+              117
+            ],
+            [
+              137,
+              117
+            ]
+          ],
+          "cotton_self": 0,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.014281279407441616,
+          "sampled_hood_burial_in_cotton_BU": 0.01908193901181221,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            0,
+            5,
+            1
+          ],
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 32,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 52,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 70,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.0
+          }
+        }
+      }
+    },
+    "loaded_roll_off": {
+      "samples": 16,
+      "crossing_samples": 16,
+      "no_crossing_but_contains_samples": 0,
+      "skin_hood_witnesses": 2154,
+      "skin_hood_exterior_witnesses": 0,
+      "skin_hood_segments_exiting_cotton": 0,
+      "min_skin_hood_witness_to_cotton_f_BU": [
+        269.25,
+        0.010422934778034687
+      ],
+      "min_patch_vertex_to_skin_f_BU": [
+        259.0,
+        0.010166852734982967
+      ],
+      "peaks_f_value": {
+        "cotton_hood_triangle_pairs": [
+          259.75,
+          68
+        ],
+        "cotton_hood_seam_BU": [
+          253.75,
+          1.0010979489959269
+        ],
+        "skin_hood_triangle_pairs": [
+          268.46875,
+          60
+        ],
+        "sampled_hood_burial_in_cotton_BU": [
+          285.5,
+          0.12471611797809601
+        ],
+        "max_exterior_skin_hood_witness_BU": [
+          253.75,
+          0.0
+        ],
+        "cotton_self": [
+          264.34375,
+          12
+        ],
+        "hood_self": [
+          253.75,
+          0
+        ],
+        "hood_burial_witness": [
+          [
+            44,
+            56,
+            45
+          ],
+          [
+            3,
+            1,
+            2
+          ]
+        ]
+      },
+      "views": {
+        "Rough | full figure oblique": {
+          "mean_BU": 0.13285212736427995,
+          "peak_f_BU": [
+            253.75,
+            0.3755618035353632
+          ],
+          "exposed_samples": 14
+        },
+        "06 • Gameplay scale": {
+          "mean_BU": 0.0011523920409332756,
+          "peak_f_BU": [
+            254.28125,
+            0.01843827265493241
+          ],
+          "exposed_samples": 1
+        },
+        "V3 • Gameplay": {
+          "mean_BU": 0.11587525085748394,
+          "peak_f_BU": [
+            288.625,
+            0.37963988989718467
+          ],
+          "exposed_samples": 11
+        },
+        "V3 • Front": {
+          "mean_BU": 0.07587651975925884,
+          "peak_f_BU": [
+            272.625,
+            0.15982466781589258
+          ],
+          "exposed_samples": 11
+        }
+      },
+      "frames": {
+        "253.75": {
+          "cotton_hood_triangle_pairs": 66,
+          "cotton_hood_seam_BU": 1.0010979489959269,
+          "skin_hood_triangle_pairs": 38,
+          "skin_hood_witnesses": 114,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.02306283451616764,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.010929592885077,
+          "sampled_hood_burial_in_cotton_BU": 0.12122873216867447,
+          "deepest_hood_triangle": [
+            45,
+            57,
+            46
+          ],
+          "deepest_hood_barycentric_over_6": [
+            3,
+            3,
+            0
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 66,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.3755618035353632,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.063988097765041,
+            "V3 • Front": 0.0
+          }
+        },
+        "254.0": {
+          "cotton_hood_triangle_pairs": 66,
+          "cotton_hood_seam_BU": 0.9560624925111342,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.022011468186974525,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011230380274355412,
+          "sampled_hood_burial_in_cotton_BU": 0.11997386813163757,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            2,
+            0,
+            4
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.06397366523742676,
+            "Arm • bending loops.001": -0.03383539244532585
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.345516515715267,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.08018467421447922,
+            "V3 • Front": 0.0
+          }
+        },
+        "254.28125": {
+          "cotton_hood_triangle_pairs": 67,
+          "cotton_hood_seam_BU": 0.9156496717006974,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.02052432857453823,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011756755411624908,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.34210571334753076,
+            "06 • Gameplay scale": 0.01843827265493241,
+            "V3 • Gameplay": 0.11838896768407947,
+            "V3 • Front": 0.0
+          }
+        },
+        "256.25": {
+          "cotton_hood_triangle_pairs": 67,
+          "cotton_hood_seam_BU": 0.9418078049376948,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.02189008519053459,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 8,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011678121984004974,
+          "sampled_hood_burial_in_cotton_BU": 0.12058816105127335,
+          "deepest_hood_triangle": [
+            33,
+            44,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            3,
+            2
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.23058303078100564,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.17296853678015728,
+            "V3 • Front": 0.0
+          }
+        },
+        "259.0": {
+          "cotton_hood_triangle_pairs": 62,
+          "cotton_hood_seam_BU": 0.9707359698291257,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.012100523337721825,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 4,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.010166852734982967,
+          "sampled_hood_burial_in_cotton_BU": 0.1185263842344284,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            4,
+            0,
+            2
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.06436391174793243,
+            "Arm • bending loops.001": -0.03812576085329056
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 56,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 79,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.36257530843188684,
+            "V3 • Front": 0.08535132514139727
+          }
+        },
+        "259.75": {
+          "cotton_hood_triangle_pairs": 68,
+          "cotton_hood_seam_BU": 0.9304326616431237,
+          "skin_hood_triangle_pairs": 40,
+          "skin_hood_witnesses": 120,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.014908360317349434,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01021757535636425,
+          "sampled_hood_burial_in_cotton_BU": 0.119003526866436,
+          "deepest_hood_triangle": [
+            54,
+            55,
+            44
+          ],
+          "deepest_hood_barycentric_over_6": [
+            0,
+            0,
+            6
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 56,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 78,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.04758182842054473,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.33853387458898965,
+            "V3 • Front": 0.08173157654822266
+          }
+        },
+        "264.34375": {
+          "cotton_hood_triangle_pairs": 60,
+          "cotton_hood_seam_BU": 0.7825938429667331,
+          "skin_hood_triangle_pairs": 58,
+          "skin_hood_witnesses": 174,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.011621829122304916,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011179426684975624,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 62,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 73,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.1542132180415013,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.10114477397869223
+          }
+        },
+        "268.46875": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.7767902667798205,
+          "skin_hood_triangle_pairs": 60,
+          "skin_hood_witnesses": 180,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.011963893659412861,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011543869972229004,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 61,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 80,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.14433057202788413,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.1296965703985984
+          }
+        },
+        "269.25": {
+          "cotton_hood_triangle_pairs": 64,
+          "cotton_hood_seam_BU": 0.7816675261251661,
+          "skin_hood_triangle_pairs": 60,
+          "skin_hood_witnesses": 180,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.010422934778034687,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01185421273112297,
+          "sampled_hood_burial_in_cotton_BU": 0.1157384142279625,
+          "deepest_hood_triangle": [
+            53,
+            64,
+            65
+          ],
+          "deepest_hood_barycentric_over_6": [
+            2,
+            1,
+            3
+          ],
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 80,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.1003699653744114,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.1507630769866817
+          }
+        },
+        "270.0": {
+          "cotton_hood_triangle_pairs": 62,
+          "cotton_hood_seam_BU": 0.7782600582844195,
+          "skin_hood_triangle_pairs": 60,
+          "skin_hood_witnesses": 180,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.011582287028431892,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 12,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.011667472310364246,
+          "sampled_hood_burial_in_cotton_BU": 0.11677369475364685,
+          "deepest_hood_triangle": [
+            53,
+            64,
+            65
+          ],
+          "deepest_hood_barycentric_over_6": [
+            2,
+            1,
+            3
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.0826321467757225,
+            "Arm • bending loops.001": -0.05015723034739494
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 62,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 80,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.10338716587328399,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.14198128173064722
+          }
+        },
+        "272.625": {
+          "cotton_hood_triangle_pairs": 58,
+          "cotton_hood_seam_BU": 0.8117585485726326,
+          "skin_hood_triangle_pairs": 52,
+          "skin_hood_witnesses": 156,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.014181749895215034,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.013289614580571651,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 69,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 77,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.09089768003478482,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.0,
+            "V3 • Front": 0.15982466781589258
+          }
+        },
+        "280.0": {
+          "cotton_hood_triangle_pairs": 56,
+          "cotton_hood_seam_BU": 0.8424237822800272,
+          "skin_hood_triangle_pairs": 50,
+          "skin_hood_witnesses": 150,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.01459254790097475,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01462837215512991,
+          "sampled_hood_burial_in_cotton_BU": 0.12275787442922592,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            3,
+            1,
+            2
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.10401323437690735,
+            "Arm • bending loops.001": -0.07461164146661758
+          },
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 10,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 76,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.04917029595683686,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.035648979347883705,
+            "V3 • Front": 0.08527836341742412
+          }
+        },
+        "285.5": {
+          "cotton_hood_triangle_pairs": 56,
+          "cotton_hood_seam_BU": 0.8136324470438726,
+          "skin_hood_triangle_pairs": 54,
+          "skin_hood_witnesses": 162,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.01636389084160328,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 6,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.01650317944586277,
+          "sampled_hood_burial_in_cotton_BU": 0.12471611797809601,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            3,
+            1,
+            2
+          ],
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 6,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 64,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0370435534652118,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.08296122470542157,
+            "V3 • Front": 0.10242274629056108
+          }
+        },
+        "287.0": {
+          "cotton_hood_triangle_pairs": 56,
+          "cotton_hood_seam_BU": 0.832936135113714,
+          "skin_hood_triangle_pairs": 52,
+          "skin_hood_witnesses": 156,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.014337792992591858,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 5,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.013831265270709991,
+          "sampled_hood_burial_in_cotton_BU": 0.12220632284879684,
+          "deepest_hood_triangle": [
+            44,
+            56,
+            45
+          ],
+          "deepest_hood_barycentric_over_6": [
+            5,
+            1,
+            0
+          ],
+          "hood_v56_signed_BU": {
+            "Sleeve • folded cotton.001": -0.11390978842973709,
+            "Arm • bending loops.001": -0.08278033137321472
+          },
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 60,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 75,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.03091144472471818,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.1144130963716269,
+            "V3 • Front": 0.09791538651038155
+          }
+        },
+        "288.625": {
+          "cotton_hood_triangle_pairs": 56,
+          "cotton_hood_seam_BU": 0.9395910262355942,
+          "skin_hood_triangle_pairs": 34,
+          "skin_hood_witnesses": 102,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": 0.018893850967288017,
+          "cotton_patch_skin_triangle_pairs": [],
+          "cotton_self": 1,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.017218226566910744,
+          "other_contacts_triangle_pairs": {
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 66,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 78,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0739612505301354,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.37963988989718467,
+            "V3 • Front": 0.07791454732964272
+          }
+        },
+        "290.0": {
+          "cotton_hood_triangle_pairs": 24,
+          "cotton_hood_seam_BU": 0.41469514373294986,
+          "skin_hood_triangle_pairs": 0,
+          "skin_hood_witnesses": 0,
+          "skin_hood_exterior_witnesses": 0,
+          "skin_hood_segments_exiting_cotton": 0,
+          "max_exterior_skin_hood_witness_BU": 0.0,
+          "min_skin_hood_witness_to_cotton_BU": null,
+          "cotton_patch_skin_triangle_pairs": [
+            [
+              112,
+              119
+            ],
+            [
+              113,
+              116
+            ],
+            [
+              113,
+              119
+            ],
+            [
+              136,
+              116
+            ],
+            [
+              136,
+              117
+            ],
+            [
+              137,
+              117
+            ]
+          ],
+          "cotton_self": 0,
+          "hood_self": 0,
+          "cotton_patch_vertex_nearest_raw_skin_BU": 0.014281279407441616,
+          "sampled_hood_burial_in_cotton_BU": 0.027864383533596992,
+          "deepest_hood_triangle": [
+            44,
+            55,
+            56
+          ],
+          "deepest_hood_barycentric_over_6": [
+            1,
+            5,
+            0
+          ],
+          "other_contacts_triangle_pairs": {
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 32,
+            "Hood • rolled throat 1 × Hood • draped back": 50,
+            "Hood • rolled throat 1 × Hood • rolled throat -1": 28,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 52,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 70,
+            "Hood • rolled throat 1 × Vest • left leaf": 14
+          },
+          "camera_exposed_crossing_BU": {
+            "Rough | full figure oblique": 0.0,
+            "06 • Gameplay scale": 0.0,
+            "V3 • Gameplay": 0.10470136393299265,
+            "V3 • Front": 0.0
+          }
+        }
+      }
+    }
+  }
+}

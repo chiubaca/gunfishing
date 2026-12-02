@@ -1,0 +1,424 @@
+{
+  "candidate_vs_rounded": {
+    "diff_fixed": [],
+    "diff_shape": {},
+    "protected_samples": 4025,
+    "exterior_samples": 1274,
+    "exact_diff_frames": [],
+    "nonPull_action_diff": []
+  },
+  "rounded_vs_v3b": {
+    "diff_fixed": [],
+    "diff_shape": {
+      "Thumb • exposed tip.001": [
+        "Minnow Pull | left open cup"
+      ]
+    },
+    "protected_samples": 4025,
+    "exterior_samples": 1274,
+    "exact_diff_frames": [],
+    "nonPull_action_diff": []
+  },
+  "candidate": {
+    "clock": {
+      "250.0": {
+        "wrist": [
+          0.37165597081184387,
+          -0.6027378439903259,
+          2.213742971420288
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.23979592323303223
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "254.0": {
+        "wrist": [
+          0.3397520184516907,
+          -0.9933786392211914,
+          2.5841143131256104
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.4018518626689911
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.7116243243217468
+          ]
+        ]
+      },
+      "255.0": {
+        "wrist": [
+          0.23852093517780304,
+          -0.9090753197669983,
+          2.564063310623169
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.47999998927116394
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "256.0": {
+        "wrist": [
+          0.18144728243350983,
+          -0.7844024896621704,
+          2.614084243774414
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.6285185217857361
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "287.0": {
+        "wrist": [
+          -0.05931013822555542,
+          -0.2331690639257431,
+          2.839876413345337
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.47999998927116394
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "294.0": {
+        "wrist": [
+          0.2582400143146515,
+          -0.4288453459739685,
+          2.3495306968688965
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.1273690015077591
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      }
+    },
+    "thumb": {
+      "Basis": "8b86352354912499db7e4fb235bb284f704e011b2737e0c8a3ecc8357b30d37c",
+      "Minnow Reel v3 | left knob wrap": "ad94718ee90e4c93a5d3c53175f2e1870feb36a43f3b00b6fb8af5561f0ab33a",
+      "Minnow Pull | left support wrap": "f2436d5c6f0722db3f3e7e54fb0eca5b594c133a4982aded612416facadfcf7b",
+      "Minnow Pull | left open cup": "7d5c7a5dd2c4c6f71059e1ae4fd61f7e9bcd59a29f6b3976cd17dc39b1557ee3"
+    }
+  },
+  "rounded": {
+    "clock": {
+      "250.0": {
+        "wrist": [
+          0.37165597081184387,
+          -0.6027378439903259,
+          2.213742971420288
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.23979592323303223
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "254.0": {
+        "wrist": [
+          0.33975183963775635,
+          -0.993378758430481,
+          2.5841143131256104
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.4018518626689911
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.7116243243217468
+          ]
+        ]
+      },
+      "255.0": {
+        "wrist": [
+          0.23852095007896423,
+          -0.9090753197669983,
+          2.564063310623169
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.47999998927116394
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "256.0": {
+        "wrist": [
+          0.18144726753234863,
+          -0.78440260887146,
+          2.6140847206115723
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.6285185217857361
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "287.0": {
+        "wrist": [
+          -0.059310272336006165,
+          -0.23316913843154907,
+          2.839877128601074
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.47999998927116394
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "294.0": {
+        "wrist": [
+          0.2582400143146515,
+          -0.4288453459739685,
+          2.3495306968688965
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.1273690015077591
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      }
+    },
+    "thumb": {
+      "Basis": "8b86352354912499db7e4fb235bb284f704e011b2737e0c8a3ecc8357b30d37c",
+      "Minnow Reel v3 | left knob wrap": "ad94718ee90e4c93a5d3c53175f2e1870feb36a43f3b00b6fb8af5561f0ab33a",
+      "Minnow Pull | left support wrap": "f2436d5c6f0722db3f3e7e54fb0eca5b594c133a4982aded612416facadfcf7b",
+      "Minnow Pull | left open cup": "7d5c7a5dd2c4c6f71059e1ae4fd61f7e9bcd59a29f6b3976cd17dc39b1557ee3"
+    }
+  },
+  "v3b": {
+    "clock": {
+      "250.0": {
+        "wrist": [
+          0.37165597081184387,
+          -0.6027378439903259,
+          2.213742971420288
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.23979592323303223
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "254.0": {
+        "wrist": [
+          0.33975183963775635,
+          -0.993378758430481,
+          2.5841143131256104
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.4018518626689911
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.7116243243217468
+          ]
+        ]
+      },
+      "255.0": {
+        "wrist": [
+          0.23852095007896423,
+          -0.9090753197669983,
+          2.564063310623169
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.47999998927116394
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "256.0": {
+        "wrist": [
+          0.18144726753234863,
+          -0.78440260887146,
+          2.6140847206115723
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.6285185217857361
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "287.0": {
+        "wrist": [
+          -0.059310272336006165,
+          -0.23316913843154907,
+          2.839877128601074
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.47999998927116394
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      },
+      "294.0": {
+        "wrist": [
+          0.2582400143146515,
+          -0.4288453459739685,
+          2.3495306968688965
+        ],
+        "blank": [
+          [
+            "Blank load",
+            0.1273690015077591
+          ]
+        ],
+        "open_cup": [
+          [
+            "Minnow Pull | left open cup",
+            0.0
+          ]
+        ]
+      }
+    },
+    "thumb": {
+      "Basis": "8b86352354912499db7e4fb235bb284f704e011b2737e0c8a3ecc8357b30d37c",
+      "Minnow Reel v3 | left knob wrap": "ad94718ee90e4c93a5d3c53175f2e1870feb36a43f3b00b6fb8af5561f0ab33a",
+      "Minnow Pull | left support wrap": "f2436d5c6f0722db3f3e7e54fb0eca5b594c133a4982aded612416facadfcf7b",
+      "Minnow Pull | left open cup": "ef3570a1707aac75d6ff6e585e30390d4532093dc78780d9850abb82852c4403"
+    }
+  },
+  "wrist_translation_and_0p25_transform_bound_BU": {
+    "splice_and_inside": {
+      "translation": [
+        0.00023987323709235767,
+        288.515625
+      ],
+      "bound": [
+        0.00028020061617487694,
+        251.96875
+      ],
+      "non_index_hand_vertex_displacement": [
+        0.0002586377064797229,
+        251.96875
+      ]
+    },
+    "loaded": {
+      "translation": [
+        3.292153171057034e-05,
+        286.96875
+      ],
+      "bound": [
+        3.526515934297652e-05,
+        286.96875
+      ],
+      "non_index_hand_vertex_displacement": [
+        3.5064556890958676e-05,
+        286.96875
+      ]
+    }
+  }
+}

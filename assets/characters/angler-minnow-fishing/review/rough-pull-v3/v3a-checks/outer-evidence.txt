@@ -1,0 +1,7 @@
+timing match True poses 226 wardrobe meshes 18 gear meshes 31
+hit pair names ['Digit 0 • tip.001 × Single winding knob.001', 'Thumb • exposed tip.001 × Single winding knob.001']
+wrist peak (44.240197348588524, 247.25)
+Digit 0 • tip.001 245 250 first,last,count (245.0, {'crossings': 8, 'sampled_depth_BU': 0.000794306630268693}) (247.125, {'crossings': 8, 'sampled_depth_BU': 0.0005151022924110293}) 35 unresolved [] depth max (0.0008043103152886033, 245.125)
+Digit 0 • tip.001 294 303 first,last,count (302.375, {'crossings': 6, 'sampled_depth_BU': 7.786377682350576e-05}) (303.0, {'crossings': 8, 'sampled_depth_BU': 0.0007943356758914888}) 11 unresolved [] depth max (0.0008818940259516239, 302.6875)
+Thumb • exposed tip.001 245 250 first,last,count (245.0, {'crossings': 14, 'sampled_depth_BU': 0.0030342547688633204}) (247.125, {'crossings': 10, 'sampled_depth_BU': 0.0013072886504232883}) 35 unresolved [] depth max (0.0030342547688633204, 245.0)
+Thumb • exposed tip.001 294 303 first,last,count (301.0, {'crossings': 4, 'sampled_depth_BU': 0.00026212347438558936}) (303.0, {'crossings': 14, 'sampled_depth_BU': 0.003033960238099098}) 33 unresolved [] depth max (0.0030370464082807302, 302.1875)

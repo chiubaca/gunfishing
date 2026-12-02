@@ -1,0 +1,101 @@
+# Minnow rod — approved standalone and equipped runtime assets
+
+**Final runtime appearance approved; tested integration signed off.** [Decision, exact files, evidence and limitations](review/runtime-v2/SIGNOFF.md).
+
+**Styled authoring checkpoint — look approved as shown.** The user replied **“Approved”** when offered the existing styled-v1 look versus a paint-only crank/knob adjustment. Freeze [minnow-styled-v1.blend](source/styled-v1/minnow-styled-v1.blend), SHA-256 `6da13c1cf60c28376510a844a83730c082b86d24bb0802609c4c6c9a1e31aa72`. No repaint or motion edit. [Decision and known visual limitations](review/styled-v1/coordinator/look-review.md). This selects the look; the evaluated 11,088 triangles are not a runtime budget waiver. For the later runtime decision, see the final signoff above.
+
+**Historical authorization — first styled candidate.** After Cast, Reel and Pull rough approvals, the user answered **“Go”** to styling the Minnow: faceted warm brown shaft, cork grip/knob and dark butt cap, stepped brass ferrules, underslung blue spool, gold bail and blue/cream fish lure. Use `concept art/minnow-rod/minnow-rod-modeling-reference.jpg` (approved proportions) and `concept art/minnow-rod/minnow-rod-three-quarter.jpg` (approved single-knob direction). Keep any small painted fish emblem subordinate to the working knob. Use `concept art/minnow-rod/minnow-rod-grip-front-side-top.jpg` for context, not to revise the hold. Calibrate value contrast against the actual dark Angler gloves at gameplay distance. Preserve the accepted character look, independent rod source, and exact motion in `assets/characters/angler-minnow-fishing/source/rough-cast-elbow-isolation/left-only.blend` (SHA-256 `55f0740ea79b96f42c3ed86fa47d2d81dc758efebf6f5dbf5610149b41df6374`). Earlier neutral-only restrictions are historical. This authorizes an editable, separate **look-development candidate and review media**, not edits to accepted files, motion polish, a runtime export, or a demo. Present rod-alone matched views, equipped grip/gameplay views, and 1× Cast, Reel and Pull before final visual approval.
+
+**Current Cast checkpoint:** Approved for rough motion: improved left follow-through and stock right elbow. Stop sleeve trials; the right elbow still reads sharply bent around f42. The [selected source](../../characters/angler-minnow-fishing/source/rough-cast-elbow-isolation/left-only.blend) is the left panel of the outer-hem comparison. [Known flaws and approval record](../../characters/angler-minnow-fishing/review/rough-pull-v3d/KNOWN-FLAWS.md). This decision supersedes earlier experiment-only language for that file only.
+
+**Current Pull checkpoint:** The user approved the pressure study (right side of the matched playback) for rough motion with the known sleeve–hood overlap documented. This supersedes earlier pending-decision language, not the failed loaded-clearance result. See the [known-flaws register and exact approved source](../../characters/angler-minnow-fishing/review/rough-pull-v3d/KNOWN-FLAWS.md). No styling or runtime export signoff.
+
+## Original references (user-supplied, Git LFS)
+
+**Cast follow-through revision, after the two-arm pose study:** User approved keeping the study's left-arm motion, restoring the original right-arm motion, and softening the right elbow with a local shape adjustment during Cast follow-through only. No change to right shoulder/wrist/rod motion, Reel or Pull. This authorizes a candidate, not its appearance or export. Supplied frame-42 reference: `concept art/minnow-rod/angler-minnow-cast-disjointed-arm-gameplay.jpg`.
+
+- `concept art/minnow-rod/angler-minnow-cast-disjointed-arm-gameplay.jpg` — user-supplied Cast revision reference (original JPEG, local commit `a33c803`). The user flagged a disjointed-looking arm in this gameplay pose and requested a correction. The screenshot identifies the symptom; it does not establish which joint is at fault or approve a revised take. Preserve Reel and Pull.
+- **Confirmed Cast revision scope:** Asked whether the issue was the floating left glove, bent right elbow, or both, the user answered **“Both.”** Correct both reads during the post-release follow-through (screenshot = f42): show the left glove connected to its own forearm and soften the sharp right sleeve-to-forearm silhouette without moving the rod grip. Preserve release at f31, rod motion, feet, Reel and Pull. Review matched neutral gameplay playback before accepting any change. [Diagnosis and alternate views](../../characters/angler-minnow-fishing/review/cast-arm-diagnosis/README.md).
+
+- `concept art/minnow-rod/minnow-rod-modeling-reference.jpg` — approved rod proportion reference.
+- `concept art/minnow-rod/minnow-rod-three-quarter.jpg` — approved single-knob design direction.
+- `concept art/minnow-rod/angler-cast-idle-bite-sequence.jpg` — cast and hooked-pull direction only; the supplied idle poses are not commissioned clips.
+- `concept art/minnow-rod/minnow-rod-hand-reel-poses.jpg` — supplied hand poses and crank phases, not approval of an animation.
+- `concept art/minnow-rod/minnow-rod-grip-front-side-top.jpg` — approved static fit target for v3; the resulting candidate still requires human review.
+- `concept art/minnow-rod/angler-reeling-stance-turnaround.jpg` — supplied Reel revision reference; includes low, normal and high tension. User prioritizes stance; exact tension choice awaiting confirmation.
+- `concept art/minnow-rod/minnow-rod-reeling-hand-cycle-close-ups.jpg` — supplied Reel revision reference for compact knob grip, wrist approach and hand shape through the turn. Not approval of a revised clip.
+
+## Concept checkpoint
+
+User approved the proposed rod direction, comparison scale, single-knob setup and motion interpretation (“Yes lets go”) following two supplied rod images and a fishing motion sheet. The illustrated character is a motion reference, not a replacement for the Angler. Only the neutral blockout is authorized for production at this checkpoint.
+
+- Match the aligned orthographic sheet for proportions and the large perspective image for the single-knob reel and hanging fish lure. Slender, gently bowed faceted brown shaft, stepped brass ferrules and open underslung guides, thick cork butt with a dark cap, underslung spinning reel with a blue spool, gold bail and cork crank knob. Blue/cream fish lure and small fish emblems are the final focal accents. Block only the large forms, simple line and hanging lure in neutral material first.
+- Start at ~3.55 Blender units butt to tip, compare equipped at actual Angler scale. Socket at palm, +Z grip to tip in rod space, on existing Angler `hand.R`; crank knob toward the left hand. Preserve scale, rig, socket and attachments of the accepted Angler. Blender Z-up, runtime GLB Y-up.
+- Use Gunfishing silhouette and cel-shading rules; the reference sheet suggests ~1,200–2,000 triangles and 3–5 materials as final design targets, not blockout acceptance criteria.
+- Preserve `assets/props/tideglass-rod/`, `assets/characters/angler-fishing/` and `assets/characters/angler-v4/` as read-only inputs. Independent editable rod, and later independent equipped runtime candidate with fresh `Cast`, `Reel` and `Pull` actions. No copied clips, waiting idles, web demo or gameplay implementation.
+
+## Motion direction (not yet authorized for production)
+
+- Cast once: crouched ready, high windup with weight back, forward release, follow-through, settle. Gameplay owns outgoing line, lure flight and splash from release; communicate release timing.
+- Reel loops standing: planted feet, occupied right hand holds the rod, left fingertips turn the physical single knob. Verify contact through the whole crank cycle and across repeated playback, not just wrist-to-pivot distance or matching endpoint keys.
+- Pull once: hooked reaction, planted brace, hips back, two-handed sharp lift, short loaded hold and recovery. Author all three from scratch.
+
+## Remaining gates
+
+1. Neutral blockout: matched profile/orthographic and three-quarter views, gameplay-scale equipped view and hand-fit detail. User approves silhouette, proportions, scale and fit.
+2. Rough unstyled motion: playback + fingertip-to-knob contact and loop seam checks, then user approval.
+3. Styled candidate: matched stills + playback and technical review, user approval, then integration signoff.
+
+## Neutral blockout v1 — rod form retained, fit revision requested
+
+[Form sheet](review/blockout-v1/contact-sheet-form.png) · [Angler fit sheet](review/blockout-v1/contact-sheet-fit.png) · [Measurements](review/blockout-v1/measurements.json)
+
+The static art review against the written brief scored silhouette 28/30 and scale/function 28/30; styling was not scored. Against the supplied concept, the spinning reel sits below the shaft near the first fifth as intended; the blockout has a shallower-looking bow in profile than the illustrated side view. Judge that curve from the side sheet rather than the foreshortened equipped view. The reel-seat collars are visually busy in clay. The single crank is clear in the reel-end view but partly merges with the glove at gameplay distance.
+
+No blocking static collision was reported. The right thumb is partly hidden in the grip view and the left fingertip intentionally hovers in this pose. At rough review include a reverse grip close-up, fingertip-to-actual-knob checks throughout the revolution, and repeated loop playback. No motion or styling is authorized by the static review itself.
+
+### Static fit revision direction
+
+User: “rod looks good”; revise only the hold. Right hand grips from **above** the cork with fingers wrapped beneath. Left thumb and index **pinch the winding handle's knob**, ready to rotate it. This supersedes the hover in v1. Keep rod geometry and existing rig/socket; show a gameplay view and close-ups from both sides before requesting fit approval. If the attachment prevents the pose, surface that constraint rather than silently changing the socket. No animation or styling yet.
+
+### Fit v3 direction — Minnow-only offset approved
+
+The user rejected v2's overall hold. V2 reached the actual knob but left the right palm below the cork and the remaining left fingers splayed. User supplied two hand/reel reference sheets and explicitly authorized a **Minnow-only attachment offset** for the static study. Preserve the shared socket and skeleton; place the adjustment on the equipped Minnow side of the attachment, not the Angler. No authorization to alter geometry, add finger joints, animate, or style.
+
+Target the second sheet's large grip close-up and its front/side/top insets: right glove above the cork, cork diagonal across palm, thumb opposing a compact staggered four-finger wrap underneath, reel underneath and clear. Left wrist approaches the outboard knob, thumb and index pads opposed, remaining fingers loosely curled into a compact silhouette. Set the arms to these grips rather than extending the fingers to make up for arm reach. Show isolated hand studies and both together at gameplay scale. The first sheet's push/pull sequence is a future motion reference, not authorization for motion.
+
+### Fit v3 review — awaiting user decision
+
+[Static sheet](review/fit-v3/contact-sheet-fit.png) · [measurements and caveats](review/fit-v3/review.md). At one crank angle the right palm bears over the cork and the left pads oppose on the knob; the shared socket is unchanged. Review against `concept art/minnow-rod/minnow-rod-grip-front-side-top.jpg`: silhouette 24/30, function and contextual readability 26/30; styling deferred. At gameplay distance the hold is plausible. The right tips project past the cork, the three free left fingers still read as a row, and the left wrist is more sharply bent than the reference. The isolated pad view confirms the pinch obscured by the housing in the reference-angle view. No full-cycle claim. User decision pending: retain this gameplay fit or test a candidate-only curl correction for the close-up. No rig change or animation authorized.
+
+### Fit v4 — one static curl iteration and test authorized
+
+Target **strictly above 90/100** for reference likeness of the *hold*, not image pixels, character proportions, colour or mechanical checks. Score v3 and v4 against the same target: right overhand wrap and compact distal curl (40); left knob pinch and tucked free fingers (30); relaxed wrist/forearm approach (15); readability of both hands in the matched combined and gameplay views (15). An independent art reviewer must identify the view supporting each deduction. The earlier ~75% was an informal estimate, not a measured baseline. Retain v3 unchanged. Any reversible grip corrective is restricted to the candidate hands, with the unmodified hand shape recoverable. Rod, equipment offset, shared skeleton/socket and baselines are unchanged. Independent technical contact and clearance checks at the same static crank angle are separate pass/fail evidence. No motion or styling.
+
+**Scored before seeing v4:** v3 = **71/100** (right wrap 27/40, left pinch/curl 22/30, wrist approach 11/15, combined readability 11/15). Compare `review/fit-v3/right-underwrap.png` for the projecting tips, `review/fit-v3/left-pads.png` for the straight free fingers, `review/fit-v3/left-dorsal.png` for the wrist bend, and `review/fit-v3/reference-angle.png` for the occluded pinch. This is the visual baseline, not a technical contact result.
+
+**V4 independent likeness result: 84/100 (+13); above-90 target not met.** The same reviewer scored right wrap 35/40 (+8), left pinch/curl 27/30 (+5), wrist approach 11/15 (unchanged), and combined readability 11/15 (unchanged). See [fixed-camera concept/v3/v4 comparison](review/fit-v4/reference-comparison.png), [matched hand studies](review/fit-v4/matched-isolations.png), [orthos](review/fit-v4/matched-orthos.png), and [gameplay views](review/fit-v4/contact-sheet-fit.png). Right tips now return under the cork, but the thumb still projects. The left free fingers tuck better, but the wrist remains bent and the housing still obscures the working hand from the original heading. One iteration delivered; no further revision or motion approved.
+
+**Independent static technical test: pass at frame 1, crank 23.53°.** Blender 4.5.16 reopened v4 read-only. Denser surface samples confirmed opposing left index/thumb contacts on the real knob (~161° apart); all four right pads contact cork while their end caps stay outside. No unintended character/equipment crossings in 5,031 tested object pairs. The right cuff clears cork by only ~0.00031 BU and existing clothing intersections remain. The socket, rod transform, rest rig, and original hand shapes are preserved. Neither full-turn fingertip contact nor the Reel loop seam has been tested; both belong to rough-motion review after explicit fit approval.
+
+**Static blockout and fit approved for rough motion.** Asked explicitly whether to use v4 despite 84/100 likeness, the user answered “Let's proceed”. Freeze this fit as the starting hold. This authorizes only an independent neutral `Cast`, `Reel`, `Pull` motion study, not polish or final acceptance. Keep the v4 prop/fit source, existing fishing clips and shared Angler unchanged. Before polish, present real-time playback of all three, a close-up of the left fingertips on the actual moving knob, and repeated uninterrupted Reel seams with technical and motion review.
+
+### Rough v1 — presented, not approved
+
+[Frozen motion candidate and playback index](../../characters/angler-minnow-fishing/review/rough-v1/review.md); source SHA-256 `093110226fe2cf658678428ccb2d597c6d6d3a2e4097eeeed8b63720d88af4e4`. Independent check confirms opposing left pads on the moving Reel knob in all 609 samples; no numerical seam warnings at f117/153/189 or synthesized wrap f225→81, no sampled right gauntlet–cork or sole–floor penetrations. Pull’s loaded-hold contact is a builder check, not a separately validated transfer. Cuff/vest, cork/vest and brief Cast gear/cap intersections remain. User feedback on timing, transfer and overlaps is pending; no polish authorized.
+
+### Reel-only rough revision — Normal tension approved
+
+**Latest Pull clarification:** The approved lift timing, body brace, planted feet, right cork grip and loaded duration are retained. The user explicitly rejected the left hand staying in a two-pad pinch on the blank and authorized an open reach into a **whole-hand support grip**: four fingers wrap the shaft, opposed by the thumb, then release on recovery. The crank pinch is for the knob, not for carrying the load on the shaft. Use `concept art/minnow-rod/minnow-rod-grip-front-side-top.jpg` for wrap anatomy and `concept art/minnow-rod/angler-cast-idle-bite-sequence.jpg` for the hooked body beat. The outer cuff departure and clean knob-return work remains separate and coordinator-owned. No changes to Cast or the approved Reel.
+
+**Latest decision:** The user explicitly approved **v3’s left-hand Reel motion as shown**. Retain [the frozen hand-motion checkpoint](../../characters/angler-minnow-fishing/review/rough-reel-v3/review.md) as the reference for all later work. Hand/garment clearance and the remaining rough-motion decisions are separate; no final polish or export is authorized by this approval.
+
+**Next authorized work: Pull-only neutral revision.** User confirmed a rough pass to make the transfer from reel knob to blank readable, ease the left wrist during the reach, and keep the cork/butt outside the vest during the grab and loaded hold. Preserve the sharp lift, planted feet, flex and recovery; no changes to Cast, the approved Reel, shared rig, attachment or gear. Use the frozen Reel v3 equipped scene as the copy source so the new candidate retains the approved clip. Require before/after matched gameplay playback plus support-side close-up, actual contact and clearance checks, and a user decision before polish.
+
+**Subsequent v3 hand revision:** User likes the v2 right rod hand and explicitly confirmed a left-hand-only correction. Use `concept art/minnow-rod/minnow-rod-reeling-hand-cycle-close-ups.jpg`: dorsal glove outboard, thumb over one side of the knob, index curled in opposition, other fingers tucked rather than perched. Change forearm roll and grip together across the full orbit; do not simply flip the wrist. Freeze v2 stance, timing, right hand, equipment and other clips. Compare against the reference at the top, side and bottom of the turn, including the problem downstroke, and retest pad contact and seams. V2's failed shoulder clearance is still open under coordinator ownership, not authorized for another worker garment pass or styling.
+
+User chose Reel as priority and confirmed the proposed **Normal** stance from `concept art/minnow-rod/angler-reeling-stance-turnaround.jpg` and hand-cycle direction from `concept art/minnow-rod/minnow-rod-reeling-hand-cycle-close-ups.jpg`. Widen and slightly stagger the planted feet, soften knees, sit hips slightly back; do not exaggerate to the Strong Pull pose. Bring the rod forward enough for a clear working-hand orbit: right palm over cork, left thumb and index on actual knob, other digits loosely curled, elbow following the crank to relieve the wrist and clear the cuff from the vest. Preserve the 36-frame/1.5-second turn and the approved equipment fit. Preserve v1, Cast and Pull without editing or implying approval. Show front, side and crank-side hand playback; rerun fingertip, stance, garment clearance and loop-seam checks before the next human decision. No polish.
+
+**Cast outer-hem experiment:** After the isolated skin test, the user authorized only the outer edge of the right sleeve hem, with stock right skin, hood-facing sleeve and right FK, and retained left arm. [Direction and starting control](../../characters/angler-minnow-fishing/review/rough-cast-outer-hem/direction.md). Reference: `concept art/minnow-rod/angler-minnow-cast-disjointed-arm-gameplay.jpg`. Not an accepted take.
+
+**Runtime derivative authorized:** the user approved proceeding with an optimized copy and in-engine comparison. [Runtime contract, budgets and review gates](review/runtime-v1/direction.md). The approved styled Blender source and all comparison baselines remain unchanged.

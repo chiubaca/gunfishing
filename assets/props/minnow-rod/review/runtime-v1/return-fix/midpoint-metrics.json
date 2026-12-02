@@ -1,0 +1,70 @@
+{
+  "sha256": "3414e2d1a6609267c8d3f360391fb05d594f5c1f5b1e787f6f6d957d2d9cc0db",
+  "source": "6da13c1cf60c28376510a844a83730c082b86d24bb0802609c4c6c9a1e31aa72",
+  "sample_count": 515,
+  "symmetric_peak_BU_and_frame": {
+    "Digit 0 \u2022 tip.001": [
+      4.700686076830607e-06,
+      299.53515625
+    ],
+    "Thumb \u2022 exposed tip.001": [
+      3.6956082567485282e-06,
+      299.53515625
+    ],
+    "Hood \u2022 rolled throat 1": [
+      9.579720199326403e-07,
+      299.89453125
+    ],
+    "Sleeve \u2022 folded cotton.001": [
+      1.25696942632203e-06,
+      302.48828125
+    ]
+  },
+  "sampled_knob_transitions": {
+    "source": {
+      "Digit 0 \u2022 tip.001": [
+        [
+          299.0,
+          false
+        ],
+        [
+          302.33203125,
+          true
+        ]
+      ],
+      "Thumb \u2022 exposed tip.001": [
+        [
+          299.0,
+          false
+        ],
+        [
+          300.95703125,
+          true
+        ]
+      ]
+    },
+    "runtime": {
+      "Digit 0 \u2022 tip.001": [
+        [
+          299.0,
+          false
+        ],
+        [
+          302.33203125,
+          true
+        ]
+      ],
+      "Thumb \u2022 exposed tip.001": [
+        [
+          299.0,
+          false
+        ],
+        [
+          300.95703125,
+          true
+        ]
+      ]
+    }
+  },
+  "mismatch": []
+}

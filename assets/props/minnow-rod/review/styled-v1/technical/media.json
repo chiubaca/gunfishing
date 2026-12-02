@@ -1,0 +1,358 @@
+{
+  "masks": {
+    "gameplay-filament-f001.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        498,
+        273,
+        726,
+        473
+      ],
+      "clear": 747387,
+      "partial_coverage": 1243,
+      "opaque": 170,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "source_mask_sha256": "5c953ec55bc361e05105e2da7e2a93f87ff397d72eb98c81696c89cf0279332f",
+      "different_from_pinned_report": {
+        "source_mask_sha256": "1253039f9cad645b8e0ff4b9b8a63f7688fca48a87b02a78ce5995ee01910381"
+      }
+    },
+    "gameplay-filament-f030.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        493,
+        168,
+        621,
+        439
+      ],
+      "clear": 747422,
+      "partial_coverage": 1230,
+      "opaque": 148,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "source_mask_sha256": "6e3f5db169f3fcd894d3f79bc083408c114d3539b4278dfe13bee53784a20d69",
+      "different_from_pinned_report": {
+        "source_mask_sha256": "6fe8fe021c1568481e3870450631360a3707ed0ff1de7c832f8ad449a44eaec9"
+      }
+    },
+    "gameplay-filament-f031.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        527,
+        254,
+        685,
+        478
+      ],
+      "clear": 747948,
+      "partial_coverage": 852,
+      "opaque": 0,
+      "alpha_min_max": [
+        0,
+        173
+      ],
+      "source_mask_sha256": "a05bea05dd378afa0bb72c6c14aa7e71c2dfe226539bc2e5f07e4cbf369c1f6c",
+      "different_from_pinned_report": {
+        "source_mask_sha256": "f1a01fdd9d565340693b1a187b00f90da551a335a476c02e389965deed2ac13b"
+      }
+    },
+    "gameplay-filament-f081.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        486,
+        249,
+        664,
+        466
+      ],
+      "clear": 747913,
+      "partial_coverage": 887,
+      "opaque": 0,
+      "alpha_min_max": [
+        0,
+        173
+      ],
+      "source_mask_sha256": "1520cca9be3d4008ae2ac7c45e2ae7cf2f84cc32d75b83728c845eb36e8d6beb",
+      "different_from_pinned_report": {
+        "source_mask_sha256": "64d3b5c4a88a09ec992c11a4da2b5778440f49a9867cb0ff9ff8ab8873970f8f"
+      }
+    },
+    "gameplay-local-hang-f030.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        595,
+        168,
+        621,
+        218
+      ],
+      "clear": 748353,
+      "partial_coverage": 299,
+      "opaque": 148,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "source_mask_sha256": "b00d49f3b507921c14b588b8ed4d57e750465702dde1e2b6b291210a807ee5cb",
+      "different_from_pinned_report": {
+        "source_mask_sha256": "347b6eec503f4a65895c7a9fc3fd3597a2081e83549ae9c26898b7e01d1e0bb3"
+      }
+    },
+    "gameplay-local-hang-f031.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": null,
+      "clear": 748800,
+      "partial_coverage": 0,
+      "opaque": 0,
+      "alpha_min_max": [
+        0,
+        0
+      ],
+      "source_mask_sha256": "4fd334de1ed48a828f4a694905762b8418278d07edcead1c0080d0c1887d5888",
+      "different_from_pinned_report": {
+        "source_mask_sha256": "0fe6cb642211ee7cd559db0959bf4e6d2b1188a004163f326e2cec1f337b1c59"
+      }
+    },
+    "profile-filament.png": {
+      "size": [
+        1344,
+        440
+      ],
+      "bbox_top_left_right_bottom": [
+        326,
+        131,
+        1280,
+        264
+      ],
+      "clear": 586157,
+      "partial_coverage": 4836,
+      "opaque": 367,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "source_mask_sha256": "6203937bfb9de62bbf45c4b9d14770e8d200e0589800d147bb970cdff4abd49b",
+      "different_from_pinned_report": {
+        "source_mask_sha256": "0dfdd1a9ebb727b8b120d8d606ddbb8219b6081c82a6f6352be0987c09e4bb55"
+      }
+    },
+    "profile-guides.png": {
+      "size": [
+        1344,
+        440
+      ],
+      "bbox_top_left_right_bottom": [
+        492,
+        109,
+        1281,
+        216
+      ],
+      "clear": 589651,
+      "partial_coverage": 927,
+      "opaque": 782,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "source_mask_sha256": "e9dbb74fefe45ca8a365463f392e642c2227d47d96d9d42e9bdd1559eaa27757",
+      "different_from_pinned_report": {
+        "source_mask_sha256": "44f18f2a7dd00002ce70f5261a976cbfa8a5567e36a02e82672b1975e3d4b6e3"
+      }
+    }
+  },
+  "still_sample_count": 14,
+  "media": {
+    "cast": {
+      "h264_decoded_frames": 61,
+      "stts": [
+        [
+          61,
+          100
+        ]
+      ],
+      "timescale": 2400,
+      "fps": 24,
+      "decoded_strong_chroma": {
+        "30": [
+          16368
+        ],
+        "31": [
+          16425
+        ],
+        "42": [
+          15949
+        ]
+      },
+      "seams_decoded_crop_rgb_rms": {}
+    },
+    "reel": {
+      "h264_decoded_frames": 144,
+      "stts": [
+        [
+          144,
+          100
+        ]
+      ],
+      "timescale": 2400,
+      "fps": 24,
+      "decoded_strong_chroma": {
+        "90": [
+          16092,
+          121633
+        ],
+        "117": [
+          16403,
+          121179
+        ],
+        "153": [
+          16529,
+          120797
+        ],
+        "189": [
+          16420,
+          120830
+        ],
+        "224": [
+          16348,
+          120948
+        ]
+      },
+      "seams_decoded_crop_rgb_rms": {
+        "115->116": [
+          [
+            2.8571,
+            2.4434,
+            2.2245
+          ],
+          [
+            19.0178,
+            15.9692,
+            13.7018
+          ]
+        ],
+        "116->117": [
+          [
+            2.8346,
+            2.4581,
+            2.2236
+          ],
+          [
+            18.666,
+            15.7787,
+            13.6661
+          ]
+        ],
+        "117->118": [
+          [
+            2.7802,
+            2.4328,
+            2.2384
+          ],
+          [
+            17.6404,
+            15.1629,
+            13.3783
+          ]
+        ],
+        "152->153": [
+          [
+            3.1884,
+            2.5475,
+            2.5371
+          ],
+          [
+            18.8171,
+            15.8139,
+            13.7854
+          ]
+        ],
+        "188->189": [
+          [
+            2.8451,
+            2.4462,
+            2.2146
+          ],
+          [
+            18.6802,
+            15.7792,
+            13.6317
+          ]
+        ],
+        "224->81": [
+          [
+            3.2862,
+            2.622,
+            2.7125
+          ],
+          [
+            18.8392,
+            15.8578,
+            13.8636
+          ]
+        ],
+        "81->82": [
+          [
+            2.6741,
+            2.411,
+            2.2156
+          ],
+          [
+            17.6798,
+            15.1022,
+            13.2872
+          ]
+        ]
+      }
+    },
+    "pull": {
+      "h264_decoded_frames": 59,
+      "stts": [
+        [
+          59,
+          100
+        ]
+      ],
+      "timescale": 2400,
+      "fps": 24,
+      "decoded_strong_chroma": {
+        "253": [
+          15987,
+          48929
+        ],
+        "262": [
+          15637,
+          84486
+        ],
+        "289": [
+          16011,
+          76292
+        ],
+        "303": [
+          15989,
+          56510
+        ]
+      },
+      "seams_decoded_crop_rgb_rms": {}
+    }
+  }
+}

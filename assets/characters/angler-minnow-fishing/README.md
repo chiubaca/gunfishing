@@ -1,0 +1,15 @@
+# Angler with Minnow — approved runtime assets
+
+**Technical gate passed** for the pair below: 1,953 rod triangles, no validator errors, no sampled deformation exceedances or contact-state mismatches. The equipped file is 18,675,208 bytes; finer animation sampling increased file size without increasing triangles. The 128 non-root skinned-mesh warnings, sampled tolerances, and scope limits remain in the [independent audit](../../props/minnow-rod/review/runtime-v2/technical/REPORT.md). This is the technical evidence underlying the final decision below.
+
+**Approved runtime pair:** [equipped Angler, v2](export/runtime-v2/angler-minnow-fishing.glb), SHA-256 `66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27`; [standalone rod, v1](../../props/minnow-rod/export/runtime-v1/minnow-rod.glb), SHA-256 `d6621840a6cf4a58dbc90b44d7092a7769d391ac6a2c991e708b0f9aab11049e`. The older **equipped v1** is a diagnostic comparison, not the recommended game asset. No published game release or push.
+
+- **Cast** once (2.5 s). At **1.25 s** gameplay takes ownership of the outgoing lure, flight and splash; the hanging proxy and drop hide and the feed through the guides remains. These effects are not simulated in the GLB.
+- **Reel** on repeat (1.5 s, one crank turn). Do not insert a hold at the duplicate endpoint.
+- **Pull** once (58/24 s, about 2.417 s). The left hand releases the knob, wraps the shaft under load, then re-docks once. The fabric morphs belong to Pull. Clip switching is tested as a stop/reset/start; blended transitions are not a signed-off behavior.
+
+Use the model's existing attachment hierarchy; do not attach the separate standalone rod on top of the equipped one. In Three.js r164 use the [animated skinned-bounds helper](runtime/three/README.md) after posing and before the first render of a changed pose. The portable GLB rod materials are PBR; matching the approved Blender appearance in-engine requires the documented two-band rod shading, not an additional lighting pass on the painted Angler. See [runtime contract](../../props/minnow-rod/review/runtime-v1/direction.md), [known rough-motion caveats](review/rough-pull-v3d/KNOWN-FLAWS.md), and [approved styled source](../../props/minnow-rod/source/styled-v1/minnow-styled-v1.blend).
+
+**Exact-file Three.js review passed** with the bounds helper active. [Matched stills, playback and 134 culling comparisons](../../props/minnow-rod/review/runtime-v2/engine/README.md). Runtime geometry is 1,953 rod triangles. The close-up bail, hook and reel housing are more angular than the approved Blender source; the user accepted this appearance as shown (“Approved”). Profile bounds updates on the intended device (5.8 ms median per changed equipped pose on the headless test host). Not a performance or release signoff.
+
+**Coordinator signoff:** The pinned pair is accepted for integration in the tested Three.js r164 configuration (two-band rod shading, unlit Angler, per-changed-pose bounds update). [Decision and scope](../../props/minnow-rod/review/runtime-v2/SIGNOFF.md). No source/GLB changed to record this approval.

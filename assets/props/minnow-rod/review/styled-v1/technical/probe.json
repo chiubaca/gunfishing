@@ -1,0 +1,8121 @@
+{
+  "pressure": {
+    "pressure": {
+      "keys": {
+        "Sleeve • folded cotton.001": {
+          "Pull pressure — cotton": {
+            "action": "Pull | folded cotton — local pressure",
+            "shape_sha": "d60f202b32702771e9ee9ca97d47497d42e284742687d8f9fe69c570bf36e2f5",
+            "offset_vertices": 9,
+            "keyframes": [
+              [
+                252.5,
+                0.0
+              ],
+              [
+                254.25,
+                1.0
+              ],
+              [
+                287.25,
+                1.0
+              ],
+              [
+                289.375,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "9e9e854e98e23e3d30731aee2b612ea31dc3c8eff1e0571fd472d9681a3b8695"
+          }
+        },
+        "Hood • rolled throat 1": {
+          "Pull pressure — roll": {
+            "action": "Pull | rolled throat — local relief",
+            "shape_sha": "77b050173e20673da144bc38c9a0dd238f978ca25c1a6b2cb9fde44277ca5b09",
+            "offset_vertices": 66,
+            "keyframes": [
+              [
+                251.625,
+                0.0
+              ],
+              [
+                254.125,
+                1.0
+              ],
+              [
+                288.5,
+                1.0
+              ],
+              [
+                291.5,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "8df94145a1cc7ff96a71d248dd9b0634ea9e093e277fd39212681aa462dbfc8d"
+          },
+          "Pull pressure — splice": {
+            "action": "Pull | rolled throat — local relief",
+            "shape_sha": "0eb04c3c3c6fc7830a9ef89e4627cdf271664065b446cf43fac8774b50d99c8d",
+            "offset_vertices": 33,
+            "keyframes": [
+              [
+                248.5,
+                0.0
+              ],
+              [
+                249.5,
+                1.0
+              ],
+              [
+                250.5,
+                1.0
+              ],
+              [
+                251.5,
+                0.0
+              ],
+              [
+                293.0,
+                0.0
+              ],
+              [
+                293.75,
+                1.0
+              ],
+              [
+                294.375,
+                1.0
+              ],
+              [
+                295.5,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "4713abce62463b29d7d29a24138225039cfbe913f476c39c221aeb2236ccc996"
+          }
+        }
+      },
+      "poses": {
+        "81": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7bf04cf48673fc4539dcf9e80daa912a1c29895d8b041ca42025691d5eab0052"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6cfbd86e5ff629bbcb34a42ec475531fa245d2f2b8c28ea13a32598e8f873504"
+          }
+        },
+        "245": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "c1bbd818b58f90b17bca7a6d1c70de700accbb5d39df479a3ae0abede3eb8636"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7b2ca439e76352cad0f29112556351b809a49d398c0e0e0d0533023ee745ee1b"
+          }
+        },
+        "248.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1be34413da52fb90665a0289e2af6d3ede8c05b303fb424f9919b9357e10ceae"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "d7cf7b267505b886d296e6f41457b4960841b4e2f7e79a6c220dfb95b27c597c"
+          }
+        },
+        "249.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ecdb7b463473c79c3d5300124b73b864f0e6068c15f865933936596bf711ecac"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "03f1fc4e694dec7c6fd5ccc5d7dbc8e195baa0219db22c1d12e5fde45b4e3219"
+          }
+        },
+        "250.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "f9caa5a38b3f4e255dfcb0cc71836eb468e3fce57cb0afc53cf20ac03b82b4f3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "0884bcd153dc04eaf31ea26c7f86f9b633f165e0963a98a289449a68edd0eb51"
+          }
+        },
+        "251.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "2ff096f7bacd25a92a2a0ac559a011f1343972bc1bd05bc29c279ae66929c1ad"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7e4ade3642d5cefafd38115533d1843aeac64ba10a366bf2556c4af180f31b77"
+          }
+        },
+        "251.625": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "0eba060741a20bc16e223b42892d4ea4937bb8e08ae18879d3cbe90121d232c8"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3cbeed71312b2ba5161cd90642445da679eeb25b6eee04ca66bf3d9eae8642a8"
+          }
+        },
+        "252.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "aeb9e8a9d2a4c0c988b0020400d3530e64840fbe9d0ab4d533a406d84f87fc8b"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.28175053000450134,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4ae3d23bcf1680c6b16d2c223efa627c3162072585e4606eac1910d00c02b601"
+          }
+        },
+        "253": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.1982516348361969
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "68885adeb19048e5da059da2f6574bd6a47363d1fe1761231ad40d09a0a327db"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.574749767780304,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "02bf677e68f2440cd28c8b74492f77773b44031b395b8ebdbe208ce22b21001f"
+          }
+        },
+        "254.125": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.9854226112365723
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "9351da3d96383563308b1995bf1759f81ef3d0f5d1803fe486549237fd8ed9ad"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "13b46ffea0e8d67c89378bacbf5e4c69301625113003fc30c53212f251bc8ea7"
+          }
+        },
+        "254.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1e277a89b69be46d76fbfc8e0c57cdc557877d4c9ce92630b8aa88cab3ab16d7"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ea2e6f02bdfa8f87a09a140f8d6e825a8caed304c1c2ee6e83dc37b9c12eee0c"
+          }
+        },
+        "262": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1860e2b7a304c5bed71b1cef80c23171a5c6b7ec8d7f310d6f6e7546435a9e04"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "696344897f24e37393774da76639bf64422b8feb63bacc27b9dbbec32e167d07"
+          }
+        },
+        "274.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3117f1acf2e9566d8ea88ff2bf73fc201798679cee85ed933c594bb90f297453"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "33f1a9e8841dd7bbe509f188fb55c2a511410e40d5f2a25bafd1ad674746a1ed"
+          }
+        },
+        "285.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "cfe3125c1ed23d51b6298b2c2063335840fd17e8c01d24b7b43a3fa6ca0aa5bb"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "5bda73ca991d5a600831b46a2fd7e56e17f29294703791ad79965c98580522a9"
+          }
+        },
+        "287.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6992e88ae1f8ffdcc8bd2adc999e366804d93c4d7881668939cef50aec23bd18"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "cf1849318f79edd9d7c9646b65eedd454daff43ab18e65c425c322fa768e6194"
+          }
+        },
+        "288.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.3690200746059418
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "811288fefe0f5215ab524d3dd2067a5dbc3e9e747ee50467d1d2a1e84e2dab15"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6936c24815b45c7b4b7ed041e6212e881df4ed918ea0aefb25082b11f55b32ce"
+          }
+        },
+        "288.65625": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.2658175826072693
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "b3ab8af712ab227db6671cbf39a889b4ff9d9343282a28215d68391c36d84124"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.9921445846557617,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "44e3a02cce9e2ccbb4f838947d3271f7ee413326738ddea46a1be94ef65d738d"
+          }
+        },
+        "289.375": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4fab7308173691b5f1729f20849f9c20ece2545c4073e8d691f7af30be556f1a"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.7944155335426331,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "91013b5a3465154eb8ccc2fedc8ba4d093685a7f5b7b65d1e436d5ad31bd936a"
+          }
+        },
+        "291.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "71202bac3b30f52725cfc076f5efed6d7493f4476b34cdeff477f074375ccba6"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "221dc0bc89e3a466f561eb1b61a89ca1ea9cfa4afc5e7d2251ee8b7ba0cd8e1e"
+          }
+        },
+        "293": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "50894999c3c6dccb4a27b9d3b3d3c943677b3ff49a31d0e016c1731b3bd9e7f3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "db49505e2b9c91a8af82aca9fb7e740d5e9e2150cd43dd65e5df6bd1167d8e43"
+          }
+        },
+        "293.75": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4bd981e3d0b906950a311867083479b9d640eaf1fd6594edcab84ac935b3d4a3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3767d934d1740dd6553e867532a3739c67898ba8245b96bccd6e90502dfd163b"
+          }
+        },
+        "294.375": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1dd216226bf6a6c9e7f5ac08533e2ffbdacbc3098939199947a8b583a91966fc"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "a3365385d395325205e77e8cd1a6bcb2fb75ea43495bb4ebd2e66f5e572c0db6"
+          }
+        },
+        "295.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ee62eb080f9b16c37cb4e4da05d42e5b44a40dbdd4a9ea0ba8e2a0de6fb7b03d"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "9626bd136192e2530e3a61e761a6f3b42f52670376c5038c098562e2e53a5f23"
+          }
+        },
+        "303": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "46ca6117f03c4910eb0d08ad6059272893a3da9bd8917e24063dc2dab0881d8c"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7b2ca439e76352cad0f29112556351b809a49d398c0e0e0d0533023ee745ee1b"
+          }
+        }
+      }
+    },
+    "sha": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e"
+  },
+  "rough": {
+    "pressure": {
+      "keys": {
+        "Sleeve • folded cotton.001": {
+          "Pull pressure — cotton": {
+            "action": "Pull | folded cotton — local pressure",
+            "shape_sha": "d60f202b32702771e9ee9ca97d47497d42e284742687d8f9fe69c570bf36e2f5",
+            "offset_vertices": 9,
+            "keyframes": [
+              [
+                252.5,
+                0.0
+              ],
+              [
+                254.25,
+                1.0
+              ],
+              [
+                287.25,
+                1.0
+              ],
+              [
+                289.375,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "9e9e854e98e23e3d30731aee2b612ea31dc3c8eff1e0571fd472d9681a3b8695"
+          }
+        },
+        "Hood • rolled throat 1": {
+          "Pull pressure — roll": {
+            "action": "Pull | rolled throat — local relief",
+            "shape_sha": "77b050173e20673da144bc38c9a0dd238f978ca25c1a6b2cb9fde44277ca5b09",
+            "offset_vertices": 66,
+            "keyframes": [
+              [
+                251.625,
+                0.0
+              ],
+              [
+                254.125,
+                1.0
+              ],
+              [
+                288.5,
+                1.0
+              ],
+              [
+                291.5,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "8df94145a1cc7ff96a71d248dd9b0634ea9e093e277fd39212681aa462dbfc8d"
+          },
+          "Pull pressure — splice": {
+            "action": "Pull | rolled throat — local relief",
+            "shape_sha": "0eb04c3c3c6fc7830a9ef89e4627cdf271664065b446cf43fac8774b50d99c8d",
+            "offset_vertices": 33,
+            "keyframes": [
+              [
+                248.5,
+                0.0
+              ],
+              [
+                249.5,
+                1.0
+              ],
+              [
+                250.5,
+                1.0
+              ],
+              [
+                251.5,
+                0.0
+              ],
+              [
+                293.0,
+                0.0
+              ],
+              [
+                293.75,
+                1.0
+              ],
+              [
+                294.375,
+                1.0
+              ],
+              [
+                295.5,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "4713abce62463b29d7d29a24138225039cfbe913f476c39c221aeb2236ccc996"
+          }
+        }
+      },
+      "poses": {
+        "81": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7bf04cf48673fc4539dcf9e80daa912a1c29895d8b041ca42025691d5eab0052"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6cfbd86e5ff629bbcb34a42ec475531fa245d2f2b8c28ea13a32598e8f873504"
+          }
+        },
+        "245": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "c1bbd818b58f90b17bca7a6d1c70de700accbb5d39df479a3ae0abede3eb8636"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7b2ca439e76352cad0f29112556351b809a49d398c0e0e0d0533023ee745ee1b"
+          }
+        },
+        "248.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1be34413da52fb90665a0289e2af6d3ede8c05b303fb424f9919b9357e10ceae"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "d7cf7b267505b886d296e6f41457b4960841b4e2f7e79a6c220dfb95b27c597c"
+          }
+        },
+        "249.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ecdb7b463473c79c3d5300124b73b864f0e6068c15f865933936596bf711ecac"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "03f1fc4e694dec7c6fd5ccc5d7dbc8e195baa0219db22c1d12e5fde45b4e3219"
+          }
+        },
+        "250.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "f9caa5a38b3f4e255dfcb0cc71836eb468e3fce57cb0afc53cf20ac03b82b4f3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "0884bcd153dc04eaf31ea26c7f86f9b633f165e0963a98a289449a68edd0eb51"
+          }
+        },
+        "251.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "2ff096f7bacd25a92a2a0ac559a011f1343972bc1bd05bc29c279ae66929c1ad"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7e4ade3642d5cefafd38115533d1843aeac64ba10a366bf2556c4af180f31b77"
+          }
+        },
+        "251.625": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "0eba060741a20bc16e223b42892d4ea4937bb8e08ae18879d3cbe90121d232c8"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3cbeed71312b2ba5161cd90642445da679eeb25b6eee04ca66bf3d9eae8642a8"
+          }
+        },
+        "252.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "aeb9e8a9d2a4c0c988b0020400d3530e64840fbe9d0ab4d533a406d84f87fc8b"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.28175053000450134,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4ae3d23bcf1680c6b16d2c223efa627c3162072585e4606eac1910d00c02b601"
+          }
+        },
+        "253": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.1982516348361969
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "68885adeb19048e5da059da2f6574bd6a47363d1fe1761231ad40d09a0a327db"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.574749767780304,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "02bf677e68f2440cd28c8b74492f77773b44031b395b8ebdbe208ce22b21001f"
+          }
+        },
+        "254.125": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.9854226112365723
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "9351da3d96383563308b1995bf1759f81ef3d0f5d1803fe486549237fd8ed9ad"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "13b46ffea0e8d67c89378bacbf5e4c69301625113003fc30c53212f251bc8ea7"
+          }
+        },
+        "254.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1e277a89b69be46d76fbfc8e0c57cdc557877d4c9ce92630b8aa88cab3ab16d7"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ea2e6f02bdfa8f87a09a140f8d6e825a8caed304c1c2ee6e83dc37b9c12eee0c"
+          }
+        },
+        "262": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1860e2b7a304c5bed71b1cef80c23171a5c6b7ec8d7f310d6f6e7546435a9e04"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "696344897f24e37393774da76639bf64422b8feb63bacc27b9dbbec32e167d07"
+          }
+        },
+        "274.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3117f1acf2e9566d8ea88ff2bf73fc201798679cee85ed933c594bb90f297453"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "33f1a9e8841dd7bbe509f188fb55c2a511410e40d5f2a25bafd1ad674746a1ed"
+          }
+        },
+        "285.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "cfe3125c1ed23d51b6298b2c2063335840fd17e8c01d24b7b43a3fa6ca0aa5bb"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "5bda73ca991d5a600831b46a2fd7e56e17f29294703791ad79965c98580522a9"
+          }
+        },
+        "287.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6992e88ae1f8ffdcc8bd2adc999e366804d93c4d7881668939cef50aec23bd18"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "cf1849318f79edd9d7c9646b65eedd454daff43ab18e65c425c322fa768e6194"
+          }
+        },
+        "288.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.3690200746059418
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "811288fefe0f5215ab524d3dd2067a5dbc3e9e747ee50467d1d2a1e84e2dab15"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6936c24815b45c7b4b7ed041e6212e881df4ed918ea0aefb25082b11f55b32ce"
+          }
+        },
+        "288.65625": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.2658175826072693
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "b3ab8af712ab227db6671cbf39a889b4ff9d9343282a28215d68391c36d84124"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.9921445846557617,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "44e3a02cce9e2ccbb4f838947d3271f7ee413326738ddea46a1be94ef65d738d"
+          }
+        },
+        "289.375": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4fab7308173691b5f1729f20849f9c20ece2545c4073e8d691f7af30be556f1a"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.7944155335426331,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "91013b5a3465154eb8ccc2fedc8ba4d093685a7f5b7b65d1e436d5ad31bd936a"
+          }
+        },
+        "291.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "71202bac3b30f52725cfc076f5efed6d7493f4476b34cdeff477f074375ccba6"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "221dc0bc89e3a466f561eb1b61a89ca1ea9cfa4afc5e7d2251ee8b7ba0cd8e1e"
+          }
+        },
+        "293": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "50894999c3c6dccb4a27b9d3b3d3c943677b3ff49a31d0e016c1731b3bd9e7f3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "db49505e2b9c91a8af82aca9fb7e740d5e9e2150cd43dd65e5df6bd1167d8e43"
+          }
+        },
+        "293.75": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4bd981e3d0b906950a311867083479b9d640eaf1fd6594edcab84ac935b3d4a3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3767d934d1740dd6553e867532a3739c67898ba8245b96bccd6e90502dfd163b"
+          }
+        },
+        "294.375": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1dd216226bf6a6c9e7f5ac08533e2ffbdacbc3098939199947a8b583a91966fc"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "a3365385d395325205e77e8cd1a6bcb2fb75ea43495bb4ebd2e66f5e572c0db6"
+          }
+        },
+        "295.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ee62eb080f9b16c37cb4e4da05d42e5b44a40dbdd4a9ea0ba8e2a0de6fb7b03d"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "9626bd136192e2530e3a61e761a6f3b42f52670376c5038c098562e2e53a5f23"
+          }
+        },
+        "303": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "46ca6117f03c4910eb0d08ad6059272893a3da9bd8917e24063dc2dab0881d8c"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7b2ca439e76352cad0f29112556351b809a49d398c0e0e0d0533023ee745ee1b"
+          }
+        }
+      }
+    },
+    "sha": "55f0740ea79b96f42c3ed86fa47d2d81dc758efebf6f5dbf5610149b41df6374",
+    "scenes": {
+      "01 | Minnow standalone": {
+        "engine": "BLENDER_WORKBENCH",
+        "materials": {
+          "Minnow | neutral clay": 39
+        },
+        "nodes": {},
+        "uv_layouts": {},
+        "parts": {
+          "Butt cap": {
+            "type": "MESH",
+            "triangles": 156,
+            "users": 2
+          },
+          "Cork profile proxy": {
+            "type": "MESH",
+            "triangles": 356,
+            "users": 2
+          },
+          "Exposed neck": {
+            "type": "MESH",
+            "triangles": 60,
+            "users": 2
+          },
+          "Rear collar": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "Ring seat": {
+            "type": "MESH",
+            "triangles": 220,
+            "users": 2
+          },
+          "Forward ferrule": {
+            "type": "MESH",
+            "triangles": 156,
+            "users": 2
+          },
+          "Blank | bowed taper": {
+            "type": "MESH",
+            "triangles": 1096,
+            "users": 1
+          },
+          "Reel foot": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Reel stem": {
+            "type": "CURVE",
+            "triangles": 348,
+            "users": 2
+          },
+          "Reel housing": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Spool | stepped flange": {
+            "type": "MESH",
+            "triangles": 428,
+            "users": 2
+          },
+          "Spool | front hub": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "External bail arch": {
+            "type": "CURVE",
+            "triangles": 524,
+            "users": 2
+          },
+          "Bail hinge -1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Bail hinge +1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Crank axle": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "Crank lever": {
+            "type": "CURVE",
+            "triangles": 460,
+            "users": 2
+          },
+          "Single winding knob": {
+            "type": "MESH",
+            "triangles": 236,
+            "users": 2
+          },
+          "Guide 1 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 1 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 1 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 2 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 2 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 2 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 3 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 3 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 3 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 4 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 4 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 4 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Line | spool to tip guide": {
+            "type": "CURVE",
+            "triangles": 76,
+            "users": 1
+          },
+          "Line | static drop": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Lure | nose eye": {
+            "type": "CURVE",
+            "triangles": 320,
+            "users": 2
+          },
+          "Lure | plump fish proxy": {
+            "type": "MESH",
+            "triangles": 220,
+            "users": 2
+          },
+          "Lure | forked tail": {
+            "type": "MESH",
+            "triangles": 176,
+            "users": 2
+          },
+          "Lure | dorsal fin": {
+            "type": "MESH",
+            "triangles": 108,
+            "users": 2
+          },
+          "Lure | eye proxy -1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Lure | eye proxy +1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Lure | single hook": {
+            "type": "CURVE",
+            "triangles": 684,
+            "users": 2
+          }
+        },
+        "axial_BU": 3.5500000417232513,
+        "cork_length_BU": 0.431999996304512,
+        "origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "housing_mean_in_rod_space": [
+          0.25500020384788513,
+          -2.2312937608681693e-10,
+          0.3330000936985016
+        ],
+        "knob_mean_in_rod_space": [
+          0.35099998116493225,
+          0.2445002943277359,
+          0.5049998760223389
+        ],
+        "lineage": [
+          [
+            "Minnow | palm origin",
+            "OBJECT",
+            ""
+          ]
+        ],
+        "timeline": {},
+        "fps": 24.0,
+        "scene_units": [
+          "NONE",
+          1.0
+        ]
+      },
+      "02 | Minnow rough motion": {
+        "engine": "BLENDER_WORKBENCH",
+        "materials": {
+          "Minnow | neutral clay": 39
+        },
+        "nodes": {},
+        "uv_layouts": {},
+        "parts": {
+          "Butt cap": {
+            "type": "MESH",
+            "triangles": 156,
+            "users": 2
+          },
+          "Cork profile proxy": {
+            "type": "MESH",
+            "triangles": 356,
+            "users": 2
+          },
+          "Exposed neck": {
+            "type": "MESH",
+            "triangles": 60,
+            "users": 2
+          },
+          "Rear collar": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "Ring seat": {
+            "type": "MESH",
+            "triangles": 220,
+            "users": 2
+          },
+          "Forward ferrule": {
+            "type": "MESH",
+            "triangles": 156,
+            "users": 2
+          },
+          "Blank | bowed taper": {
+            "type": "MESH",
+            "triangles": 1096,
+            "users": 1
+          },
+          "Reel foot": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Reel stem": {
+            "type": "CURVE",
+            "triangles": 348,
+            "users": 2
+          },
+          "Reel housing": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Spool | stepped flange": {
+            "type": "MESH",
+            "triangles": 428,
+            "users": 2
+          },
+          "Spool | front hub": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "External bail arch": {
+            "type": "CURVE",
+            "triangles": 524,
+            "users": 2
+          },
+          "Bail hinge -1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Bail hinge +1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Crank axle": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "Crank lever": {
+            "type": "CURVE",
+            "triangles": 460,
+            "users": 2
+          },
+          "Single winding knob": {
+            "type": "MESH",
+            "triangles": 236,
+            "users": 2
+          },
+          "Guide 1 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 1 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 1 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 2 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 2 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 2 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 3 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 3 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 3 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 4 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 4 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 4 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Line | spool to tip guide": {
+            "type": "CURVE",
+            "triangles": 76,
+            "users": 1
+          },
+          "Line | static drop": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Lure | nose eye": {
+            "type": "CURVE",
+            "triangles": 320,
+            "users": 2
+          },
+          "Lure | plump fish proxy": {
+            "type": "MESH",
+            "triangles": 220,
+            "users": 2
+          },
+          "Lure | forked tail": {
+            "type": "MESH",
+            "triangles": 176,
+            "users": 2
+          },
+          "Lure | dorsal fin": {
+            "type": "MESH",
+            "triangles": 108,
+            "users": 2
+          },
+          "Lure | eye proxy -1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Lure | eye proxy +1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Lure | single hook": {
+            "type": "CURVE",
+            "triangles": 684,
+            "users": 2
+          }
+        },
+        "axial_BU": 3.5500000417232513,
+        "cork_length_BU": 0.431999996304512,
+        "origin_world": [
+          -0.49432966113090515,
+          -0.8884855508804321,
+          2.527909994125366
+        ],
+        "root_scale": [
+          1.0,
+          1.0000001192092896,
+          1.0
+        ],
+        "housing_mean_in_rod_space": [
+          0.25500044226646423,
+          4.371977624373358e-08,
+          0.3330000936985016
+        ],
+        "knob_mean_in_rod_space": [
+          0.3510001301765442,
+          0.2445002943277359,
+          0.5049998760223389
+        ],
+        "lineage": [
+          [
+            "Minnow | fit-v3 attachment offset",
+            "OBJECT",
+            ""
+          ],
+          [
+            "Rod | grip socket",
+            "BONE",
+            "hand.R"
+          ],
+          [
+            "Angler | skeleton",
+            "OBJECT",
+            ""
+          ]
+        ],
+        "timeline": {
+          "CAST / ready": 1,
+          "Cast apex": 23,
+          "RELEASE · gameplay owns flight": 31,
+          "Ready / line out": 61,
+          "REEL / cycle 1": 81,
+          "Reel seam 1": 117,
+          "Reel seam 2": 153,
+          "Reel seam 3": 189,
+          "Reel end duplicate": 225,
+          "PULL / ready": 245,
+          "Hook set / load": 262,
+          "Ready / recovered": 303
+        },
+        "fps": 24.0,
+        "scene_units": [
+          "NONE",
+          1.0
+        ]
+      },
+      "visibility": {
+        "1": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "30": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "30.5": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "30.75": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "30.999": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "31": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "31.001": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "31.25": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "31.5": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "61": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "81": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "225": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "245": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "303": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "local_hang_part_count": 8,
+      "reel_seam": {
+        "objects": 169,
+        "phase_equal_limit_BU": 1e-05,
+        "phase_equal": [
+          [
+            81,
+            117,
+            {
+              "max_BU": 0.0,
+              "object": "Face • cheek and jaw loops",
+              "knob_max_BU": 0.0
+            }
+          ],
+          [
+            81,
+            153,
+            {
+              "max_BU": 0.0,
+              "object": "Face • cheek and jaw loops",
+              "knob_max_BU": 0.0
+            }
+          ],
+          [
+            81,
+            189,
+            {
+              "max_BU": 0.0,
+              "object": "Face • cheek and jaw loops",
+              "knob_max_BU": 0.0
+            }
+          ],
+          [
+            81,
+            225,
+            {
+              "max_BU": 2.497889789080651e-07,
+              "object": "Crank lever.001",
+              "knob_max_BU": 2.4755668231600746e-07
+            }
+          ],
+          [
+            116,
+            224,
+            {
+              "max_BU": 0.0,
+              "object": "Face • cheek and jaw loops",
+              "knob_max_BU": 0.0
+            }
+          ]
+        ],
+        "adjacent": [
+          [
+            115,
+            116,
+            {
+              "max_BU": 0.046377066459723615,
+              "object": "Fingerless palm.001",
+              "knob_max_BU": 0.04165131611832756
+            }
+          ],
+          [
+            116,
+            117,
+            {
+              "max_BU": 0.04462373384688172,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.040575716164985884
+            }
+          ],
+          [
+            117,
+            118,
+            {
+              "max_BU": 0.043666472772667456,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.039129475089712845
+            }
+          ],
+          [
+            152,
+            153,
+            {
+              "max_BU": 0.04462373384688172,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.040575716164985884
+            }
+          ],
+          [
+            188,
+            189,
+            {
+              "max_BU": 0.04462373384688172,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.040575716164985884
+            }
+          ],
+          [
+            223,
+            224,
+            {
+              "max_BU": 0.046377066459723615,
+              "object": "Fingerless palm.001",
+              "knob_max_BU": 0.04165131611832756
+            }
+          ],
+          [
+            224,
+            225,
+            {
+              "max_BU": 0.04462371558513289,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.04057573481405704
+            }
+          ],
+          [
+            224,
+            81,
+            {
+              "max_BU": 0.04462373384688172,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.040575716164985884
+            }
+          ],
+          [
+            81,
+            82,
+            {
+              "max_BU": 0.043666472772667456,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.039129475089712845
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "styled": {
+    "pressure": {
+      "keys": {
+        "Sleeve • folded cotton.001": {
+          "Pull pressure — cotton": {
+            "action": "Pull | folded cotton — local pressure",
+            "shape_sha": "d60f202b32702771e9ee9ca97d47497d42e284742687d8f9fe69c570bf36e2f5",
+            "offset_vertices": 9,
+            "keyframes": [
+              [
+                252.5,
+                0.0
+              ],
+              [
+                254.25,
+                1.0
+              ],
+              [
+                287.25,
+                1.0
+              ],
+              [
+                289.375,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "9e9e854e98e23e3d30731aee2b612ea31dc3c8eff1e0571fd472d9681a3b8695"
+          }
+        },
+        "Hood • rolled throat 1": {
+          "Pull pressure — roll": {
+            "action": "Pull | rolled throat — local relief",
+            "shape_sha": "77b050173e20673da144bc38c9a0dd238f978ca25c1a6b2cb9fde44277ca5b09",
+            "offset_vertices": 66,
+            "keyframes": [
+              [
+                251.625,
+                0.0
+              ],
+              [
+                254.125,
+                1.0
+              ],
+              [
+                288.5,
+                1.0
+              ],
+              [
+                291.5,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "8df94145a1cc7ff96a71d248dd9b0634ea9e093e277fd39212681aa462dbfc8d"
+          },
+          "Pull pressure — splice": {
+            "action": "Pull | rolled throat — local relief",
+            "shape_sha": "0eb04c3c3c6fc7830a9ef89e4627cdf271664065b446cf43fac8774b50d99c8d",
+            "offset_vertices": 33,
+            "keyframes": [
+              [
+                248.5,
+                0.0
+              ],
+              [
+                249.5,
+                1.0
+              ],
+              [
+                250.5,
+                1.0
+              ],
+              [
+                251.5,
+                0.0
+              ],
+              [
+                293.0,
+                0.0
+              ],
+              [
+                293.75,
+                1.0
+              ],
+              [
+                294.375,
+                1.0
+              ],
+              [
+                295.5,
+                0.0
+              ]
+            ],
+            "dense_1_32_all_f1_to_f303_sha": "4713abce62463b29d7d29a24138225039cfbe913f476c39c221aeb2236ccc996"
+          }
+        }
+      },
+      "poses": {
+        "81": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7bf04cf48673fc4539dcf9e80daa912a1c29895d8b041ca42025691d5eab0052"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6cfbd86e5ff629bbcb34a42ec475531fa245d2f2b8c28ea13a32598e8f873504"
+          }
+        },
+        "245": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "c1bbd818b58f90b17bca7a6d1c70de700accbb5d39df479a3ae0abede3eb8636"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7b2ca439e76352cad0f29112556351b809a49d398c0e0e0d0533023ee745ee1b"
+          }
+        },
+        "248.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1be34413da52fb90665a0289e2af6d3ede8c05b303fb424f9919b9357e10ceae"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "d7cf7b267505b886d296e6f41457b4960841b4e2f7e79a6c220dfb95b27c597c"
+          }
+        },
+        "249.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ecdb7b463473c79c3d5300124b73b864f0e6068c15f865933936596bf711ecac"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "03f1fc4e694dec7c6fd5ccc5d7dbc8e195baa0219db22c1d12e5fde45b4e3219"
+          }
+        },
+        "250.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "f9caa5a38b3f4e255dfcb0cc71836eb468e3fce57cb0afc53cf20ac03b82b4f3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "0884bcd153dc04eaf31ea26c7f86f9b633f165e0963a98a289449a68edd0eb51"
+          }
+        },
+        "251.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "2ff096f7bacd25a92a2a0ac559a011f1343972bc1bd05bc29c279ae66929c1ad"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7e4ade3642d5cefafd38115533d1843aeac64ba10a366bf2556c4af180f31b77"
+          }
+        },
+        "251.625": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "0eba060741a20bc16e223b42892d4ea4937bb8e08ae18879d3cbe90121d232c8"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3cbeed71312b2ba5161cd90642445da679eeb25b6eee04ca66bf3d9eae8642a8"
+          }
+        },
+        "252.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "aeb9e8a9d2a4c0c988b0020400d3530e64840fbe9d0ab4d533a406d84f87fc8b"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.28175053000450134,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4ae3d23bcf1680c6b16d2c223efa627c3162072585e4606eac1910d00c02b601"
+          }
+        },
+        "253": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.1982516348361969
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "68885adeb19048e5da059da2f6574bd6a47363d1fe1761231ad40d09a0a327db"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.574749767780304,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "02bf677e68f2440cd28c8b74492f77773b44031b395b8ebdbe208ce22b21001f"
+          }
+        },
+        "254.125": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.9854226112365723
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "9351da3d96383563308b1995bf1759f81ef3d0f5d1803fe486549237fd8ed9ad"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "13b46ffea0e8d67c89378bacbf5e4c69301625113003fc30c53212f251bc8ea7"
+          }
+        },
+        "254.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1e277a89b69be46d76fbfc8e0c57cdc557877d4c9ce92630b8aa88cab3ab16d7"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ea2e6f02bdfa8f87a09a140f8d6e825a8caed304c1c2ee6e83dc37b9c12eee0c"
+          }
+        },
+        "262": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1860e2b7a304c5bed71b1cef80c23171a5c6b7ec8d7f310d6f6e7546435a9e04"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "696344897f24e37393774da76639bf64422b8feb63bacc27b9dbbec32e167d07"
+          }
+        },
+        "274.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3117f1acf2e9566d8ea88ff2bf73fc201798679cee85ed933c594bb90f297453"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "33f1a9e8841dd7bbe509f188fb55c2a511410e40d5f2a25bafd1ad674746a1ed"
+          }
+        },
+        "285.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "cfe3125c1ed23d51b6298b2c2063335840fd17e8c01d24b7b43a3fa6ca0aa5bb"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "5bda73ca991d5a600831b46a2fd7e56e17f29294703791ad79965c98580522a9"
+          }
+        },
+        "287.25": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6992e88ae1f8ffdcc8bd2adc999e366804d93c4d7881668939cef50aec23bd18"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "cf1849318f79edd9d7c9646b65eedd454daff43ab18e65c425c322fa768e6194"
+          }
+        },
+        "288.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.3690200746059418
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "811288fefe0f5215ab524d3dd2067a5dbc3e9e747ee50467d1d2a1e84e2dab15"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 1.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "6936c24815b45c7b4b7ed041e6212e881df4ed918ea0aefb25082b11f55b32ce"
+          }
+        },
+        "288.65625": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.2658175826072693
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "b3ab8af712ab227db6671cbf39a889b4ff9d9343282a28215d68391c36d84124"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.9921445846557617,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "44e3a02cce9e2ccbb4f838947d3271f7ee413326738ddea46a1be94ef65d738d"
+          }
+        },
+        "289.375": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4fab7308173691b5f1729f20849f9c20ece2545c4073e8d691f7af30be556f1a"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.7944155335426331,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "91013b5a3465154eb8ccc2fedc8ba4d093685a7f5b7b65d1e436d5ad31bd936a"
+          }
+        },
+        "291.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "71202bac3b30f52725cfc076f5efed6d7493f4476b34cdeff477f074375ccba6"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "221dc0bc89e3a466f561eb1b61a89ca1ea9cfa4afc5e7d2251ee8b7ba0cd8e1e"
+          }
+        },
+        "293": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "50894999c3c6dccb4a27b9d3b3d3c943677b3ff49a31d0e016c1731b3bd9e7f3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "db49505e2b9c91a8af82aca9fb7e740d5e9e2150cd43dd65e5df6bd1167d8e43"
+          }
+        },
+        "293.75": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "4bd981e3d0b906950a311867083479b9d640eaf1fd6594edcab84ac935b3d4a3"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "3767d934d1740dd6553e867532a3739c67898ba8245b96bccd6e90502dfd163b"
+          }
+        },
+        "294.375": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "1dd216226bf6a6c9e7f5ac08533e2ffbdacbc3098939199947a8b583a91966fc"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 1.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "a3365385d395325205e77e8cd1a6bcb2fb75ea43495bb4ebd2e66f5e572c0db6"
+          }
+        },
+        "295.5": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "ee62eb080f9b16c37cb4e4da05d42e5b44a40dbdd4a9ea0ba8e2a0de6fb7b03d"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "9626bd136192e2530e3a61e761a6f3b42f52670376c5038c098562e2e53a5f23"
+          }
+        },
+        "303": {
+          "Sleeve • folded cotton.001": {
+            "values": {
+              "Pull pressure — cotton": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "46ca6117f03c4910eb0d08ad6059272893a3da9bd8917e24063dc2dab0881d8c"
+          },
+          "Hood • rolled throat 1": {
+            "values": {
+              "Pull pressure — roll": 0.0,
+              "Pull pressure — splice": 0.0
+            },
+            "world_matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "eval_coords_sha": "7b2ca439e76352cad0f29112556351b809a49d398c0e0e0d0533023ee745ee1b"
+          }
+        }
+      }
+    },
+    "sha": "6da13c1cf60c28376510a844a83730c082b86d24bb0802609c4c6c9a1e31aa72",
+    "scenes": {
+      "01 | Minnow standalone": {
+        "engine": "BLENDER_EEVEE_NEXT",
+        "materials": {
+          "Minnow v1 | illustrated pigments": 24,
+          "Minnow v1 | guide graphite": 10,
+          "Minnow v1 | warm hardware": 3,
+          "Minnow v1 | opaque filament": 2
+        },
+        "nodes": {
+          "Minnow v1 | illustrated pigments": {
+            "outputs": [
+              "Material Output",
+              "Material Output.001"
+            ],
+            "active": [
+              true,
+              false
+            ],
+            "pigment": {
+              "image": "Minnow v1 | pigments (sRGB)",
+              "uv_node": "Minnow pigments",
+              "sampling": "Linear"
+            },
+            "roughness": 0.7799999713897705,
+            "metallic": 0.0,
+            "ramp": [
+              [
+                0.0,
+                0.6100000143051147,
+                0.6299999952316284,
+                0.6700000166893005,
+                1.0
+              ],
+              [
+                0.6499999761581421,
+                1.059999942779541,
+                1.0449999570846558,
+                1.0149999856948853,
+                1.0
+              ],
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "key_dir": [
+              -0.47970104217529297,
+              -0.5090704560279846,
+              0.71465665102005
+            ]
+          },
+          "Minnow v1 | guide graphite": {
+            "outputs": [
+              "Material Output",
+              "Material Output.001"
+            ],
+            "active": [
+              true,
+              false
+            ],
+            "pigment": [
+              0.06480326503515244,
+              0.06480326503515244,
+              0.08437620848417282,
+              1.0
+            ],
+            "roughness": 0.7799999713897705,
+            "metallic": 0.0,
+            "ramp": [
+              [
+                0.0,
+                0.6100000143051147,
+                0.6299999952316284,
+                0.6700000166893005,
+                1.0
+              ],
+              [
+                0.6499999761581421,
+                1.059999942779541,
+                1.0449999570846558,
+                1.0149999856948853,
+                1.0
+              ],
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "key_dir": [
+              -0.47970104217529297,
+              -0.5090704560279846,
+              0.71465665102005
+            ]
+          },
+          "Minnow v1 | warm hardware": {
+            "outputs": [
+              "Material Output",
+              "Material Output.001"
+            ],
+            "active": [
+              true,
+              false
+            ],
+            "pigment": [
+              0.7835378050804138,
+              0.366252601146698,
+              0.05780543014407158,
+              1.0
+            ],
+            "roughness": 0.7799999713897705,
+            "metallic": 0.0,
+            "ramp": [
+              [
+                0.0,
+                0.6100000143051147,
+                0.6299999952316284,
+                0.6700000166893005,
+                1.0
+              ],
+              [
+                0.6499999761581421,
+                1.059999942779541,
+                1.0449999570846558,
+                1.0149999856948853,
+                1.0
+              ],
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "key_dir": [
+              -0.47970104217529297,
+              -0.5090704560279846,
+              0.71465665102005
+            ]
+          },
+          "Minnow v1 | opaque filament": {
+            "outputs": [
+              "Material Output",
+              "Material Output.001"
+            ],
+            "active": [
+              true,
+              false
+            ],
+            "pigment": [
+              0.37123769521713257,
+              0.2917706370353699,
+              0.20863686501979828,
+              1.0
+            ],
+            "roughness": 0.7799999713897705,
+            "metallic": 0.0,
+            "ramp": [
+              [
+                0.0,
+                0.6100000143051147,
+                0.6299999952316284,
+                0.6700000166893005,
+                1.0
+              ],
+              [
+                0.6499999761581421,
+                1.059999942779541,
+                1.0449999570846558,
+                1.0149999856948853,
+                1.0
+              ],
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "key_dir": [
+              -0.47970104217529297,
+              -0.5090704560279846,
+              0.71465665102005
+            ]
+          }
+        },
+        "uv_layouts": {
+          "(['Minnow pigments'], True)": 24
+        },
+        "parts": {
+          "Butt cap": {
+            "type": "MESH",
+            "triangles": 156,
+            "users": 2
+          },
+          "Cork profile proxy": {
+            "type": "MESH",
+            "triangles": 356,
+            "users": 2
+          },
+          "Exposed neck": {
+            "type": "MESH",
+            "triangles": 60,
+            "users": 2
+          },
+          "Rear collar": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "Ring seat": {
+            "type": "MESH",
+            "triangles": 220,
+            "users": 2
+          },
+          "Forward ferrule": {
+            "type": "MESH",
+            "triangles": 156,
+            "users": 2
+          },
+          "Blank | bowed taper": {
+            "type": "MESH",
+            "triangles": 1096,
+            "users": 1
+          },
+          "Reel foot": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Reel stem": {
+            "type": "CURVE",
+            "triangles": 348,
+            "users": 2
+          },
+          "Reel housing": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Spool | stepped flange": {
+            "type": "MESH",
+            "triangles": 428,
+            "users": 2
+          },
+          "Spool | front hub": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "External bail arch": {
+            "type": "CURVE",
+            "triangles": 524,
+            "users": 2
+          },
+          "Bail hinge -1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Bail hinge +1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Crank axle": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "Crank lever": {
+            "type": "CURVE",
+            "triangles": 460,
+            "users": 2
+          },
+          "Single winding knob": {
+            "type": "MESH",
+            "triangles": 236,
+            "users": 2
+          },
+          "Guide 1 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 1 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 1 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 2 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 2 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 2 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 3 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 3 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 3 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 4 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 4 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 4 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Line | spool to tip guide": {
+            "type": "CURVE",
+            "triangles": 76,
+            "users": 1
+          },
+          "Line | static drop": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Lure | nose eye": {
+            "type": "CURVE",
+            "triangles": 320,
+            "users": 2
+          },
+          "Lure | plump fish proxy": {
+            "type": "MESH",
+            "triangles": 220,
+            "users": 2
+          },
+          "Lure | forked tail": {
+            "type": "MESH",
+            "triangles": 176,
+            "users": 2
+          },
+          "Lure | dorsal fin": {
+            "type": "MESH",
+            "triangles": 108,
+            "users": 2
+          },
+          "Lure | eye proxy -1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Lure | eye proxy +1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Lure | single hook": {
+            "type": "CURVE",
+            "triangles": 684,
+            "users": 2
+          }
+        },
+        "axial_BU": 3.5500000417232513,
+        "cork_length_BU": 0.431999996304512,
+        "origin_world": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "root_scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "housing_mean_in_rod_space": [
+          0.25500020384788513,
+          -2.2312937608681693e-10,
+          0.3330000936985016
+        ],
+        "knob_mean_in_rod_space": [
+          0.35099998116493225,
+          0.2445002943277359,
+          0.5049998760223389
+        ],
+        "lineage": [
+          [
+            "Minnow | palm origin",
+            "OBJECT",
+            ""
+          ]
+        ],
+        "timeline": {},
+        "fps": 24.0,
+        "scene_units": [
+          "NONE",
+          1.0
+        ]
+      },
+      "02 | Minnow rough motion": {
+        "engine": "BLENDER_EEVEE_NEXT",
+        "materials": {
+          "Minnow v1 | illustrated pigments": 24,
+          "Minnow v1 | guide graphite": 10,
+          "Minnow v1 | warm hardware": 3,
+          "Minnow v1 | opaque filament": 2
+        },
+        "nodes": {
+          "Minnow v1 | illustrated pigments": {
+            "outputs": [
+              "Material Output",
+              "Material Output.001"
+            ],
+            "active": [
+              true,
+              false
+            ],
+            "pigment": {
+              "image": "Minnow v1 | pigments (sRGB)",
+              "uv_node": "Minnow pigments",
+              "sampling": "Linear"
+            },
+            "roughness": 0.7799999713897705,
+            "metallic": 0.0,
+            "ramp": [
+              [
+                0.0,
+                0.6100000143051147,
+                0.6299999952316284,
+                0.6700000166893005,
+                1.0
+              ],
+              [
+                0.6499999761581421,
+                1.059999942779541,
+                1.0449999570846558,
+                1.0149999856948853,
+                1.0
+              ],
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "key_dir": [
+              -0.47970104217529297,
+              -0.5090704560279846,
+              0.71465665102005
+            ]
+          },
+          "Minnow v1 | guide graphite": {
+            "outputs": [
+              "Material Output",
+              "Material Output.001"
+            ],
+            "active": [
+              true,
+              false
+            ],
+            "pigment": [
+              0.06480326503515244,
+              0.06480326503515244,
+              0.08437620848417282,
+              1.0
+            ],
+            "roughness": 0.7799999713897705,
+            "metallic": 0.0,
+            "ramp": [
+              [
+                0.0,
+                0.6100000143051147,
+                0.6299999952316284,
+                0.6700000166893005,
+                1.0
+              ],
+              [
+                0.6499999761581421,
+                1.059999942779541,
+                1.0449999570846558,
+                1.0149999856948853,
+                1.0
+              ],
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "key_dir": [
+              -0.47970104217529297,
+              -0.5090704560279846,
+              0.71465665102005
+            ]
+          },
+          "Minnow v1 | warm hardware": {
+            "outputs": [
+              "Material Output",
+              "Material Output.001"
+            ],
+            "active": [
+              true,
+              false
+            ],
+            "pigment": [
+              0.7835378050804138,
+              0.366252601146698,
+              0.05780543014407158,
+              1.0
+            ],
+            "roughness": 0.7799999713897705,
+            "metallic": 0.0,
+            "ramp": [
+              [
+                0.0,
+                0.6100000143051147,
+                0.6299999952316284,
+                0.6700000166893005,
+                1.0
+              ],
+              [
+                0.6499999761581421,
+                1.059999942779541,
+                1.0449999570846558,
+                1.0149999856948853,
+                1.0
+              ],
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "key_dir": [
+              -0.47970104217529297,
+              -0.5090704560279846,
+              0.71465665102005
+            ]
+          },
+          "Minnow v1 | opaque filament": {
+            "outputs": [
+              "Material Output",
+              "Material Output.001"
+            ],
+            "active": [
+              true,
+              false
+            ],
+            "pigment": [
+              0.37123769521713257,
+              0.2917706370353699,
+              0.20863686501979828,
+              1.0
+            ],
+            "roughness": 0.7799999713897705,
+            "metallic": 0.0,
+            "ramp": [
+              [
+                0.0,
+                0.6100000143051147,
+                0.6299999952316284,
+                0.6700000166893005,
+                1.0
+              ],
+              [
+                0.6499999761581421,
+                1.059999942779541,
+                1.0449999570846558,
+                1.0149999856948853,
+                1.0
+              ],
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ],
+            "key_dir": [
+              -0.47970104217529297,
+              -0.5090704560279846,
+              0.71465665102005
+            ]
+          }
+        },
+        "uv_layouts": {
+          "(['Minnow pigments'], True)": 24
+        },
+        "parts": {
+          "Butt cap": {
+            "type": "MESH",
+            "triangles": 156,
+            "users": 2
+          },
+          "Cork profile proxy": {
+            "type": "MESH",
+            "triangles": 356,
+            "users": 2
+          },
+          "Exposed neck": {
+            "type": "MESH",
+            "triangles": 60,
+            "users": 2
+          },
+          "Rear collar": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "Ring seat": {
+            "type": "MESH",
+            "triangles": 220,
+            "users": 2
+          },
+          "Forward ferrule": {
+            "type": "MESH",
+            "triangles": 156,
+            "users": 2
+          },
+          "Blank | bowed taper": {
+            "type": "MESH",
+            "triangles": 1096,
+            "users": 1
+          },
+          "Reel foot": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Reel stem": {
+            "type": "CURVE",
+            "triangles": 348,
+            "users": 2
+          },
+          "Reel housing": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Spool | stepped flange": {
+            "type": "MESH",
+            "triangles": 428,
+            "users": 2
+          },
+          "Spool | front hub": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "External bail arch": {
+            "type": "CURVE",
+            "triangles": 524,
+            "users": 2
+          },
+          "Bail hinge -1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Bail hinge +1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Crank axle": {
+            "type": "MESH",
+            "triangles": 124,
+            "users": 2
+          },
+          "Crank lever": {
+            "type": "CURVE",
+            "triangles": 460,
+            "users": 2
+          },
+          "Single winding knob": {
+            "type": "MESH",
+            "triangles": 236,
+            "users": 2
+          },
+          "Guide 1 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 1 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 1 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 2 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 2 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 2 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 3 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 3 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 3 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Guide 4 | saddle": {
+            "type": "MESH",
+            "triangles": 76,
+            "users": 2
+          },
+          "Guide 4 | foot": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Guide 4 | open ring": {
+            "type": "CURVE",
+            "triangles": 448,
+            "users": 2
+          },
+          "Line | spool to tip guide": {
+            "type": "CURVE",
+            "triangles": 76,
+            "users": 1
+          },
+          "Line | static drop": {
+            "type": "CURVE",
+            "triangles": 28,
+            "users": 2
+          },
+          "Lure | nose eye": {
+            "type": "CURVE",
+            "triangles": 320,
+            "users": 2
+          },
+          "Lure | plump fish proxy": {
+            "type": "MESH",
+            "triangles": 220,
+            "users": 2
+          },
+          "Lure | forked tail": {
+            "type": "MESH",
+            "triangles": 176,
+            "users": 2
+          },
+          "Lure | dorsal fin": {
+            "type": "MESH",
+            "triangles": 108,
+            "users": 2
+          },
+          "Lure | eye proxy -1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Lure | eye proxy +1": {
+            "type": "MESH",
+            "triangles": 476,
+            "users": 2
+          },
+          "Lure | single hook": {
+            "type": "CURVE",
+            "triangles": 684,
+            "users": 2
+          }
+        },
+        "axial_BU": 3.5500000417232513,
+        "cork_length_BU": 0.431999996304512,
+        "origin_world": [
+          -0.49432966113090515,
+          -0.8884855508804321,
+          2.527909994125366
+        ],
+        "root_scale": [
+          1.0,
+          1.0000001192092896,
+          1.0
+        ],
+        "housing_mean_in_rod_space": [
+          0.25500044226646423,
+          4.371977624373358e-08,
+          0.3330000936985016
+        ],
+        "knob_mean_in_rod_space": [
+          0.3510001301765442,
+          0.2445002943277359,
+          0.5049998760223389
+        ],
+        "lineage": [
+          [
+            "Minnow | fit-v3 attachment offset",
+            "OBJECT",
+            ""
+          ],
+          [
+            "Rod | grip socket",
+            "BONE",
+            "hand.R"
+          ],
+          [
+            "Angler | skeleton",
+            "OBJECT",
+            ""
+          ]
+        ],
+        "timeline": {
+          "CAST / ready": 1,
+          "Cast apex": 23,
+          "RELEASE · gameplay owns flight": 31,
+          "Ready / line out": 61,
+          "REEL / cycle 1": 81,
+          "Reel seam 1": 117,
+          "Reel seam 2": 153,
+          "Reel seam 3": 189,
+          "Reel end duplicate": 225,
+          "PULL / ready": 245,
+          "Hook set / load": 262,
+          "Ready / recovered": 303
+        },
+        "fps": 24.0,
+        "scene_units": [
+          "NONE",
+          1.0
+        ]
+      },
+      "visibility": {
+        "1": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "30": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "30.5": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "30.75": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "30.999": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | nose eye.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | forked tail.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            false,
+            false,
+            false
+          ],
+          "Lure | single hook.001": [
+            false,
+            false,
+            false
+          ]
+        },
+        "31": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "31.001": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "31.25": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "31.5": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "61": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "81": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "225": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "245": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        },
+        "303": {
+          "Line | spool to tip guide.001": [
+            false,
+            false,
+            false
+          ],
+          "Line | static drop.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | nose eye.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | plump fish proxy.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | forked tail.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | dorsal fin.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy -1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | eye proxy +1.001": [
+            true,
+            true,
+            false
+          ],
+          "Lure | single hook.001": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      "local_hang_part_count": 8,
+      "reel_seam": {
+        "objects": 169,
+        "phase_equal_limit_BU": 1e-05,
+        "phase_equal": [
+          [
+            81,
+            117,
+            {
+              "max_BU": 0.0,
+              "object": "Face • cheek and jaw loops",
+              "knob_max_BU": 0.0
+            }
+          ],
+          [
+            81,
+            153,
+            {
+              "max_BU": 0.0,
+              "object": "Face • cheek and jaw loops",
+              "knob_max_BU": 0.0
+            }
+          ],
+          [
+            81,
+            189,
+            {
+              "max_BU": 0.0,
+              "object": "Face • cheek and jaw loops",
+              "knob_max_BU": 0.0
+            }
+          ],
+          [
+            81,
+            225,
+            {
+              "max_BU": 2.497889789080651e-07,
+              "object": "Crank lever.001",
+              "knob_max_BU": 2.4755668231600746e-07
+            }
+          ],
+          [
+            116,
+            224,
+            {
+              "max_BU": 0.0,
+              "object": "Face • cheek and jaw loops",
+              "knob_max_BU": 0.0
+            }
+          ]
+        ],
+        "adjacent": [
+          [
+            115,
+            116,
+            {
+              "max_BU": 0.046377066459723615,
+              "object": "Fingerless palm.001",
+              "knob_max_BU": 0.04165131611832756
+            }
+          ],
+          [
+            116,
+            117,
+            {
+              "max_BU": 0.04462373384688172,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.040575716164985884
+            }
+          ],
+          [
+            117,
+            118,
+            {
+              "max_BU": 0.043666472772667456,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.039129475089712845
+            }
+          ],
+          [
+            152,
+            153,
+            {
+              "max_BU": 0.04462373384688172,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.040575716164985884
+            }
+          ],
+          [
+            188,
+            189,
+            {
+              "max_BU": 0.04462373384688172,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.040575716164985884
+            }
+          ],
+          [
+            223,
+            224,
+            {
+              "max_BU": 0.046377066459723615,
+              "object": "Fingerless palm.001",
+              "knob_max_BU": 0.04165131611832756
+            }
+          ],
+          [
+            224,
+            225,
+            {
+              "max_BU": 0.04462371558513289,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.04057573481405704
+            }
+          ],
+          [
+            224,
+            81,
+            {
+              "max_BU": 0.04462373384688172,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.040575716164985884
+            }
+          ],
+          [
+            81,
+            82,
+            {
+              "max_BU": 0.043666472772667456,
+              "object": "Crank lever.001",
+              "knob_max_BU": 0.039129475089712845
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "atlas": {
+    "size": [
+      1024,
+      832
+    ],
+    "sha": "b1e06974921cdede70fb7817a51c1b39a893659a864e6d382a0e507a0e48a552",
+    "color_space": "sRGB",
+    "alpha_values": [
+      1.0
+    ],
+    "packed_count": 1,
+    "filepath": "//../../../../characters/angler-minnow-fishing/source/rough-cast-elbow-isolation/minnow-pigments.png",
+    "external_relative_path_exists": false
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "sha256": {
+    "solo": "d6621840a6cf4a58dbc90b44d7092a7769d391ac6a2c991e708b0f9aab11049e",
+    "equipped": "3414e2d1a6609267c8d3f360391fb05d594f5c1f5b1e787f6f6d957d2d9cc0db"
+  },
+  "probes": {
+    "solo": [
+      2,
+      11,
+      22,
+      31,
+      37,
+      40
+    ],
+    "equipped": [
+      9,
+      16,
+      22,
+      25,
+      27,
+      31,
+      39,
+      53,
+      55,
+      64,
+      163,
+      207
+    ]
+  },
+  "stills": [
+    {
+      "name": "three-quarter",
+      "view": "three-quarter",
+      "reference": "three-quarter"
+    },
+    {
+      "name": "reel-detail",
+      "view": "reel-detail",
+      "reference": "reel-detail"
+    },
+    {
+      "name": "lure",
+      "view": "lure",
+      "reference": "lure"
+    },
+    {
+      "name": "profile",
+      "view": "profile",
+      "reference": "profile"
+    },
+    {
+      "name": "top",
+      "view": "top",
+      "reference": "top"
+    },
+    {
+      "name": "reel-end",
+      "view": "reel-end",
+      "reference": "reel-end"
+    },
+    {
+      "name": "cast-1",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 1
+    },
+    {
+      "name": "cast-30",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 30
+    },
+    {
+      "name": "cast-30_999",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 30.999
+    },
+    {
+      "name": "cast-31",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 31,
+      "reference": "gameplay-f031"
+    },
+    {
+      "name": "cast-31_001",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 31.001
+    },
+    {
+      "name": "cast-42",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 42
+    },
+    {
+      "name": "reel-81",
+      "view": "reverse-grip",
+      "clip": "Reel",
+      "frame": 81
+    },
+    {
+      "name": "reel-90",
+      "view": "reverse-grip",
+      "clip": "Reel",
+      "frame": 90,
+      "reference": "reverse-grip-f090"
+    },
+    {
+      "name": "reel-99",
+      "view": "reverse-grip",
+      "clip": "Reel",
+      "frame": 99
+    },
+    {
+      "name": "reel-108",
+      "view": "reverse-grip",
+      "clip": "Reel",
+      "frame": 108
+    },
+    {
+      "name": "reel-116",
+      "view": "reverse-grip",
+      "clip": "Reel",
+      "frame": 116
+    },
+    {
+      "name": "reel-117",
+      "view": "reverse-grip",
+      "clip": "Reel",
+      "frame": 117
+    },
+    {
+      "name": "reel-81-rewind",
+      "view": "reverse-grip",
+      "clip": "Reel",
+      "frame": 81
+    },
+    {
+      "name": "gameplay-f090",
+      "view": "gameplay",
+      "clip": "Reel",
+      "frame": 90,
+      "reference": "gameplay-f090"
+    },
+    {
+      "name": "pull-245",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 245
+    },
+    {
+      "name": "pull-255",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 255
+    },
+    {
+      "name": "pull-270",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 270
+    },
+    {
+      "name": "pull-285_25",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 285.25
+    },
+    {
+      "name": "pull-287",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 287
+    },
+    {
+      "name": "pull-288_65625",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 288.65625
+    },
+    {
+      "name": "pull-289",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 289
+    },
+    {
+      "name": "pull-299_53515625",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 299.53515625
+    },
+    {
+      "name": "pull-300_94921875",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 300.94921875
+    },
+    {
+      "name": "pull-300_95703125",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 300.95703125
+    },
+    {
+      "name": "pull-302_32421875",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 302.32421875
+    },
+    {
+      "name": "pull-302_33203125",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 302.33203125
+    },
+    {
+      "name": "pull-303",
+      "view": "transfer",
+      "clip": "Pull",
+      "frame": 303
+    },
+    {
+      "name": "pull-gameplay-255",
+      "view": "gameplay",
+      "clip": "Pull",
+      "frame": 255
+    },
+    {
+      "name": "pull-gameplay-270",
+      "view": "gameplay",
+      "clip": "Pull",
+      "frame": 270
+    },
+    {
+      "name": "pull-gameplay-287",
+      "view": "gameplay",
+      "clip": "Pull",
+      "frame": 287
+    },
+    {
+      "name": "cast-42-after-pull",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 42
+    },
+    {
+      "name": "cast-30-after-hidden",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 30
+    },
+    {
+      "name": "equipped-rest",
+      "view": "gameplay"
+    },
+    {
+      "name": "cast-31-after-reset",
+      "view": "gameplay",
+      "clip": "Cast",
+      "frame": 31
+    },
+    {
+      "name": "reel-81-after-cast",
+      "view": "reverse-grip",
+      "clip": "Reel",
+      "frame": 81
+    }
+  ]
+}

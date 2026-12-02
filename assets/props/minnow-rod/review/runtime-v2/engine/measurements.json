@@ -1,0 +1,308 @@
+{
+  "pressure": {
+    "Cast-30": [
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      },
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      }
+    ],
+    "Cast-30.999": [
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      }
+    ],
+    "Cast-31": [
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      },
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      }
+    ],
+    "Cast-31.001": [
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      }
+    ],
+    "reel-endpoints": [
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      },
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      }
+    ],
+    "Pull-287": [
+      {
+        "hood": [
+          1,
+          0
+        ],
+        "sleeve": [
+          1
+        ]
+      }
+    ],
+    "Pull-255": [
+      {
+        "hood": [
+          1,
+          0
+        ],
+        "sleeve": [
+          1
+        ]
+      }
+    ],
+    "Cast-42": [
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      }
+    ],
+    "Pull-288.50390625": [
+      {
+        "hood": [
+          0.9999949308166727,
+          0
+        ],
+        "sleeve": [
+          0.36634973257954234
+        ]
+      }
+    ],
+    "Pull-300.95703125": [
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      }
+    ],
+    "Pull-302.33203125": [
+      {
+        "hood": [
+          0,
+          0
+        ],
+        "sleeve": [
+          0
+        ]
+      }
+    ],
+    "Pull-270": [
+      {
+        "hood": [
+          1,
+          0
+        ],
+        "sleeve": [
+          1
+        ]
+      }
+    ]
+  },
+  "durations": [
+    {
+      "name": "Cast",
+      "duration": 2.5,
+      "tracks": 95
+    },
+    {
+      "name": "Reel",
+      "duration": 1.5,
+      "tracks": 95
+    },
+    {
+      "name": "Pull",
+      "duration": 2.4166667461395264,
+      "tracks": 95
+    }
+  ],
+  "cull": {
+    "frames": 134,
+    "maximumChangedPixels": 0,
+    "maximumChannelError": 0,
+    "dorsal": {
+      "fixedCalls": [
+        70,
+        97
+      ],
+      "refCalls": [
+        149,
+        149
+      ]
+    },
+    "gameplay": {
+      "fixedCalls": [
+        167,
+        167
+      ],
+      "refCalls": [
+        167,
+        167
+      ]
+    },
+    "known": [
+      {
+        "group": "full-pull",
+        "view": "transfer",
+        "clip": "Pull",
+        "frame": 255,
+        "diff": {
+          "pixels": 0,
+          "maxChannel": 0,
+          "support": 0
+        },
+        "fixedCalls": 96,
+        "refCalls": 149,
+        "fixedTriangles": 13775,
+        "refTriangles": 18928,
+        "coverage": 231420
+      },
+      {
+        "group": "full-pull",
+        "view": "transfer",
+        "clip": "Pull",
+        "frame": 270,
+        "diff": {
+          "pixels": 0,
+          "maxChannel": 0,
+          "support": 0
+        },
+        "fixedCalls": 92,
+        "refCalls": 149,
+        "fixedTriangles": 13277,
+        "refTriangles": 18928,
+        "coverage": 227240
+      },
+      {
+        "group": "full-pull",
+        "view": "transfer",
+        "clip": "Pull",
+        "frame": 287,
+        "diff": {
+          "pixels": 0,
+          "maxChannel": 0,
+          "support": 0
+        },
+        "fixedCalls": 94,
+        "refCalls": 149,
+        "fixedTriangles": 13485,
+        "refTriangles": 18928,
+        "coverage": 224759
+      }
+    ]
+  },
+  "playback": {
+    "cast": {
+      "frames": 61,
+      "period": 61,
+      "exactRepeats": 0,
+      "drawTriangles": [
+        19460,
+        19460
+      ]
+    },
+    "reel": {
+      "frames": 144,
+      "period": 36,
+      "exactRepeats": 108,
+      "drawTriangles": [
+        19460,
+        19460
+      ]
+    },
+    "reel-grip": {
+      "frames": 144,
+      "period": 36,
+      "exactRepeats": 108,
+      "drawTriangles": [
+        12955,
+        13023
+      ]
+    },
+    "pull": {
+      "frames": 59,
+      "period": 59,
+      "exactRepeats": 0,
+      "drawTriangles": [
+        19460,
+        19460
+      ]
+    },
+    "pull-dorsal": {
+      "frames": 59,
+      "period": 59,
+      "exactRepeats": 0,
+      "drawTriangles": [
+        10425,
+        13979
+      ]
+    }
+  },
+  "performance": {
+    "msMedian": 5.799999982118607,
+    "msP95": 5.9000000059604645,
+    "msMax": 9.300000011920929,
+    "samples": 150
+  }
+}

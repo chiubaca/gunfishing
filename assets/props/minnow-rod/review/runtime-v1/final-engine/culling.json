@@ -1,0 +1,412 @@
+{
+  "cull-transfer-255": {
+    "noSkinCull": {
+      "different_rgba_pixels": 278,
+      "bounds": [
+        697,
+        0,
+        704,
+        57
+      ],
+      "draw_calls": 149,
+      "triangles": 18928
+    },
+    "noCull": {
+      "different_rgba_pixels": 278,
+      "bounds": [
+        697,
+        0,
+        704,
+        57
+      ],
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 279,
+      "bounds": [
+        250,
+        0,
+        704,
+        267
+      ],
+      "draw_calls": 96,
+      "triangles": 13775
+    },
+    "base": {
+      "draw_calls": 89,
+      "triangles": 11903
+    }
+  },
+  "cull-transfer-270": {
+    "noSkinCull": {
+      "different_rgba_pixels": 16747,
+      "bounds": [
+        220,
+        0,
+        704,
+        508
+      ],
+      "draw_calls": 149,
+      "triangles": 18928
+    },
+    "noCull": {
+      "different_rgba_pixels": 16747,
+      "bounds": [
+        220,
+        0,
+        704,
+        508
+      ],
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 16748,
+      "bounds": [
+        212,
+        0,
+        704,
+        508
+      ],
+      "draw_calls": 92,
+      "triangles": 13277
+    },
+    "base": {
+      "draw_calls": 105,
+      "triangles": 13207
+    }
+  },
+  "cull-transfer-287": {
+    "noSkinCull": {
+      "different_rgba_pixels": 23,
+      "bounds": [
+        220,
+        505,
+        233,
+        508
+      ],
+      "draw_calls": 149,
+      "triangles": 18928
+    },
+    "noCull": {
+      "different_rgba_pixels": 23,
+      "bounds": [
+        220,
+        505,
+        233,
+        508
+      ],
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 23,
+      "bounds": [
+        220,
+        505,
+        233,
+        508
+      ],
+      "draw_calls": 94,
+      "triangles": 13485
+    },
+    "base": {
+      "draw_calls": 107,
+      "triangles": 14125
+    }
+  },
+  "cull-transfer-302.33203125": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 149,
+      "triangles": 18928
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 1,
+      "bounds": [
+        524,
+        499,
+        525,
+        500
+      ],
+      "draw_calls": 70,
+      "triangles": 10425
+    },
+    "base": {
+      "draw_calls": 70,
+      "triangles": 10425
+    }
+  },
+  "cull-gameplay-255": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "base": {
+      "draw_calls": 167,
+      "triangles": 19460
+    }
+  },
+  "cull-gameplay-270": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "base": {
+      "draw_calls": 167,
+      "triangles": 19460
+    }
+  },
+  "cull-gameplay-287": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "base": {
+      "draw_calls": 167,
+      "triangles": 19460
+    }
+  },
+  "cull-gameplay-303": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "base": {
+      "draw_calls": 167,
+      "triangles": 19460
+    }
+  },
+  "cull-gameplay-30": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "base": {
+      "draw_calls": 167,
+      "triangles": 19460
+    }
+  },
+  "cull-gameplay-31": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "base": {
+      "draw_calls": 167,
+      "triangles": 19460
+    }
+  },
+  "cull-gameplay-42": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "base": {
+      "draw_calls": 167,
+      "triangles": 19460
+    }
+  },
+  "cull-reverse-grip-81": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 150,
+      "triangles": 18966
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 100,
+      "triangles": 13023
+    },
+    "base": {
+      "draw_calls": 101,
+      "triangles": 13037
+    }
+  },
+  "cull-reverse-grip-90": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 150,
+      "triangles": 18966
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 100,
+      "triangles": 13023
+    },
+    "base": {
+      "draw_calls": 100,
+      "triangles": 12969
+    }
+  },
+  "cull-reverse-grip-116": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 150,
+      "triangles": 18966
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 100,
+      "triangles": 13023
+    },
+    "base": {
+      "draw_calls": 101,
+      "triangles": 13037
+    }
+  },
+  "cull-reverse-grip-117": {
+    "noSkinCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 150,
+      "triangles": 18966
+    },
+    "noCull": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 167,
+      "triangles": 19460
+    },
+    "updatedSkinBounds": {
+      "different_rgba_pixels": 0,
+      "bounds": null,
+      "draw_calls": 100,
+      "triangles": 13023
+    },
+    "base": {
+      "draw_calls": 101,
+      "triangles": 13037
+    }
+  }
+}

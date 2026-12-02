@@ -1,0 +1,651 @@
+{
+  "scope": "Static partial fit only: left pinch, right overhand attachment conflict. No crank-cycle claims.",
+  "signed_gap_method": "20 barycentric subdivisions per evaluated pad triangle; nearest target triangle distance signed by outward normal. Bounded sample, not exact continuous minimum.",
+  "knob_center_socket_xyz_BU": [
+    0.35100001096725464,
+    0.24500000476837158,
+    0.5049999952316284
+  ],
+  "knob_contact_meshes": {
+    "Digit 0 \u2022 tip.001": {
+      "minimum_signed_sample": {
+        "gap_BU": -0.0021065690089017153,
+        "pad_xyz_socket_BU": [
+          0.37412184476852417,
+          0.28805646300315857,
+          0.5380299091339111
+        ],
+        "target_xyz_socket_BU": [
+          0.37473857402801514,
+          0.2896665036678314,
+          0.539240300655365
+        ],
+        "target_normal_socket": [
+          0.2927611768245697,
+          0.7643020749092102,
+          0.5745721459388733
+        ]
+      },
+      "nearest_to_zero_sample": {
+        "gap_BU": 3.416735853534192e-05,
+        "pad_xyz_socket_BU": [
+          0.3770710527896881,
+          0.28259414434432983,
+          0.543125331401825
+        ],
+        "target_xyz_socket_BU": [
+          0.37705618143081665,
+          0.2825843095779419,
+          0.5430961847305298
+        ],
+        "target_normal_socket": [
+          0.43477022647857666,
+          0.28787708282470703,
+          0.8532887697219849
+        ]
+      },
+      "negative_sample_count": 45,
+      "total_samples_with_shared_edges": 17556,
+      "sample_fraction_along_digit_bone": 0.7397422563527024
+    },
+    "Thumb \u2022 exposed tip.001": {
+      "minimum_signed_sample": {
+        "gap_BU": -0.002121887868270278,
+        "pad_xyz_socket_BU": [
+          0.350852370262146,
+          0.28549399971961975,
+          0.4618082642555237
+        ],
+        "target_xyz_socket_BU": [
+          0.35053446888923645,
+          0.28610485792160034,
+          0.45980122685432434
+        ],
+        "target_normal_socket": [
+          -0.1498139202594757,
+          0.2878744304180145,
+          -0.9458773732185364
+        ]
+      },
+      "nearest_to_zero_sample": {
+        "gap_BU": 4.194087978248717e-06,
+        "pad_xyz_socket_BU": [
+          0.33784395456314087,
+          0.2616569399833679,
+          0.45507940649986267
+        ],
+        "target_xyz_socket_BU": [
+          0.3378446102142334,
+          0.2616569399833679,
+          0.45508354902267456
+        ],
+        "target_normal_socket": [
+          -0.15643440186977386,
+          0.0,
+          -0.9876883625984192
+        ]
+      },
+      "negative_sample_count": 836,
+      "total_samples_with_shared_edges": 26796,
+      "sample_fraction_along_digit_bone": 0.9813100635304818
+    }
+  },
+  "knob_contact_point_separation_BU": 0.08312093800772714,
+  "knob_contact_radial_dot": -0.8276375983841717,
+  "knob_contact_radial_angle_deg": 145.85681825378973,
+  "right_grip": {
+    "Digit 0 \u2022 glove sleeve": {
+      "centroid_socket_xyz_BU": [
+        0.08079174906015396,
+        0.0839124545454979,
+        0.1269998848438263
+      ],
+      "centroid_height_above_local_cork_axis_BU": -0.05234268493950367,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": -0.011962899938225746,
+          "pad_xyz_socket_BU": [
+            0.01489740889519453,
+            0.04493556171655655,
+            0.1269998848438263
+          ],
+          "target_xyz_socket_BU": [
+            0.020317217335104942,
+            0.05557253956794739,
+            0.1262308955192566
+          ],
+          "target_normal_socket": [
+            0.4530515670776367,
+            0.8891637921333313,
+            -0.06428121775388718
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": -2.9045472160760255e-07,
+          "pad_xyz_socket_BU": [
+            0.010957373306155205,
+            0.05717258155345917,
+            0.1175953596830368
+          ],
+          "target_xyz_socket_BU": [
+            0.010957418940961361,
+            0.05717286840081215,
+            0.1175953596830368
+          ],
+          "target_normal_socket": [
+            0.15611086785793304,
+            0.985645592212677,
+            -0.06428123265504837
+          ]
+        },
+        "negative_sample_count": 815,
+        "total_samples_with_shared_edges": 12936
+      }
+    },
+    "Digit 0 \u2022 tip": {
+      "centroid_socket_xyz_BU": [
+        -0.09942260384559631,
+        0.1303735077381134,
+        0.1269998848438263
+      ],
+      "centroid_height_above_local_cork_axis_BU": 0.12061163783073425,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": -0.00401994539424777,
+          "pad_xyz_socket_BU": [
+            0.013894441537559032,
+            0.05324253439903259,
+            0.1269998550415039
+          ],
+          "target_xyz_socket_BU": [
+            0.014522004872560501,
+            0.057204775512218475,
+            0.1267414540052414
+          ],
+          "target_normal_socket": [
+            0.15611086785793304,
+            0.985645592212677,
+            -0.06428123265504837
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": -6.95219114277279e-06,
+          "pad_xyz_socket_BU": [
+            -0.001035509631037712,
+            0.05907848849892616,
+            0.12282659113407135
+          ],
+          "target_xyz_socket_BU": [
+            -0.00103660486638546,
+            0.059085339307785034,
+            0.12282614409923553
+          ],
+          "target_normal_socket": [
+            -0.15611086785793304,
+            0.985645592212677,
+            -0.06428121030330658
+          ]
+        },
+        "negative_sample_count": 83,
+        "total_samples_with_shared_edges": 17556
+      }
+    },
+    "Digit 1 \u2022 glove sleeve": {
+      "centroid_socket_xyz_BU": [
+        0.08518538624048233,
+        0.0839315727353096,
+        0.04999994859099388
+      ],
+      "centroid_height_above_local_cork_axis_BU": -0.05628225952386856,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": -0.009036037139594555,
+          "pad_xyz_socket_BU": [
+            0.01402202993631363,
+            0.04399692639708519,
+            0.05000004172325134
+          ],
+          "target_xyz_socket_BU": [
+            0.015435060486197472,
+            0.0529184490442276,
+            0.04975562170147896
+          ],
+          "target_normal_socket": [
+            0.156377375125885,
+            0.9873269200325012,
+            -0.027050018310546875
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": -3.3094802347477525e-06,
+          "pad_xyz_socket_BU": [
+            0.027425259351730347,
+            0.04700758308172226,
+            0.037068791687488556
+          ],
+          "target_xyz_socket_BU": [
+            0.027426762506365776,
+            0.04701052978634834,
+            0.0370686911046505
+          ],
+          "target_normal_socket": [
+            0.4538244307041168,
+            0.8906804919242859,
+            -0.02705000899732113
+          ]
+        },
+        "negative_sample_count": 399,
+        "total_samples_with_shared_edges": 12936
+      }
+    },
+    "Digit 1 \u2022 tip": {
+      "centroid_socket_xyz_BU": [
+        -0.13068489730358124,
+        0.12134096771478653,
+        0.04999999701976776
+      ],
+      "centroid_height_above_local_cork_axis_BU": 0.1465031709522009,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": -0.001747921691276133,
+          "pad_xyz_socket_BU": [
+            0.015520231798291206,
+            0.051141299307346344,
+            0.05000001937150955
+          ],
+          "target_xyz_socket_BU": [
+            0.015793563798069954,
+            0.05286706984043121,
+            0.049952734261751175
+          ],
+          "target_normal_socket": [
+            0.156377375125885,
+            0.9873269200325012,
+            -0.027050018310546875
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": -0.0001424238143954426,
+          "pad_xyz_socket_BU": [
+            -0.004197695292532444,
+            0.05456075072288513,
+            0.050000011920928955
+          ],
+          "target_xyz_socket_BU": [
+            -0.004219967406243086,
+            0.054701369255781174,
+            0.04999614879488945
+          ],
+          "target_normal_socket": [
+            -0.156377375125885,
+            0.9873269200325012,
+            -0.027050066739320755
+          ]
+        },
+        "negative_sample_count": 20,
+        "total_samples_with_shared_edges": 17556
+      }
+    },
+    "Digit 2 \u2022 glove sleeve": {
+      "centroid_socket_xyz_BU": [
+        0.08458726108074188,
+        0.08486227691173553,
+        -0.027000155299901962
+      ],
+      "centroid_height_above_local_cork_axis_BU": -0.05552144721150398,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": -0.006014464423060417,
+          "pad_xyz_socket_BU": [
+            0.014837414026260376,
+            0.04589753970503807,
+            -0.02700015902519226
+          ],
+          "target_xyz_socket_BU": [
+            0.015778210014104843,
+            0.0518375039100647,
+            -0.02692592516541481
+          ],
+          "target_normal_socket": [
+            0.15642255544662476,
+            0.9876131415367126,
+            0.012345155701041222
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": 7.994111683728988e-07,
+          "pad_xyz_socket_BU": [
+            0.016320183873176575,
+            0.051915042102336884,
+            -0.03993138298392296
+          ],
+          "target_xyz_socket_BU": [
+            0.016320060938596725,
+            0.05191425234079361,
+            -0.03993139788508415
+          ],
+          "target_normal_socket": [
+            0.15642255544662476,
+            0.9876131415367126,
+            0.012345155701041222
+          ]
+        },
+        "negative_sample_count": 228,
+        "total_samples_with_shared_edges": 12936
+      }
+    },
+    "Digit 2 \u2022 tip": {
+      "centroid_socket_xyz_BU": [
+        -0.10763932764530182,
+        0.12355684489011765,
+        -0.027000105008482933
+      ],
+      "centroid_height_above_local_cork_axis_BU": 0.12634813226759434,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": 0.0013202112168073654,
+          "pad_xyz_socket_BU": [
+            0.017093174159526825,
+            0.05296330153942108,
+            -0.02700004354119301
+          ],
+          "target_xyz_socket_BU": [
+            0.01679118163883686,
+            0.05167819932103157,
+            -0.027016490697860718
+          ],
+          "target_normal_socket": [
+            0.15642255544662476,
+            0.9876131415367126,
+            0.012345155701041222
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": 0.0013202112168073654,
+          "pad_xyz_socket_BU": [
+            0.017093174159526825,
+            0.05296330153942108,
+            -0.02700004354119301
+          ],
+          "target_xyz_socket_BU": [
+            0.01679118163883686,
+            0.05167819932103157,
+            -0.027016490697860718
+          ],
+          "target_normal_socket": [
+            0.15642255544662476,
+            0.9876131415367126,
+            0.012345155701041222
+          ]
+        },
+        "negative_sample_count": 0,
+        "total_samples_with_shared_edges": 17556
+      }
+    },
+    "Digit 3 \u2022 glove sleeve": {
+      "centroid_socket_xyz_BU": [
+        0.07952696084976196,
+        0.0824948102235794,
+        -0.10400008410215378
+      ],
+      "centroid_height_above_local_cork_axis_BU": -0.05154828168451786,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": -0.011311831884086132,
+          "pad_xyz_socket_BU": [
+            0.014173947274684906,
+            0.04268892854452133,
+            -0.10399992018938065
+          ],
+          "target_xyz_socket_BU": [
+            0.01929965615272522,
+            0.05274869501590729,
+            -0.103302963078022
+          ],
+          "target_normal_socket": [
+            0.4531279504299164,
+            0.8893136978149414,
+            0.061613261699676514
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": -1.182855953629769e-06,
+          "pad_xyz_socket_BU": [
+            0.010579242371022701,
+            0.05599873140454292,
+            -0.12280907481908798
+          ],
+          "target_xyz_socket_BU": [
+            0.010579426772892475,
+            0.05599989742040634,
+            -0.12280900031328201
+          ],
+          "target_normal_socket": [
+            0.15613728761672974,
+            0.9858118295669556,
+            0.061613257974386215
+          ]
+        },
+        "negative_sample_count": 746,
+        "total_samples_with_shared_edges": 12936
+      }
+    },
+    "Digit 3 \u2022 tip": {
+      "centroid_socket_xyz_BU": [
+        -0.06444957107305527,
+        0.11663667112588882,
+        -0.10399996489286423
+      ],
+      "centroid_height_above_local_cork_axis_BU": 0.08591206930577755,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": -0.003637727117165923,
+          "pad_xyz_socket_BU": [
+            0.01258784905076027,
+            0.05081614479422569,
+            -0.10399993509054184
+          ],
+          "target_xyz_socket_BU": [
+            0.013155834749341011,
+            0.05440225824713707,
+            -0.10377579182386398
+          ],
+          "target_normal_socket": [
+            0.15613721311092377,
+            0.9858117699623108,
+            0.06161324307322502
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": 2.8596432457561605e-06,
+          "pad_xyz_socket_BU": [
+            0.02893192507326603,
+            0.047741636633872986,
+            -0.10182513296604156
+          ],
+          "target_xyz_socket_BU": [
+            0.028930634260177612,
+            0.047739092260599136,
+            -0.10182532668113708
+          ],
+          "target_normal_socket": [
+            0.4531279504299164,
+            0.8893136382102966,
+            0.06161326542496681
+          ]
+        },
+        "negative_sample_count": 94,
+        "total_samples_with_shared_edges": 17556
+      }
+    },
+    "Fingerless palm": {
+      "centroid_socket_xyz_BU": [
+        0.15203608572483063,
+        -0.02460513636469841,
+        0.006499812006950378
+      ],
+      "centroid_height_above_local_cork_axis_BU": -0.1424014656804502,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": 0.006136090960353613,
+          "pad_xyz_socket_BU": [
+            0.057773616164922714,
+            -0.016969604417681694,
+            0.008999854326248169
+          ],
+          "target_xyz_socket_BU": [
+            0.05171528831124306,
+            -0.016010059043765068,
+            0.00916583277285099
+          ],
+          "target_normal_socket": [
+            0.987326979637146,
+            -0.1563771814107895,
+            -0.027049968019127846
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": 0.006136090960353613,
+          "pad_xyz_socket_BU": [
+            0.057773616164922714,
+            -0.016969604417681694,
+            0.008999854326248169
+          ],
+          "target_xyz_socket_BU": [
+            0.05171528831124306,
+            -0.016010059043765068,
+            0.00916583277285099
+          ],
+          "target_normal_socket": [
+            0.987326979637146,
+            -0.1563771814107895,
+            -0.027049968019127846
+          ]
+        },
+        "negative_sample_count": 0,
+        "total_samples_with_shared_edges": 21252
+      }
+    },
+    "Thumb \u2022 exposed tip": {
+      "centroid_socket_xyz_BU": [
+        0.08466868847608566,
+        0.13565568625926971,
+        0.0753842145204544
+      ],
+      "centroid_height_above_local_cork_axis_BU": -0.043376777321100235,
+      "cork_surface_contact": {
+        "minimum_signed_sample": {
+          "gap_BU": -0.014159215614199638,
+          "pad_xyz_socket_BU": [
+            0.04096062481403351,
+            0.012647073715925217,
+            0.0933818370103836
+          ],
+          "target_xyz_socket_BU": [
+            0.05491659417748451,
+            0.01485748402774334,
+            0.0924716666340828
+          ],
+          "target_normal_socket": [
+            0.9856455326080322,
+            0.15611107647418976,
+            -0.06428121030330658
+          ]
+        },
+        "nearest_to_zero_sample": {
+          "gap_BU": -2.2477363017969765e-05,
+          "pad_xyz_socket_BU": [
+            0.05170638486742973,
+            -0.0225590281188488,
+            0.08890265226364136
+          ],
+          "target_xyz_socket_BU": [
+            0.05172637104988098,
+            -0.022569211199879646,
+            0.08890120685100555
+          ],
+          "target_normal_socket": [
+            0.8891637325286865,
+            -0.45305147767066956,
+            -0.064281165599823
+          ]
+        },
+        "negative_sample_count": 762,
+        "total_samples_with_shared_edges": 26796
+      }
+    }
+  },
+  "right_overhand_attachment_conflict": {
+    "socket_X_world_up_dot": -0.8977012634277344,
+    "palm_centroid_socket_X_BU": 0.15203608572483063,
+    "palm_max_height_over_axis_while_reel_underslung_BU": 0.02460513636469841,
+    "cork_radius_at_palm_BU": 0.054,
+    "palm_max_height_over_cork_top_any_roll_with_reel_underslung_BU": -0.02939486363530159,
+    "note": "Upper bound uses shaft-perpendicular vertical. The rigid v1 palm and reel are on +X. Meaningful overhand roll puts the reel above the shaft; no attachment change made."
+  },
+  "joint_angles": {
+    "R": {
+      "elbow_inside_angle_deg": 105.65052721391613,
+      "wrist_break_from_forearm_deg": 31.54266394567055
+    },
+    "L": {
+      "elbow_inside_angle_deg": 136.4987214304419,
+      "wrist_break_from_forearm_deg": 12.855042687820346
+    }
+  },
+  "intentional_surface_intersection_triangle_pairs": {
+    "Cork profile proxy.001": {
+      "Digit 0 \u2022 glove sleeve": 22,
+      "Digit 0 \u2022 tip": 14,
+      "Digit 1 \u2022 glove sleeve": 12,
+      "Digit 1 \u2022 tip": 12,
+      "Digit 2 \u2022 glove sleeve": 12,
+      "Digit 3 \u2022 glove sleeve": 21,
+      "Digit 3 \u2022 tip": 14,
+      "Thumb \u2022 exposed tip": 28
+    },
+    "Single winding knob.001": {
+      "Digit 0 \u2022 tip.001": 18,
+      "Thumb \u2022 exposed tip.001": 28
+    }
+  },
+  "other_rod_hero_surface_intersection_triangle_pairs": {},
+  "left_right_hand_surface_intersection_triangle_pairs": {},
+  "overlap_method": "Evaluated triangle-triangle BVH overlap for visible Angler meshes vs all equipped mesh/curve parts, plus left vs right glove meshes; no containment test.",
+  "invariants": {
+    "v1_input_sha256": "34636af52a4815d48341a5aff7694f742348bdb2d10597afa36f154582d9d4b3",
+    "socket_attachment_and_stored_matrices_identical": true,
+    "socket_hand_relative_matrix_v1": [
+      [
+        -0.039048805832862854,
+        0.04399261623620987,
+        -0.9982685446739197,
+        0.011247798800468445
+      ],
+      [
+        0.06024476885795593,
+        0.9973166584968567,
+        0.04159412905573845,
+        0.1452482044696808
+      ],
+      [
+        0.9974197149276733,
+        -0.0585162453353405,
+        -0.04159443825483322,
+        -0.14874035120010376
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "socket_hand_relative_matrix_max_abs_delta": 1.1920928955078125e-07,
+    "rod_data_and_fixed_component_local_transforms_sha256_v1_and_v2": "26ff4d7f02bcd318b7d25d142880ee9c9693c9b47e314f001ae1f8bc69d6f415",
+    "only_rod_component_local_transform_change": "Equipped hanging set's gravity alignment rotation; world vertical and original pivot retained.",
+    "rig_rest_hierarchy_signature_v1_and_v2": "aac6ef1c1372b640266329e680cc2f8487d26083478fd72e939307a3e01303b9",
+    "non_arm_hand_pose_matrices_identical": true,
+    "action_datablock_count": 0
+  }
+}

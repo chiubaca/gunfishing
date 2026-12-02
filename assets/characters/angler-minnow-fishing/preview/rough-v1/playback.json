@@ -1,0 +1,91 @@
+{
+  "candidate_sha256": "093110226fe2cf658678428ccb2d597c6d6d3a2e4097eeeed8b63720d88af4e4",
+  "clips": {
+    "cast.mp4": {
+      "H264_yuv420p": true,
+      "fps": 24,
+      "frame_count": 61,
+      "duration_verified_s": 2.541666666,
+      "scene_first_last_inclusive": [
+        1,
+        61
+      ],
+      "seam_scene_frames": [],
+      "pre_seam_to_seam_then_seam_to_post_MAD_8bit": {},
+      "sha256": "08737600ee02c3fdfbe7db4fcd6db9bfa8b2d61180799a25909223f222613999"
+    },
+    "reel-four-cycles.mp4": {
+      "H264_yuv420p": true,
+      "fps": 24,
+      "frame_count": 144,
+      "duration_verified_s": 6.0,
+      "scene_first_last_inclusive": [
+        81,
+        224
+      ],
+      "seam_scene_frames": [
+        117,
+        153,
+        189
+      ],
+      "pre_seam_to_seam_then_seam_to_post_MAD_8bit": {
+        "117": [
+          0.39194860537190085,
+          0.4030688771455817
+        ],
+        "153": [
+          0.39194860537190085,
+          0.4030688771455817
+        ],
+        "189": [
+          0.39194860537190085,
+          0.4030688771455817
+        ]
+      },
+      "sha256": "c36696da3327d9c7dba3d1f06df00840a3fa9333ec76ff42f9621b4ab2ff5815"
+    },
+    "reel-pad-side-four-cycles.mp4": {
+      "H264_yuv420p": true,
+      "fps": 24,
+      "frame_count": 144,
+      "duration_verified_s": 6.0,
+      "scene_first_last_inclusive": [
+        81,
+        224
+      ],
+      "seam_scene_frames": [
+        117,
+        153,
+        189
+      ],
+      "pre_seam_to_seam_then_seam_to_post_MAD_8bit": {
+        "117": [
+          5.025054136204704,
+          5.162063433725366
+        ],
+        "153": [
+          5.025054136204704,
+          5.162063433725366
+        ],
+        "189": [
+          5.025054136204704,
+          5.162063433725366
+        ]
+      },
+      "sha256": "9d73fce45d847f37ba531961f0a2ab413c3b08d1fe08be0ee9a49c7f34a4d181"
+    },
+    "pull.mp4": {
+      "H264_yuv420p": true,
+      "fps": 24,
+      "frame_count": 59,
+      "duration_verified_s": 2.458333333,
+      "scene_first_last_inclusive": [
+        245,
+        303
+      ],
+      "seam_scene_frames": [],
+      "pre_seam_to_seam_then_seam_to_post_MAD_8bit": {},
+      "sha256": "53d48ca81be6efa38c74a076d8b53602fe9a118d3429a1506bef293659368acb"
+    }
+  }
+}

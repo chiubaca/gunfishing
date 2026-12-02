@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "static_differences": [],
+  "static_control": {
+    "protected_Pull_curves": "c1b9ce5702f8eafb7890dc44f20f613856854f1a46ca6d8a0b1eb8b1f7987d4a",
+    "exterior_quaternion_keys_and_handles": "711420af13f7fefd53d15a0634368239635c585aec58b77d320d7a0f7702f320",
+    "original_objects_and_drivers": "c872c51f91d7c055899af6b1a7e1e05215341f48cd57e645a89380752c9e4061",
+    "rest_mesh_weights_socket": "0bc363a5c32cd094b0bb165a50807142e5b7ec4b7b013c6edfae6e5e8c1ef40b",
+    "scene_and_NLA_timing": "d52a385755e139f3ca38e7a0b24667e441b608515a45b1a0be31950a1463f6ab",
+    "scenes/cameras/materials inventory": "7895840fdf5d14c03b3ba99d3f220117408e4b55da4f3260d6717a5a4f65ba78",
+    "material definitions": "42475815d3185debeda71eff109de4c7348aa105ae0f8120e2dac506770d1cf5",
+    "protected actions": "b2f54ff51a5426a53f85bc3677c30381532e572a0f08ea0cb320716ba5af56b6",
+    "rest mesh UV topology weights slots and protected shape data": "ef474842c410f70c2a5b23f7813ba14f715460e035d2c96a576bd980b0c536fe",
+    "bind": "2a3ae135bbfbd1925ecb8d8cf08a0c9315b8f18d367558333eae85f4c578f990",
+    "images": "cccd2e16578e416b5ddda53e08e631764e2a28f0e42870a3225e00d0427178ec",
+    "clock": "8ab2de29fd5c7516df7c8e15cc649e4bc58595686c3c5d84e519e2b31ae87218",
+    "protected actions including Cast": "cf9e0c31a21b1612c3706235db987d79d5033ce897b51de120bcebbcd03166bb"
+  },
+  "local_shape": {
+    "local_delta_BU": {
+      "63": [
+        -0.0017175078392028809,
+        -7.739663124084473e-05,
+        0.00013256072998046875
+      ],
+      "64": [
+        -0.0043357014656066895,
+        0.0005531460046768188,
+        -0.0006325244903564453
+      ],
+      "75": [
+        -0.007755279541015625,
+        0.000151023268699646,
+        0.0005967617034912109
+      ],
+      "76": [
+        -0.016416966915130615,
+        0.0009515285491943359,
+        -0.0032112598419189453
+      ],
+      "88": [
+        -0.03612107038497925,
+        0.00420650839805603,
+        -0.004317283630371094
+      ]
+    },
+    "key": "Right sleeve — exterior lip approach",
+    "action": "Cast | Right sleeve — exterior lip approach",
+    "profile": [
+      [
+        39,
+        0
+      ],
+      [
+        41,
+        1
+      ],
+      [
+        43,
+        1
+      ],
+      [
+        45.75,
+        0
+      ]
+    ]
+  },
+  "tests": {
+    "Cast_1_8": {
+      "samples": 481,
+      "mismatch": [],
+      "exact_compared_digest": "e49cf19c60028978a9485ce6a2ae31c3c22c7737303ab4867f7943cd0788efb2"
+    },
+    "Cast_f31_f53_full_1_32": {
+      "samples": 705,
+      "mismatch": [],
+      "exact_compared_digest": "1c7892f9415220f33a685d35d925790cbab5d1a8aebd21a9203080413f684492"
+    },
+    "Cast_limb_gear_feet_1_128": {
+      "samples": 2561,
+      "mismatch": [],
+      "exact_compared_digest": "adcc2e70d164b7b1cac0f85c17bd5cfab5c07bca5dcec25daf0b7ccfa29efd7b"
+    },
+    "Release": {
+      "samples": 4,
+      "mismatch": [],
+      "exact_compared_digest": "1b23656a30bc8f5ed013053cf6316e715513bb8b44725236f3442f8e526d77b3"
+    },
+    "Reel": {
+      "samples": 1153,
+      "mismatch": [],
+      "exact_compared_digest": "28677dd4ec7bfdb820296b9b0f8e01a72bfe7b862abea66fef8caddba0dc3a63"
+    },
+    "Pull": {
+      "samples": 1593,
+      "mismatch": [],
+      "exact_compared_digest": "670ace47e6345a5cf48d50430748452220dd92a77eaab966a194ef3306db7307"
+    },
+    "Reverse_and_direct_jumps": {
+      "samples": 15,
+      "mismatch": [],
+      "exact_compared_digest": "8ec718ffabe65ce4331ef91a4a6ec2889114dbb4637fcafa1fc27eb1037bf08e"
+    }
+  },
+  "candidate_repeat_shape_mismatch": [],
+  "self_vs_ordered_protected_replay": {
+    "control": [
+      42.625,
+      48,
+      39,
+      45.75,
+      43,
+      42.625,
+      43,
+      39,
+      31,
+      49.84375,
+      51.65625,
+      42
+    ],
+    "candidate": [
+      42.625,
+      48,
+      39,
+      45.75,
+      43,
+      42.625,
+      43,
+      39,
+      31,
+      49.84375,
+      51.65625,
+      42
+    ]
+  },
+  "inputs_sha256": {
+    "control": "55f0740ea79b96f42c3ed86fa47d2d81dc758efebf6f5dbf5610149b41df6374",
+    "candidate": "f185aae251940f04ce3e3c918263f1f4bf581a3c5ab84a96c8b65a0ff290e1aa"
+  },
+  "blender": "4.5.16 LTS"
+}

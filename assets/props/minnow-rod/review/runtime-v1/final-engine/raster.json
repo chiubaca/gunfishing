@@ -1,0 +1,445 @@
+{
+  "isolated_masks": {
+    "profile-filament": {
+      "source": {
+        "covered": 5203,
+        "opaque": 367,
+        "partial": 4836,
+        "alpha_sum_over_255": 2605.08,
+        "bounds": [
+          326,
+          131,
+          1280,
+          264
+        ]
+      },
+      "three": {
+        "covered": 3328,
+        "opaque": 1861,
+        "partial": 1467,
+        "alpha_sum_over_255": 2628.75,
+        "bounds": [
+          327,
+          132,
+          1279,
+          263
+        ]
+      }
+    },
+    "profile-guides": {
+      "source": {
+        "covered": 1709,
+        "opaque": 782,
+        "partial": 927,
+        "alpha_sum_over_255": 1183.66,
+        "bounds": [
+          492,
+          109,
+          1281,
+          216
+        ]
+      },
+      "three": {
+        "covered": 1162,
+        "opaque": 837,
+        "partial": 325,
+        "alpha_sum_over_255": 1006.41,
+        "bounds": [
+          493,
+          111,
+          1280,
+          214
+        ]
+      }
+    },
+    "cast-30-feed": {
+      "source": {
+        "covered": 943,
+        "opaque": 0,
+        "partial": 943,
+        "alpha_sum_over_255": 217.09,
+        "bounds": [
+          493,
+          168,
+          606,
+          439
+        ]
+      },
+      "three": {
+        "covered": 435,
+        "opaque": 0,
+        "partial": 435,
+        "alpha_sum_over_255": 209.32,
+        "bounds": [
+          494,
+          168,
+          605,
+          438
+        ]
+      }
+    },
+    "cast-30-hang": {
+      "source": {
+        "covered": 447,
+        "opaque": 148,
+        "partial": 299,
+        "alpha_sum_over_255": 259.79,
+        "bounds": [
+          595,
+          168,
+          621,
+          218
+        ]
+      },
+      "three": {
+        "covered": 321,
+        "opaque": 204,
+        "partial": 117,
+        "alpha_sum_over_255": 261.22,
+        "bounds": [
+          596,
+          168,
+          620,
+          218
+        ]
+      }
+    },
+    "cast-31-feed": {
+      "source": {
+        "covered": 852,
+        "opaque": 0,
+        "partial": 852,
+        "alpha_sum_over_255": 212.02,
+        "bounds": [
+          527,
+          254,
+          685,
+          478
+        ]
+      },
+      "three": {
+        "covered": 422,
+        "opaque": 13,
+        "partial": 409,
+        "alpha_sum_over_255": 217.8,
+        "bounds": [
+          527,
+          255,
+          684,
+          477
+        ]
+      }
+    },
+    "cast-31-hang": {
+      "source": {
+        "covered": 0,
+        "opaque": 0,
+        "partial": 0,
+        "alpha_sum_over_255": 0.0,
+        "bounds": null
+      },
+      "three": {
+        "covered": 0,
+        "opaque": 0,
+        "partial": 0,
+        "alpha_sum_over_255": 0.0,
+        "bounds": null
+      }
+    },
+    "cast-42-feed": {
+      "source": {
+        "covered": 621,
+        "opaque": 0,
+        "partial": 621,
+        "alpha_sum_over_255": 148.94,
+        "bounds": [
+          565,
+          525,
+          750,
+          574
+        ]
+      },
+      "three": {
+        "covered": 257,
+        "opaque": 4,
+        "partial": 253,
+        "alpha_sum_over_255": 127.23,
+        "bounds": [
+          566,
+          526,
+          749,
+          573
+        ]
+      }
+    },
+    "cast-42-hang": {
+      "source": {
+        "covered": 0,
+        "opaque": 0,
+        "partial": 0,
+        "alpha_sum_over_255": 0.0,
+        "bounds": null
+      },
+      "three": {
+        "covered": 0,
+        "opaque": 0,
+        "partial": 0,
+        "alpha_sum_over_255": 0.0,
+        "bounds": null
+      }
+    }
+  },
+  "switches_and_wrap": {
+    "portable": {
+      "cast-42 / cast-42-after-pull": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "cast-30 / cast-30-after-hidden": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "cast-31 / cast-31-after-reset": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "reel-81 / reel-81-rewind": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "reel-81 / reel-81-after-cast": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "reel-81 / reel-117": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "reel cycles": {
+        "identical_to_first_cycle": 108,
+        "checked": 108,
+        "wrap_rgb_rms": [
+          5.872352721187709,
+          4.405837363395917,
+          3.372807350895625
+        ],
+        "first_native_step_rgb_rms": [
+          5.872352721187709,
+          4.405837363395917,
+          3.372807350895625
+        ]
+      },
+      "reel-pad cycles": {
+        "identical_to_first_cycle": 108,
+        "checked": 108,
+        "wrap_rgb_rms": [
+          19.692252186322907,
+          16.043158175653772,
+          13.447887179787243
+        ],
+        "first_native_step_rgb_rms": [
+          19.692252186322907,
+          16.043158175653772,
+          13.447887179787243
+        ]
+      }
+    },
+    "toon": {
+      "cast-42 / cast-42-after-pull": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "cast-30 / cast-30-after-hidden": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "cast-31 / cast-31-after-reset": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "reel-81 / reel-81-rewind": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "reel-81 / reel-81-after-cast": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "reel-81 / reel-117": {
+        "byte_equal": true,
+        "rgb_rms": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rgb_bounds": null
+      },
+      "reel cycles": {
+        "identical_to_first_cycle": 108,
+        "checked": 108,
+        "wrap_rgb_rms": [
+          6.130088372218453,
+          4.647023804628286,
+          3.586387275906562
+        ],
+        "first_native_step_rgb_rms": [
+          6.130088372218453,
+          4.647023804628286,
+          3.586387275906562
+        ]
+      },
+      "reel-pad cycles": {
+        "identical_to_first_cycle": 108,
+        "checked": 108,
+        "wrap_rgb_rms": [
+          19.765966586939793,
+          15.987481770653375,
+          13.240009570426455
+        ],
+        "first_native_step_rgb_rms": [
+          19.765966586939793,
+          15.987481770653375,
+          13.240009570426455
+        ]
+      }
+    }
+  },
+  "representative_srgb_samples": {
+    "cork": {
+      "view": "reel-detail",
+      "xy": [
+        620,
+        354
+      ],
+      "rgba_source_portable_toon": [
+        [
+          169,
+          125,
+          72,
+          255
+        ],
+        [
+          127,
+          92,
+          50,
+          255
+        ],
+        [
+          167,
+          124,
+          71,
+          255
+        ]
+      ]
+    },
+    "blue spool": {
+      "view": "reel-detail",
+      "xy": [
+        300,
+        438
+      ],
+      "rgba_source_portable_toon": [
+        [
+          28,
+          114,
+          159,
+          255
+        ],
+        [
+          18,
+          84,
+          116,
+          255
+        ],
+        [
+          28,
+          114,
+          160,
+          255
+        ]
+      ]
+    },
+    "blue lure flank": {
+      "view": "lure",
+      "xy": [
+        360,
+        450
+      ],
+      "rgba_source_portable_toon": [
+        [
+          38,
+          137,
+          185,
+          255
+        ],
+        [
+          40,
+          125,
+          171,
+          255
+        ],
+        [
+          38,
+          137,
+          185,
+          255
+        ]
+      ]
+    }
+  }
+}

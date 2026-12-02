@@ -1,0 +1,102 @@
+{
+  "rod_butt_to_tip_axial_BU": 3.5500000417232513,
+  "rod_butt_to_tip_center_chord_BU": 3.5528789682727844,
+  "cork_length_BU": 0.431999996304512,
+  "cork_percent_of_rod": 12.169013837386021,
+  "palm_space_axes": "+Z tipward, +X underslung, +Y free-hand/crank side",
+  "spool_center_from_butt_BU": 0.698,
+  "spool_center_from_butt_percent": 19.6619715998982,
+  "knob_center_relative_to_palm_BU": [
+    0.35100001096725464,
+    0.24500000476837158,
+    0.5049999952316284
+  ],
+  "knob_center_from_palm_BU": 0.6620052925379819,
+  "knob_lateral_alignment_dot_actor_left": 0.8695613741874695,
+  "left_index_proxy_nearest_gap_to_knob_BU": 0.06268468499183655,
+  "right_grip_radial_clearance_samples": {
+    "Digit 0 \u2022 glove sleeve": {
+      "min_radial_gap_BU": -0.0114,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Digit 0 \u2022 tip": {
+      "min_radial_gap_BU": -0.0018,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Digit 1 \u2022 glove sleeve": {
+      "min_radial_gap_BU": -0.0091,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Digit 1 \u2022 tip": {
+      "min_radial_gap_BU": 0.0031,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Digit 2 \u2022 glove sleeve": {
+      "min_radial_gap_BU": -0.0057,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Digit 2 \u2022 tip": {
+      "min_radial_gap_BU": 0.0049,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Digit 3 \u2022 glove sleeve": {
+      "min_radial_gap_BU": -0.0107,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Digit 3 \u2022 tip": {
+      "min_radial_gap_BU": -0.0027,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Fingerless palm": {
+      "min_radial_gap_BU": 0.0073,
+      "sample_pct_deeper_than_0.012_BU": 0.0
+    },
+    "Thumb \u2022 exposed tip": {
+      "min_radial_gap_BU": -0.0143,
+      "sample_pct_deeper_than_0.012_BU": 0.23
+    }
+  },
+  "unintended_rod_angler_surface_overlaps": {},
+  "guide_z_from_palm_BU": [
+    1.077,
+    1.92,
+    2.69,
+    3.312
+  ],
+  "guide_aperture_semimajor_BU": [
+    0.0335,
+    0.025,
+    0.017,
+    0.009999999999999998
+  ],
+  "guide_center_xyz_BU": [
+    [
+      0.058977942913770676,
+      0.0,
+      1.0770000219345093
+    ],
+    [
+      -0.05900002270936966,
+      0.0,
+      1.9199999570846558
+    ],
+    [
+      -0.12691175937652588,
+      0.0,
+      2.690000057220459
+    ],
+    [
+      -0.11090277135372162,
+      0.0,
+      3.312000036239624
+    ]
+  ],
+  "tip_droop_from_blank_apex_BU": 0.038101858615875256,
+  "equipped_drop_direction_world": [
+    1.4901161193847656e-08,
+    2.9802322387695312e-08,
+    -1.0
+  ],
+  "equipped_drop_length_BU": 0.302,
+  "fit_scope": "Single static pose. No crank-cycle, contact continuity or motion validation."
+}

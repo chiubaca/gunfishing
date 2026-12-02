@@ -1,0 +1,8 @@
+run 0
+gates 0
+outer 0
+static 0
+caps 0
+knob 0
+target 0
+lure-final 0

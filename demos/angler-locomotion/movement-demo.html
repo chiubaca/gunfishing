@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#243e3a">
+  <title>Riverside Field Trial · Gunfishing</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./movement.css">
+</head>
+<body>
+  <main aria-labelledby="title">
+    <div id="view" aria-hidden="true"></div>
+    <header class="identity card">
+      <div class="eyebrow"><span class="diamond"></span> GUNFISHING <span class="divider"></span> RIVERSIDE</div>
+      <h1 id="title">Riverside Field Trial</h1>
+      <p>Try your luck at the landing or take a lap along the bank.</p>
+    </header>
+    <section class="telemetry card" aria-label="Movement status">
+      <div class="eyebrow">CURRENT GAIT</div>
+      <div class="readout"><span id="gait">Standing</span><span class="speed"><span id="speed">0.00</span> u/s</span></div>
+      <button id="reset" type="button" disabled>↺ <span>Reset</span><kbd>R</kbd></button>
+    </section>
+    <section id="fishing-hud" class="fishing-hud card" aria-label="Fishing">
+      <div class="fishing-heading">
+        <span class="eyebrow">BANK FISHING</span>
+        <span id="fish-score" aria-live="polite">0 / 3 fish</span>
+      </div>
+      <div id="fish-status" role="status" aria-atomic="true">
+        <strong id="fish-state">Getting the rod ready…</strong>
+        <span id="fish-instruction">Catch three fish from the marked landing.</span>
+      </div>
+      <progress id="fish-progress" aria-label="Reel progress" max="4" value="0" hidden></progress>
+    </section>
+    <div class="fishing-actions" id="fishing-actions" hidden>
+      <button id="fish-action" type="button" aria-keyshortcuts="F" aria-describedby="fish-status"><span id="fish-action-label">Cast</span><kbd>F</kbd></button>
+      <button id="fish-cancel" type="button" aria-keyshortcuts="Escape" hidden>Cancel</button>
+    </div>
+    <div id="fish-beacon" aria-hidden="true" hidden></div>
+    <section class="guide card desktop" aria-label="Keyboard controls">
+      <div><kbd>WASD</kbd> <span>or</span> <kbd aria-label="Arrow keys">↑ ← ↓ →</kbd> Move</div>
+      <div><kbd>Shift</kbd> Run <span class="divider"></span> <kbd>Space</kbd> Sprint while moving</div>
+    </section>
+    <section class="touch" aria-label="Touch controls" hidden>
+      <div class="stick-wrap">
+        <p id="stick-label" class="eyebrow">TILT TO WALK / RUN</p>
+        <div id="stick" role="group" aria-labelledby="stick-label">
+          <span class="stick-mark up">▲</span><span class="stick-mark left">◀</span>
+          <span class="stick-mark right">▶</span><span class="stick-mark down">▼</span>
+          <span id="thumb"></span>
+        </div>
+      </div>
+    </section>
+    <section class="sprint-control card" aria-label="Sprint control" hidden>
+      <button id="sprint" type="button" aria-describedby="sprint-status" aria-keyshortcuts="Space" aria-disabled="true">Sprint</button>
+      <div class="sprint-readout"><span id="sprint-status" role="status">Move to sprint</span><span id="sprint-countdown" aria-hidden="true"></span></div>
+    </section>
+    <div class="field-note desktop">FIELD COURSE <span class="divider"></span> 2-UNIT MARKERS</div>
+    <div id="message" class="message card" role="status">Loading the Angler…</div>
+  </main>
+  <script type="module" src="./movement.js"></script>
+</body>
+</html>

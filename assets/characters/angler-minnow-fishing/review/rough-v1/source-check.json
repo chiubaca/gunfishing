@@ -1,0 +1,17 @@
+{
+  "builder_sha256": "809aa70b4655de16f047372bfd7451c45c2dbb4b3e72b1f385bb30fd8297b596",
+  "candidate_sha256": "093110226fe2cf658678428ccb2d597c6d6d3a2e4097eeeed8b63720d88af4e4",
+  "fit_v4_read_only_sha256_before_and_after": "c08e35c36603623507e150dd94d08340198fee059640b9607dc4ce15391f2e23",
+  "generated_from_zero_actions": true,
+  "max_IK_reach_reduction_BU": {},
+  "max_right_wrist_target_adjustment_BU": {
+    "Cast": {
+      "BU": 0.22336248859318175,
+      "action_frame": 14.0
+    },
+    "Pull": {
+      "BU": 0.5173116810400606,
+      "action_frame": 11.0
+    }
+  }
+}

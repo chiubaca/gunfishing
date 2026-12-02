@@ -1,0 +1,133 @@
+clips True
+protected_curves True
+outer_curves True
+middle samples 353 fields/sample [672]
+diff samples 353 field occurrences 2824
+M:Line | static drop.001 353 250.000000–294.000000
+M:Lure | dorsal fin.001 353 250.000000–294.000000
+M:Lure | eye proxy +1.001 353 250.000000–294.000000
+M:Lure | eye proxy -1.001 353 250.000000–294.000000
+M:Lure | forked tail.001 353 250.000000–294.000000
+M:Lure | nose eye.001 353 250.000000–294.000000
+M:Lure | plump fish proxy.001 353 250.000000–294.000000
+M:Lure | single hook.001 353 250.000000–294.000000
+signed_zero_only samples 0 field occurrences 0
+outer samples 114 fields/sample [732]
+diff samples 114 field occurrences 912
+M:Line | static drop.001 114 245.000000–250.000000 294.000000–303.000000
+M:Lure | dorsal fin.001 114 245.000000–250.000000 294.000000–303.000000
+M:Lure | eye proxy +1.001 114 245.000000–250.000000 294.000000–303.000000
+M:Lure | eye proxy -1.001 114 245.000000–250.000000 294.000000–303.000000
+M:Lure | forked tail.001 114 245.000000–250.000000 294.000000–303.000000
+M:Lure | nose eye.001 114 245.000000–250.000000 294.000000–303.000000
+M:Lure | plump fish proxy.001 114 245.000000–250.000000 294.000000–303.000000
+M:Lure | single hook.001 114 245.000000–250.000000 294.000000–303.000000
+signed_zero_only samples 0 field occurrences 0
+source hashes 205c0a8fc8c58c5acbf12444f1848feab749aaf071a273b108c45cbbcd3bb1ad d55d9be6af156578e89f46f3527092951bdd7ba8ae64bd2cdd097d33e2b1a75d 017a9c53a6fd32677986034ecfe79d2a9ffbd792a9c0f85cf8081522ae41911d
+clips {'Cast': ['0545dadd59a6d377ff07e195fa1ef74be16ade14f2e5e3a467c7f699ab071cc5', {'step_frames': 0.25, 'sample_count': 241, 'sha256': '3cadeb4f8db1be55439669a276ea3b5a0a2227170044a2d3b99f05a8acdc12ac'}], 'Reel': ['656663f1d8d6e09a8515599133054019f31998511de59d6050372997cac333d3', {'step_frames': 0.25, 'sample_count': 577, 'sha256': 'a62532a3a944e093b6073cc6f887550313a045790d28063181c746b3129ed8af'}]}
+protected objects/bones 165 22
+gates 10 18 5 1755 failures []
+crank abs peak 0.0
+samples total/base-step/fine/loaded 753 465 288 257
+gear 38 ['Bail hinge +1.001', 'Bail hinge -1.001', 'Butt cap.001', 'Cork profile proxy.001', 'Crank axle.001', 'Crank lever.001', 'Exposed neck.001', 'External bail arch.001', 'Forward ferrule.001', 'Guide 1 | foot.001', 'Guide 1 | open ring.001', 'Guide 1 | saddle.001', 'Guide 2 | foot.001', 'Guide 2 | open ring.001', 'Guide 2 | saddle.001', 'Guide 3 | foot.001', 'Guide 3 | open ring.001', 'Guide 3 | saddle.001', 'Guide 4 | foot.001', 'Guide 4 | open ring.001', 'Guide 4 | saddle.001', 'Line | spool to tip guide.001', 'Line | static drop.001', 'Lure | dorsal fin.001', 'Lure | eye proxy +1.001', 'Lure | eye proxy -1.001', 'Lure | forked tail.001', 'Lure | nose eye.001', 'Lure | plump fish proxy.001', 'Lure | single hook.001', 'Rear collar.001', 'Reel foot.001', 'Reel housing.001', 'Reel stem.001', 'Ring seat.001', 'Single winding knob.001', 'Spool | front hub.001', 'Spool | stepped flange.001']
+context 55 ['Cap • antique brass slide', 'Crown • covered button', 'Crown • tilted six panels', 'Ear shell -1', 'Ear shell 1', 'Ear • inner fold', 'Ear • inner fold.001', 'Expression • relaxed smile', 'Eye • forward cornea L', 'Eye • forward cornea R', 'Face • cheek and jaw loops', 'Forelock emerging through opening', 'Fringe • central swept lock', 'Fringe • narrow return', 'Fringe • swept cowlick', 'Hair • occipital mass', 'Hood • draped back', 'Hood • overlapping back cowl', 'Hood • rolled throat -1', 'Hood • rolled throat 1', 'Nape point', 'Nape point.001', 'Nape point.002', 'Nape point.003', 'Nape point.004', 'Nape point.005', 'Nape • centre point', 'Nape • overlapping vane', 'Nape • overlapping vane.001', 'Nape • overlapping vane.002', 'Nape • overlapping vane.003', 'Nape • overlapping vane.004', 'Nape • overlapping vane.005', 'Rear visor • cambered bill', 'Shirt • collar binding', 'Shirt • collar binding.001', 'Shirt • zip pull', 'Snapback • curved adjustment strap', 'Temple • layered sweep III', 'Temple • layered sweep III.001', 'Temple • outward swept leaf', 'Temple • outward swept leaf.001', 'Temple • tapered cheek lock', 'Temple • tapered cheek lock.001', 'Undershirt • fitted linen', 'Vest • bound inside edge', 'Vest • bound inside edge.001', 'Vest • brass fry', 'Vest • brass fry • eye', 'Vest • left leaf', 'Vest • right leaf', 'Vest • slanted welt', 'Vest • slanted welt.001', 'Welt • topstitch', 'Welt • topstitch.001']
+all six loaded 257
+all six across Pull: 254.843750–287.125000
+Digit 0 • tip.001 loaded contacts 257 contact intervals 254.531250–287.406250 depth min/max ((0.0030155424028635025, 286.875), (0.0034266309812664986, 256.125)) outside .0001–.010 0 none loaded cap hits 0 none setback min/max ((0.09299964597448707, 255.625), (0.09300017356872559, 256.25)) setback <=.035 none opposition min/max None opposition <=95 none
+Digit 1 • tip.001 loaded contacts 257 contact intervals 253.625000–287.468750 depth min/max ((0.0018564208876341581, 286.875), (0.0024893167428672314, 256.125)) outside .0001–.010 0 none loaded cap hits 0 none setback min/max ((0.10400008969008923, 283.375), (0.10400050580210518, 257.375)) setback <=.035 none opposition min/max None opposition <=95 none
+Digit 2 • tip.001 loaded contacts 257 contact intervals 253.687500–287.781250 depth min/max ((0.001944645424373448, 286.875), (0.002879342995584011, 256.125)) outside .0001–.010 0 none loaded cap hits 0 none setback min/max ((0.094999844674021, 255.125), (0.09500035550445318, 255.75)) setback <=.035 none opposition min/max None opposition <=95 none
+Digit 3 • tip.001 loaded contacts 257 contact intervals 253.718750–287.875000 288.562500–288.687500 depth min/max ((0.00024475547252222896, 286.875), (0.0015599459875375032, 260.875)) outside .0001–.010 0 none loaded cap hits 0 none setback min/max ((0.07799991173669696, 255.625), (0.07800034433603287, 256.0)) setback <=.035 none opposition min/max None opposition <=95 none
+Thumb • exposed tip.001 loaded contacts 257 contact intervals 254.843750–287.125000 depth min/max ((0.0018809773027896881, 261.125), (0.004258653149008751, 286.875)) outside .0001–.010 0 none loaded cap hits 0 none setback min/max ((-0.0990021163597703, 286.875), (-0.09899973426945508, 258.0)) setback <=.035 255.000000–287.000000 opposition min/max ((122.8290676935235, 287.0), (152.6172985131333, 286.625)) opposition <=95 none
+Fingerless palm.001 loaded contacts 257 contact intervals 254.312500–287.625000 287.843750–288.531250 depth min/max ((0.0031894007697701454, 287.0), (0.004498596303164959, 257.875)) outside .0001–.010 0 none loaded cap hits 0 none setback min/max None setback <=.035 none opposition min/max ((130.54955836146908, 260.75), (138.01972259633368, 287.0)) opposition <=95 none
+wrist loaded peak (39.89168569651362, 269.25) global peak (44.240197348588524, 247.25) wrist >=45 none
+transit Digit 0 • glove sleeve.001 max (0.0057648164220154285, 288.5625) >=.012 0 none
+transit Digit 0 • tip.001 max (0.005826709792017937, 254.71875) >=.012 0 none
+transit Digit 1 • tip.001 max (0.00824062805622816, 253.90625) >=.012 0 none
+transit Digit 2 • glove sleeve.001 max (0.0014406335540115833, 254.5) >=.012 0 none
+transit Digit 2 • tip.001 max (0.005351892672479153, 254.71875) >=.012 0 none
+transit Digit 3 • glove sleeve.001 max (0.004119549412280321, 288.5) >=.012 0 none
+transit Digit 3 • tip.001 max (0.008386117406189442, 287.75) >=.012 0 none
+transit Fingerless palm.001 max (0.0067254784516990185, 288.03125) >=.012 0 none
+transit Thumb • exposed tip.001 max (0.0033008281607180834, 287.03125) >=.012 0 none
+crossing pairs middle
+context Arm • bending loops.001 × Face • cheek and jaw loops 281 258.500000–260.500000 261.375000–282.750000 283.250000–288.906250 peak (70, 287.5) new samples 281 258.500000–260.500000 261.375000–282.750000 283.250000–288.906250
+join Arm • bending loops.001 × Glove • squared gauntlet.001 641 250.000000–294.000000 peak (36, 294.0) new samples 0 none
+context Arm • bending loops.001 × Hood • rolled throat 1 457 252.062500–290.312500 peak (70, 288.1875) new samples 457 252.062500–290.312500
+context Arm • bending loops.001 × Undershirt • fitted linen 641 250.000000–294.000000 peak (66, 287.21875) new samples 0 none
+context Arm • bending loops.001 × Vest • left leaf 641 250.000000–294.000000 peak (82, 253.8125) new samples 0 none
+digit Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001 641 250.000000–294.000000 peak (57, 250.71875) new samples 0 none
+join Digit 0 • tip.001 × Digit 0 • glove sleeve.001 641 250.000000–294.000000 peak (68, 287.625) new samples 0 none
+digit Digit 0 • tip.001 × Digit 1 • glove sleeve.001 124 250.000000–251.593750 291.781250–294.000000 peak (25, 292.8125) new samples 0 none
+digit Digit 0 • tip.001 × Digit 1 • tip.001 115 250.000000–251.437500 291.906250–294.000000 peak (18, 293.125) new samples 0 none
+gear Digit 0 • tip.001 × Line | spool to tip guide.001 5 253.531250–253.656250 peak (18, 253.65625) new samples 5 253.531250–253.656250
+digit Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001 641 250.000000–294.000000 peak (50, 293.5625) new samples 0 none
+digit Digit 1 • tip.001 × Digit 0 • glove sleeve.001 120 250.000000–251.531250 291.843750–294.000000 peak (18, 293.09375) new samples 0 none
+join Digit 1 • tip.001 × Digit 1 • glove sleeve.001 641 250.000000–294.000000 peak (68, 287.875) new samples 0 none
+digit Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001 641 250.000000–294.000000 peak (36, 250.03125) new samples 0 none
+join Digit 2 • tip.001 × Digit 2 • glove sleeve.001 641 250.000000–294.000000 peak (65, 288.34375) new samples 0 none
+join Digit 3 • tip.001 × Digit 3 • glove sleeve.001 641 250.000000–294.000000 peak (77, 287.5625) new samples 0 none
+join Fingerless palm.001 × Digit 0 • glove sleeve.001 641 250.000000–294.000000 peak (41, 294.0) new samples 0 none
+join Fingerless palm.001 × Digit 1 • glove sleeve.001 641 250.000000–294.000000 peak (41, 250.15625) new samples 0 none
+join Fingerless palm.001 × Digit 2 • glove sleeve.001 641 250.000000–294.000000 peak (37, 292.53125) new samples 0 none
+join Fingerless palm.001 × Digit 3 • glove sleeve.001 641 250.000000–294.000000 peak (52, 288.625) new samples 0 none
+join Fingerless palm.001 × Glove • squared gauntlet.001 641 250.000000–294.000000 peak (78, 253.9375) new samples 0 none
+context Sleeve • folded cotton.001 × Face • cheek and jaw loops 286 258.375000–286.500000 287.062500–288.906250 peak (24, 269.25) new samples 286 258.375000–286.500000 287.062500–288.906250
+join Sleeve • folded cotton.001 × Glove • squared gauntlet.001 308 250.000000–253.093750 279.000000–283.250000 288.625000–294.000000 peak (38, 251.65625) new samples 35 279.000000–283.250000
+context Sleeve • folded cotton.001 × Hood • rolled throat 1 641 250.000000–294.000000 peak (78, 289.21875) new samples 0 none
+context Sleeve • folded cotton.001 × Undershirt • fitted linen 641 250.000000–294.000000 peak (66, 287.0) new samples 0 none
+context Sleeve • folded cotton.001 × Vest • left leaf 641 250.000000–294.000000 peak (85, 285.0) new samples 0 none
+join Thumb • exposed tip.001 × Fingerless palm.001 641 250.000000–294.000000 peak (32, 291.1875) new samples 0 none
+crossing pairs loaded
+context Arm • bending loops.001 × Face • cheek and jaw loops 220 258.500000–260.500000 261.375000–282.750000 283.250000–287.000000 peak (68, 287.0) new samples 220 258.500000–260.500000 261.375000–282.750000 283.250000–287.000000
+join Arm • bending loops.001 × Glove • squared gauntlet.001 257 255.000000–287.000000 peak (36, 287.0) new samples 0 none
+context Arm • bending loops.001 × Hood • rolled throat 1 257 255.000000–287.000000 peak (70, 264.0) new samples 257 255.000000–287.000000
+context Arm • bending loops.001 × Undershirt • fitted linen 257 255.000000–287.000000 peak (66, 287.0) new samples 0 none
+context Arm • bending loops.001 × Vest • left leaf 257 255.000000–287.000000 peak (80, 283.625) new samples 0 none
+digit Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001 257 255.000000–287.000000 peak (28, 271.875) new samples 0 none
+join Digit 0 • tip.001 × Digit 0 • glove sleeve.001 257 255.000000–287.000000 peak (66, 287.0) new samples 0 none
+digit Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001 257 255.000000–287.000000 peak (31, 265.375) new samples 0 none
+join Digit 1 • tip.001 × Digit 1 • glove sleeve.001 257 255.000000–287.000000 peak (66, 286.875) new samples 0 none
+digit Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001 257 255.000000–287.000000 peak (30, 263.125) new samples 0 none
+join Digit 2 • tip.001 × Digit 2 • glove sleeve.001 257 255.000000–287.000000 peak (64, 287.0) new samples 0 none
+join Digit 3 • tip.001 × Digit 3 • glove sleeve.001 257 255.000000–287.000000 peak (77, 287.0) new samples 0 none
+join Fingerless palm.001 × Digit 0 • glove sleeve.001 257 255.000000–287.000000 peak (31, 287.0) new samples 0 none
+join Fingerless palm.001 × Digit 1 • glove sleeve.001 257 255.000000–287.000000 peak (35, 287.0) new samples 0 none
+join Fingerless palm.001 × Digit 2 • glove sleeve.001 257 255.000000–287.000000 peak (33, 287.0) new samples 0 none
+join Fingerless palm.001 × Digit 3 • glove sleeve.001 257 255.000000–287.000000 peak (44, 287.0) new samples 0 none
+join Fingerless palm.001 × Glove • squared gauntlet.001 257 255.000000–287.000000 peak (68, 267.75) new samples 0 none
+context Sleeve • folded cotton.001 × Face • cheek and jaw loops 226 258.375000–286.500000 peak (24, 269.25) new samples 226 258.375000–286.500000
+join Sleeve • folded cotton.001 × Glove • squared gauntlet.001 35 279.000000–283.250000 peak (6, 283.25) new samples 35 279.000000–283.250000
+context Sleeve • folded cotton.001 × Hood • rolled throat 1 257 255.000000–287.000000 peak (76, 268.375) new samples 0 none
+context Sleeve • folded cotton.001 × Undershirt • fitted linen 257 255.000000–287.000000 peak (66, 287.0) new samples 0 none
+context Sleeve • folded cotton.001 × Vest • left leaf 257 255.000000–287.000000 peak (85, 285.0) new samples 0 none
+join Thumb • exposed tip.001 × Fingerless palm.001 257 255.000000–287.000000 peak (26, 287.0) new samples 0 none
+crossing pairs exterior
+join Arm • bending loops.001 × Glove • squared gauntlet.001 114 245.000000–250.000000 294.000000–303.000000 peak (68, 247.625) new samples 0 none
+context Arm • bending loops.001 × Undershirt • fitted linen 114 245.000000–250.000000 294.000000–303.000000 peak (72, 247.25) new samples 0 none
+context Arm • bending loops.001 × Vest • left leaf 114 245.000000–250.000000 294.000000–303.000000 peak (88, 247.5) new samples 0 none
+context Arm • bending loops.001 × Vest • slanted welt.001 68 245.000000–247.750000 297.500000–303.000000 peak (28, 297.5) new samples 0 none
+context Arm • bending loops.001 × Welt • topstitch.001 68 245.000000–247.750000 297.500000–303.000000 peak (14, 297.75) new samples 0 none
+digit Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (54, 297.75) new samples 0 none
+join Digit 0 • tip.001 × Digit 0 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (34, 303.0) new samples 0 none
+digit Digit 0 • tip.001 × Digit 1 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (17, 303.0) new samples 0 none
+digit Digit 0 • tip.001 × Digit 1 • tip.001 26 249.125000–250.000000 294.000000–296.125000 peak (8, 295.0) new samples 0 none
+join Digit 0 • tip.001 × Fingerless palm.001 34 296.875000–301.000000 peak (10, 299.875) new samples 0 none
+gear Digit 0 • tip.001 × Single winding knob.001 24 245.000000–247.125000 302.375000–303.000000 peak (10, 246.875) new samples 0 none
+digit Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (49, 300.0) new samples 0 none
+digit Digit 1 • tip.001 × Digit 0 • glove sleeve.001 72 245.000000–250.000000 294.000000–296.500000 301.875000–303.000000 peak (14, 294.625) new samples 0 none
+join Digit 1 • tip.001 × Digit 1 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (34, 303.0) new samples 0 none
+digit Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (38, 297.125) new samples 0 none
+join Digit 2 • tip.001 × Digit 2 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (34, 303.0) new samples 0 none
+join Digit 3 • tip.001 × Digit 3 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (34, 303.0) new samples 0 none
+join Fingerless palm.001 × Digit 0 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (53, 300.625) new samples 0 none
+join Fingerless palm.001 × Digit 1 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (41, 297.25) new samples 0 none
+join Fingerless palm.001 × Digit 2 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (42, 295.875) new samples 0 none
+join Fingerless palm.001 × Digit 3 • glove sleeve.001 114 245.000000–250.000000 294.000000–303.000000 peak (36, 303.0) new samples 0 none
+join Fingerless palm.001 × Glove • squared gauntlet.001 114 245.000000–250.000000 294.000000–303.000000 peak (45, 295.125) new samples 0 none
+join Sleeve • folded cotton.001 × Glove • squared gauntlet.001 46 247.750000–250.000000 294.000000–297.000000 297.250000–297.375000 peak (34, 249.5) new samples 0 none
+context Sleeve • folded cotton.001 × Hood • rolled throat 1 8 249.375000–250.000000 294.000000–294.125000 peak (12, 250.0) new samples 0 none
+context Sleeve • folded cotton.001 × Undershirt • fitted linen 114 245.000000–250.000000 294.000000–303.000000 peak (78, 247.5) new samples 0 none
+context Sleeve • folded cotton.001 × Vest • left leaf 114 245.000000–250.000000 294.000000–303.000000 peak (92, 301.25) new samples 0 none
+context Sleeve • folded cotton.001 × Vest • slanted welt.001 24 247.375000–248.125000 297.125000–299.125000 peak (24, 247.75) new samples 0 none
+join Thumb • exposed tip.001 × Fingerless palm.001 114 245.000000–250.000000 294.000000–303.000000 peak (26, 303.0) new samples 0 none
+gear Thumb • exposed tip.001 × Single winding knob.001 35 245.000000–247.125000 301.000000–303.000000 peak (14, 303.0) new samples 0 none

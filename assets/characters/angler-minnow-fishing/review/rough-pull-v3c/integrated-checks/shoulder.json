@@ -1,0 +1,1799 @@
+{
+  "baseline_sha256": "65c8c59aa0c7a9b6ea8c5ecd44c0e9dc62abd11f0e39b01b2597bc55d10d9c6c",
+  "candidate_sha256": "49258f789a2c78b0bbd63a7462225057d08adccfbe5b66730c57c3da234f09fa",
+  "checks": {
+    "static_and_exterior_keys_exact": false,
+    "clavicle_curves_neutral_outside_open_interval": true,
+    "protected_and_exterior_evaluated_exact": true,
+    "hand_and_wrist_within_tolerance": false,
+    "Pull_wrist_below_45_deg": true,
+    "no_new_collision_samples": false,
+    "no_cheek_crossing": true,
+    "bending_arm_clear_of_rolled_hood": false
+  },
+  "changed_contracts": [
+    "protected_Pull_curves"
+  ],
+  "contract_hashes": {
+    "protected_Pull_curves": "15c5868047d7d4749362babbda189dc9ac101f4b81d8595ec18cc74affca21e7",
+    "exterior_quaternion_keys_and_handles": "711420af13f7fefd53d15a0634368239635c585aec58b77d320d7a0f7702f320",
+    "original_objects_and_drivers": "c872c51f91d7c055899af6b1a7e1e05215341f48cd57e645a89380752c9e4061",
+    "shape_UV_slots": "10e176ae1403c39084c07727d6f4df8426e9ee47958940bb63a79046957f8a2e",
+    "rest_mesh_weights_socket": "0bc363a5c32cd094b0bb165a50807142e5b7ec4b7b013c6edfae6e5e8c1ef40b",
+    "scene_and_NLA_timing": "d52a385755e139f3ca38e7a0b24667e441b608515a45b1a0be31950a1463f6ab",
+    "all_non_Pull_actions": "f4cdb966bbd5e1e15178f14349458bfee3c8c0328787e6dfd2e9155d4317202b"
+  },
+  "protected_mismatched_frames": [],
+  "evaluated_sample_count": 2681,
+  "pull_collision_sample_count": 1409,
+  "collision_obstacles": [
+    "Arm \u2022 bending loops",
+    "Back net | complete",
+    "Bail hinge +1.001",
+    "Bail hinge -1.001",
+    "Belt \u2022 hanging linen towel",
+    "Belt \u2022 leather keeper",
+    "Belt \u2022 leather keeper.001",
+    "Belt \u2022 rear keeper",
+    "Belt \u2022 rear keeper.001",
+    "Blank | bowed taper.001",
+    "Boot Cuff .L",
+    "Boot Cuff .R",
+    "Boot collar \u2022 centre split",
+    "Boot collar \u2022 centre split.001",
+    "Boot collar \u2022 keeper",
+    "Boot collar \u2022 keeper.001",
+    "Boot upper \u2022 panelled last .L",
+    "Boot upper \u2022 panelled last .R",
+    "Boot \u2022 saddle rivet",
+    "Boot \u2022 saddle rivet.001",
+    "Boot \u2022 saddle rivet.002",
+    "Boot \u2022 saddle rivet.003",
+    "Buckle \u2022 brass rim",
+    "Buckle \u2022 pin",
+    "Butt cap.001",
+    "Cap \u2022 antique brass slide",
+    "Cork profile proxy.001",
+    "Crank axle.001",
+    "Crank lever.001",
+    "Crown \u2022 covered button",
+    "Crown \u2022 tilted six panels",
+    "Denim \u2022 joined seat and inseam",
+    "Digit 0 \u2022 glove sleeve",
+    "Digit 0 \u2022 glove sleeve.001",
+    "Digit 0 \u2022 tip",
+    "Digit 0 \u2022 tip.001",
+    "Digit 1 \u2022 glove sleeve",
+    "Digit 1 \u2022 glove sleeve.001",
+    "Digit 1 \u2022 tip",
+    "Digit 1 \u2022 tip.001",
+    "Digit 2 \u2022 glove sleeve",
+    "Digit 2 \u2022 glove sleeve.001",
+    "Digit 2 \u2022 tip",
+    "Digit 2 \u2022 tip.001",
+    "Digit 3 \u2022 glove sleeve",
+    "Digit 3 \u2022 glove sleeve.001",
+    "Digit 3 \u2022 tip",
+    "Digit 3 \u2022 tip.001",
+    "Ear shell -1",
+    "Ear shell 1",
+    "Ear \u2022 inner fold",
+    "Ear \u2022 inner fold.001",
+    "Exposed neck.001",
+    "Expression \u2022 relaxed smile",
+    "External bail arch.001",
+    "Eye \u2022 forward cornea L",
+    "Eye \u2022 forward cornea R",
+    "Face \u2022 cheek and jaw loops",
+    "Fingerless palm",
+    "Fingerless palm.001",
+    "Forelock emerging through opening",
+    "Forward ferrule.001",
+    "Fringe \u2022 central swept lock",
+    "Fringe \u2022 narrow return",
+    "Fringe \u2022 swept cowlick",
+    "Glove \u2022 squared gauntlet",
+    "Glove \u2022 squared gauntlet.001",
+    "Guide 1 | foot.001",
+    "Guide 1 | open ring.001",
+    "Guide 1 | saddle.001",
+    "Guide 2 | foot.001",
+    "Guide 2 | open ring.001",
+    "Guide 2 | saddle.001",
+    "Guide 3 | foot.001",
+    "Guide 3 | open ring.001",
+    "Guide 3 | saddle.001",
+    "Guide 4 | foot.001",
+    "Guide 4 | open ring.001",
+    "Guide 4 | saddle.001",
+    "Hair \u2022 occipital mass",
+    "Hood \u2022 draped back",
+    "Hood \u2022 overlapping back cowl",
+    "Hood \u2022 rolled throat -1",
+    "Hood \u2022 rolled throat 1",
+    "Leg \u2022 knee flex rings",
+    "Leg \u2022 knee flex rings.001",
+    "Line | spool to tip guide.001",
+    "Line | static drop.001",
+    "Lure | dorsal fin.001",
+    "Lure | eye proxy +1.001",
+    "Lure | eye proxy -1.001",
+    "Lure | forked tail.001",
+    "Lure | nose eye.001",
+    "Lure | plump fish proxy.001",
+    "Lure | single hook.001",
+    "Nape point",
+    "Nape point.001",
+    "Nape point.002",
+    "Nape point.003",
+    "Nape point.004",
+    "Nape point.005",
+    "Nape \u2022 centre point",
+    "Nape \u2022 overlapping vane",
+    "Nape \u2022 overlapping vane.001",
+    "Nape \u2022 overlapping vane.002",
+    "Nape \u2022 overlapping vane.003",
+    "Nape \u2022 overlapping vane.004",
+    "Nape \u2022 overlapping vane.005",
+    "Neck",
+    "Pouch \u2022 suspension loop",
+    "Pouch \u2022 suspension loop.001",
+    "Rear collar.001",
+    "Rear visor \u2022 cambered bill",
+    "Reel foot.001",
+    "Reel housing.001",
+    "Reel stem.001",
+    "Ring seat.001",
+    "Rough | ground registration",
+    "Shirt \u2022 collar binding",
+    "Shirt \u2022 collar binding.001",
+    "Shirt \u2022 zip pull",
+    "Single winding knob.001",
+    "Sleeve \u2022 folded cotton",
+    "Sleeve \u2022 folded cotton.001",
+    "Snapback \u2022 curved adjustment strap",
+    "Sock \u2022 short cream rib",
+    "Sock \u2022 short cream rib.001",
+    "Sole \u2022 moulded arch notch .L",
+    "Sole \u2022 moulded arch notch .R",
+    "Spool | front hub.001",
+    "Spool | stepped flange.001",
+    "Tackle case \u2022 bevelled leather",
+    "Tackle case \u2022 brass catch",
+    "Tackle case \u2022 lagoon fish",
+    "Tackle case \u2022 overlapping flap",
+    "Tackle case \u2022 patch eye",
+    "Temple \u2022 layered sweep III",
+    "Temple \u2022 layered sweep III.001",
+    "Temple \u2022 outward swept leaf",
+    "Temple \u2022 outward swept leaf.001",
+    "Temple \u2022 tapered cheek lock",
+    "Temple \u2022 tapered cheek lock.001",
+    "Thumb \u2022 exposed tip",
+    "Thumb \u2022 exposed tip.001",
+    "Turned cream cuff",
+    "Turned cream cuff.001",
+    "Undershirt \u2022 fitted linen",
+    "Utility belt",
+    "Utility sheath \u2022 buckle",
+    "Utility sheath \u2022 flap undercut",
+    "Utility sheath \u2022 folded belt hanger",
+    "Utility sheath \u2022 folded gusset",
+    "Utility sheath \u2022 hanger keeper",
+    "Utility sheath \u2022 latch tongue",
+    "Utility sheath \u2022 lid",
+    "Utility sheath \u2022 lower fold",
+    "Utility sheath \u2022 pouch",
+    "Utility sheath \u2022 turned lower seam",
+    "Vest \u2022 bound inside edge",
+    "Vest \u2022 bound inside edge.001",
+    "Vest \u2022 brass fry",
+    "Vest \u2022 brass fry \u2022 eye",
+    "Vest \u2022 left leaf",
+    "Vest \u2022 right leaf",
+    "Vest \u2022 slanted welt",
+    "Vest \u2022 slanted welt.001",
+    "Welt \u2022 topstitch",
+    "Welt \u2022 topstitch.001"
+  ],
+  "limb_meshes": [
+    "Arm \u2022 bending loops.001",
+    "Sleeve \u2022 folded cotton.001",
+    "Glove \u2022 squared gauntlet.001"
+  ],
+  "peak_measurements": {
+    "hand_geometry_delta_BU": {
+      "scene_frame": 253.5625,
+      "value": 0.007956556686329547
+    },
+    "wrist_head_delta_BU": {
+      "scene_frame": 254.46875,
+      "value": 0.00020333023600927212
+    },
+    "wrist_transform_bound_at_radius_0p25_BU": {
+      "scene_frame": 251.96875,
+      "value": 0.00028020061617487694
+    },
+    "clavicle_rotation_deg": {
+      "scene_frame": 289.5,
+      "value": 12.65269463604788
+    },
+    "upper_arm_rotation_deg": {
+      "scene_frame": 286.90625,
+      "value": 20.455536170977666
+    },
+    "forearm_rotation_deg": {
+      "scene_frame": 287.0625,
+      "value": 23.757218244752494
+    },
+    "clavicle_head_travel_BU": {
+      "scene_frame": 289.5,
+      "value": 0.050571693574591986
+    },
+    "shoulder_travel_BU": {
+      "scene_frame": 289.5,
+      "value": 0.09441065033703624
+    },
+    "shoulder_outboard_BU": {
+      "scene_frame": 274.0,
+      "value": 0.038203790371215796
+    },
+    "shoulder_forward_BU": {
+      "scene_frame": 254.25,
+      "value": 0.03268040757053803
+    },
+    "elbow_travel_BU": {
+      "scene_frame": 287.0625,
+      "value": 0.17788114422050996
+    },
+    "elbow_vertical_BU": {
+      "scene_frame": 1.0,
+      "value": 0.0
+    },
+    "wrist_bend_deg": {
+      "scene_frame": 247.28125,
+      "value": 44.25410361373867
+    },
+    "base_wrist_bend_deg": {
+      "scene_frame": 247.28125,
+      "value": 44.25410361373867
+    },
+    "extra_shoulder_speed_BU_per_second": {
+      "scene_frame": 290.375,
+      "value": 1.118009302203032
+    },
+    "extra_elbow_speed_BU_per_second": {
+      "scene_frame": 290.0625,
+      "value": 2.3116258083635626
+    },
+    "loaded_hand_geometry_delta_BU": {
+      "scene_frame": 286.96875,
+      "value": 3.5064556890958676e-05
+    },
+    "loaded_wrist_bend_deg": {
+      "scene_frame": 269.0,
+      "value": 43.63204413507976
+    },
+    "elbow_lowest_delta_BU": {
+      "scene_frame": 289.125,
+      "value": 0.1335790069698105
+    }
+  },
+  "selected_poses": {
+    "250.0": {
+      "hand_geometry_delta_BU": 0.0,
+      "wrist_head_delta_BU": 0.0,
+      "wrist_transform_bound_at_radius_0p25_BU": 0.0,
+      "wrist_bend_deg": 24.059355011748256,
+      "base_wrist_bend_deg": 24.059355011748256,
+      "clavicle_rotation_deg": 8.55439547633243e-07,
+      "upper_arm_rotation_deg": 0.0,
+      "forearm_rotation_deg": 3.4150945850063742e-06,
+      "clavicle_head_travel_BU": 0.0,
+      "shoulder_travel_BU": 0.0,
+      "shoulder_outboard_BU": 0.0,
+      "shoulder_forward_BU": 0.0,
+      "elbow_travel_BU": 0.0,
+      "elbow_vertical_BU": 0.0,
+      "baseline_elbow": [
+        0.7353300452232361,
+        -0.47801411151885986,
+        2.410936117172241
+      ],
+      "new_elbow": [
+        0.7353300452232361,
+        -0.47801411151885986,
+        2.410936117172241
+      ],
+      "baseline_shoulder": [
+        0.43661415576934814,
+        -0.20922695100307465,
+        2.5656044483184814
+      ],
+      "new_shoulder": [
+        0.43661415576934814,
+        -0.20922695100307465,
+        2.5656044483184814
+      ],
+      "baseline_wrist": [
+        0.37165597081184387,
+        -0.6027378439903259,
+        2.213742971420288
+      ],
+      "new_wrist": [
+        0.37165597081184387,
+        -0.6027378439903259,
+        2.213742971420288
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 30,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 40,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 52,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 12,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 44,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 64,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 39,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 79,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 32
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 30,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 40,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 52,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 12,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 44,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 64,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 39,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 79,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 32
+      }
+    },
+    "252.0": {
+      "hand_geometry_delta_BU": 1.0460572704544214e-06,
+      "wrist_head_delta_BU": 5.127385417844431e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 5.933028426846356e-07,
+      "wrist_bend_deg": 42.57967249342629,
+      "base_wrist_bend_deg": 36.193329506248475,
+      "clavicle_rotation_deg": 5.405456548488286,
+      "upper_arm_rotation_deg": 2.4010604757874705,
+      "forearm_rotation_deg": 8.678786987952368,
+      "clavicle_head_travel_BU": 0.028273197200012354,
+      "shoulder_travel_BU": 0.04480044232679319,
+      "shoulder_outboard_BU": 0.01438492786056389,
+      "shoulder_forward_BU": 0.013453706507663421,
+      "elbow_travel_BU": 0.06170335448004798,
+      "elbow_vertical_BU": -0.05687134542133454,
+      "baseline_elbow": [
+        0.7683628797531128,
+        -0.5489678978919983,
+        2.5813968181610107
+      ],
+      "new_elbow": [
+        0.7835425734519958,
+        -0.5569829940795898,
+        2.5221292972564697
+      ],
+      "baseline_shoulder": [
+        0.4543394446372986,
+        -0.25756603479385376,
+        2.5381040573120117
+      ],
+      "new_shoulder": [
+        0.4703500270843506,
+        -0.2626073360443115,
+        2.4965670108795166
+      ],
+      "baseline_wrist": [
+        0.4166196882724762,
+        -0.7830100059509277,
+        2.490838050842285
+      ],
+      "new_wrist": [
+        0.41661950945854187,
+        -0.7830100655555725,
+        2.490837574005127
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 30,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 52,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 44,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 64,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 84,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 32
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 26,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 50,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 40,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 64,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 82,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      }
+    },
+    "255.0": {
+      "hand_geometry_delta_BU": 1.1920928955078125e-06,
+      "wrist_head_delta_BU": 1.4901161193847656e-08,
+      "wrist_transform_bound_at_radius_0p25_BU": 1.291006618142313e-07,
+      "wrist_bend_deg": 43.457956273514476,
+      "base_wrist_bend_deg": 28.29015689121445,
+      "clavicle_rotation_deg": 5.9767984554212195,
+      "upper_arm_rotation_deg": 16.02845329201509,
+      "forearm_rotation_deg": 17.982960402167958,
+      "clavicle_head_travel_BU": 0.031111018229714626,
+      "shoulder_travel_BU": 0.05436566126463786,
+      "shoulder_outboard_BU": 0.012712316012577718,
+      "shoulder_forward_BU": 0.032097462829806966,
+      "elbow_travel_BU": 0.11929162805831214,
+      "elbow_vertical_BU": -0.04199581190094559,
+      "baseline_elbow": [
+        0.3518460988998413,
+        -0.528114378452301,
+        2.733550786972046
+      ],
+      "new_elbow": [
+        0.45926153659820557,
+        -0.5608241558074951,
+        2.693270683288574
+      ],
+      "baseline_shoulder": [
+        0.43154582381248474,
+        -0.15731622278690338,
+        2.529696464538574
+      ],
+      "new_shoulder": [
+        0.44597500562667847,
+        -0.1843237429857254,
+        2.484774112701416
+      ],
+      "baseline_wrist": [
+        0.23852095007896423,
+        -0.9090753197669983,
+        2.564063310623169
+      ],
+      "new_wrist": [
+        0.23852093517780304,
+        -0.9090753197669983,
+        2.564063310623169
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 60,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 54,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 59,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 67,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 60,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 81,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 56,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 83,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 36,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 38,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 67,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 77,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 84,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      }
+    },
+    "259.0": {
+      "hand_geometry_delta_BU": 1.2894456179609261e-06,
+      "wrist_head_delta_BU": 7.158763497748562e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 8.380357054586227e-07,
+      "wrist_bend_deg": 43.3961328162421,
+      "base_wrist_bend_deg": 27.573111679315463,
+      "clavicle_rotation_deg": 6.585876618361294,
+      "upper_arm_rotation_deg": 12.790269214224342,
+      "forearm_rotation_deg": 19.110881366550956,
+      "clavicle_head_travel_BU": 0.029540101898757488,
+      "shoulder_travel_BU": 0.05380848726676467,
+      "shoulder_outboard_BU": 0.01201759782602796,
+      "shoulder_forward_BU": 0.021667396137396544,
+      "elbow_travel_BU": 0.13050313756243023,
+      "elbow_vertical_BU": -0.07361799748153064,
+      "baseline_elbow": [
+        0.21188494563102722,
+        0.10642340779304504,
+        2.827566623687744
+      ],
+      "new_elbow": [
+        0.29743292927742004,
+        0.017157524824142456,
+        2.7858028411865234
+      ],
+      "baseline_shoulder": [
+        0.3318720757961273,
+        0.26259273290634155,
+        2.444664239883423
+      ],
+      "new_shoulder": [
+        0.33728665113449097,
+        0.22234733402729034,
+        2.409360647201538
+      ],
+      "baseline_wrist": [
+        -0.06008294224739075,
+        -0.22528305649757385,
+        2.7755649089813232
+      ],
+      "new_wrist": [
+        -0.060082972049713135,
+        -0.22528305649757385,
+        2.775564193725586
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": 14,
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 60,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 66,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Face \u2022 cheek and jaw loops": 8,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 68,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 82,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 56,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 94,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 40,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 36,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 56,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 78,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 52,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 96,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      }
+    },
+    "262.0": {
+      "hand_geometry_delta_BU": 1.3058723390225556e-06,
+      "wrist_head_delta_BU": 6.678979048435381e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 8.076981020572573e-07,
+      "wrist_bend_deg": 42.43582529441124,
+      "base_wrist_bend_deg": 36.812745701698596,
+      "clavicle_rotation_deg": 7.511486698183192,
+      "upper_arm_rotation_deg": 7.5051300837170025,
+      "forearm_rotation_deg": 8.461402972860052,
+      "clavicle_head_travel_BU": 0.03540410010041979,
+      "shoulder_travel_BU": 0.059480773020636736,
+      "shoulder_outboard_BU": 0.015733920961476855,
+      "shoulder_forward_BU": 0.014243466534587412,
+      "elbow_travel_BU": 0.0636182557299767,
+      "elbow_vertical_BU": -0.054947064321396066,
+      "baseline_elbow": [
+        0.18693608045578003,
+        0.30310407280921936,
+        2.785142183303833
+      ],
+      "new_elbow": [
+        0.20084300637245178,
+        0.25114184617996216,
+        2.7511744499206543
+      ],
+      "baseline_shoulder": [
+        0.3191520869731903,
+        0.39494049549102783,
+        2.385786533355713
+      ],
+      "new_shoulder": [
+        0.32075223326683044,
+        0.34810537099838257,
+        2.3491549491882324
+      ],
+      "baseline_wrist": [
+        -0.21757489442825317,
+        0.15137146413326263,
+        2.7920682430267334
+      ],
+      "new_wrist": [
+        -0.21757471561431885,
+        0.151371031999588,
+        2.792067766189575
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": 12,
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 68,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 39,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Face \u2022 cheek and jaw loops": 22,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 70,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 56,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 76,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 56,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 100,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 42,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 66,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 60,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 75,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 64,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 94,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      }
+    },
+    "269.25": {
+      "hand_geometry_delta_BU": 9.830249847454215e-07,
+      "wrist_head_delta_BU": 3.0692413336107104e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 4.456576752659869e-07,
+      "wrist_bend_deg": 43.61933315303437,
+      "base_wrist_bend_deg": 39.89168569651362,
+      "clavicle_rotation_deg": 8.790490366679014,
+      "upper_arm_rotation_deg": 2.331438336242797,
+      "forearm_rotation_deg": 23.183635136555512,
+      "clavicle_head_travel_BU": 0.03244927692505698,
+      "shoulder_travel_BU": 0.0664895390038754,
+      "shoulder_outboard_BU": 0.00885104081505439,
+      "shoulder_forward_BU": 0.0032011214981526592,
+      "elbow_travel_BU": 0.06556902079618478,
+      "elbow_vertical_BU": -0.06443983428943967,
+      "baseline_elbow": [
+        0.15824224054813385,
+        0.16632427275180817,
+        2.824169635772705
+      ],
+      "new_elbow": [
+        0.16457729041576385,
+        0.13308262825012207,
+        2.768007755279541
+      ],
+      "baseline_shoulder": [
+        0.3080603778362274,
+        0.2756238877773285,
+        2.4355719089508057
+      ],
+      "new_shoulder": [
+        0.310996949672699,
+        0.2423199713230133,
+        2.3780994415283203
+      ],
+      "baseline_wrist": [
+        -0.24966202676296234,
+        0.023797109723091125,
+        2.8242428302764893
+      ],
+      "new_wrist": [
+        -0.24966205656528473,
+        0.0237974151968956,
+        2.8242428302764893
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 62,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 49,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 59,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Face \u2022 cheek and jaw loops": 24,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 72,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 58,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 78,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 66,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 90,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 60,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 41,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 67,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 58,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 76,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 90,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      }
+    },
+    "275.0": {
+      "hand_geometry_delta_BU": 8.920806376395086e-07,
+      "wrist_head_delta_BU": 2.176028768198227e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 3.354684241911827e-07,
+      "wrist_bend_deg": 43.15012989290575,
+      "base_wrist_bend_deg": 37.17110182178707,
+      "clavicle_rotation_deg": 4.512686699902451,
+      "upper_arm_rotation_deg": 15.595997935737104,
+      "forearm_rotation_deg": 8.671892071001862,
+      "clavicle_head_travel_BU": 0.0477310041550334,
+      "shoulder_travel_BU": 0.051720607516585484,
+      "shoulder_outboard_BU": 0.036943747760302514,
+      "shoulder_forward_BU": 0.016277737904118794,
+      "elbow_travel_BU": 0.06195092623996664,
+      "elbow_vertical_BU": -0.041076884097960176,
+      "baseline_elbow": [
+        0.21560055017471313,
+        0.14245843887329102,
+        2.82340931892395
+      ],
+      "new_elbow": [
+        0.2362935096025467,
+        0.08907976746559143,
+        2.7997357845306396
+      ],
+      "baseline_shoulder": [
+        0.31902623176574707,
+        0.2725341320037842,
+        2.426189661026001
+      ],
+      "new_shoulder": [
+        0.34271490573883057,
+        0.23063471913337708,
+        2.4072606563568115
+      ],
+      "baseline_wrist": [
+        -0.17921215295791626,
+        -0.02811889350414276,
+        2.781862258911133
+      ],
+      "new_wrist": [
+        -0.17921201884746552,
+        -0.02811906486749649,
+        2.781862258911133
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": 26,
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 38,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 68,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 40,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Face \u2022 cheek and jaw loops": 18,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 58,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 79,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 96,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 52,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 30,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 60,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 56,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 65,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 79,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 92,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      }
+    },
+    "280.0": {
+      "hand_geometry_delta_BU": 1.581489939859104e-06,
+      "wrist_head_delta_BU": 9.671990077275498e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 1.1739538553436973e-06,
+      "wrist_bend_deg": 42.42963372792862,
+      "base_wrist_bend_deg": 38.380352663391974,
+      "clavicle_rotation_deg": 4.738312832977089,
+      "upper_arm_rotation_deg": 7.537414468258334,
+      "forearm_rotation_deg": 7.771440978754819,
+      "clavicle_head_travel_BU": 0.027576463419394178,
+      "shoulder_travel_BU": 0.03965415449821595,
+      "shoulder_outboard_BU": 0.01606886929152118,
+      "shoulder_forward_BU": 0.006789435339705108,
+      "elbow_travel_BU": 0.056414957241281705,
+      "elbow_vertical_BU": -0.044137596448393324,
+      "baseline_elbow": [
+        0.25386953353881836,
+        0.15382787585258484,
+        2.8230438232421875
+      ],
+      "new_elbow": [
+        0.27633148431777954,
+        0.1124679446220398,
+        2.7919397354125977
+      ],
+      "baseline_shoulder": [
+        0.32787907123565674,
+        0.28981006145477295,
+        2.4212584495544434
+      ],
+      "new_shoulder": [
+        0.3380277752876282,
+        0.2634360194206238,
+        2.393440008163452
+      ],
+      "baseline_wrist": [
+        -0.12609907984733582,
+        -0.04074014723300934,
+        2.7562079429626465
+      ],
+      "new_wrist": [
+        -0.12609899044036865,
+        -0.04074028134346008,
+        2.75620698928833
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": 6,
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 60,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 40,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 78,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Face \u2022 cheek and jaw loops": 6,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 56,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 77,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 104,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 6
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 38,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 56,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 76,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 99,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 10
+      }
+    },
+    "285.0": {
+      "hand_geometry_delta_BU": 9.610960183499514e-07,
+      "wrist_head_delta_BU": 1.55572690202453e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 2.48753541786085e-07,
+      "wrist_bend_deg": 39.894417772181626,
+      "base_wrist_bend_deg": 30.11905786224855,
+      "clavicle_rotation_deg": 4.32811416207141,
+      "upper_arm_rotation_deg": 10.93220304843317,
+      "forearm_rotation_deg": 12.774612070050228,
+      "clavicle_head_travel_BU": 0.022408234075774924,
+      "shoulder_travel_BU": 0.035165298548735686,
+      "shoulder_outboard_BU": 0.01226150626622502,
+      "shoulder_forward_BU": 0.009799975336866495,
+      "elbow_travel_BU": 0.09199692102471464,
+      "elbow_vertical_BU": -0.04919030383074467,
+      "baseline_elbow": [
+        0.23103009164333344,
+        0.1288069188594818,
+        2.874713659286499
+      ],
+      "new_elbow": [
+        0.2847003936767578,
+        0.05903045833110809,
+        2.847989559173584
+      ],
+      "baseline_shoulder": [
+        0.3468470871448517,
+        0.22244343161582947,
+        2.470710515975952
+      ],
+      "new_shoulder": [
+        0.3532869815826416,
+        0.1979997158050537,
+        2.4462640285491943
+      ],
+      "baseline_wrist": [
+        -0.0900215357542038,
+        -0.15138596296310425,
+        2.803175687789917
+      ],
+      "new_wrist": [
+        -0.09002158045768738,
+        -0.1513858139514923,
+        2.803175687789917
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 38,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 64,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 52,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 72,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Face \u2022 cheek and jaw loops": 16,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 60,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 85,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 104,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 38,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 54,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 56,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 76,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 58,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 94,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 8
+      }
+    },
+    "287.0": {
+      "hand_geometry_delta_BU": 1.5125963140069866e-06,
+      "wrist_head_delta_BU": 7.315240924736009e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 8.462518641832895e-07,
+      "wrist_bend_deg": 41.82833119415738,
+      "base_wrist_bend_deg": 20.522636955738754,
+      "clavicle_rotation_deg": 5.123686437378002,
+      "upper_arm_rotation_deg": 20.418602471718636,
+      "forearm_rotation_deg": 23.74835212144501,
+      "clavicle_head_travel_BU": 0.026528641814116582,
+      "shoulder_travel_BU": 0.04127474201267961,
+      "shoulder_outboard_BU": 0.014027227207568771,
+      "shoulder_forward_BU": 0.0016295286628702499,
+      "elbow_travel_BU": 0.1778156957764457,
+      "elbow_vertical_BU": -0.07645027324539802,
+      "baseline_elbow": [
+        0.19541625678539276,
+        0.11131653189659119,
+        2.8959474563598633
+      ],
+      "new_elbow": [
+        0.3138068914413452,
+        -0.016100198030471802,
+        2.858973741531372
+      ],
+      "baseline_shoulder": [
+        0.3591617941856384,
+        0.17527273297309875,
+        2.5028865337371826
+      ],
+      "new_shoulder": [
+        0.37147805094718933,
+        0.15601015090942383,
+        2.468522787094116
+      ],
+      "baseline_wrist": [
+        -0.059310272336006165,
+        -0.23316913843154907,
+        2.839877128601074
+      ],
+      "new_wrist": [
+        -0.05931013822555542,
+        -0.2331690639257431,
+        2.839876413345337
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": 68,
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 40,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 65,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 66,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 57,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 74,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 66,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 74,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 58,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 102,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 52,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 56,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 60,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 75,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 50,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 90,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      }
+    },
+    "288.5": {
+      "hand_geometry_delta_BU": 0.0006549245645388314,
+      "wrist_head_delta_BU": 4.86061168619993e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 5.963548316692872e-07,
+      "wrist_bend_deg": 40.24502504265672,
+      "base_wrist_bend_deg": 24.008021017493732,
+      "clavicle_rotation_deg": 8.017410289919503,
+      "upper_arm_rotation_deg": 13.420887330819589,
+      "forearm_rotation_deg": 19.637325151888998,
+      "clavicle_head_travel_BU": 0.03606395911031518,
+      "shoulder_travel_BU": 0.06210832692407613,
+      "shoulder_outboard_BU": 0.015235148843925739,
+      "shoulder_forward_BU": -0.00570377185476989,
+      "elbow_travel_BU": 0.1468655982077375,
+      "elbow_vertical_BU": -0.10832978206913813,
+      "baseline_elbow": [
+        0.32187142968177795,
+        0.03542560338973999,
+        2.940077304840088
+      ],
+      "new_elbow": [
+        0.39536112546920776,
+        -0.061200544238090515,
+        2.8574204444885254
+      ],
+      "baseline_shoulder": [
+        0.36756354570388794,
+        0.13990361988544464,
+        2.5248706340789795
+      ],
+      "new_shoulder": [
+        0.38485369086265564,
+        0.12208765745162964,
+        2.467940092086792
+      ],
+      "baseline_wrist": [
+        0.03436902165412903,
+        -0.2869996726512909,
+        2.930901050567627
+      ],
+      "new_wrist": [
+        0.034369051456451416,
+        -0.28699958324432373,
+        2.9309005737304688
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 68,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 40,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 80,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Face \u2022 cheek and jaw loops": 20,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 60,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 60,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 75,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 48,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 92,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 36,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 40,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 62,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 64,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 78,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 56,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 87,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36
+      }
+    },
+    "290.0": {
+      "hand_geometry_delta_BU": 5.960464477539062e-07,
+      "wrist_head_delta_BU": 1.228781230931777e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 2.2252711632287185e-07,
+      "wrist_bend_deg": 43.508277692224546,
+      "base_wrist_bend_deg": 41.07507744192086,
+      "clavicle_rotation_deg": 11.128748995716474,
+      "upper_arm_rotation_deg": 3.746312213682087,
+      "forearm_rotation_deg": 12.400879928046182,
+      "clavicle_head_travel_BU": 0.045415656207913296,
+      "shoulder_travel_BU": 0.08378805318860279,
+      "shoulder_outboard_BU": 0.014357996972012899,
+      "shoulder_forward_BU": -0.008793236878595678,
+      "elbow_travel_BU": 0.09332016369959271,
+      "elbow_vertical_BU": -0.09177255647083626,
+      "baseline_elbow": [
+        0.553948163986206,
+        -0.14022459089756012,
+        2.8436222076416016
+      ],
+      "new_elbow": [
+        0.5732163786888123,
+        -0.16680015623569489,
+        2.756265878677368
+      ],
+      "baseline_shoulder": [
+        0.3738635182380676,
+        0.1083448976278305,
+        2.5416572093963623
+      ],
+      "new_shoulder": [
+        0.39283645153045654,
+        0.09062270820140839,
+        2.4619929790496826
+      ],
+      "baseline_wrist": [
+        0.16160047054290771,
+        -0.29822078347206116,
+        2.7553024291992188
+      ],
+      "new_wrist": [
+        0.16160058975219727,
+        -0.29822081327438354,
+        2.7553024291992188
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": 26,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 32,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 54,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 48,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 50,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 70,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 52,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 84,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 34
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 34,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 26,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 48,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 24,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 52,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 70,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 54,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 80,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 32
+      }
+    },
+    "292.0": {
+      "hand_geometry_delta_BU": 7.725644944200349e-07,
+      "wrist_head_delta_BU": 1.3328003749250113e-07,
+      "wrist_transform_bound_at_radius_0p25_BU": 2.7833901273275905e-07,
+      "wrist_bend_deg": 14.745661248194677,
+      "base_wrist_bend_deg": 13.021540501670454,
+      "clavicle_rotation_deg": 3.8841514353863626,
+      "upper_arm_rotation_deg": 2.773131741053244,
+      "forearm_rotation_deg": 2.709012601760587,
+      "clavicle_head_travel_BU": 0.015556712490068621,
+      "shoulder_travel_BU": 0.030197834888368632,
+      "shoulder_outboard_BU": 0.006448151260626034,
+      "shoulder_forward_BU": -0.0008751863758433842,
+      "elbow_travel_BU": 0.020407365465627585,
+      "elbow_vertical_BU": -0.018922071554687392,
+      "baseline_elbow": [
+        0.6491962671279907,
+        -0.2551174759864807,
+        2.5445172786712646
+      ],
+      "new_elbow": [
+        0.6520392894744873,
+        -0.2661682963371277,
+        2.5275981426239014
+      ],
+      "baseline_shoulder": [
+        0.3766692876815796,
+        0.07818226516246796,
+        2.5508687496185303
+      ],
+      "new_shoulder": [
+        0.3843592703342438,
+        0.07105858623981476,
+        2.5225486755371094
+      ],
+      "baseline_wrist": [
+        0.24217632412910461,
+        -0.3995109796524048,
+        2.558126211166382
+      ],
+      "new_wrist": [
+        0.24217620491981506,
+        -0.39951092004776,
+        2.558126211166382
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 36,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 42,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 52,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 12,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 42,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 66,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 54,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 81,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 34
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 38,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 26,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 50,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 42,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 62,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 54,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 84,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 34
+      }
+    },
+    "294.0": {
+      "hand_geometry_delta_BU": 0.0,
+      "wrist_head_delta_BU": 0.0,
+      "wrist_transform_bound_at_radius_0p25_BU": 0.0,
+      "wrist_bend_deg": 19.866131125548176,
+      "base_wrist_bend_deg": 19.866131125548176,
+      "clavicle_rotation_deg": 3.5201989238640484e-06,
+      "upper_arm_rotation_deg": 3.5201989238640484e-06,
+      "forearm_rotation_deg": 0.0,
+      "clavicle_head_travel_BU": 0.0,
+      "shoulder_travel_BU": 0.0,
+      "shoulder_outboard_BU": 0.0,
+      "shoulder_forward_BU": 0.0,
+      "elbow_travel_BU": 0.0,
+      "elbow_vertical_BU": 0.0,
+      "baseline_elbow": [
+        0.6473644971847534,
+        -0.26287615299224854,
+        2.4374866485595703
+      ],
+      "new_elbow": [
+        0.6473644971847534,
+        -0.26287615299224854,
+        2.4374866485595703
+      ],
+      "baseline_shoulder": [
+        0.3777472674846649,
+        0.05067788064479828,
+        2.5574469566345215
+      ],
+      "new_shoulder": [
+        0.3777472674846649,
+        0.05067788064479828,
+        2.5574469566345215
+      ],
+      "baseline_wrist": [
+        0.2582400143146515,
+        -0.4288453459739685,
+        2.3495306968688965
+      ],
+      "new_wrist": [
+        0.2582400143146515,
+        -0.4288453459739685,
+        2.3495306968688965
+      ],
+      "base_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 30,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 36,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 50,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 6,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 44,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 68,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 45,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 71,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 32
+      },
+      "candidate_contacts": {
+        "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": 30,
+        "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": 36,
+        "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": 50,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": 6,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": 44,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": 68,
+        "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": 45,
+        "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": 71,
+        "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": 36,
+        "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": 32
+      }
+    }
+  },
+  "contacts": {
+    "Arm \u2022 bending loops.001 \u00d7 Face \u2022 cheek and jaw loops": {
+      "baseline_samples": 939,
+      "candidate_samples": 0,
+      "baseline_intervals": [
+        [
+          258.5,
+          260.53125
+        ],
+        [
+          261.375,
+          282.84375
+        ],
+        [
+          283.15625,
+          288.90625
+        ]
+      ],
+      "candidate_intervals": [],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 287.5,
+        "value": 70
+      },
+      "candidate_peak_triangle_pairs": null,
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 287.75,
+        "value": 0.07494709640741348
+      },
+      "candidate_peak_sampled_depth_BU": null,
+      "peak_depth_increase_BU": null
+    },
+    "Arm \u2022 bending loops.001 \u00d7 Fingerless palm.001": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1409,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 286.46875,
+        "value": 42
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 281.15625,
+        "value": 40
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 250.0,
+        "value": 0.04343266785144806
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 255.25,
+        "value": 0.04855440557003021
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 256.25,
+        "value": 0.01895487681031227
+      }
+    },
+    "Arm \u2022 bending loops.001 \u00d7 Glove \u2022 squared gauntlet.001": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1409,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 250.0,
+        "value": 36
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 250.0,
+        "value": 36
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 271.75,
+        "value": 0.10543461889028549
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 285.75,
+        "value": 0.1054345890879631
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 289.0,
+        "value": 0.018197663128376007
+      }
+    },
+    "Arm \u2022 bending loops.001 \u00d7 Hood \u2022 rolled throat 1": {
+      "baseline_samples": 1225,
+      "candidate_samples": 1175,
+      "baseline_intervals": [
+        [
+          252.0625,
+          290.3125
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          252.5625,
+          289.25
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 254.09375,
+        "value": 70
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 266.65625,
+        "value": 60
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 267.0,
+        "value": 0.13387107849121094
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 268.25,
+        "value": 0.12516559660434723
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 285.5,
+        "value": 0.0008787810802459717
+      }
+    },
+    "Arm \u2022 bending loops.001 \u00d7 Sleeve \u2022 folded cotton.001": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1409,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 285.59375,
+        "value": 110
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 283.34375,
+        "value": 104
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 291.0,
+        "value": 0.12273947894573212
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 291.25,
+        "value": 0.12258221954107285
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 251.5,
+        "value": 0.011402688920497894
+      }
+    },
+    "Arm \u2022 bending loops.001 \u00d7 Undershirt \u2022 fitted linen": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1409,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 286.46875,
+        "value": 66
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 267.5,
+        "value": 44
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 286.75,
+        "value": 0.10473723709583282
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 269.25,
+        "value": 0.08175875246524811
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 282.0,
+        "value": 0.007032863795757294
+      }
+    },
+    "Arm \u2022 bending loops.001 \u00d7 Vest \u2022 left leaf": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1409,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 253.8125,
+        "value": 82
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 270.65625,
+        "value": 72
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 290.25,
+        "value": 0.10705453902482986
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 268.25,
+        "value": 0.10360788553953171
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 268.25,
+        "value": 0.01999633014202118
+      }
+    },
+    "Glove \u2022 squared gauntlet.001 \u00d7 Fingerless palm.001": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1409,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 253.9375,
+        "value": 78
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 266.84375,
+        "value": 78
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 290.0,
+        "value": 0.07450985908508301
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 283.5,
+        "value": 0.07896952331066132
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 286.75,
+        "value": 0.015236832201480865
+      }
+    },
+    "Sleeve \u2022 folded cotton.001 \u00d7 Face \u2022 cheek and jaw loops": {
+      "baseline_samples": 964,
+      "candidate_samples": 0,
+      "baseline_intervals": [
+        [
+          258.3125,
+          286.53125
+        ],
+        [
+          287.0625,
+          288.90625
+        ]
+      ],
+      "candidate_intervals": [],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 268.375,
+        "value": 24
+      },
+      "candidate_peak_triangle_pairs": null,
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 267.5,
+        "value": 0.018701447173953056
+      },
+      "candidate_peak_sampled_depth_BU": null,
+      "peak_depth_increase_BU": null
+    },
+    "Sleeve \u2022 folded cotton.001 \u00d7 Glove \u2022 squared gauntlet.001": {
+      "baseline_samples": 414,
+      "candidate_samples": 553,
+      "baseline_intervals": [
+        [
+          250.0,
+          253.09375
+        ],
+        [
+          278.9375,
+          283.3125
+        ],
+        [
+          288.625,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          253.1875
+        ],
+        [
+          276.96875,
+          285.75
+        ],
+        [
+          288.78125,
+          294.0
+        ]
+      ],
+      "new_samples": 144,
+      "new_intervals": [
+        [
+          253.125,
+          253.1875
+        ],
+        [
+          276.96875,
+          278.90625
+        ],
+        [
+          283.34375,
+          285.75
+        ]
+      ],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 251.59375,
+        "value": 38
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 251.25,
+        "value": 38
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 291.0,
+        "value": 0.07747616618871689
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 291.25,
+        "value": 0.07967779040336609
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 251.25,
+        "value": 0.013045944273471832
+      }
+    },
+    "Sleeve \u2022 folded cotton.001 \u00d7 Hood \u2022 rolled throat 1": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1249,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          250.4375
+        ],
+        [
+          252.0625,
+          290.375
+        ],
+        [
+          293.8125,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 289.21875,
+        "value": 78
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 259.84375,
+        "value": 70
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 288.5,
+        "value": 0.1312904804944992
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 285.5,
+        "value": 0.12307455390691757
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 253.75,
+        "value": 0.0053337812423706055
+      }
+    },
+    "Sleeve \u2022 folded cotton.001 \u00d7 Undershirt \u2022 fitted linen": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1409,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 286.5,
+        "value": 66
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 271.75,
+        "value": 80
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 255.5,
+        "value": 0.14800170063972473
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 269.25,
+        "value": 0.1552555412054062
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 269.25,
+        "value": 0.031048297882080078
+      }
+    },
+    "Sleeve \u2022 folded cotton.001 \u00d7 Vest \u2022 left leaf": {
+      "baseline_samples": 1409,
+      "candidate_samples": 1409,
+      "baseline_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "candidate_intervals": [
+        [
+          250.0,
+          294.0
+        ]
+      ],
+      "new_samples": 0,
+      "new_intervals": [],
+      "baseline_peak_triangle_pairs": {
+        "scene_frame": 253.84375,
+        "value": 85
+      },
+      "candidate_peak_triangle_pairs": {
+        "scene_frame": 268.125,
+        "value": 84
+      },
+      "baseline_peak_sampled_depth_BU": {
+        "scene_frame": 290.25,
+        "value": 0.14380019903182983
+      },
+      "candidate_peak_sampled_depth_BU": {
+        "scene_frame": 294.0,
+        "value": 0.1257161647081375
+      },
+      "peak_depth_increase_BU": {
+        "scene_frame": 271.0,
+        "value": 0.009949609637260437
+      }
+    }
+  },
+  "methodology": "1/32 frame collision sweep including f250/f294. Counts use triangle BVH intersection and closed-mesh parity containment (-1). Depth uses parity-confirmed vertices, centroids and edge midpoints on a 1/4 frame grid; not continuous or volumetric. The two cream turned cuffs are leg meshes and are tested as frozen obstacles. The forearm-weighted squared gauntlet is tested as limb, not frozen as hand skin. Fingerless palm, glove digits and exposed digits including rounded thumb are all measured against the same frozen pose. Index-line graze is outside this audit."
+}

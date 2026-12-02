@@ -1,0 +1,56 @@
+[
+  {
+    "name": "profile",
+    "source_pixels": 35329,
+    "runtime_pixels": 35441,
+    "mask_IoU_at_half_alpha": 0.9556746898057313
+  },
+  {
+    "name": "three-quarter",
+    "source_pixels": 32000,
+    "runtime_pixels": 31265,
+    "mask_IoU_at_half_alpha": 0.9525029319177829
+  },
+  {
+    "name": "crank",
+    "source_pixels": 83850,
+    "runtime_pixels": 81440,
+    "mask_IoU_at_half_alpha": 0.9684176680044301
+  },
+  {
+    "name": "lure",
+    "source_pixels": 38675,
+    "runtime_pixels": 38464,
+    "mask_IoU_at_half_alpha": 0.9463817117480824
+  },
+  {
+    "name": "cast-f30",
+    "source_pixels": 59111,
+    "runtime_pixels": 59439,
+    "mask_IoU_at_half_alpha": 0.9938779285870462
+  },
+  {
+    "name": "cast-f31",
+    "source_pixels": 58758,
+    "runtime_pixels": 59148,
+    "mask_IoU_at_half_alpha": 0.992867284159286
+  },
+  {
+    "name": "reel-f90",
+    "source_pixels": 58887,
+    "runtime_pixels": 59319,
+    "mask_IoU_at_half_alpha": 0.9922135706340378
+  },
+  {
+    "name": "reel-f90-pad",
+    "source_pixels": 418781,
+    "runtime_pixels": 418660,
+    "mask_IoU_at_half_alpha": 0.9977361371199561
+  },
+  {
+    "name": "pull-f270-pad",
+    "source_pixels": 374570,
+    "runtime_pixels": 373347,
+    "mask_IoU_at_half_alpha": 0.9939614653510748
+  }
+]

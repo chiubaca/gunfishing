@@ -1,0 +1,89 @@
+{
+  "sources": {
+    "v3a": {
+      "asset_path": "source/rough-pull-v3/angler-minnow-rough-pull-v3a.blend",
+      "sha256": "724b70640a21275171c34dcc7a9db4cd6ac2c82baa838ba6d7a39774bff7a472"
+    },
+    "v3b": {
+      "asset_path": "source/rough-pull-v3b/angler-minnow-rough-pull-v3b.blend",
+      "sha256": "205c0a8fc8c58c5acbf12444f1848feab749aaf071a273b108c45cbbcd3bb1ad"
+    }
+  },
+  "panels_left_to_right": [
+    "Approved hand shape v3a",
+    "Clearance revision v3b"
+  ],
+  "encoding": "H.264/MP4 yuv420p, 24 fps, no audio",
+  "speed": 1,
+  "clips": {
+    "pull-v3b-matched-gameplay.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "d5bb3aa4632ed5c7db4ec1c77df67dbe9146693995256bea603df350653ed6fb",
+      "view": "gameplay",
+      "dimensions_px": [
+        1408,
+        626
+      ]
+    },
+    "pull-v3b-matched-palmar-close.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "600d5188c29d23f2a2dcb349ce81c5fa6b32539c629dffb8af71ac849433ab3a",
+      "view": "palmar-close",
+      "dimensions_px": [
+        1408,
+        672
+      ]
+    }
+  },
+  "sheets": {
+    "matched-clearance-phases.png": {
+      "sha256": "d2fc06f836362489666cd9a580c7fd0fd75bab29b9c3e6ffdbb5dfed2d6bf6f9",
+      "sections": [
+        {
+          "subject": "Elbow / cuff",
+          "view": "elbow-wide",
+          "scene_frames": [
+            262,
+            275,
+            280,
+            283
+          ]
+        },
+        {
+          "subject": "Bail",
+          "view": "dorsal",
+          "scene_frames": [
+            254.5,
+            255,
+            262,
+            287
+          ]
+        },
+        {
+          "subject": "Release",
+          "view": "underside",
+          "scene_frames": [
+            287,
+            288,
+            288.5,
+            289
+          ]
+        }
+      ]
+    }
+  }
+}

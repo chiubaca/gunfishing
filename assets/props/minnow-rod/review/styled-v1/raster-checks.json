@@ -1,0 +1,577 @@
+{
+  "mode": "RGBA",
+  "alpha_tests": {
+    "gameplay-filament-f001.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        498,
+        273,
+        726,
+        473
+      ],
+      "clear": 747387,
+      "partial_coverage": 1243,
+      "opaque": 170,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "most_common_nonzero_rgb": [
+        [
+          [
+            147,
+            132,
+            114
+          ],
+          45
+        ],
+        [
+          [
+            137,
+            124,
+            108
+          ],
+          45
+        ],
+        [
+          [
+            159,
+            142,
+            121
+          ],
+          41
+        ],
+        [
+          [
+            138,
+            125,
+            109
+          ],
+          36
+        ]
+      ],
+      "source_mask_sha256": "1253039f9cad645b8e0ff4b9b8a63f7688fca48a87b02a78ce5995ee01910381"
+    },
+    "gameplay-filament-f030.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        493,
+        168,
+        621,
+        439
+      ],
+      "clear": 747422,
+      "partial_coverage": 1230,
+      "opaque": 148,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "most_common_nonzero_rgb": [
+        [
+          [
+            155,
+            139,
+            119
+          ],
+          61
+        ],
+        [
+          [
+            154,
+            138,
+            118
+          ],
+          57
+        ],
+        [
+          [
+            159,
+            142,
+            121
+          ],
+          31
+        ],
+        [
+          [
+            160,
+            143,
+            122
+          ],
+          27
+        ]
+      ],
+      "source_mask_sha256": "6fe8fe021c1568481e3870450631360a3707ed0ff1de7c832f8ad449a44eaec9"
+    },
+    "gameplay-filament-f031.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        527,
+        254,
+        685,
+        478
+      ],
+      "clear": 747948,
+      "partial_coverage": 852,
+      "opaque": 0,
+      "alpha_min_max": [
+        0,
+        173
+      ],
+      "most_common_nonzero_rgb": [
+        [
+          [
+            133,
+            121,
+            106
+          ],
+          40
+        ],
+        [
+          [
+            142,
+            128,
+            111
+          ],
+          37
+        ],
+        [
+          [
+            132,
+            120,
+            105
+          ],
+          34
+        ],
+        [
+          [
+            131,
+            119,
+            105
+          ],
+          32
+        ]
+      ],
+      "source_mask_sha256": "f1a01fdd9d565340693b1a187b00f90da551a335a476c02e389965deed2ac13b"
+    },
+    "gameplay-filament-f081.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        486,
+        249,
+        664,
+        466
+      ],
+      "clear": 747913,
+      "partial_coverage": 887,
+      "opaque": 0,
+      "alpha_min_max": [
+        0,
+        173
+      ],
+      "most_common_nonzero_rgb": [
+        [
+          [
+            135,
+            122,
+            107
+          ],
+          46
+        ],
+        [
+          [
+            147,
+            132,
+            114
+          ],
+          31
+        ],
+        [
+          [
+            155,
+            139,
+            119
+          ],
+          30
+        ],
+        [
+          [
+            146,
+            131,
+            113
+          ],
+          29
+        ]
+      ],
+      "source_mask_sha256": "64d3b5c4a88a09ec992c11a4da2b5778440f49a9867cb0ff9ff8ab8873970f8f"
+    },
+    "gameplay-local-hang-f030.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": [
+        595,
+        168,
+        621,
+        218
+      ],
+      "clear": 748353,
+      "partial_coverage": 299,
+      "opaque": 148,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "most_common_nonzero_rgb": [
+        [
+          [
+            36,
+            113,
+            164
+          ],
+          22
+        ],
+        [
+          [
+            38,
+            136,
+            185
+          ],
+          16
+        ],
+        [
+          [
+            39,
+            137,
+            185
+          ],
+          15
+        ],
+        [
+          [
+            38,
+            137,
+            185
+          ],
+          15
+        ]
+      ],
+      "source_mask_sha256": "347b6eec503f4a65895c7a9fc3fd3597a2081e83549ae9c26898b7e01d1e0bb3"
+    },
+    "gameplay-local-hang-f031.png": {
+      "size": [
+        960,
+        780
+      ],
+      "bbox_top_left_right_bottom": null,
+      "clear": 748800,
+      "partial_coverage": 0,
+      "opaque": 0,
+      "alpha_min_max": [
+        0,
+        0
+      ],
+      "most_common_nonzero_rgb": [],
+      "source_mask_sha256": "0fe6cb642211ee7cd559db0959bf4e6d2b1188a004163f326e2cec1f337b1c59"
+    },
+    "profile-filament.png": {
+      "size": [
+        1344,
+        440
+      ],
+      "bbox_top_left_right_bottom": [
+        326,
+        131,
+        1280,
+        264
+      ],
+      "clear": 586157,
+      "partial_coverage": 4836,
+      "opaque": 367,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "most_common_nonzero_rgb": [
+        [
+          [
+            131,
+            119,
+            105
+          ],
+          1410
+        ],
+        [
+          [
+            131,
+            119,
+            104
+          ],
+          1227
+        ],
+        [
+          [
+            130,
+            118,
+            104
+          ],
+          693
+        ],
+        [
+          [
+            131,
+            118,
+            104
+          ],
+          134
+        ]
+      ],
+      "source_mask_sha256": "0dfdd1a9ebb727b8b120d8d606ddbb8219b6081c82a6f6352be0987c09e4bb55"
+    },
+    "profile-guides.png": {
+      "size": [
+        1344,
+        440
+      ],
+      "bbox_top_left_right_bottom": [
+        492,
+        109,
+        1281,
+        216
+      ],
+      "clear": 589651,
+      "partial_coverage": 927,
+      "opaque": 782,
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "most_common_nonzero_rgb": [
+        [
+          [
+            56,
+            57,
+            67
+          ],
+          284
+        ],
+        [
+          [
+            74,
+            73,
+            82
+          ],
+          112
+        ],
+        [
+          [
+            135,
+            90,
+            36
+          ],
+          104
+        ],
+        [
+          [
+            74,
+            74,
+            83
+          ],
+          102
+        ]
+      ],
+      "source_mask_sha256": "44f18f2a7dd00002ce70f5261a976cbfa8a5567e36a02e82672b1975e3d4b6e3"
+    }
+  },
+  "full_colour_still_samples": {
+    "reel-detail": {
+      "blue spool hub": {
+        "xy": [
+          216,
+          408
+        ],
+        "rgba": [
+          103,
+          199,
+          220,
+          255
+        ]
+      },
+      "bail gold": {
+        "xy": [
+          347,
+          372
+        ],
+        "rgba": [
+          251,
+          194,
+          99,
+          255
+        ]
+      },
+      "cork butt": {
+        "xy": [
+          685,
+          365
+        ],
+        "rgba": [
+          158,
+          115,
+          66,
+          255
+        ]
+      },
+      "dark knob face": {
+        "xy": [
+          289,
+          526
+        ],
+        "rgba": [
+          62,
+          45,
+          40,
+          255
+        ]
+      }
+    },
+    "reverse-grip-f090": {
+      "blue winding": {
+        "xy": [
+          381,
+          415
+        ],
+        "rgba": [
+          34,
+          119,
+          162,
+          255
+        ]
+      },
+      "dark glove": {
+        "xy": [
+          707,
+          443
+        ],
+        "rgba": [
+          53,
+          41,
+          45,
+          255
+        ]
+      },
+      "cork knob": {
+        "xy": [
+          565,
+          427
+        ],
+        "rgba": [
+          178,
+          128,
+          69,
+          255
+        ]
+      },
+      "cork grip": {
+        "xy": [
+          281,
+          432
+        ],
+        "rgba": [
+          169,
+          125,
+          72,
+          255
+        ]
+      }
+    },
+    "lure": {
+      "cream belly": {
+        "xy": [
+          281,
+          437
+        ],
+        "rgba": [
+          193,
+          180,
+          148,
+          255
+        ]
+      },
+      "blue side": {
+        "xy": [
+          338,
+          520
+        ],
+        "rgba": [
+          27,
+          108,
+          153,
+          255
+        ]
+      },
+      "gold hook": {
+        "xy": [
+          250,
+          581
+        ],
+        "rgba": [
+          184,
+          132,
+          55,
+          255
+        ]
+      }
+    },
+    "gameplay-f090": {
+      "cream shirt": {
+        "xy": [
+          447,
+          513
+        ],
+        "rgba": [
+          235,
+          201,
+          170,
+          255
+        ]
+      },
+      "navy shorts": {
+        "xy": [
+          466,
+          572
+        ],
+        "rgba": [
+          57,
+          70,
+          88,
+          255
+        ]
+      },
+      "glove": {
+        "xy": [
+          410,
+          485
+        ],
+        "rgba": [
+          70,
+          52,
+          52,
+          255
+        ]
+      }
+    }
+  }
+}

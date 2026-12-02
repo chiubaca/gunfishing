@@ -1,0 +1,6 @@
+assets/props/minnow-rod/preview/runtime-v2/cast-24fps.mp4
+stream|codec_name=h264|width=704|height=602|r_frame_rate=24/1|time_base=1/2400|nb_read_frames=61
+assets/props/minnow-rod/preview/runtime-v2/pull-24fps.mp4
+stream|codec_name=h264|width=704|height=1172|r_frame_rate=24/1|time_base=1/2400|nb_read_frames=59
+assets/props/minnow-rod/preview/runtime-v2/reel-24fps.mp4
+stream|codec_name=h264|width=704|height=1204|r_frame_rate=24/1|time_base=1/2400|nb_read_frames=144

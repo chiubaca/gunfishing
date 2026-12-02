@@ -1,0 +1,86 @@
+{
+  "sources": {
+    "v3a | Approved grip": {
+      "asset_path": "source/rough-pull-v3/angler-minnow-rough-pull-v3a.blend",
+      "sha256": "724b70640a21275171c34dcc7a9db4cd6ac2c82baa838ba6d7a39774bff7a472"
+    },
+    "v3c | Shoulder study": {
+      "asset_path": "source/rough-pull-v3c/angler-minnow-rough-pull-v3c-study.blend",
+      "sha256": "49258f789a2c78b0bbd63a7462225057d08adccfbe5b66730c57c3da234f09fa"
+    }
+  },
+  "panels_left_to_right_and_rows_top_to_bottom": [
+    "v3a | Approved grip",
+    "v3c | Shoulder study"
+  ],
+  "encoding": "H.264/MP4 yuv420p, 24 fps, no audio",
+  "speed": 1,
+  "clips": {
+    "pull-v3c-matched-gameplay.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "da62656eb348bb0feb364d809f97e46f60d2c753c22f8f315c72cb9bef46533c",
+      "view": "gameplay",
+      "camera_note": "Original gameplay camera | full frame",
+      "dimensions_px": [
+        1408,
+        640
+      ]
+    },
+    "pull-v3c-matched-palmar-close.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "cb26838bafe827966751b777dacae4caff08efdc60cae579d59f919110c07147",
+      "view": "palmar-close",
+      "camera_note": "Original palmar camera | left glove + rod/reel/line only",
+      "dimensions_px": [
+        1408,
+        686
+      ]
+    }
+  },
+  "review_sheets": {
+    "matched-shoulder-phases.png": {
+      "sha256": "50d5280ac15a257308204fd0a7c506deb5be5795dc7cc23047ff5beff205a829",
+      "view": "shoulder",
+      "camera_note": "Full character and gear | Left cheek, rolled hood and bending elbow",
+      "dimensions_px": [
+        1790,
+        1706
+      ],
+      "scene_frames": [
+        255,
+        262,
+        270,
+        280,
+        287,
+        289
+      ]
+    },
+    "matched-palmar-close-phases.png": {
+      "sha256": "6c581809ef23ce42ca26f167462b65ed26a4249135e0ef92d3eab4aff63402e3",
+      "view": "palmar-close",
+      "camera_note": "Render isolation | Left glove, rod, line and reel only",
+      "dimensions_px": [
+        1312,
+        1110
+      ],
+      "scene_frames": [
+        252,
+        288
+      ]
+    }
+  }
+}

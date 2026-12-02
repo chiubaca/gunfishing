@@ -1,0 +1,1110 @@
+{
+  "assets/props/minnow-rod/export/runtime-v1/minnow-rod.glb": {
+    "nodes": 41,
+    "scenes": 1,
+    "roots": [
+      "Minnow | palm origin"
+    ],
+    "triangles": {
+      "rod": 1953
+    },
+    "material_mesh_counts": {
+      "Minnow v1 | illustrated pigments": 24,
+      "Minnow v1 | guide graphite": 10,
+      "Minnow v1 | warm hardware": 3,
+      "Minnow v1 | opaque filament": 2
+    },
+    "morphs": {},
+    "animations": [],
+    "influence_histogram": {},
+    "max_weight_sum_error": 0.0,
+    "weights_range": null,
+    "skins": [],
+    "rod": {
+      "Bail hinge +1": {
+        "triangles": 20,
+        "chain": [
+          "Minnow | palm origin",
+          "Bail hinge +1"
+        ]
+      },
+      "Bail hinge -1": {
+        "triangles": 20,
+        "chain": [
+          "Minnow | palm origin",
+          "Bail hinge -1"
+        ]
+      },
+      "Blank | bowed taper": {
+        "triangles": 288,
+        "chain": [
+          "Minnow | palm origin",
+          "Blank | bowed taper"
+        ]
+      },
+      "Butt cap": {
+        "triangles": 38,
+        "chain": [
+          "Minnow | palm origin",
+          "Butt cap"
+        ]
+      },
+      "Cork profile proxy": {
+        "triangles": 183,
+        "chain": [
+          "Minnow | palm origin",
+          "Cork profile proxy"
+        ]
+      },
+      "Crank axle": {
+        "triangles": 28,
+        "chain": [
+          "Minnow | palm origin",
+          "Crank axle"
+        ]
+      },
+      "Crank lever": {
+        "triangles": 44,
+        "chain": [
+          "Minnow | palm origin",
+          "Crank lever"
+        ]
+      },
+      "Exposed neck": {
+        "triangles": 8,
+        "chain": [
+          "Minnow | palm origin",
+          "Exposed neck"
+        ]
+      },
+      "External bail arch": {
+        "triangles": 68,
+        "chain": [
+          "Minnow | palm origin",
+          "External bail arch"
+        ]
+      },
+      "Forward ferrule": {
+        "triangles": 36,
+        "chain": [
+          "Minnow | palm origin",
+          "Forward ferrule"
+        ]
+      },
+      "Guide 1 | foot": {
+        "triangles": 8,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 1 | foot"
+        ]
+      },
+      "Guide 1 | open ring": {
+        "triangles": 72,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 1 | open ring"
+        ]
+      },
+      "Guide 1 | saddle": {
+        "triangles": 20,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 1 | saddle"
+        ]
+      },
+      "Guide 2 | foot": {
+        "triangles": 8,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 2 | foot"
+        ]
+      },
+      "Guide 2 | open ring": {
+        "triangles": 60,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 2 | open ring"
+        ]
+      },
+      "Guide 2 | saddle": {
+        "triangles": 20,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 2 | saddle"
+        ]
+      },
+      "Guide 3 | foot": {
+        "triangles": 8,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 3 | foot"
+        ]
+      },
+      "Guide 3 | open ring": {
+        "triangles": 48,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 3 | open ring"
+        ]
+      },
+      "Guide 3 | saddle": {
+        "triangles": 20,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 3 | saddle"
+        ]
+      },
+      "Guide 4 | foot": {
+        "triangles": 8,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 4 | foot"
+        ]
+      },
+      "Guide 4 | open ring": {
+        "triangles": 48,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 4 | open ring"
+        ]
+      },
+      "Guide 4 | saddle": {
+        "triangles": 20,
+        "chain": [
+          "Minnow | palm origin",
+          "Guide 4 | saddle"
+        ]
+      },
+      "Line | static drop": {
+        "triangles": 12,
+        "chain": [
+          "Minnow | palm origin",
+          "Hanging set | tip departure",
+          "Line | static drop"
+        ]
+      },
+      "Lure | dorsal fin": {
+        "triangles": 12,
+        "chain": [
+          "Minnow | palm origin",
+          "Hanging set | tip departure",
+          "Lure | dorsal fin"
+        ]
+      },
+      "Lure | eye proxy +1": {
+        "triangles": 8,
+        "chain": [
+          "Minnow | palm origin",
+          "Hanging set | tip departure",
+          "Lure | eye proxy +1"
+        ]
+      },
+      "Lure | eye proxy -1": {
+        "triangles": 8,
+        "chain": [
+          "Minnow | palm origin",
+          "Hanging set | tip departure",
+          "Lure | eye proxy -1"
+        ]
+      },
+      "Lure | forked tail": {
+        "triangles": 24,
+        "chain": [
+          "Minnow | palm origin",
+          "Hanging set | tip departure",
+          "Lure | forked tail"
+        ]
+      },
+      "Lure | nose eye": {
+        "triangles": 48,
+        "chain": [
+          "Minnow | palm origin",
+          "Hanging set | tip departure",
+          "Lure | nose eye"
+        ]
+      },
+      "Lure | plump fish proxy": {
+        "triangles": 92,
+        "chain": [
+          "Minnow | palm origin",
+          "Hanging set | tip departure",
+          "Lure | plump fish proxy"
+        ]
+      },
+      "Lure | single hook": {
+        "triangles": 50,
+        "chain": [
+          "Minnow | palm origin",
+          "Hanging set | tip departure",
+          "Lure | single hook"
+        ]
+      },
+      "Line | spool to tip guide": {
+        "triangles": 36,
+        "chain": [
+          "Minnow | palm origin",
+          "Line | spool to tip guide"
+        ]
+      },
+      "Rear collar": {
+        "triangles": 36,
+        "chain": [
+          "Minnow | palm origin",
+          "Rear collar"
+        ]
+      },
+      "Reel foot": {
+        "triangles": 20,
+        "chain": [
+          "Minnow | palm origin",
+          "Reel foot"
+        ]
+      },
+      "Reel housing": {
+        "triangles": 76,
+        "chain": [
+          "Minnow | palm origin",
+          "Reel housing"
+        ]
+      },
+      "Reel stem": {
+        "triangles": 26,
+        "chain": [
+          "Minnow | palm origin",
+          "Reel stem"
+        ]
+      },
+      "Ring seat": {
+        "triangles": 56,
+        "chain": [
+          "Minnow | palm origin",
+          "Ring seat"
+        ]
+      },
+      "Single winding knob": {
+        "triangles": 146,
+        "chain": [
+          "Minnow | palm origin",
+          "Single winding knob"
+        ]
+      },
+      "Spool | front hub": {
+        "triangles": 28,
+        "chain": [
+          "Minnow | palm origin",
+          "Spool | front hub"
+        ]
+      },
+      "Spool | stepped flange": {
+        "triangles": 202,
+        "chain": [
+          "Minnow | palm origin",
+          "Spool | stepped flange"
+        ]
+      }
+    },
+    "images": [
+      {
+        "name": "minnow-pigments",
+        "sha256": "b1e06974921cdede70fb7817a51c1b39a893659a864e6d382a0e507a0e48a552",
+        "size": [
+          1024,
+          832
+        ],
+        "alpha_range": [
+          255,
+          255
+        ]
+      }
+    ],
+    "forbidden_extension_pair": []
+  },
+  "assets/characters/angler-minnow-fishing/export/runtime-v1/angler-minnow-fishing.glb": {
+    "nodes": 208,
+    "scenes": 1,
+    "roots": [
+      "Angler | skeleton"
+    ],
+    "triangles": {
+      "rod": 1953,
+      "Angler": 17507
+    },
+    "material_mesh_counts": {
+      "Minnow v1 | illustrated pigments": 24,
+      "Minnow v1 | warm hardware": 3,
+      "Minnow v1 | opaque filament": 2,
+      "Minnow v1 | guide graphite": 10,
+      "Character • illustrated colour": 128
+    },
+    "morphs": {
+      "mesh_nodes": 18,
+      "targets": 66,
+      "with_normal": 66
+    },
+    "animations": [
+      {
+        "name": "Cast",
+        "channels": 95,
+        "sampler_key_counts": {
+          "1153": 68,
+          "2": 26,
+          "3": 1
+        }
+      },
+      {
+        "name": "Reel",
+        "channels": 95,
+        "sampler_key_counts": {
+          "577": 65,
+          "2": 30
+        }
+      },
+      {
+        "name": "Pull",
+        "channels": 95,
+        "sampler_key_counts": {
+          "3233": 79,
+          "2": 16
+        }
+      }
+    ],
+    "influence_histogram": {
+      "2": 2892,
+      "1": 30375,
+      "3": 36
+    },
+    "max_weight_sum_error": 0.0,
+    "weights_range": [
+      0.0,
+      1.0
+    ],
+    "skins": [
+      30
+    ],
+    "rod": {
+      "Bail hinge +1.001": {
+        "triangles": 20,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Bail hinge +1.001"
+        ]
+      },
+      "Bail hinge -1.001": {
+        "triangles": 20,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Bail hinge -1.001"
+        ]
+      },
+      "Blank | bowed taper.001": {
+        "triangles": 288,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Blank | bowed taper.001"
+        ]
+      },
+      "Butt cap.001": {
+        "triangles": 38,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Butt cap.001"
+        ]
+      },
+      "Cork profile proxy.001": {
+        "triangles": 183,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Cork profile proxy.001"
+        ]
+      },
+      "Crank axle.001": {
+        "triangles": 28,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Crank axle.001"
+        ]
+      },
+      "Exposed neck.001": {
+        "triangles": 8,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Exposed neck.001"
+        ]
+      },
+      "External bail arch.001": {
+        "triangles": 68,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "External bail arch.001"
+        ]
+      },
+      "Forward ferrule.001": {
+        "triangles": 36,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Forward ferrule.001"
+        ]
+      },
+      "Line | static drop.001": {
+        "triangles": 12,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Hanging set | tip departure.001",
+          "Runtime | local drop/lure visibility",
+          "Line | static drop.001"
+        ]
+      },
+      "Lure | dorsal fin.001": {
+        "triangles": 12,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Hanging set | tip departure.001",
+          "Runtime | local drop/lure visibility",
+          "Lure | dorsal fin.001"
+        ]
+      },
+      "Lure | eye proxy +1.001": {
+        "triangles": 8,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Hanging set | tip departure.001",
+          "Runtime | local drop/lure visibility",
+          "Lure | eye proxy +1.001"
+        ]
+      },
+      "Lure | eye proxy -1.001": {
+        "triangles": 8,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Hanging set | tip departure.001",
+          "Runtime | local drop/lure visibility",
+          "Lure | eye proxy -1.001"
+        ]
+      },
+      "Lure | forked tail.001": {
+        "triangles": 24,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Hanging set | tip departure.001",
+          "Runtime | local drop/lure visibility",
+          "Lure | forked tail.001"
+        ]
+      },
+      "Lure | nose eye.001": {
+        "triangles": 48,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Hanging set | tip departure.001",
+          "Runtime | local drop/lure visibility",
+          "Lure | nose eye.001"
+        ]
+      },
+      "Lure | plump fish proxy.001": {
+        "triangles": 92,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Hanging set | tip departure.001",
+          "Runtime | local drop/lure visibility",
+          "Lure | plump fish proxy.001"
+        ]
+      },
+      "Lure | single hook.001": {
+        "triangles": 50,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Hanging set | tip departure.001",
+          "Runtime | local drop/lure visibility",
+          "Lure | single hook.001"
+        ]
+      },
+      "Line | spool to tip guide.001": {
+        "triangles": 36,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Line | spool to tip guide.001"
+        ]
+      },
+      "Crank lever.001": {
+        "triangles": 44,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Crank at actual axle",
+          "Crank lever.001"
+        ]
+      },
+      "Single winding knob.001": {
+        "triangles": 146,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Crank at actual axle",
+          "Minnow rough | Knob bearing",
+          "Single winding knob.001"
+        ]
+      },
+      "Guide 1 | foot.001": {
+        "triangles": 8,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 1",
+          "Guide 1 | foot.001"
+        ]
+      },
+      "Guide 1 | open ring.001": {
+        "triangles": 72,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 1",
+          "Guide 1 | open ring.001"
+        ]
+      },
+      "Guide 1 | saddle.001": {
+        "triangles": 20,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 1",
+          "Guide 1 | saddle.001"
+        ]
+      },
+      "Guide 2 | foot.001": {
+        "triangles": 8,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 2",
+          "Guide 2 | foot.001"
+        ]
+      },
+      "Guide 2 | open ring.001": {
+        "triangles": 60,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 2",
+          "Guide 2 | open ring.001"
+        ]
+      },
+      "Guide 2 | saddle.001": {
+        "triangles": 20,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 2",
+          "Guide 2 | saddle.001"
+        ]
+      },
+      "Guide 3 | foot.001": {
+        "triangles": 8,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 3",
+          "Guide 3 | foot.001"
+        ]
+      },
+      "Guide 3 | open ring.001": {
+        "triangles": 48,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 3",
+          "Guide 3 | open ring.001"
+        ]
+      },
+      "Guide 3 | saddle.001": {
+        "triangles": 20,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 3",
+          "Guide 3 | saddle.001"
+        ]
+      },
+      "Guide 4 | foot.001": {
+        "triangles": 8,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 4",
+          "Guide 4 | foot.001"
+        ]
+      },
+      "Guide 4 | open ring.001": {
+        "triangles": 48,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 4",
+          "Guide 4 | open ring.001"
+        ]
+      },
+      "Guide 4 | saddle.001": {
+        "triangles": 20,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Minnow rough | Flex guide 4",
+          "Guide 4 | saddle.001"
+        ]
+      },
+      "Rear collar.001": {
+        "triangles": 36,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Rear collar.001"
+        ]
+      },
+      "Reel foot.001": {
+        "triangles": 20,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Reel foot.001"
+        ]
+      },
+      "Reel housing.001": {
+        "triangles": 76,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Reel housing.001"
+        ]
+      },
+      "Reel stem.001": {
+        "triangles": 26,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Reel stem.001"
+        ]
+      },
+      "Ring seat.001": {
+        "triangles": 56,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Ring seat.001"
+        ]
+      },
+      "Spool | front hub.001": {
+        "triangles": 28,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Spool | front hub.001"
+        ]
+      },
+      "Spool | stepped flange.001": {
+        "triangles": 202,
+        "chain": [
+          "Angler | skeleton",
+          "root",
+          "hips",
+          "spine",
+          "chest",
+          "clavicle.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "Rod | grip socket",
+          "Minnow | fit-v3 attachment offset",
+          "Spool | stepped flange.001"
+        ]
+      }
+    },
+    "images": [
+      {
+        "name": "finish",
+        "sha256": "558860e3ac2e8f165333771c803a709e45015e303e44a1008c48cf6b7e578031",
+        "size": [
+          4096,
+          4096
+        ],
+        "alpha_range": [
+          255,
+          255
+        ]
+      },
+      {
+        "name": "minnow-pigments",
+        "sha256": "b1e06974921cdede70fb7817a51c1b39a893659a864e6d382a0e507a0e48a552",
+        "size": [
+          1024,
+          832
+        ],
+        "alpha_range": [
+          255,
+          255
+        ]
+      }
+    ],
+    "forbidden_extension_pair": [
+      "Character • illustrated colour"
+    ]
+  }
+}

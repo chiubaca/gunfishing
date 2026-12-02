@@ -1,0 +1,12 @@
+# Pull v3d — approval and correction scope
+
+The user approved keeping v3c’s outward left elbow and rounded thumb, preserving the two splice poses, and allowing the rolled hood to compress locally under the sleeve during Pull only. This is not approval of the visible seam, existing wrist drift, or a finished clip.
+
+Shape/motion reference: `source/rough-pull-v3c/angler-minnow-rough-pull-v3c-study.blend` within this asset, SHA-256 `49258f789a2c78b0bbd63a7462225057d08adccfbe5b66730c57c3da234f09fa`. Use matched v3c gameplay and shoulder renders in `review/rough-pull-v3c/media/`. Contact baseline and sample windows: `review/rough-pull-v3c/integrated-checks/README.md`.
+
+Only the localized hood surface may yield at f250 and f294; **bone and hand poses** there must stay identical. Keep the visible collar volume everywhere the sleeve is not pressing. No change to topology, materials, rest pose, shared rig/socket, Cast or Reel. The wrist correction is an interpolation fix, not permission to choose another elbow pose, re-time the grip, or move the rod.
+
+**Subsequent sleeve authorization:** After reviewing the hood-only study, the user explicitly approved slight flattening of the upper sleeve where it presses against the rolled hood during Pull. This extends the fabric scope only: the two anchor poses and all approved arm/hand motion remain protected. Use the verified wrist base, `source/rough-pull-v3d/wrist-corrected-base.blend` (SHA-256 `f843ef3677de28b2472814941bbc3c1b345215dcc47fccd1915d4671c49e4db3`). Preserve sleeve volume away from contact and skin coverage; no cutting or hiding triangles. The hood-only study in `review/rough-pull-hood-compression/` is comparison evidence, not an accepted loaded shape. Judge the combined fabric in front, oblique, and both gameplay views, not just the side silhouette. No styling or runtime export approval.
+## Human decision after matched playback
+
+Asked whether to approve the **right-hand pressure study** for rough motion with the overlap documented, the user replied: **“Approved , I want all flaws documented”**. Freeze [that exact source](../../source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend), SHA-256 `815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e`. The [known-flaws register](KNOWN-FLAWS.md) is part of this checkpoint. This accepts the appearance of the rough Pull despite the failed loaded-garment clearance check. It does not waive checks for close-up use, approve Cast or styling, or sign off a runtime export.

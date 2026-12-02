@@ -1,0 +1,161 @@
+{
+  "meshStats": {
+    "solo": {
+      "rod": 1953,
+      "all": 1953,
+      "rodMaterials": 4
+    },
+    "eq": {
+      "rod": 1953,
+      "all": 19460,
+      "rodMaterials": 4
+    }
+  },
+  "jumps": [
+    {
+      "label": "Pull",
+      "t": 1.6770833730697632,
+      "scale": [
+        0,
+        0,
+        0
+      ],
+      "pressure": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "label": "Cast",
+      "t": 1.2499999,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pressure": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Cast",
+      "t": 1.25,
+      "scale": [
+        0,
+        0,
+        0
+      ],
+      "pressure": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Reel",
+      "t": 1.11,
+      "scale": [
+        0,
+        0,
+        0
+      ],
+      "pressure": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Cast",
+      "t": 0.7432,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pressure": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Pull",
+      "t": 2.329,
+      "scale": [
+        0,
+        0,
+        0
+      ],
+      "pressure": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Reel",
+      "t": 0.317,
+      "scale": [
+        0,
+        0,
+        0
+      ],
+      "pressure": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Cast",
+      "t": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "pressure": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Cast",
+      "t": 2.5,
+      "scale": [
+        0,
+        0,
+        0
+      ],
+      "pressure": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "seam": 0,
+  "characterMeshCount": 128,
+  "clips": [
+    [
+      "Cast",
+      2.5,
+      95
+    ],
+    [
+      "Reel",
+      1.5,
+      95
+    ],
+    [
+      "Pull",
+      2.4166667461395264,
+      95
+    ]
+  ]
+}

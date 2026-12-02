@@ -1,0 +1,34 @@
+Chrome/158.0.8127.36 http://100.123.70.76:8752/demos/angler-locomotion/movement-demo.html
+desktop-1440x900 WebGL2 {"lost":false,"error":0,"viewport":[1440,900],"buffer":[1440,900],"dpr":1}
+desktop-1440x900 layout ready {"coarse":false,"shown":["title","fishing-hud","fish-action","reset","sprint"],"issues":[],"targets":{"fish-action":[128,49,"5/5","false"],"reset":[160,38,"5/5",null],"sprint":[114,44,"5/5","true"]}}
+desktop-1440x900 ready {"fish-state":"At the casting mark","fish-score":"0 / 3 fish","fish-action-label":"Cast","gait":"Standing","speed":"0.00","sprint-status":"Move to sprint","mode":"ready","planted":false,"reel":0,"beacon":false}
+desktop-1440x900 cast {"fish-state":"Casting","fish-score":"0 / 3 fish","fish-action-label":"Casting…","gait":"Planted","speed":"0.00","sprint-status":"Move to sprint","mode":"cast","planted":true,"reel":0,"beacon":false}
+desktop-1440x900 waiting {"fish-state":"Watch the float","fish-score":"0 / 3 fish","fish-action-label":"Waiting…","gait":"Planted","speed":"0.00","sprint-status":"Move to sprint","mode":"waiting","planted":true,"reel":0,"beacon":false}
+desktop-1440x900 bite (miss attempt) {"fish-state":"Bite!","fish-score":"0 / 3 fish","fish-action-label":"Pull!","gait":"Planted","speed":"0.00","sprint-status":"Move to sprint","mode":"bite","planted":true,"reel":0,"beacon":true}
+desktop-1440x900 miss {"fish-state":"The bite slipped away","fish-score":"0 / 3 fish","fish-action-label":"Cast","gait":"Standing","speed":"0.00","sprint-status":"Move to sprint","mode":"ready","planted":false,"reel":0,"beacon":false}
+desktop-1440x900 layout bite {"coarse":false,"shown":["title","fishing-hud","fish-action","fish-cancel","reset"],"issues":[],"targets":{"fish-action":[128,49,"5/5","false"],"fish-cancel":[71,49,"5/5",null],"reset":[160,38,"5/5",null]}}
+desktop-1440x900 bite {"fish-state":"Bite!","fish-score":"0 / 3 fish","fish-action-label":"Pull!","gait":"Planted","speed":"0.00","sprint-status":"Move to sprint","mode":"bite","planted":true,"reel":0,"beacon":true}
+desktop-1440x900 pull {"fish-state":"Hooked!","fish-score":"0 / 3 fish","fish-action-label":"Setting hook…","gait":"Planted","speed":"0.00","sprint-status":"Move to sprint","mode":"pull","planted":true,"reel":0,"beacon":true}
+desktop-1440x900 layout reel {"coarse":false,"shown":["title","fishing-hud","fish-action","fish-cancel","reset"],"issues":[],"targets":{"fish-action":[128,49,"5/5","false"],"fish-cancel":[71,49,"5/5",null],"reset":[160,38,"5/5",null]}}
+desktop-1440x900 reel start {"fish-state":"Reel it in","fish-score":"0 / 3 fish","fish-action-label":"Reel","gait":"Planted","speed":"0.00","sprint-status":"Move to sprint","mode":"reel","planted":true,"reel":0,"beacon":false}
+desktop-1440x900 reel after one input {"fish-state":"Reel it in","fish-score":"0 / 3 fish","fish-action-label":"Reel","gait":"Planted","speed":"0.00","sprint-status":"Move to sprint","mode":"reel","planted":true,"reel":1,"beacon":false}
+desktop-1440x900 landing {"fish-state":"Coming ashore","fish-score":"0 / 3 fish","fish-action-label":"Landing…","gait":"Planted","speed":"0.00","sprint-status":"Move to sprint","mode":"landing","planted":true,"reel":4,"beacon":false}
+desktop-1440x900 catch {"fish-state":"Fish landed!","fish-score":"1 / 3 fish","fish-action-label":"Cast again","gait":"Standing","speed":"0.00","sprint-status":"Move to sprint","mode":"ready","planted":false,"reel":4,"beacon":false}
+desktop-1440x900 WebGL2 {"lost":false,"error":0,"viewport":[1440,900],"buffer":[1440,900],"dpr":1}
+desktop-1440x900 catch {"fish-state":"Fish landed!","fish-score":"2 / 3 fish","fish-action-label":"Cast again","gait":"Standing","speed":"0.00","sprint-status":"Move to sprint","mode":"ready","planted":false,"reel":4,"beacon":false}
+desktop-1440x900 WebGL2 {"lost":false,"error":0,"viewport":[1440,900],"buffer":[1440,900],"dpr":1}
+desktop-1440x900 catch {"fish-state":"Goal met — three fish!","fish-score":"3 fish · Goal met","fish-action-label":"Cast again","gait":"Standing","speed":"0.00","sprint-status":"Move to sprint","mode":"ready","planted":false,"reel":4,"beacon":false}
+desktop-1440x900 WebGL2 {"lost":false,"error":0,"viewport":[1440,900],"buffer":[1440,900],"dpr":1}
+desktop-1440x900 catch {"fish-state":"Fish landed!","fish-score":"4 fish · Goal met","fish-action-label":"Cast again","gait":"Standing","speed":"0.00","sprint-status":"Move to sprint","mode":"ready","planted":false,"reel":4,"beacon":false}
+desktop-1440x900 WebGL2 {"lost":false,"error":0,"viewport":[1440,900],"buffer":[1440,900],"dpr":1}
+desktop-1440x900 cancelled {"fish-state":"Cast cancelled","fish-score":"4 fish · Goal met","fish-action-label":"Cast again","gait":"Standing","speed":"0.00","sprint-status":"Move to sprint","mode":"ready","planted":false,"reel":4,"beacon":false}
+desktop-1440x900 walk {"fish-state":"Cast cancelled","fish-score":"4 fish · Goal met","fish-action-label":"Cast again","gait":"Walk","speed":"1.78","sprint-status":"Ready","mode":"ready","planted":false,"reel":4,"beacon":false}
+desktop-1440x900 run {"fish-state":"Cast cancelled","fish-score":"4 fish · Goal met","fish-action-label":"Cast again","gait":"Run","speed":"4.20","sprint-status":"Ready","mode":"ready","planted":false,"reel":4,"beacon":false}
+desktop-1440x900 sprint {"fish-state":"Cast cancelled","fish-score":"4 fish · Goal met","fish-action-label":"Cast again","gait":"Sprint","speed":"8.48","sprint-status":"Burst","mode":"ready","planted":false,"reel":4,"beacon":true}
+desktop-1440x900 reset {"fish-state":"At the casting mark","fish-score":"0 / 3 fish","fish-action-label":"Cast","gait":"Standing","speed":"0.00","sprint-status":"Move to sprint","mode":"ready","planted":false,"reel":4,"beacon":true}
+desktop-1440x900 layout reset {"coarse":false,"shown":["title","fishing-hud","fish-action","reset","sprint"],"issues":[],"targets":{"fish-action":[128,49,"5/5","false"],"reset":[160,38,"5/5",null],"sprint":[114,44,"5/5","true"]}}
+desktop-1440x900 WebGL2 {"lost":false,"error":0,"viewport":[1440,900],"buffer":[1440,900],"dpr":1}
+desktop-1440x900 PASS true
+desktop-1440x900 assets [[200,"http://100.123.70.76:8752/demos/angler-locomotion/movement-demo.html"],[200,"http://100.123.70.76:8752/assets/movement-demo-B6vBoKev.css"],[200,"http://100.123.70.76:8752/assets/movement-demo-Cbh5jeHS.js"],[200,"http://100.123.70.76:8752/assets/GLTFLoader-CIjO9zzx.js"],[200,"http://100.123.70.76:8752/assets/angler-locomotion-rnKTNv_G.glb"],[200,"blob:http://100.123.70.76:8752/c4eb1c05-7678-4abc-a5b8-71b562e59a3d"],[200,"http://100.123.70.76:8752/assets/angler-minnow-fishing-CtoD-O_k.glb"],[200,"blob:http://100.123.70.76:8752/ac178824-cc65-4fdc-95ed-65d7032c1315"],[200,"blob:http://100.123.70.76:8752/d1d28eeb-8348-418e-8ffd-8e6ec5bfc032"]]
+desktop-1440x900 errors/warnings []
+desktop-1440x900 layout/input issues []

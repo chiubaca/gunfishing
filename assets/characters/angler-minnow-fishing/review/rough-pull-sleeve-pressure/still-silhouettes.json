@@ -1,0 +1,611 @@
+{
+  "resolution": [
+    704,
+    572
+  ],
+  "alpha_threshold": 128,
+  "views": {
+    "front": {
+      "250": {
+        "wrist_base": {
+          "xor_px": 26,
+          "reference_coverage_px": 291894,
+          "added_px": 26,
+          "removed_px": 0,
+          "xor_bbox_xyxy": [
+            606,
+            172,
+            665,
+            212
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 291920,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": true
+        }
+      },
+      "254": {
+        "wrist_base": {
+          "xor_px": 61,
+          "reference_coverage_px": 301694,
+          "added_px": 61,
+          "removed_px": 0,
+          "xor_bbox_xyxy": [
+            599,
+            182,
+            651,
+            207
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 9,
+          "reference_coverage_px": 301758,
+          "added_px": 3,
+          "removed_px": 6,
+          "xor_bbox_xyxy": [
+            599,
+            181,
+            651,
+            207
+          ],
+          "identical_RGBA": false
+        }
+      },
+      "259": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 338087,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 338087,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "270": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 333866,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 333866,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "280": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 335364,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 335364,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "287": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 328425,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 328425,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "294": {
+        "wrist_base": {
+          "xor_px": 74,
+          "reference_coverage_px": 322267,
+          "added_px": 71,
+          "removed_px": 3,
+          "xor_bbox_xyxy": [
+            575,
+            191,
+            645,
+            242
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 322335,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": true
+        }
+      }
+    },
+    "oblique": {
+      "250": {
+        "wrist_base": {
+          "xor_px": 1,
+          "reference_coverage_px": 31310,
+          "added_px": 0,
+          "removed_px": 1,
+          "xor_bbox_xyxy": [
+            349,
+            325,
+            350,
+            326
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 31309,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": true
+        }
+      },
+      "254": {
+        "wrist_base": {
+          "xor_px": 2,
+          "reference_coverage_px": 31527,
+          "added_px": 0,
+          "removed_px": 2,
+          "xor_bbox_xyxy": [
+            351,
+            327,
+            353,
+            329
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 2,
+          "reference_coverage_px": 31527,
+          "added_px": 0,
+          "removed_px": 2,
+          "xor_bbox_xyxy": [
+            351,
+            327,
+            353,
+            329
+          ],
+          "identical_RGBA": false
+        }
+      },
+      "259": {
+        "wrist_base": {
+          "xor_px": 1,
+          "reference_coverage_px": 31302,
+          "added_px": 1,
+          "removed_px": 0,
+          "xor_bbox_xyxy": [
+            301,
+            325,
+            302,
+            326
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 1,
+          "reference_coverage_px": 31304,
+          "added_px": 0,
+          "removed_px": 1,
+          "xor_bbox_xyxy": [
+            304,
+            324,
+            305,
+            325
+          ],
+          "identical_RGBA": false
+        }
+      },
+      "270": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 31374,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 31374,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "280": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 31452,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 31452,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "287": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 31451,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 31451,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "294": {
+        "wrist_base": {
+          "xor_px": 3,
+          "reference_coverage_px": 31723,
+          "added_px": 3,
+          "removed_px": 0,
+          "xor_bbox_xyxy": [
+            330,
+            316,
+            337,
+            319
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 31726,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": true
+        }
+      }
+    },
+    "06-gameplay": {
+      "250": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 46325,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 46325,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": true
+        }
+      },
+      "254": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 45982,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 45982,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "259": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 46350,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 46350,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "270": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 46681,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 46681,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "280": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 46344,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 46344,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "287": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 46636,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 46636,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "294": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 46782,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 46782,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": true
+        }
+      }
+    },
+    "v3-gameplay": {
+      "250": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 49218,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 49218,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": true
+        }
+      },
+      "254": {
+        "wrist_base": {
+          "xor_px": 1,
+          "reference_coverage_px": 49211,
+          "added_px": 1,
+          "removed_px": 0,
+          "xor_bbox_xyxy": [
+            319,
+            261,
+            320,
+            262
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 1,
+          "reference_coverage_px": 49211,
+          "added_px": 1,
+          "removed_px": 0,
+          "xor_bbox_xyxy": [
+            319,
+            261,
+            320,
+            262
+          ],
+          "identical_RGBA": false
+        }
+      },
+      "259": {
+        "wrist_base": {
+          "xor_px": 4,
+          "reference_coverage_px": 48958,
+          "added_px": 0,
+          "removed_px": 4,
+          "xor_bbox_xyxy": [
+            245,
+            230,
+            248,
+            232
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 2,
+          "reference_coverage_px": 48956,
+          "added_px": 0,
+          "removed_px": 2,
+          "xor_bbox_xyxy": [
+            247,
+            230,
+            248,
+            232
+          ],
+          "identical_RGBA": false
+        }
+      },
+      "270": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 48134,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 48134,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        }
+      },
+      "280": {
+        "wrist_base": {
+          "xor_px": 4,
+          "reference_coverage_px": 48370,
+          "added_px": 0,
+          "removed_px": 4,
+          "xor_bbox_xyxy": [
+            240,
+            232,
+            242,
+            235
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 5,
+          "reference_coverage_px": 48367,
+          "added_px": 2,
+          "removed_px": 3,
+          "xor_bbox_xyxy": [
+            239,
+            231,
+            242,
+            235
+          ],
+          "identical_RGBA": false
+        }
+      },
+      "287": {
+        "wrist_base": {
+          "xor_px": 4,
+          "reference_coverage_px": 49059,
+          "added_px": 0,
+          "removed_px": 4,
+          "xor_bbox_xyxy": [
+            252,
+            225,
+            254,
+            228
+          ],
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 4,
+          "reference_coverage_px": 49059,
+          "added_px": 0,
+          "removed_px": 4,
+          "xor_bbox_xyxy": [
+            252,
+            225,
+            254,
+            228
+          ],
+          "identical_RGBA": false
+        }
+      },
+      "294": {
+        "wrist_base": {
+          "xor_px": 0,
+          "reference_coverage_px": 48900,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": false
+        },
+        "hood_only_study": {
+          "xor_px": 0,
+          "reference_coverage_px": 48900,
+          "added_px": 0,
+          "removed_px": 0,
+          "xor_bbox_xyxy": null,
+          "identical_RGBA": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "simulated_outer_keys_in_scene_time": [
+    [
+      "upper_arm.L",
+      3,
+      247.5,
+      0.018
+    ],
+    [
+      "forearm.L",
+      2,
+      248,
+      -0.023
+    ],
+    [
+      "forearm.L",
+      1,
+      297,
+      0.017
+    ],
+    [
+      "hand.L",
+      0,
+      300,
+      -0.02
+    ]
+  ],
+  "outside_evaluation_sample_count": 114,
+  "unmodified_v2_outer_curves_sha256": "5781722db7b1d6afe6890178926a2e50350200a7ae8eb0f94656d1e82384c423",
+  "modified_copy_outer_curves_before_sha256": "477e0f42eb34527d5412bd7ddf62670c7a8e20dfcd848fce9acdf420753174bc",
+  "modified_copy_outer_curves_after_sha256": "477e0f42eb34527d5412bd7ddf62670c7a8e20dfcd848fce9acdf420753174bc",
+  "modified_copy_outer_poses_and_eval_hand_meshes_before_sha256": "cb74705e7b943fbc6e1355c1b459045f97e6788bcd77a0aabddb6f1d2ad12425",
+  "modified_copy_outer_poses_and_eval_hand_meshes_after_sha256": "cb74705e7b943fbc6e1355c1b459045f97e6788bcd77a0aabddb6f1d2ad12425",
+  "pass": true
+}

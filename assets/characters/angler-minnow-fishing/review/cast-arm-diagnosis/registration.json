@@ -1,0 +1,1936 @@
+{
+  "screenshot_sha256": "62e1ffaf23edc2cbdba7e69cc75e664c27e340f8bc2ea0659afd913e460a115d",
+  "video_sha256": "08737600ee02c3fdfbe7db4fcd6db9bfa8b2d61180799a25909223f222613999",
+  "screenshot_size": [
+    1568,
+    731
+  ],
+  "screenshot_content_box": [
+    334,
+    0,
+    1234,
+    731
+  ],
+  "decoded_size": [
+    704,
+    572
+  ],
+  "decoded_frame_count": 61,
+  "body_roi_content_pixels": [
+    280,
+    270,
+    725,
+    699
+  ],
+  "arm_roi_content_pixels": [
+    391,
+    432,
+    551,
+    552
+  ],
+  "image_sampling": "bilinear, pixel-center, no intensity normalization; fit dx,dy,scale-x,scale-y within +/-8 px, +/-2.5%",
+  "best_scene_frame": 42,
+  "top_8_scene_frames_per_frame_fit_body_rmse": [
+    42,
+    41,
+    43,
+    40,
+    33,
+    39,
+    44,
+    34
+  ],
+  "all_frames": [
+    {
+      "scene_frame": 1,
+      "decode_index": 0,
+      "pts_s": 0.0,
+      "fit_dx_dy_dsx_dsy": [
+        3.5831376616949946,
+        0.4998760751067014,
+        -0.02499999999983481,
+        -0.004032392782796411
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.859412451657223,
+        "rmse_luma_8bit": 22.26912524111476
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.177638532003469,
+        "rmse_luma_8bit": 22.81657503402251
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.847621534390345,
+        "rmse_luma_8bit": 34.39691789475996
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.314346879599198,
+        "rmse_luma_8bit": 12.661718502333564
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.14111403892593,
+        "rmse_luma_8bit": 22.76413599752126
+      }
+    },
+    {
+      "scene_frame": 2,
+      "decode_index": 1,
+      "pts_s": 0.041666666666666664,
+      "fit_dx_dy_dsx_dsy": [
+        3.884725903624707,
+        -0.26229706297821187,
+        -0.024999999999996202,
+        -0.0006884228370839068
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.825471055077758,
+        "rmse_luma_8bit": 22.23282618516104
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.162896138403593,
+        "rmse_luma_8bit": 22.803783415871262
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.91420472280824,
+        "rmse_luma_8bit": 34.52917690979748
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.297082057072154,
+        "rmse_luma_8bit": 12.64508651228319
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.128375186702705,
+        "rmse_luma_8bit": 22.755972138487863
+      }
+    },
+    {
+      "scene_frame": 3,
+      "decode_index": 2,
+      "pts_s": 0.08333333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        3.2187431218007383,
+        0.13993364045806145,
+        -0.024999999999999998,
+        -0.0017735589880674913
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.859419030760689,
+        "rmse_luma_8bit": 22.266341464426894
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.165776190571442,
+        "rmse_luma_8bit": 22.77895760984001
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.04375904669379,
+        "rmse_luma_8bit": 34.77693807115094
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.290687107475909,
+        "rmse_luma_8bit": 12.61551313924316
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.131562971174183,
+        "rmse_luma_8bit": 22.730733147569772
+      }
+    },
+    {
+      "scene_frame": 4,
+      "decode_index": 3,
+      "pts_s": 0.125,
+      "fit_dx_dy_dsx_dsy": [
+        4.194930496398762,
+        0.5264751877344512,
+        -0.024999999999999894,
+        0.0002043967280550712
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.745877155805912,
+        "rmse_luma_8bit": 21.961621662143802
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.093457110897614,
+        "rmse_luma_8bit": 22.594258998118494
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.840082742739995,
+        "rmse_luma_8bit": 34.372175314010185
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.2610390888537015,
+        "rmse_luma_8bit": 12.501095165801805
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.062589574958317,
+        "rmse_luma_8bit": 22.549367817362434
+      }
+    },
+    {
+      "scene_frame": 5,
+      "decode_index": 4,
+      "pts_s": 0.16666666666666666,
+      "fit_dx_dy_dsx_dsy": [
+        3.9624897856305026,
+        1.2864237474457214,
+        -0.02499999999999997,
+        -0.004259952579027387
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.595898157501313,
+        "rmse_luma_8bit": 21.629809372588472
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.005885809567829,
+        "rmse_luma_8bit": 22.372041189118796
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.147368590109377,
+        "rmse_luma_8bit": 33.21650507940109
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.239209440866064,
+        "rmse_luma_8bit": 12.374872474918165
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.972543759050989,
+        "rmse_luma_8bit": 22.318914269900418
+      }
+    },
+    {
+      "scene_frame": 6,
+      "decode_index": 5,
+      "pts_s": 0.20833333333333334,
+      "fit_dx_dy_dsx_dsy": [
+        4.2344014120357585,
+        1.8410093678265698,
+        -0.024999999999999887,
+        -0.006719015674646549
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.407678902190368,
+        "rmse_luma_8bit": 21.344211452426745
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.855123716465094,
+        "rmse_luma_8bit": 22.13718170249406
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 22.380230812351336,
+        "rmse_luma_8bit": 32.456038872940546
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.189506420923104,
+        "rmse_luma_8bit": 12.246677071132659
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.820462489444212,
+        "rmse_luma_8bit": 22.08030083082615
+      }
+    },
+    {
+      "scene_frame": 7,
+      "decode_index": 6,
+      "pts_s": 0.25,
+      "fit_dx_dy_dsx_dsy": [
+        4.335880075231172,
+        0.8095424530925731,
+        -0.024999999999999373,
+        -0.004564834211441769
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.37838398202413,
+        "rmse_luma_8bit": 21.303979011196343
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.799758989021987,
+        "rmse_luma_8bit": 22.04675295477971
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 22.24782722249891,
+        "rmse_luma_8bit": 32.118914455917476
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.173694391071539,
+        "rmse_luma_8bit": 12.199253339406152
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.762438068855628,
+        "rmse_luma_8bit": 21.985821954779578
+      }
+    },
+    {
+      "scene_frame": 8,
+      "decode_index": 7,
+      "pts_s": 0.2916666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        4.779294555052645,
+        1.5604520689395116,
+        -0.024999999999181302,
+        -0.00654991447865272
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.287591904858983,
+        "rmse_luma_8bit": 21.16718984637222
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.76421586210728,
+        "rmse_luma_8bit": 22.008697344213143
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 22.153097838730876,
+        "rmse_luma_8bit": 31.981577018529595
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.160986247541086,
+        "rmse_luma_8bit": 12.177796676002144
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.727555018724878,
+        "rmse_luma_8bit": 21.947465772077415
+      }
+    },
+    {
+      "scene_frame": 9,
+      "decode_index": 8,
+      "pts_s": 0.3333333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        4.488002219059879,
+        0.37197143091019186,
+        -0.024999999999931622,
+        -0.0028289473517893733
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.383186405251347,
+        "rmse_luma_8bit": 21.26170212647616
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.810430402750983,
+        "rmse_luma_8bit": 22.038024837712975
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 21.87403320816885,
+        "rmse_luma_8bit": 31.601243885751227
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.177504987197917,
+        "rmse_luma_8bit": 12.193411075877167
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.7774779178841,
+        "rmse_luma_8bit": 21.98312055259356
+      }
+    },
+    {
+      "scene_frame": 10,
+      "decode_index": 9,
+      "pts_s": 0.375,
+      "fit_dx_dy_dsx_dsy": [
+        5.1295301959331905,
+        0.4835257008521047,
+        -0.024999999990771557,
+        -0.0026391367845605466
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.406411441567915,
+        "rmse_luma_8bit": 21.255788883527725
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.875316327004118,
+        "rmse_luma_8bit": 22.106372316751386
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 21.525179678548998,
+        "rmse_luma_8bit": 30.922486321910835
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.186541739344096,
+        "rmse_luma_8bit": 12.226718532168576
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.843153224563572,
+        "rmse_luma_8bit": 22.051370291338046
+      }
+    },
+    {
+      "scene_frame": 11,
+      "decode_index": 10,
+      "pts_s": 0.4166666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        3.903962565256023,
+        0.015468554655323478,
+        -0.024999999999999325,
+        -0.001210756837769
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.681509778333181,
+        "rmse_luma_8bit": 21.77244762918196
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.050226328233713,
+        "rmse_luma_8bit": 22.436030609819085
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 21.67667874389815,
+        "rmse_luma_8bit": 31.31425734867828
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.235148953839472,
+        "rmse_luma_8bit": 12.398086427532034
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.014841081379885,
+        "rmse_luma_8bit": 22.383189449754745
+      }
+    },
+    {
+      "scene_frame": 12,
+      "decode_index": 11,
+      "pts_s": 0.4583333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        3.2242206083138965,
+        0.7746514364003577,
+        -0.02499999999999964,
+        -0.004727566300321787
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.843928470407356,
+        "rmse_luma_8bit": 22.028447278124776
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.147580656726173,
+        "rmse_luma_8bit": 22.568795614669902
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 21.264120579296012,
+        "rmse_luma_8bit": 30.780648889824356
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.260673875322037,
+        "rmse_luma_8bit": 12.46664037644354
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.117211264189146,
+        "rmse_luma_8bit": 22.52564904346336
+      }
+    },
+    {
+      "scene_frame": 13,
+      "decode_index": 12,
+      "pts_s": 0.5,
+      "fit_dx_dy_dsx_dsy": [
+        2.865812169528673,
+        0.48287428070764554,
+        -0.024999999999880423,
+        -0.002818183991127611
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 12.073218480766736,
+        "rmse_luma_8bit": 22.399035385230434
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.387970672771914,
+        "rmse_luma_8bit": 22.902457540726097
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 22.051521182456188,
+        "rmse_luma_8bit": 31.634422449528813
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.345490227801791,
+        "rmse_luma_8bit": 12.648384329713547
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.357064805348976,
+        "rmse_luma_8bit": 22.86043819179457
+      }
+    },
+    {
+      "scene_frame": 14,
+      "decode_index": 13,
+      "pts_s": 0.5416666666666666,
+      "fit_dx_dy_dsx_dsy": [
+        2.313116902709061,
+        0.029559797274834272,
+        -0.02499999999999996,
+        -0.0023710491306081923
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 12.345724386644156,
+        "rmse_luma_8bit": 22.77832613336916
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.622833709425201,
+        "rmse_luma_8bit": 23.17246555791821
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 22.405013303571234,
+        "rmse_luma_8bit": 32.05677211098045
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.4238387359271965,
+        "rmse_luma_8bit": 12.804387187288917
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.593392219320744,
+        "rmse_luma_8bit": 23.13711275110596
+      }
+    },
+    {
+      "scene_frame": 15,
+      "decode_index": 14,
+      "pts_s": 0.5833333333333334,
+      "fit_dx_dy_dsx_dsy": [
+        2.8213228697640083,
+        0.7079528923793351,
+        -0.02499999999999967,
+        -0.0038248200965097386
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 12.705299328754318,
+        "rmse_luma_8bit": 23.151278209379672
+      },
+      "locked_body": {
+        "mae_luma_8bit": 13.054220386679976,
+        "rmse_luma_8bit": 23.658075007173405
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 22.741581926711508,
+        "rmse_luma_8bit": 32.46969331064682
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.559405680557374,
+        "rmse_luma_8bit": 13.070089764096052
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 13.023034050287404,
+        "rmse_luma_8bit": 23.617240232926857
+      }
+    },
+    {
+      "scene_frame": 16,
+      "decode_index": 15,
+      "pts_s": 0.625,
+      "fit_dx_dy_dsx_dsy": [
+        2.853652990779303,
+        2.576025229978237,
+        -0.024999999999999998,
+        -0.01029414263095843
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 13.009805874379891,
+        "rmse_luma_8bit": 23.535487186591034
+      },
+      "locked_body": {
+        "mae_luma_8bit": 13.393045310590908,
+        "rmse_luma_8bit": 24.090398293748034
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.15591956743125,
+        "rmse_luma_8bit": 33.26082758802214
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.666229227846934,
+        "rmse_luma_8bit": 13.307463467175557
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 13.359407557252467,
+        "rmse_luma_8bit": 24.050132278114187
+      }
+    },
+    {
+      "scene_frame": 17,
+      "decode_index": 16,
+      "pts_s": 0.6666666666666666,
+      "fit_dx_dy_dsx_dsy": [
+        1.2486082041235058,
+        0.22618613745552288,
+        -0.024999999999999974,
+        -0.0022914337862545036
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 13.434543991849633,
+        "rmse_luma_8bit": 24.138026601730527
+      },
+      "locked_body": {
+        "mae_luma_8bit": 13.750979425600002,
+        "rmse_luma_8bit": 24.512626210924925
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.673629422092564,
+        "rmse_luma_8bit": 33.75030440524506
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.784214294221266,
+        "rmse_luma_8bit": 13.541158601152135
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 13.719128403629119,
+        "rmse_luma_8bit": 24.477788987571472
+      }
+    },
+    {
+      "scene_frame": 18,
+      "decode_index": 17,
+      "pts_s": 0.7083333333333334,
+      "fit_dx_dy_dsx_dsy": [
+        2.203961406120154,
+        0.4440493742799298,
+        -0.024999999999995696,
+        -0.0032125046428623924
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 13.679289805306167,
+        "rmse_luma_8bit": 24.431550861018145
+      },
+      "locked_body": {
+        "mae_luma_8bit": 14.01697015972638,
+        "rmse_luma_8bit": 24.849859437078486
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.05123675040694,
+        "rmse_luma_8bit": 34.18706199011371
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.861627760192783,
+        "rmse_luma_8bit": 13.728369198547155
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 13.986394361010326,
+        "rmse_luma_8bit": 24.81565692937126
+      }
+    },
+    {
+      "scene_frame": 19,
+      "decode_index": 18,
+      "pts_s": 0.75,
+      "fit_dx_dy_dsx_dsy": [
+        1.2167614732102294,
+        1.899656066791718,
+        -0.024999999999984656,
+        -0.008456550541309445
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 13.99518065944966,
+        "rmse_luma_8bit": 24.777323172149767
+      },
+      "locked_body": {
+        "mae_luma_8bit": 14.284719806630097,
+        "rmse_luma_8bit": 25.135369326714425
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.41158307152851,
+        "rmse_luma_8bit": 34.596264946182785
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.954702187830484,
+        "rmse_luma_8bit": 13.89705061098224
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 14.259798992008525,
+        "rmse_luma_8bit": 25.10699370093143
+      }
+    },
+    {
+      "scene_frame": 20,
+      "decode_index": 19,
+      "pts_s": 0.7916666666666666,
+      "fit_dx_dy_dsx_dsy": [
+        0.3862159530871676,
+        -0.2610759813280374,
+        -0.02499999999999978,
+        -0.0018841016705676702
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 14.215841908147238,
+        "rmse_luma_8bit": 25.021605751191213
+      },
+      "locked_body": {
+        "mae_luma_8bit": 14.445150359707464,
+        "rmse_luma_8bit": 25.312260731381524
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.526868489561398,
+        "rmse_luma_8bit": 34.61670957550025
+      },
+      "locked_full": {
+        "mae_luma_8bit": 6.011952076638855,
+        "rmse_luma_8bit": 13.997092889172004
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 14.415068375323928,
+        "rmse_luma_8bit": 25.278841706616372
+      }
+    },
+    {
+      "scene_frame": 21,
+      "decode_index": 20,
+      "pts_s": 0.8333333333333334,
+      "fit_dx_dy_dsx_dsy": [
+        1.2946584751488104,
+        0.04249733083503158,
+        -0.024999999921332568,
+        -0.003051756697868298
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 14.352057237305347,
+        "rmse_luma_8bit": 25.174349228992625
+      },
+      "locked_body": {
+        "mae_luma_8bit": 14.570943873573325,
+        "rmse_luma_8bit": 25.492632332778197
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.8640663106886,
+        "rmse_luma_8bit": 34.94411376016538
+      },
+      "locked_full": {
+        "mae_luma_8bit": 6.071678282400432,
+        "rmse_luma_8bit": 14.111378614775587
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 14.547293081574363,
+        "rmse_luma_8bit": 25.46223563821866
+      }
+    },
+    {
+      "scene_frame": 22,
+      "decode_index": 21,
+      "pts_s": 0.875,
+      "fit_dx_dy_dsx_dsy": [
+        0.2805659670051068,
+        1.0631523145097106,
+        -0.024999999999999998,
+        -0.006037108139199398
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 14.441162063462386,
+        "rmse_luma_8bit": 25.324933697258658
+      },
+      "locked_body": {
+        "mae_luma_8bit": 14.66562479052732,
+        "rmse_luma_8bit": 25.61935976662547
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 25.112804837500068,
+        "rmse_luma_8bit": 35.192909198203225
+      },
+      "locked_full": {
+        "mae_luma_8bit": 6.104020677652374,
+        "rmse_luma_8bit": 14.18194669254823
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 14.641161811696682,
+        "rmse_luma_8bit": 25.589643321614382
+      }
+    },
+    {
+      "scene_frame": 23,
+      "decode_index": 22,
+      "pts_s": 0.9166666666666666,
+      "fit_dx_dy_dsx_dsy": [
+        0.3834112973812281,
+        1.2647630307191386,
+        -0.02499999999999872,
+        -0.006332448843859924
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 14.46966863079752,
+        "rmse_luma_8bit": 25.39776095661969
+      },
+      "locked_body": {
+        "mae_luma_8bit": 14.710920286735046,
+        "rmse_luma_8bit": 25.702487849028884
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 25.322717134120424,
+        "rmse_luma_8bit": 35.47778095823458
+      },
+      "locked_full": {
+        "mae_luma_8bit": 6.11943068050535,
+        "rmse_luma_8bit": 14.229489748604284
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 14.687110605491522,
+        "rmse_luma_8bit": 25.672994572883525
+      }
+    },
+    {
+      "scene_frame": 24,
+      "decode_index": 23,
+      "pts_s": 0.9583333333333334,
+      "fit_dx_dy_dsx_dsy": [
+        1.7767114639704427,
+        0.1174391921524354,
+        -0.02499999999899437,
+        -0.003022259338113724
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 14.28294828101586,
+        "rmse_luma_8bit": 25.1460330898862
+      },
+      "locked_body": {
+        "mae_luma_8bit": 14.57467513259219,
+        "rmse_luma_8bit": 25.556202662477865
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 25.525932625796116,
+        "rmse_luma_8bit": 35.92889358454339
+      },
+      "locked_full": {
+        "mae_luma_8bit": 6.065865753496253,
+        "rmse_luma_8bit": 14.134635788222578
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 14.547669806681043,
+        "rmse_luma_8bit": 25.521291755384993
+      }
+    },
+    {
+      "scene_frame": 25,
+      "decode_index": 24,
+      "pts_s": 1.0,
+      "fit_dx_dy_dsx_dsy": [
+        2.4872914788316867,
+        0.02971979848427711,
+        -0.02499999506698377,
+        -0.0023091821041308735
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 13.916996305334326,
+        "rmse_luma_8bit": 24.71615680636934
+      },
+      "locked_body": {
+        "mae_luma_8bit": 14.247606959632238,
+        "rmse_luma_8bit": 25.1957655870706
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 25.53288665641136,
+        "rmse_luma_8bit": 36.19276900707479
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.965233652239536,
+        "rmse_luma_8bit": 13.94362471301517
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 14.215546343539888,
+        "rmse_luma_8bit": 25.155420745945033
+      }
+    },
+    {
+      "scene_frame": 26,
+      "decode_index": 25,
+      "pts_s": 1.0416666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        1.2712598915080418,
+        0.21522698639194643,
+        -0.024999999999999998,
+        -0.0030767722539922775
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 13.593764655050524,
+        "rmse_luma_8bit": 24.413785080846477
+      },
+      "locked_body": {
+        "mae_luma_8bit": 13.887207880486503,
+        "rmse_luma_8bit": 24.817026793493376
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 25.375976942100696,
+        "rmse_luma_8bit": 36.125465790162075
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.848645855399287,
+        "rmse_luma_8bit": 13.736672421053337
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 13.855448706847683,
+        "rmse_luma_8bit": 24.78027651121788
+      }
+    },
+    {
+      "scene_frame": 27,
+      "decode_index": 26,
+      "pts_s": 1.0833333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        2.9657036843590086,
+        -0.02940611375163865,
+        -0.024999999999999998,
+        -0.0013520339623493043
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 12.754879506157135,
+        "rmse_luma_8bit": 23.412441575537105
+      },
+      "locked_body": {
+        "mae_luma_8bit": 13.089969241823635,
+        "rmse_luma_8bit": 23.93693865427044
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.475425955820374,
+        "rmse_luma_8bit": 35.25300949001384
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.595135513891047,
+        "rmse_luma_8bit": 13.259347294165888
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 13.052239635508025,
+        "rmse_luma_8bit": 23.891177244561554
+      }
+    },
+    {
+      "scene_frame": 28,
+      "decode_index": 27,
+      "pts_s": 1.125,
+      "fit_dx_dy_dsx_dsy": [
+        1.0363516320200765,
+        -0.1038605322784882,
+        -0.024999999999999998,
+        -0.0005897428249804192
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.891658599675893,
+        "rmse_luma_8bit": 22.413870985342275
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.15091724395247,
+        "rmse_luma_8bit": 22.773095797367656
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.605350314565783,
+        "rmse_luma_8bit": 33.7531179164975
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.316247965044015,
+        "rmse_luma_8bit": 12.632945152562044
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.117738886774376,
+        "rmse_luma_8bit": 22.73201062791961
+      }
+    },
+    {
+      "scene_frame": 29,
+      "decode_index": 28,
+      "pts_s": 1.1666666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        3.41543687975645,
+        0.10159787217694727,
+        -0.0249999979034699,
+        0.0009249207601913723
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 10.873197356616572,
+        "rmse_luma_8bit": 20.806396633486187
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.231838836262611,
+        "rmse_luma_8bit": 21.419786316185867
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.376098673074146,
+        "rmse_luma_8bit": 34.74469116710606
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.026006223274671,
+        "rmse_luma_8bit": 11.898872867839447
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.191774509738233,
+        "rmse_luma_8bit": 21.360018700076747
+      }
+    },
+    {
+      "scene_frame": 30,
+      "decode_index": 29,
+      "pts_s": 1.2083333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        2.819490993688086,
+        0.1003577398197045,
+        -0.024999999999810354,
+        0.0009918169552011582
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 9.759942591640502,
+        "rmse_luma_8bit": 19.167193444171247
+      },
+      "locked_body": {
+        "mae_luma_8bit": 10.057029593442003,
+        "rmse_luma_8bit": 19.73920489938639
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 22.038108761376286,
+        "rmse_luma_8bit": 31.42701358598811
+      },
+      "locked_full": {
+        "mae_luma_8bit": 4.692272041609508,
+        "rmse_luma_8bit": 11.021874830340955
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 10.012033455019544,
+        "rmse_luma_8bit": 19.67243857782373
+      }
+    },
+    {
+      "scene_frame": 31,
+      "decode_index": 30,
+      "pts_s": 1.25,
+      "fit_dx_dy_dsx_dsy": [
+        2.9288914261538492,
+        1.5086412586441964,
+        -0.015288890381385223,
+        -0.0007118676601876691
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 8.544787885400664,
+        "rmse_luma_8bit": 17.19790751429918
+      },
+      "locked_body": {
+        "mae_luma_8bit": 8.837800916939564,
+        "rmse_luma_8bit": 17.920372315400098
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 21.890143362442288,
+        "rmse_luma_8bit": 31.316026571104796
+      },
+      "locked_full": {
+        "mae_luma_8bit": 4.313279322496908,
+        "rmse_luma_8bit": 10.050418572298296
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 8.78525077739191,
+        "rmse_luma_8bit": 17.837617174649335
+      }
+    },
+    {
+      "scene_frame": 32,
+      "decode_index": 31,
+      "pts_s": 1.2916666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        1.4726634134617647,
+        3.772048523067851,
+        0.0007383455953891616,
+        -0.011765420173627139
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 6.881783207857748,
+        "rmse_luma_8bit": 14.071175333928618
+      },
+      "locked_body": {
+        "mae_luma_8bit": 7.308320065372824,
+        "rmse_luma_8bit": 15.098543701878253
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 21.46981314487228,
+        "rmse_luma_8bit": 30.24584372793407
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.8726260973567848,
+        "rmse_luma_8bit": 8.597540593762066
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 7.259559777388365,
+        "rmse_luma_8bit": 15.020804024984374
+      }
+    },
+    {
+      "scene_frame": 33,
+      "decode_index": 32,
+      "pts_s": 1.3333333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        -0.019205871170929912,
+        -0.8180750313123899,
+        0.00270034839855824,
+        0.006283178673081058
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 5.373542135644947,
+        "rmse_luma_8bit": 11.233733134690306
+      },
+      "locked_body": {
+        "mae_luma_8bit": 5.368910963886439,
+        "rmse_luma_8bit": 11.47700735800787
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 17.030013259809273,
+        "rmse_luma_8bit": 26.21785440348727
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.2996283203835493,
+        "rmse_luma_8bit": 6.774104437558498
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 5.409134129812377,
+        "rmse_luma_8bit": 11.490302040126727
+      }
+    },
+    {
+      "scene_frame": 34,
+      "decode_index": 33,
+      "pts_s": 1.375,
+      "fit_dx_dy_dsx_dsy": [
+        -3.0873696153101555,
+        -0.36554831754840095,
+        -0.01121518000934394,
+        0.004723908109018078
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 6.480607344845362,
+        "rmse_luma_8bit": 13.455827746136256
+      },
+      "locked_body": {
+        "mae_luma_8bit": 6.7606673249439115,
+        "rmse_luma_8bit": 14.032692605926886
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 17.69884507312456,
+        "rmse_luma_8bit": 26.98850936489366
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.7068792655806435,
+        "rmse_luma_8bit": 8.049020218601681
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 6.872344947085847,
+        "rmse_luma_8bit": 14.181772435268028
+      }
+    },
+    {
+      "scene_frame": 35,
+      "decode_index": 34,
+      "pts_s": 1.4166666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        -4.146983513213035,
+        -0.8254748835496224,
+        -0.017001410397094893,
+        0.006452164988796955
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 7.003276422584773,
+        "rmse_luma_8bit": 14.425739137034109
+      },
+      "locked_body": {
+        "mae_luma_8bit": 7.425112100228372,
+        "rmse_luma_8bit": 15.342045757105165
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 19.34409245793942,
+        "rmse_luma_8bit": 29.03544363129276
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.8956748358862,
+        "rmse_luma_8bit": 8.71325236582707
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 7.5260444152780055,
+        "rmse_luma_8bit": 15.48333579882554
+      }
+    },
+    {
+      "scene_frame": 36,
+      "decode_index": 35,
+      "pts_s": 1.4583333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        -4.242766593832664,
+        -0.30428810610409257,
+        -0.005753916985304328,
+        0.0032195842583683985
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 7.259951088451948,
+        "rmse_luma_8bit": 14.853785656399726
+      },
+      "locked_body": {
+        "mae_luma_8bit": 7.676938090494755,
+        "rmse_luma_8bit": 15.754958354278607
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 19.45010966915972,
+        "rmse_luma_8bit": 29.190615696653612
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.969508944376914,
+        "rmse_luma_8bit": 8.923693981670091
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 7.77111459970634,
+        "rmse_luma_8bit": 15.887477000127909
+      }
+    },
+    {
+      "scene_frame": 37,
+      "decode_index": 36,
+      "pts_s": 1.5,
+      "fit_dx_dy_dsx_dsy": [
+        -4.35681949248397,
+        -0.2751397543249397,
+        -0.013735793466643916,
+        0.0038358882340875054
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 7.106990831749703,
+        "rmse_luma_8bit": 14.53729809071909
+      },
+      "locked_body": {
+        "mae_luma_8bit": 7.4322015312154015,
+        "rmse_luma_8bit": 15.335527996306979
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 18.638568720297712,
+        "rmse_luma_8bit": 28.220337597194487
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.8957808308669697,
+        "rmse_luma_8bit": 8.706354942967433
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 7.5320693594007055,
+        "rmse_luma_8bit": 15.471935922874186
+      }
+    },
+    {
+      "scene_frame": 38,
+      "decode_index": 37,
+      "pts_s": 1.5416666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        -3.361153517740011,
+        -1.2849777803514275,
+        -0.009911208182280166,
+        0.006264747180657479
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 6.792490775707016,
+        "rmse_luma_8bit": 14.02485247157271
+      },
+      "locked_body": {
+        "mae_luma_8bit": 7.115289622969441,
+        "rmse_luma_8bit": 14.734613023838287
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 18.16756427972259,
+        "rmse_luma_8bit": 27.426931831595862
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.8060350268026553,
+        "rmse_luma_8bit": 8.399898655561243
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 7.2227898919108755,
+        "rmse_luma_8bit": 14.877008366624
+      }
+    },
+    {
+      "scene_frame": 39,
+      "decode_index": 38,
+      "pts_s": 1.5833333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        -2.770160540888302,
+        0.3197230254311964,
+        -0.010549979430303169,
+        -0.00034692626433986234
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 6.315516491012707,
+        "rmse_luma_8bit": 13.279360505451017
+      },
+      "locked_body": {
+        "mae_luma_8bit": 6.565722681921504,
+        "rmse_luma_8bit": 13.807446426699215
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 17.096546412481107,
+        "rmse_luma_8bit": 26.033200671839648
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.6429195562776093,
+        "rmse_luma_8bit": 7.926964956016079
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 6.686959106140621,
+        "rmse_luma_8bit": 13.95980709132776
+      }
+    },
+    {
+      "scene_frame": 40,
+      "decode_index": 39,
+      "pts_s": 1.625,
+      "fit_dx_dy_dsx_dsy": [
+        -3.491192923970164,
+        -6.643226468188688,
+        -0.024999999999999998,
+        0.02416704112779092
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 5.1892227242386,
+        "rmse_luma_8bit": 10.02578225670915
+      },
+      "locked_body": {
+        "mae_luma_8bit": 5.877610028682256,
+        "rmse_luma_8bit": 12.596648117328387
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 15.154916627449717,
+        "rmse_luma_8bit": 23.58754941154766
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.4377967822889333,
+        "rmse_luma_8bit": 7.314818792063327
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 6.013662060352297,
+        "rmse_luma_8bit": 12.765593484298629
+      }
+    },
+    {
+      "scene_frame": 41,
+      "decode_index": 40,
+      "pts_s": 1.6666666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        -2.4183590036653024,
+        -3.7652300612283196,
+        -0.019988246391062014,
+        0.01346867316218746
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 3.9853204376946887,
+        "rmse_luma_8bit": 7.103698804356931
+      },
+      "locked_body": {
+        "mae_luma_8bit": 4.918148779268197,
+        "rmse_luma_8bit": 10.331799700232285
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 11.296213669258933,
+        "rmse_luma_8bit": 18.32275136296046
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.1586855562825082,
+        "rmse_luma_8bit": 6.198182276814044
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 5.063807024269035,
+        "rmse_luma_8bit": 10.552718566504034
+      }
+    },
+    {
+      "scene_frame": 42,
+      "decode_index": 41,
+      "pts_s": 1.7083333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        -0.337462366255541,
+        -0.0063148865757955055,
+        0.00047997336640405794,
+        2.3627934673270776e-05
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 2.446124704798768,
+        "rmse_luma_8bit": 2.65641738915251
+      },
+      "locked_body": {
+        "mae_luma_8bit": 2.446124704798768,
+        "rmse_luma_8bit": 2.65641738915251
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 2.6814969654613394,
+        "rmse_luma_8bit": 3.1813015317790803
+      },
+      "locked_full": {
+        "mae_luma_8bit": 2.43632213450467,
+        "rmse_luma_8bit": 3.0717403745771823
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 2.5608778560248475,
+        "rmse_luma_8bit": 2.8591876223652255
+      }
+    },
+    {
+      "scene_frame": 43,
+      "decode_index": 42,
+      "pts_s": 1.75,
+      "fit_dx_dy_dsx_dsy": [
+        2.3828588596701112,
+        4.29573070692448,
+        0.022679649012024433,
+        -0.014396317585507011
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 4.148641905184792,
+        "rmse_luma_8bit": 7.500688576995771
+      },
+      "locked_body": {
+        "mae_luma_8bit": 5.300082191704282,
+        "rmse_luma_8bit": 11.31815123655367
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 12.96497961851368,
+        "rmse_luma_8bit": 21.163594499799178
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.2695297612349465,
+        "rmse_luma_8bit": 6.679417844381333
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 5.200545957983455,
+        "rmse_luma_8bit": 11.117073835856653
+      }
+    },
+    {
+      "scene_frame": 44,
+      "decode_index": 43,
+      "pts_s": 1.7916666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        2.4355026472832115,
+        0.6548105726390724,
+        0.00686358213096078,
+        9.822930636991777e-05
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 6.426429675707078,
+        "rmse_luma_8bit": 13.376427700091327
+      },
+      "locked_body": {
+        "mae_luma_8bit": 6.768355748926495,
+        "rmse_luma_8bit": 14.246252866848263
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 18.392875141856713,
+        "rmse_luma_8bit": 27.80268777929275
+      },
+      "locked_full": {
+        "mae_luma_8bit": 3.700952173039472,
+        "rmse_luma_8bit": 8.148439263747191
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 6.687230372220982,
+        "rmse_luma_8bit": 14.106338933297838
+      }
+    },
+    {
+      "scene_frame": 45,
+      "decode_index": 44,
+      "pts_s": 1.8333333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        4.22057379420171,
+        0.9255965789956845,
+        0.0033308646377110604,
+        0.0032083948296348936
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 7.560753580640462,
+        "rmse_luma_8bit": 15.251945609893227
+      },
+      "locked_body": {
+        "mae_luma_8bit": 7.811506857172038,
+        "rmse_luma_8bit": 16.196191240028927
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 20.942965533922926,
+        "rmse_luma_8bit": 30.81667924789371
+      },
+      "locked_full": {
+        "mae_luma_8bit": 4.007298424889572,
+        "rmse_luma_8bit": 9.147387584650088
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 7.746485444409576,
+        "rmse_luma_8bit": 16.087950431607236
+      }
+    },
+    {
+      "scene_frame": 46,
+      "decode_index": 45,
+      "pts_s": 1.875,
+      "fit_dx_dy_dsx_dsy": [
+        3.7006296711268356,
+        0.03665012844753325,
+        -0.007312381748304832,
+        0.0034851275894051572
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 8.397429275441176,
+        "rmse_luma_8bit": 16.831732197393034
+      },
+      "locked_body": {
+        "mae_luma_8bit": 8.625491867813434,
+        "rmse_luma_8bit": 17.513424535683342
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 22.084832179714933,
+        "rmse_luma_8bit": 31.780654355346243
+      },
+      "locked_full": {
+        "mae_luma_8bit": 4.2485210436754475,
+        "rmse_luma_8bit": 9.830273764911954
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 8.56566993993327,
+        "rmse_luma_8bit": 17.42006126068448
+      }
+    },
+    {
+      "scene_frame": 47,
+      "decode_index": 46,
+      "pts_s": 1.9166666666666667,
+      "fit_dx_dy_dsx_dsy": [
+        3.101949234722355,
+        1.860812220885564,
+        -0.022146366946626715,
+        -0.0039556196891634195
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 9.00401733784619,
+        "rmse_luma_8bit": 17.91559221858301
+      },
+      "locked_body": {
+        "mae_luma_8bit": 9.379083799127056,
+        "rmse_luma_8bit": 18.737987947950852
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.259802563087153,
+        "rmse_luma_8bit": 32.76274597838766
+      },
+      "locked_full": {
+        "mae_luma_8bit": 4.4690311121330195,
+        "rmse_luma_8bit": 10.467205926419197
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 9.326999557212623,
+        "rmse_luma_8bit": 18.655833010657343
+      }
+    },
+    {
+      "scene_frame": 48,
+      "decode_index": 47,
+      "pts_s": 1.9583333333333333,
+      "fit_dx_dy_dsx_dsy": [
+        4.00911699548171,
+        0.11011185365130588,
+        -0.024999999999999998,
+        0.0024396529850409525
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 9.737079983637654,
+        "rmse_luma_8bit": 19.115494780509522
+      },
+      "locked_body": {
+        "mae_luma_8bit": 10.06387968109533,
+        "rmse_luma_8bit": 19.846884274469854
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.546112705567953,
+        "rmse_luma_8bit": 34.36469283863476
+      },
+      "locked_full": {
+        "mae_luma_8bit": 4.673401922825072,
+        "rmse_luma_8bit": 11.047964438208568
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 10.016374984802013,
+        "rmse_luma_8bit": 19.77173275124621
+      }
+    },
+    {
+      "scene_frame": 49,
+      "decode_index": 48,
+      "pts_s": 2.0,
+      "fit_dx_dy_dsx_dsy": [
+        2.8625363791840206,
+        0.42285161634315627,
+        -0.024999999999999998,
+        -0.00029633789084946503
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 10.221781455575952,
+        "rmse_luma_8bit": 19.892344229904438
+      },
+      "locked_body": {
+        "mae_luma_8bit": 10.536146458238594,
+        "rmse_luma_8bit": 20.468860465523417
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 25.02188844072578,
+        "rmse_luma_8bit": 34.90719713198027
+      },
+      "locked_full": {
+        "mae_luma_8bit": 4.806795521385495,
+        "rmse_luma_8bit": 11.373778452958645
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 10.49861814427252,
+        "rmse_luma_8bit": 20.41060590923313
+      }
+    },
+    {
+      "scene_frame": 50,
+      "decode_index": 49,
+      "pts_s": 2.0416666666666665,
+      "fit_dx_dy_dsx_dsy": [
+        3.4732032579621124,
+        -0.03583007215674091,
+        -0.024999999999999998,
+        0.00214107644636411
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 10.612200869162107,
+        "rmse_luma_8bit": 20.340938209251828
+      },
+      "locked_body": {
+        "mae_luma_8bit": 10.8629036092403,
+        "rmse_luma_8bit": 20.835476079762937
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.054487554867375,
+        "rmse_luma_8bit": 33.916389139091095
+      },
+      "locked_full": {
+        "mae_luma_8bit": 4.902426080259951,
+        "rmse_luma_8bit": 11.565997757262206
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 10.830806865828981,
+        "rmse_luma_8bit": 20.787736294222217
+      }
+    },
+    {
+      "scene_frame": 51,
+      "decode_index": 50,
+      "pts_s": 2.0833333333333335,
+      "fit_dx_dy_dsx_dsy": [
+        3.769439087992908,
+        0.5572886680971098,
+        -0.024999999999999998,
+        0.00017607726922041876
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 10.88159288608704,
+        "rmse_luma_8bit": 20.740138910341532
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.209903385942603,
+        "rmse_luma_8bit": 21.374921552669008
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.330403139875703,
+        "rmse_luma_8bit": 34.896097197216264
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.004327721926803,
+        "rmse_luma_8bit": 11.850663568528336
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.176645286786265,
+        "rmse_luma_8bit": 21.324835465928334
+      }
+    },
+    {
+      "scene_frame": 52,
+      "decode_index": 51,
+      "pts_s": 2.125,
+      "fit_dx_dy_dsx_dsy": [
+        3.761944296096099,
+        0.12606713131793051,
+        -0.02499999999999981,
+        0.000701195428103573
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.150058961755898,
+        "rmse_luma_8bit": 21.184906989343805
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.45177910224223,
+        "rmse_luma_8bit": 21.71701787128334
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 24.272220545697454,
+        "rmse_luma_8bit": 35.04782536948954
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.0801468084454555,
+        "rmse_luma_8bit": 12.035128452644704
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.417614443366265,
+        "rmse_luma_8bit": 21.666703858516293
+      }
+    },
+    {
+      "scene_frame": 53,
+      "decode_index": 52,
+      "pts_s": 2.1666666666666665,
+      "fit_dx_dy_dsx_dsy": [
+        2.860672166491752,
+        -0.29205777425887236,
+        -0.024999999999999998,
+        0.0017802587234427222
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.232493373829566,
+        "rmse_luma_8bit": 21.25869357265611
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.52233897022671,
+        "rmse_luma_8bit": 21.698355504676865
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.57769313546548,
+        "rmse_luma_8bit": 33.96629254689893
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.101217791624019,
+        "rmse_luma_8bit": 12.029182954655719
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.488754325572843,
+        "rmse_luma_8bit": 21.652419075064355
+      }
+    },
+    {
+      "scene_frame": 54,
+      "decode_index": 53,
+      "pts_s": 2.2083333333333335,
+      "fit_dx_dy_dsx_dsy": [
+        3.350642905159454,
+        -0.40827885655260787,
+        -0.024999999999999998,
+        0.002492501640765193
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.274990778135328,
+        "rmse_luma_8bit": 21.219474728455047
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.600962682473622,
+        "rmse_luma_8bit": 21.721979755807016
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.094447399807493,
+        "rmse_luma_8bit": 33.048026058050034
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.126156520263399,
+        "rmse_luma_8bit": 12.045917258999015
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.56268052961184,
+        "rmse_luma_8bit": 21.66696950234775
+      }
+    },
+    {
+      "scene_frame": 55,
+      "decode_index": 54,
+      "pts_s": 2.25,
+      "fit_dx_dy_dsx_dsy": [
+        4.661036705123565,
+        0.3976574177256818,
+        -0.024999999999998957,
+        -0.000533364604196883
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.350255774170074,
+        "rmse_luma_8bit": 21.265642977049307
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.739560720260725,
+        "rmse_luma_8bit": 21.96380740247188
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.223518081498053,
+        "rmse_luma_8bit": 33.31620664287848
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.169176900585162,
+        "rmse_luma_8bit": 12.178673991980366
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.703680743881515,
+        "rmse_luma_8bit": 21.908601116991512
+      }
+    },
+    {
+      "scene_frame": 56,
+      "decode_index": 55,
+      "pts_s": 2.2916666666666665,
+      "fit_dx_dy_dsx_dsy": [
+        3.755163944473328,
+        -0.0581675866821936,
+        -0.024999999999999124,
+        1.9245174471705275e-05
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.534439825041703,
+        "rmse_luma_8bit": 21.660425150437703
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.890671108597404,
+        "rmse_luma_8bit": 22.238390927087597
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.652752559851123,
+        "rmse_luma_8bit": 33.90057989819091
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.21871659371105,
+        "rmse_luma_8bit": 12.329354175000141
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.856436499670517,
+        "rmse_luma_8bit": 22.187783947547597
+      }
+    },
+    {
+      "scene_frame": 57,
+      "decode_index": 56,
+      "pts_s": 2.3333333333333335,
+      "fit_dx_dy_dsx_dsy": [
+        4.344994820267442,
+        0.005413810922880588,
+        -0.024999999999999755,
+        -0.0001982220540010937
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.616295324623739,
+        "rmse_luma_8bit": 21.82744483214332
+      },
+      "locked_body": {
+        "mae_luma_8bit": 11.999394017896194,
+        "rmse_luma_8bit": 22.491497802392622
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.69397025725591,
+        "rmse_luma_8bit": 34.100633735934046
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.251508415986055,
+        "rmse_luma_8bit": 12.469550365119881
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 11.964662108797153,
+        "rmse_luma_8bit": 22.437406142997165
+      }
+    },
+    {
+      "scene_frame": 58,
+      "decode_index": 57,
+      "pts_s": 2.375,
+      "fit_dx_dy_dsx_dsy": [
+        3.5767604682289473,
+        -0.5662855132744856,
+        -0.02499999999999428,
+        -0.00010669583012876626
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.743312777275195,
+        "rmse_luma_8bit": 22.039774460340546
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.085764095099837,
+        "rmse_luma_8bit": 22.631442246869565
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.839908487059525,
+        "rmse_luma_8bit": 34.32619532819819
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.280149815450113,
+        "rmse_luma_8bit": 12.550342302342383
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.050050790651843,
+        "rmse_luma_8bit": 22.578175912549565
+      }
+    },
+    {
+      "scene_frame": 59,
+      "decode_index": 58,
+      "pts_s": 2.4166666666666665,
+      "fit_dx_dy_dsx_dsy": [
+        4.434910485898275,
+        -0.6248672328248979,
+        -0.024999999999910087,
+        2.7750495790302713e-05
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.774108420691709,
+        "rmse_luma_8bit": 22.083671453320758
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.14094567466275,
+        "rmse_luma_8bit": 22.740522118521756
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.763401401459678,
+        "rmse_luma_8bit": 34.281999891709866
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.297520543012411,
+        "rmse_luma_8bit": 12.61372114665721
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.106110361308563,
+        "rmse_luma_8bit": 22.692490630723327
+      }
+    },
+    {
+      "scene_frame": 60,
+      "decode_index": 59,
+      "pts_s": 2.4583333333333335,
+      "fit_dx_dy_dsx_dsy": [
+        3.6102619838266734,
+        0.4679811045852418,
+        -0.024999999999990814,
+        -0.0036747503796745
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.85836374894021,
+        "rmse_luma_8bit": 22.246717635141636
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.181410896195,
+        "rmse_luma_8bit": 22.806982062154354
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.857911331485948,
+        "rmse_luma_8bit": 34.41136865985181
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.313446117988057,
+        "rmse_luma_8bit": 12.655998510819348
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.146315139256837,
+        "rmse_luma_8bit": 22.755633961609966
+      }
+    },
+    {
+      "scene_frame": 61,
+      "decode_index": 60,
+      "pts_s": 2.5,
+      "fit_dx_dy_dsx_dsy": [
+        3.5942328016069975,
+        0.425852593130823,
+        -0.024999999999999706,
+        -0.003693464481133393
+      ],
+      "per_frame_fit_body": {
+        "mae_luma_8bit": 11.869385324903726,
+        "rmse_luma_8bit": 22.263080192144276
+      },
+      "locked_body": {
+        "mae_luma_8bit": 12.191708285125015,
+        "rmse_luma_8bit": 22.821617241625678
+      },
+      "locked_arm": {
+        "mae_luma_8bit": 23.88600540979618,
+        "rmse_luma_8bit": 34.42932671478203
+      },
+      "locked_full": {
+        "mae_luma_8bit": 5.317354294948304,
+        "rmse_luma_8bit": 12.665434333847795
+      },
+      "borders_only_body": {
+        "mae_luma_8bit": 12.154987854034779,
+        "rmse_luma_8bit": 22.76911382286117
+      }
+    }
+  ]
+}

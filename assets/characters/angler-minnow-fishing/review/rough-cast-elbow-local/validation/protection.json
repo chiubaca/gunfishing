@@ -1,0 +1,572 @@
+{
+  "pins": {
+    "source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+    "source/rough-cast-elbow-local/cast-elbow-local.blend": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032",
+    "source/rough-cast-arms-v2/angler-minnow-rough-cast-arms-v2.blend": "4cfc88f6637f5fa76328b3714e577250c819483348f1c1f66fcbe7c03d889a85"
+  },
+  "static_digest": {
+    "protected_Pull_curves": "c1b9ce5702f8eafb7890dc44f20f613856854f1a46ca6d8a0b1eb8b1f7987d4a",
+    "exterior_quaternion_keys_and_handles": "711420af13f7fefd53d15a0634368239635c585aec58b77d320d7a0f7702f320",
+    "original_objects_and_drivers": "c872c51f91d7c055899af6b1a7e1e05215341f48cd57e645a89380752c9e4061",
+    "rest_mesh_weights_socket": "0bc363a5c32cd094b0bb165a50807142e5b7ec4b7b013c6edfae6e5e8c1ef40b",
+    "scene_and_NLA_timing": "d52a385755e139f3ca38e7a0b24667e441b608515a45b1a0be31950a1463f6ab",
+    "scenes/cameras/materials inventory": "7895840fdf5d14c03b3ba99d3f220117408e4b55da4f3260d6717a5a4f65ba78",
+    "material definitions": "42475815d3185debeda71eff109de4c7348aa105ae0f8120e2dac506770d1cf5",
+    "protected actions": "b2f54ff51a5426a53f85bc3677c30381532e572a0f08ea0cb320716ba5af56b6",
+    "rest mesh UV topology weights slots and protected shape data": "ef474842c410f70c2a5b23f7813ba14f715460e035d2c96a576bd980b0c536fe",
+    "bind": "2a3ae135bbfbd1925ecb8d8cf08a0c9315b8f18d367558333eae85f4c578f990",
+    "images": "cccd2e16578e416b5ddda53e08e631764e2a28f0e42870a3225e00d0427178ec",
+    "clock": "8ab2de29fd5c7516df7c8e15cc649e4bc58595686c3c5d84e519e2b31ae87218"
+  },
+  "static_differences": [],
+  "Cast_curve_count": 95,
+  "changed_channels": [
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      3
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      3
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      3
+    ]
+  ],
+  "exact_left_study_curves": [
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      3
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      3
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      3
+    ]
+  ],
+  "left_study_non_evaluating_metadata_different_curves": [
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      3
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      3
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      3
+    ]
+  ],
+  "left_mesh_and_FK_dense_samples": 2561,
+  "left_study_mismatches": [],
+  "local_keys": {
+    "Arm • bending loops": {
+      "indices": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "max_local_BU": 0.06411915108694617,
+      "keys": [
+        [
+          [
+            32.0,
+            0.0
+          ],
+          [
+            31.66666603088379,
+            0.0
+          ],
+          [
+            33.33333206176758,
+            0.0
+          ],
+          "FREE",
+          "FREE",
+          "BEZIER",
+          "AUTO",
+          0.800000011920929,
+          1.7015800476074219,
+          4.099999904632568
+        ],
+        [
+          [
+            36.0,
+            1.0
+          ],
+          [
+            34.66666793823242,
+            1.0
+          ],
+          [
+            38.66666793823242,
+            1.0
+          ],
+          "FREE",
+          "FREE",
+          "BEZIER",
+          "AUTO",
+          0.800000011920929,
+          1.7015800476074219,
+          4.099999904632568
+        ],
+        [
+          [
+            44.0,
+            1.0
+          ],
+          [
+            41.33333206176758,
+            1.0
+          ],
+          [
+            46.66666793823242,
+            1.0
+          ],
+          "FREE",
+          "FREE",
+          "BEZIER",
+          "AUTO",
+          0.800000011920929,
+          1.7015800476074219,
+          4.099999904632568
+        ],
+        [
+          [
+            52.0,
+            0.0
+          ],
+          [
+            49.33333206176758,
+            0.0
+          ],
+          [
+            52.33333206176758,
+            0.0
+          ],
+          "FREE",
+          "FREE",
+          "BEZIER",
+          "AUTO",
+          0.800000011920929,
+          1.7015800476074219,
+          4.099999904632568
+        ]
+      ]
+    },
+    "Sleeve • folded cotton": {
+      "indices": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "max_local_BU": 0.06867875751360954,
+      "keys": [
+        [
+          [
+            32.0,
+            0.0
+          ],
+          [
+            31.66666603088379,
+            0.0
+          ],
+          [
+            33.33333206176758,
+            0.0
+          ],
+          "FREE",
+          "FREE",
+          "BEZIER",
+          "AUTO",
+          0.800000011920929,
+          1.7015800476074219,
+          4.099999904632568
+        ],
+        [
+          [
+            36.0,
+            1.0
+          ],
+          [
+            34.66666793823242,
+            1.0
+          ],
+          [
+            38.66666793823242,
+            1.0
+          ],
+          "FREE",
+          "FREE",
+          "BEZIER",
+          "AUTO",
+          0.800000011920929,
+          1.7015800476074219,
+          4.099999904632568
+        ],
+        [
+          [
+            44.0,
+            1.0
+          ],
+          [
+            41.33333206176758,
+            1.0
+          ],
+          [
+            46.66666793823242,
+            1.0
+          ],
+          "FREE",
+          "FREE",
+          "BEZIER",
+          "AUTO",
+          0.800000011920929,
+          1.7015800476074219,
+          4.099999904632568
+        ],
+        [
+          [
+            52.0,
+            0.0
+          ],
+          [
+            49.33333206176758,
+            0.0
+          ],
+          [
+            52.33333206176758,
+            0.0
+          ],
+          "FREE",
+          "FREE",
+          "BEZIER",
+          "AUTO",
+          0.800000011920929,
+          1.7015800476074219,
+          4.099999904632568
+        ]
+      ]
+    }
+  },
+  "evaluated": {
+    "cast_exterior": {
+      "samples": 322,
+      "protected_mismatch": [],
+      "pull_key_mismatch": [],
+      "visibility_mismatch": [],
+      "bad_cast_gate": [],
+      "bad_pull_gate": [],
+      "jump_vs_ordered_keys_mismatch": [],
+      "hash_base": "82a377c5ea60d5c3b5f15da211920ff163ae8d0f131d7997641deeeb5ad4cf75",
+      "hash_candidate": "82a377c5ea60d5c3b5f15da211920ff163ae8d0f131d7997641deeeb5ad4cf75"
+    },
+    "cast_window_whole_protected": {
+      "samples": 161,
+      "protected_mismatch": [],
+      "pull_key_mismatch": [],
+      "visibility_mismatch": [],
+      "bad_cast_gate": [],
+      "bad_pull_gate": [],
+      "jump_vs_ordered_keys_mismatch": [],
+      "hash_base": "e1470df479c794e86009bb58a22de63fe1998c8bb820db0939689da1eb76a765",
+      "hash_candidate": "e1470df479c794e86009bb58a22de63fe1998c8bb820db0939689da1eb76a765"
+    },
+    "cast_dense": {
+      "samples": 2561,
+      "protected_mismatch": [],
+      "pull_key_mismatch": [],
+      "visibility_mismatch": [],
+      "bad_cast_gate": [],
+      "bad_pull_gate": [],
+      "jump_vs_ordered_keys_mismatch": [],
+      "hash_base": "4b4bf3abcf5ea84849093350d8dd66fbe029466d0d52d58c75c0669ad6eef91d",
+      "hash_candidate": "4b4bf3abcf5ea84849093350d8dd66fbe029466d0d52d58c75c0669ad6eef91d"
+    },
+    "reel": {
+      "samples": 1153,
+      "protected_mismatch": [],
+      "pull_key_mismatch": [],
+      "visibility_mismatch": [],
+      "bad_cast_gate": [],
+      "bad_pull_gate": [],
+      "jump_vs_ordered_keys_mismatch": [],
+      "hash_base": "28fde068e3fa4a49c4828ab39bed0d62307af9050a9569c29caad1f0b0692714",
+      "hash_candidate": "28fde068e3fa4a49c4828ab39bed0d62307af9050a9569c29caad1f0b0692714"
+    },
+    "pull": {
+      "samples": 1593,
+      "protected_mismatch": [],
+      "pull_key_mismatch": [],
+      "visibility_mismatch": [],
+      "bad_cast_gate": [],
+      "bad_pull_gate": [],
+      "jump_vs_ordered_keys_mismatch": [],
+      "hash_base": "7ed5c1ac6c3c0141d5cfe064edc2fb81ed26bc6fd4e00274c2e1017f2fa2b553",
+      "hash_candidate": "7ed5c1ac6c3c0141d5cfe064edc2fb81ed26bc6fd4e00274c2e1017f2fa2b553"
+    },
+    "jumps": {
+      "samples": 43,
+      "protected_mismatch": [],
+      "pull_key_mismatch": [],
+      "visibility_mismatch": [],
+      "bad_cast_gate": [],
+      "bad_pull_gate": [],
+      "jump_vs_ordered_keys_mismatch": [],
+      "hash_base": "91609fbc11b626dcde873a2ce6a596c06b0e89532eed65a5c8415a6009dc2b0d",
+      "hash_candidate": "91609fbc11b626dcde873a2ce6a596c06b0e89532eed65a5c8415a6009dc2b0d"
+    }
+  },
+  "repeated_jump_gate_mismatches": [],
+  "feet_gap_and_drift": {
+    "Sole • moulded arch notch .L": [
+      0.0019222915656864643,
+      0.00011887392039468858
+    ],
+    "Sole • moulded arch notch .R": [
+      0.0008828680515289306,
+      0.00019362059312496666
+    ]
+  },
+  "visibility": {
+    "30.75": {
+      "Line | spool to tip guide.001": true,
+      "Line | static drop.001": true,
+      "Lure | dorsal fin.001": true,
+      "Lure | eye proxy +1.001": true,
+      "Lure | eye proxy -1.001": true,
+      "Lure | forked tail.001": true,
+      "Lure | nose eye.001": true,
+      "Lure | plump fish proxy.001": true,
+      "Lure | single hook.001": true
+    },
+    "31.0": {
+      "Line | spool to tip guide.001": true,
+      "Line | static drop.001": false,
+      "Lure | dorsal fin.001": false,
+      "Lure | eye proxy +1.001": false,
+      "Lure | eye proxy -1.001": false,
+      "Lure | forked tail.001": false,
+      "Lure | nose eye.001": false,
+      "Lure | plump fish proxy.001": false,
+      "Lure | single hook.001": false
+    },
+    "32.0": {
+      "Line | spool to tip guide.001": true,
+      "Line | static drop.001": false,
+      "Lure | dorsal fin.001": false,
+      "Lure | eye proxy +1.001": false,
+      "Lure | eye proxy -1.001": false,
+      "Lure | forked tail.001": false,
+      "Lure | nose eye.001": false,
+      "Lure | plump fish proxy.001": false,
+      "Lure | single hook.001": false
+    },
+    "52.0": {
+      "Line | spool to tip guide.001": true,
+      "Line | static drop.001": false,
+      "Lure | dorsal fin.001": false,
+      "Lure | eye proxy +1.001": false,
+      "Lure | eye proxy -1.001": false,
+      "Lure | forked tail.001": false,
+      "Lure | nose eye.001": false,
+      "Lure | plump fish proxy.001": false,
+      "Lure | single hook.001": false
+    },
+    "30.9921875": {
+      "Line | spool to tip guide.001": true,
+      "Line | static drop.001": true,
+      "Lure | dorsal fin.001": true,
+      "Lure | eye proxy +1.001": true,
+      "Lure | eye proxy -1.001": true,
+      "Lure | forked tail.001": true,
+      "Lure | nose eye.001": true,
+      "Lure | plump fish proxy.001": true,
+      "Lure | single hook.001": true
+    }
+  },
+  "pins_after": {
+    "source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+    "source/rough-cast-elbow-local/cast-elbow-local.blend": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032",
+    "source/rough-cast-arms-v2/angler-minnow-rough-cast-arms-v2.blend": "4cfc88f6637f5fa76328b3714e577250c819483348f1c1f66fcbe7c03d889a85"
+  }
+}

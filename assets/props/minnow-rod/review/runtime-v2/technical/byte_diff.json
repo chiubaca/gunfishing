@@ -1,0 +1,149 @@
+{
+  "static_bin_prefix_bytes": 4116860,
+  "static_bin_sha256": "706d64451b007b6b3f90f06f2a5093a28f1628c3e241fa0b9337290a4ca9be22",
+  "static_json_equal_after_removing_v1_unlit_material_specular": {
+    "specularFactor": 0.23999999463558197
+  },
+  "binary_blob_sizes": [
+    9592928,
+    18388816
+  ],
+  "animations": {
+    "Cast": {
+      "extras": {
+        "sourceFrames": [
+          1,
+          61
+        ],
+        "sourceFps": 24,
+        "loop": false,
+        "localLureHandoff": 1.25
+      },
+      "channels": 95,
+      "duration": 2.5,
+      "max_key_counts": [
+        1153,
+        3841
+      ],
+      "v1_keys_present_in_v2": true,
+      "shared_key_max_abs_component_delta": {
+        "translation": 0,
+        "rotation": 0,
+        "weights": 0,
+        "scale": 0
+      },
+      "gate": {
+        "node": "Runtime | local drop/lure visibility",
+        "times": [
+          0.0,
+          1.25,
+          2.5
+        ],
+        "scale": [
+          [
+            1.0,
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "reel_channels_byte_equal": false
+    },
+    "Reel": {
+      "extras": {
+        "sourceFrames": [
+          81,
+          117
+        ],
+        "sourceFps": 24,
+        "loop": true
+      },
+      "channels": 95,
+      "duration": 1.5,
+      "max_key_counts": [
+        577,
+        577
+      ],
+      "v1_keys_present_in_v2": true,
+      "shared_key_max_abs_component_delta": {
+        "translation": 0,
+        "rotation": 0,
+        "weights": 0,
+        "scale": 0
+      },
+      "gate": {
+        "node": "Runtime | local drop/lure visibility",
+        "times": [
+          0.0,
+          1.5
+        ],
+        "scale": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "reel_channels_byte_equal": true
+    },
+    "Pull": {
+      "extras": {
+        "sourceFrames": [
+          245,
+          303
+        ],
+        "sourceFps": 24,
+        "loop": false
+      },
+      "channels": 95,
+      "duration": 2.4166667461395264,
+      "max_key_counts": [
+        3233,
+        8417
+      ],
+      "v1_keys_present_in_v2": true,
+      "shared_key_max_abs_component_delta": {
+        "translation": 0,
+        "rotation": 0,
+        "weights": 0,
+        "scale": 0
+      },
+      "gate": {
+        "node": "Runtime | local drop/lure visibility",
+        "times": [
+          0.0,
+          2.4166667461395264
+        ],
+        "scale": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "reel_channels_byte_equal": false
+    }
+  }
+}

@@ -1,0 +1,29 @@
+
+> gunfishing-angler-demo@1.0.0 build
+> vite build --outDir /dev/shm/minnow-v2-engine.6eiAE9/dist
+
+vite v6.4.6 building for production...
+
+(!) outDir /dev/shm/minnow-v2-engine.6eiAE9/dist is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+transforming...
+✓ 23 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/index.html                                      1.78 kB │ gzip:   0.97 kB
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/demos/angler-locomotion/movement-demo.html      2.62 kB │ gzip:   1.08 kB
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/demos/angler-v4/technique-demo.html             5.53 kB │ gzip:   2.30 kB
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/assets/angler-locomotion-rnKTNv_G.glb       3,945.12 kB
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/assets/angler-v4-C3GMkUrP.glb               4,122.44 kB
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/assets/movement-demo-zhaSNcoh.css               5.06 kB │ gzip:   1.82 kB
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/assets/movement-demo-iZgHq0cH.js               11.33 kB │ gzip:   5.48 kB
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/assets/technique-demo-5Y0QXgmY.js              43.55 kB │ gzip:  11.96 kB
+../../../../dev/shm/minnow-v2-engine.6eiAE9/dist/assets/GLTFLoader-BR2qhE1Q.js                 600.92 kB │ gzip: 155.32 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.41s
+exit=0

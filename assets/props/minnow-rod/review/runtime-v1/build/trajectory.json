@@ -1,0 +1,62 @@
+{
+  "control_origin_BU": {
+    "Hanging set | tip departure.001": [
+      1.5649458881913166e-05,
+      29.999
+    ],
+    "Minnow rough | Flex guide 1": [
+      5.22586609983409e-06,
+      29.999
+    ],
+    "Minnow rough | Flex guide 2": [
+      8.84367967616753e-06,
+      29.999
+    ],
+    "Minnow rough | Flex guide 3": [
+      1.2339043903113663e-05,
+      29.999
+    ],
+    "Minnow rough | Flex guide 4": [
+      1.5649458881913166e-05,
+      29.999
+    ]
+  },
+  "cast_surface_BU": {
+    "Lure | single hook.001": [
+      0.007835322059690952,
+      29.375
+    ],
+    "Line | static drop.001": [
+      0.0011261629406362772,
+      29.999
+    ],
+    "Lure | nose eye.001": [
+      0.003484103363007307,
+      29.999
+    ],
+    "Blank | bowed taper.001": [
+      0.006037213373929262,
+      34.0
+    ],
+    "Line | spool to tip guide.001": [
+      0.0011271804105490446,
+      29.999
+    ]
+  },
+  "vertex_centroid_delta_BU": {
+    "Lure | single hook.001": [
+      0.0020369082817406265,
+      7.625
+    ],
+    "Line | static drop.001": [
+      1.5544870036455843e-05,
+      29.999
+    ],
+    "Lure | nose eye.001": [
+      0.00037298044707398967,
+      30.999
+    ]
+  },
+  "sample_count": 247,
+  "glb_sha256": "dcb2d6211129ac1339e3466d265c6deecc58f50cb796faedc0182616717cf859"
+}

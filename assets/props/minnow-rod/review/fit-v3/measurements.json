@@ -1,0 +1,715 @@
+{
+  "scope": "One actual crank position, no crank-cycle or motion claim.",
+  "sampling": "Evaluated Blender triangles. Signed nearest triangle to closed cork/knob, using outward normal; 20 barycentric subdivisions per source triangle for primary contacts. Negative = inside. Other overlaps are BVH triangle crossings, not a containment proof.",
+  "knob": {
+    "center_xyz_rod_BU": [
+      0.35100001096725464,
+      0.24500000476837158,
+      0.5049999952316284
+    ],
+    "size_rod_xyz_BU": [
+      0.10399997234344482,
+      0.1029999852180481,
+      0.10400000214576721
+    ],
+    "axis_rod": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "single_crank_angle": "Unchanged from v2; crank components not rotated",
+    "crank_angle_deg_from_rod_plus_Z_toward_plus_X": 23.53234980555979,
+    "crank_axis_origin_rod_BU": [
+      0.27000001072883606,
+      0.0,
+      0.3190000057220459
+    ],
+    "crank_throw_radius_BU": 0.20287187122957342,
+    "pads": {
+      "index": {
+        "minimum_signed_sample_BU": -0.0008340642671100795,
+        "closest_sample_unsigned_BU": 3.3839813113445416e-05,
+        "deepest_source_xyz_rod_BU": [
+          0.3003397285938263,
+          0.2629239559173584,
+          0.501873254776001
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          0.2995159327983856,
+          0.2629239559173584,
+          0.5017427802085876
+        ],
+        "surface_normal_rod": [
+          -0.9876883625984192,
+          0.0,
+          -0.15643410384655
+        ],
+        "fraction_negative_samples": 0.001367053998632946,
+        "fraction_along_bone": 0.5092004543873371
+      },
+      "thumb": {
+        "minimum_signed_sample_BU": -0.003287420142441988,
+        "closest_sample_unsigned_BU": 2.79475239040039e-06,
+        "deepest_source_xyz_rod_BU": [
+          0.3965243399143219,
+          0.2602613866329193,
+          0.48845812678337097
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          0.39945346117019653,
+          0.2602613866329193,
+          0.48696568608283997
+        ],
+        "surface_normal_rod": [
+          0.8910074234008789,
+          0.0,
+          -0.4539887607097626
+        ],
+        "fraction_negative_samples": 0.006232273473652784,
+        "fraction_along_bone": 0.7467185102231468
+      }
+    },
+    "pad_radial_dot": -0.9132948126643896,
+    "pad_radial_angle_deg": 155.9647195838432,
+    "pad_surface_normal_dot": -0.8090183436870575,
+    "contact_separation_BU": 0.10105919843548301
+  },
+  "right_grip": {
+    "Digit 0 \u2022 glove sleeve": {
+      "center_xyz_rod_BU": [
+        -0.08975668996572495,
+        -0.10170518606901169,
+        0.12010257691144943
+      ],
+      "center_above_shaft_at_same_axial_station_BU": 0.06345927715301514,
+      "contact_above_shaft_at_same_axial_station_BU": 0.01943734148517251,
+      "cork": {
+        "minimum_signed_sample_BU": -0.0017038437072187662,
+        "closest_sample_unsigned_BU": 1.1206871874946955e-07,
+        "deepest_source_xyz_rod_BU": [
+          -0.02884664759039879,
+          -0.04852673411369324,
+          0.11539104580879211
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          -0.029618581756949425,
+          -0.05004172772169113,
+          0.11528152227401733
+        ],
+        "surface_normal_rod": [
+          -0.45305168628692627,
+          -0.8891637325286865,
+          -0.06428118795156479
+        ],
+        "fraction_negative_samples": 0.0021645021645021645
+      }
+    },
+    "Digit 0 \u2022 tip": {
+      "center_xyz_rod_BU": [
+        0.09369069337844849,
+        -0.09877201169729233,
+        0.14424017071723938
+      ],
+      "center_above_shaft_at_same_axial_station_BU": -0.08493597060441971,
+      "contact_above_shaft_at_same_axial_station_BU": -0.003629347193054855,
+      "cork": {
+        "minimum_signed_sample_BU": -0.003330148058012128,
+        "closest_sample_unsigned_BU": 2.010001480812207e-05,
+        "deepest_source_xyz_rod_BU": [
+          -0.0016166120767593384,
+          -0.05548100173473358,
+          0.12077423930168152
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          -0.002136482857167721,
+          -0.05876334756612778,
+          0.1205601692199707
+        ],
+        "surface_normal_rod": [
+          -0.15611088275909424,
+          -0.9856455326080322,
+          -0.06428120285272598
+        ],
+        "fraction_negative_samples": 0.004955570745044429
+      }
+    },
+    "Digit 1 \u2022 glove sleeve": {
+      "center_xyz_rod_BU": [
+        -0.0842604860663414,
+        -0.1129676103591919,
+        0.04388459771871567
+      ],
+      "center_above_shaft_at_same_axial_station_BU": 0.05797781702131033,
+      "contact_above_shaft_at_same_axial_station_BU": 0.020240772981196642,
+      "cork": {
+        "minimum_signed_sample_BU": 0.006830504629760981,
+        "closest_sample_unsigned_BU": 0.006830504629760981,
+        "deepest_source_xyz_rod_BU": [
+          -0.03321085497736931,
+          -0.051692813634872437,
+          0.03576868772506714
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          -0.030111007392406464,
+          -0.045609015971422195,
+          0.03595346212387085
+        ],
+        "surface_normal_rod": [
+          -0.45382440090179443,
+          -0.8906804919242859,
+          -0.02705005183815956
+        ],
+        "fraction_negative_samples": 0.0
+      }
+    },
+    "Digit 1 \u2022 tip": {
+      "center_xyz_rod_BU": [
+        0.12772856652736664,
+        -0.06904681771993637,
+        0.06259368360042572
+      ],
+      "center_above_shaft_at_same_axial_station_BU": -0.10980802169069648,
+      "contact_above_shaft_at_same_axial_station_BU": -0.019541851710528135,
+      "cork": {
+        "minimum_signed_sample_BU": -0.0036704966332763433,
+        "closest_sample_unsigned_BU": 6.570461846422404e-05,
+        "deepest_source_xyz_rod_BU": [
+          0.0166156142950058,
+          -0.04854648560285568,
+          0.04195219650864601
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          0.018281374126672745,
+          -0.05181572586297989,
+          0.041852910071611404
+        ],
+        "surface_normal_rod": [
+          0.4538244307041168,
+          -0.8906804323196411,
+          -0.027049969881772995
+        ],
+        "fraction_negative_samples": 0.004613807245386192
+      }
+    },
+    "Digit 2 \u2022 glove sleeve": {
+      "center_xyz_rod_BU": [
+        -0.0749204009771347,
+        -0.12263494729995728,
+        -0.03233962133526802
+      ],
+      "center_above_shaft_at_same_axial_station_BU": 0.049526856280863285,
+      "contact_above_shaft_at_same_axial_station_BU": 0.018234302755445242,
+      "cork": {
+        "minimum_signed_sample_BU": 0.010696187615394592,
+        "closest_sample_unsigned_BU": 0.010696187615394592,
+        "deepest_source_xyz_rod_BU": [
+          -0.03257247805595398,
+          -0.055865511298179626,
+          -0.043088704347610474
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          -0.027716880664229393,
+          -0.046335864812135696,
+          -0.04322075843811035
+        ],
+        "surface_normal_rod": [
+          -0.4539559483528137,
+          -0.8909386396408081,
+          0.012345205061137676
+        ],
+        "fraction_negative_samples": 0.0
+      }
+    },
+    "Digit 2 \u2022 tip": {
+      "center_xyz_rod_BU": [
+        0.10828745365142822,
+        -0.06173795461654663,
+        -0.021525228396058083
+      ],
+      "center_above_shaft_at_same_axial_station_BU": -0.09338649967685342,
+      "contact_above_shaft_at_same_axial_station_BU": -0.017280843574553728,
+      "cork": {
+        "minimum_signed_sample_BU": -0.004518378525972366,
+        "closest_sample_unsigned_BU": 8.918971616367344e-06,
+        "deepest_source_xyz_rod_BU": [
+          0.014760449528694153,
+          -0.04756742715835571,
+          -0.03842383623123169
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          0.015467225573956966,
+          -0.05202983692288399,
+          -0.03836805745959282
+        ],
+        "surface_normal_rod": [
+          0.15642274916172028,
+          -0.9876130819320679,
+          0.012345154769718647
+        ],
+        "fraction_negative_samples": 0.006037821827295511
+      }
+    },
+    "Digit 3 \u2022 glove sleeve": {
+      "center_xyz_rod_BU": [
+        -0.06172163039445877,
+        -0.13582593202590942,
+        -0.10782314091920853
+      ],
+      "center_above_shaft_at_same_axial_station_BU": 0.03762742970138788,
+      "contact_above_shaft_at_same_axial_station_BU": 0.009411789011210203,
+      "cork": {
+        "minimum_signed_sample_BU": 0.012637423351407051,
+        "closest_sample_unsigned_BU": 0.012637423351407051,
+        "deepest_source_xyz_rod_BU": [
+          -0.021892830729484558,
+          -0.06661342084407806,
+          -0.11933651566505432
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          -0.017770837992429733,
+          -0.05469316616654396,
+          -0.12012467533349991
+        ],
+        "surface_normal_rod": [
+          -0.4531279504299164,
+          -0.8893136978149414,
+          0.06161321699619293
+        ],
+        "fraction_negative_samples": 0.0
+      }
+    },
+    "Digit 3 \u2022 tip": {
+      "center_xyz_rod_BU": [
+        0.075234055519104,
+        -0.0880875512957573,
+        -0.10141342878341675
+      ],
+      "center_above_shaft_at_same_axial_station_BU": -0.06900431215763092,
+      "contact_above_shaft_at_same_axial_station_BU": -0.01893319096416235,
+      "cork": {
+        "minimum_signed_sample_BU": 0.006266182754188776,
+        "closest_sample_unsigned_BU": 0.006266182754188776,
+        "deepest_source_xyz_rod_BU": [
+          0.01820477843284607,
+          -0.0606926754117012,
+          -0.115514375269413
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          0.017226392403244972,
+          -0.054515399038791656,
+          -0.11590045690536499
+        ],
+        "surface_normal_rod": [
+          0.15613728761672974,
+          -0.9858118295669556,
+          0.0616132989525795
+        ],
+        "fraction_negative_samples": 0.0
+      }
+    },
+    "Fingerless palm": {
+      "center_xyz_rod_BU": [
+        -0.1530383825302124,
+        -0.044241003692150116,
+        -0.02815093845129013
+      ],
+      "center_above_shaft_at_same_axial_station_BU": 0.11998395156115294,
+      "contact_above_shaft_at_same_axial_station_BU": 0.044190663094923366,
+      "cork": {
+        "minimum_signed_sample_BU": -0.0020754374563694,
+        "closest_sample_unsigned_BU": 1.5127516235224903e-05,
+        "deepest_source_xyz_rod_BU": [
+          -0.052372079342603683,
+          0.0006410777568817139,
+          -0.04601043090224266
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          -0.0544218085706234,
+          0.0009657233022153378,
+          -0.04598480835556984
+        ],
+        "surface_normal_rod": [
+          -0.9876130819320679,
+          0.15642274916172028,
+          0.012345138937234879
+        ],
+        "fraction_negative_samples": 0.005034820252211557
+      }
+    },
+    "Thumb \u2022 exposed tip": {
+      "center_xyz_rod_BU": [
+        -0.09104698151350021,
+        0.13184471428394318,
+        0.12253208458423615
+      ],
+      "center_above_shaft_at_same_axial_station_BU": 0.08581062406301498,
+      "contact_above_shaft_at_same_axial_station_BU": 0.04625618702266365,
+      "cork": {
+        "minimum_signed_sample_BU": -0.0022275906521826982,
+        "closest_sample_unsigned_BU": 8.387800676246115e-07,
+        "deepest_source_xyz_rod_BU": [
+          -0.052940484136343,
+          0.016914643347263336,
+          0.10182029753923416
+        ],
+        "nearest_surface_xyz_rod_BU": [
+          -0.055136099457740784,
+          0.017262401059269905,
+          0.10167712718248367
+        ],
+        "surface_normal_rod": [
+          -0.9856456518173218,
+          0.15611088275909424,
+          -0.06428129225969315
+        ],
+        "fraction_negative_samples": 0.0018659501418122107
+      }
+    }
+  },
+  "right_thumb_vs_each_finger_contact_radial_dot": {
+    "Digit 0 \u2022 tip": -0.26391439139842987,
+    "Digit 1 \u2022 tip": -0.5992790460586548,
+    "Digit 2 \u2022 tip": -0.5583333969116211,
+    "Digit 3 \u2022 tip": -0.5724428296089172
+  },
+  "right_cuff_to_cork": {
+    "minimum_signed_sample_BU": 0.00030674770823679864,
+    "closest_sample_unsigned_BU": 0.00030674770823679864,
+    "deepest_source_xyz_rod_BU": [
+      -0.04497513175010681,
+      0.03446309268474579,
+      -0.10496580600738525
+    ],
+    "nearest_surface_xyz_rod_BU": [
+      -0.044758640229701996,
+      0.03424660116434097,
+      -0.10498470067977905
+    ],
+    "surface_normal_rod": [
+      -0.7057633399963379,
+      0.7057633399963379,
+      0.06161324307322502
+    ],
+    "fraction_negative_samples": 0.0
+  },
+  "left_nonpinch_clearance": {
+    "Digit 0 \u2022 glove sleeve.001": {
+      "closest_mechanism_part": "Single winding knob.001",
+      "sample_gap_BU": 0.004834222607314587,
+      "knob_signed_min_BU": 0.004624710418283939
+    },
+    "Digit 1 \u2022 glove sleeve.001": {
+      "closest_mechanism_part": "Single winding knob.001",
+      "sample_gap_BU": 0.010478394106030464,
+      "knob_signed_min_BU": 0.010478394106030464
+    },
+    "Digit 1 \u2022 tip.001": {
+      "closest_mechanism_part": "Single winding knob.001",
+      "sample_gap_BU": 0.013593018054962158,
+      "knob_signed_min_BU": 0.012562034651637077
+    },
+    "Digit 2 \u2022 glove sleeve.001": {
+      "closest_mechanism_part": "Single winding knob.001",
+      "sample_gap_BU": 0.06968654692173004,
+      "knob_signed_min_BU": 0.06968654692173004
+    },
+    "Digit 2 \u2022 tip.001": {
+      "closest_mechanism_part": "Single winding knob.001",
+      "sample_gap_BU": 0.07373175770044327,
+      "knob_signed_min_BU": 0.07312975823879242
+    },
+    "Digit 3 \u2022 glove sleeve.001": {
+      "closest_mechanism_part": "Single winding knob.001",
+      "sample_gap_BU": 0.1455375850200653,
+      "knob_signed_min_BU": 0.14552655816078186
+    },
+    "Digit 3 \u2022 tip.001": {
+      "closest_mechanism_part": "Single winding knob.001",
+      "sample_gap_BU": 0.1494314968585968,
+      "knob_signed_min_BU": 0.14941191673278809
+    },
+    "Fingerless palm.001": {
+      "closest_mechanism_part": "Crank lever.001",
+      "sample_gap_BU": 0.026877187192440033,
+      "knob_signed_min_BU": 0.07091563194990158
+    }
+  },
+  "left_relaxed_finger_shape": {
+    "v2": {
+      "middle_ring_pinky_tip_center_span_across_palm_BU": 0.1590149998664856,
+      "middle_ring_pinky_forward_from_wrist_toward_knuckles_BU": {
+        "2": 0.48287928104400635,
+        "3": 0.4504021406173706,
+        "4": 0.40685904026031494
+      },
+      "middle_ring_pinky_centers_xyz_hand_bind_BU": {
+        "2": [
+          0.48287928104400635,
+          -0.04687727242708206,
+          -0.1474018096923828
+        ],
+        "3": [
+          0.4504021406173706,
+          0.03345692157745361,
+          -0.157820463180542
+        ],
+        "4": [
+          0.40685904026031494,
+          0.11213772743940353,
+          -0.14347147941589355
+        ]
+      }
+    },
+    "v3": {
+      "middle_ring_pinky_tip_center_span_across_palm_BU": 0.14864790439605713,
+      "middle_ring_pinky_forward_from_wrist_toward_knuckles_BU": {
+        "2": 0.16564476490020752,
+        "3": 0.15923476219177246,
+        "4": 0.14872241020202637
+      },
+      "middle_ring_pinky_centers_xyz_hand_bind_BU": {
+        "2": [
+          0.16564476490020752,
+          -0.045647941529750824,
+          -0.29048895835876465
+        ],
+        "3": [
+          0.15923476219177246,
+          0.025999877601861954,
+          -0.2658822536468506
+        ],
+        "4": [
+          0.14872241020202637,
+          0.1029999628663063,
+          -0.21632742881774902
+        ]
+      }
+    }
+  },
+  "arms": {
+    "R": {
+      "elbow_inside_angle_deg": 145.4945313598339,
+      "wrist_break_from_forearm_deg": 23.038450051601036,
+      "wrist_world_BU": [
+        -0.5777303576469421,
+        -0.7321054935455322,
+        2.7205910682678223
+      ],
+      "elbow_world_BU": [
+        -0.5797781348228455,
+        -0.323398232460022,
+        2.5803983211517334
+      ],
+      "glove_back_normal_world": [
+        -0.6268576979637146,
+        0.29090389609336853,
+        0.7227892279624939
+      ],
+      "wrist_z_minus_knob_world_BU": 0.06050515174865723,
+      "wrist_outboard_of_knob_along_crank_axis_BU": -0.1648655324243009,
+      "wrist_z_minus_elbow_world_BU": 0.14019274711608887,
+      "digit_flex_from_palm_bind_deg": {
+        "digit1": 86.7974155951184,
+        "digit2": 99.34476679856613,
+        "digit3": 105.66430370547205,
+        "digit4": 103.8877578419734,
+        "thumb": 115.86417717516544
+      }
+    },
+    "L": {
+      "elbow_inside_angle_deg": 102.55787902943689,
+      "wrist_break_from_forearm_deg": 22.12081413660982,
+      "wrist_world_BU": [
+        0.10382513701915741,
+        -0.6320092678070068,
+        2.552002429962158
+      ],
+      "elbow_world_BU": [
+        0.32616177201271057,
+        -0.3014054000377655,
+        2.38476824760437
+      ],
+      "glove_back_normal_world": [
+        -0.9078095555305481,
+        0.4129786193370819,
+        0.07301044464111328
+      ],
+      "wrist_z_minus_knob_world_BU": -0.10808348655700684,
+      "wrist_outboard_of_knob_along_crank_axis_BU": 0.2582218237221241,
+      "wrist_z_minus_elbow_world_BU": 0.16723418235778809,
+      "digit_flex_from_palm_bind_deg": {
+        "digit1": 58.893381250515816,
+        "digit2": 100.18834297238689,
+        "digit3": 101.9864722336628,
+        "digit4": 104.27830122852555,
+        "thumb": 50.00794376301662
+      }
+    }
+  },
+  "rod": {
+    "world_origin_BU": [
+      -0.4943297803401947,
+      -0.8674854040145874,
+      2.6299099922180176
+    ],
+    "tip_axis_world": [
+      0.6671821475028992,
+      -0.4689481258392334,
+      0.5787534713745117
+    ],
+    "underslung_axis_world": [
+      0.5348469614982605,
+      -0.2391999512910843,
+      -0.8103839159011841
+    ],
+    "crank_axis_world": [
+      0.5184659957885742,
+      0.8502181768417358,
+      0.09122561663389206
+    ],
+    "spool_axis_in_rod_space": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "crank_and_knob_axis_in_rod_space": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "tip_axis_rise_deg": 35.36291613580309,
+    "housing_height_relative_to_shaft_at_same_axial_station_BU": -0.20664811023606633,
+    "spool_height_relative_to_shaft_at_same_axial_station_BU": -0.21637250351347403,
+    "axial_butt_to_tip_BU": 3.5500000000000003,
+    "evaluated_axial_butt_to_tip_BU": 3.549999952316284,
+    "rod_center_chord_BU": 3.5528789682727844,
+    "cork_length_BU": 0.43200000000000005,
+    "cork_maximum_outer_diameter_BU": 0.12399999052286148,
+    "cork_axis_in_right_palm_plane_deg_from_across_palm": 13.981748056169858,
+    "fitted_gravity_drop_direction_world": [
+      -8.940698137394065e-08,
+      2.980232594040899e-08,
+      -1.0
+    ]
+  },
+  "intended_contact_triangle_pairs": {
+    "Cork profile proxy.001": {
+      "Digit 0 \u2022 glove sleeve": 4,
+      "Digit 0 \u2022 tip": 16,
+      "Digit 1 \u2022 tip": 16,
+      "Digit 2 \u2022 tip": 16,
+      "Fingerless palm": 20,
+      "Thumb \u2022 exposed tip": 8
+    },
+    "Single winding knob.001": {
+      "Digit 0 \u2022 tip.001": 14,
+      "Thumb \u2022 exposed tip.001": 18
+    }
+  },
+  "other_equipment_angler_triangle_pairs": {},
+  "left_right_hand_triangle_pairs": {},
+  "cross_digit_exposed_pad_triangle_pairs_within_each_hand": {
+    "R": {},
+    "L": {}
+  },
+  "reference_angle": {
+    "source": "concept art/minnow-rod/minnow-rod-grip-front-side-top.jpg",
+    "projection": "Orthographic at a fixed angle; no pose, focal length or scale changes between views.",
+    "camera_direction_from_subject_world": [
+      -0.8394473195075989,
+      -0.5135442018508911,
+      -0.17776532471179962
+    ],
+    "left_glove_dorsal_dot_to_camera": 0.5369968190789223,
+    "right_glove_dorsal_dot_to_camera": 0.24833513796329498
+  },
+  "invariants": {
+    "input_blend_sha256": {
+      "minnow-fit-v2.blend": "77f85b54d63594b4632b3b707bdcb7090c88ff97beb8e2e8400a4c6036211fd8",
+      "minnow-blockout-v1.blend": "34636af52a4815d48341a5aff7694f742348bdb2d10597afa36f154582d9d4b3"
+    },
+    "socket_parent_link_and_stored_matrices_unchanged": true,
+    "socket_matrix_hand_relative_before": [
+      [
+        -0.03904882073402405,
+        0.04399261623620987,
+        -0.9982685446739197,
+        0.01124781183898449
+      ],
+      [
+        0.060244783759117126,
+        0.9973166584968567,
+        0.04159409552812576,
+        0.14524810016155243
+      ],
+      [
+        0.9974195957183838,
+        -0.05851621553301811,
+        -0.04159439355134964,
+        -0.1487402766942978
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "socket_matrix_hand_relative_max_abs_delta": 1.9371509552001953e-07,
+    "offset_convention": "Row-major listing of Blender column-vector transform. rod_world = socket_world @ offset @ rod_point. Translation occupies the last column; child matrix_parent_inverse is identity.",
+    "offset_matrix_rod_to_socket": [
+      [
+        -0.9876303672790527,
+        -0.11049091070890427,
+        -0.11125551909208298,
+        -0.007130086421966553
+      ],
+      [
+        0.07951175421476364,
+        -0.9644572734832764,
+        0.2519921362400055,
+        -0.04801125079393387
+      ],
+      [
+        -0.13514403998851776,
+        0.2400290071964264,
+        0.9613125920295715,
+        0.023498624563217163
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "offset_scale_xyz": [
+      0.9999998807907104,
+      1.0,
+      0.9999998807907104
+    ],
+    "offset_rotation_determinant": 0.9999998211860657,
+    "rig_rest_hierarchy_sha256": "e25db7b258d711eedbf6626db477daa95dbd12f30380ea056c2975b8dc64f65d",
+    "angler_mesh_data_topology_uvs_weights_and_links_sha256": "fe4b95349c4e27ac2618df1fd2a28d996633b9324829113883a67664243f8141",
+    "rod_component_geometry_and_local_transforms_sha256": "0a0d590188e2646027ec2432b4894b9a9cd4432487ba8591a89b8e76b30c8c34",
+    "only_rod_component_local_transform_exception": "Existing tip hanging set re-aligned to world -Z; same local departure pivot, lengths and geometry.",
+    "non_arm_hand_pose_matrices_identical": true,
+    "actions": 0
+  },
+  "static_checks": {
+    "both_knob_pads_within_shallow_contact_band_-0.006_to_0.002_BU": true,
+    "pad_contacts_on_opposing_radials_dot_below_minus_0.65": true,
+    "right_palm_center_above_max_cork_radius": true,
+    "four_right_tip_centers_below_shaft": true,
+    "right_thumb_opposes_at_least_two_right_finger_cork_radials": true,
+    "right_cork_no_sample_deeper_than_0.010_BU": true,
+    "reel_below_shaft": true,
+    "no_other_equipment_angler_surface_crossings": true,
+    "no_interhand_surface_crossings": true,
+    "no_exposed_cross_digit_surface_crossings": true,
+    "left_wrist_below_and_outboard_of_knob": true,
+    "left_wrist_rises_from_elbow_and_dorsal_faces_reference_camera": true,
+    "left_relaxed_tips_tucked_without_extra_spread_vs_v2": true,
+    "all_relaxed_left_digits_clear_of_mechanism": true
+  }
+}

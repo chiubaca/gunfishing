@@ -1,0 +1,9 @@
+# Pull return sampling fix — frozen runtime candidates for independent review
+
+The earlier scratch-only equipped export in ../build/REPORT.md is superseded. The correction increases only the export evaluation grid at f299–303 from 1/32 to 1/128. It changes no source pose, clip duration or GLB material. Exporter `source/runtime-v1/export.py` reproduces this corrected schedule. The optimized editable blend and approved styled file remain frozen.
+
+- Standalone: `assets/props/minnow-rod/export/runtime-v1/minnow-rod.glb` SHA-256 `d6621840a6cf4a58dbc90b44d7092a7769d391ac6a2c991e708b0f9aab11049e`.
+- Equipped: `assets/characters/angler-minnow-fishing/export/runtime-v1/angler-minnow-fishing.glb` SHA-256 `3414e2d1a6609267c8d3f360391fb05d594f5c1f5b1e787f6f6d957d2d9cc0db`.
+- [Three-clip Blender versus GLB audit](metrics.json): 433 Cast, 1,297 Reel, 553 Pull poses; verifier exited 0. [Focused off-key test](midpoint-metrics.json): 515 return probes including all new interval midpoints and the previous failure. Symmetric index vertex error ≤0.000004701 BU (limit <0.00005); no contact-state mismatch for thumb or index, both re-dock once. This supplements but does not replace checking final bytes in Three.js and judging the optimized silhouette. Previous visual and engine evidence under ../build/ concerned different equipped bytes.
+
+**Later independent decision — standalone passes; equipped held.** The targeted return test above is still valid. Across *other* between-key intervals the [whole-clip audit](../final-audit/REPORT.md) found out-of-tolerance Cast and Pull interpolation and a prohibited specular extension on the unlit Angler. The equipped bytes pinned here are an inspection candidate, not a delivery. A separate equipped-only export refinement is being tested; do not substitute captures from this hash as evidence about a later version.

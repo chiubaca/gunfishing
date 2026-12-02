@@ -1,0 +1,4093 @@
+{
+  "inputs": {
+    "solo": [
+      "/assets/props/minnow-rod/export/runtime-v1/minnow-rod.glb",
+      "d6621840a6cf4a58dbc90b44d7092a7769d391ac6a2c991e708b0f9aab11049e"
+    ],
+    "equipped": [
+      "/assets/characters/angler-minnow-fishing/export/runtime-v1/angler-minnow-fishing.glb",
+      "3414e2d1a6609267c8d3f360391fb05d594f5c1f5b1e787f6f6d957d2d9cc0db"
+    ],
+    "source": [
+      "/assets/props/minnow-rod/source/styled-v1/minnow-styled-v1.blend",
+      "6da13c1cf60c28376510a844a83730c082b86d24bb0802609c4c6c9a1e31aa72"
+    ]
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "deviceScaleFactor": 1
+  },
+  "frames": [
+    {
+      "group": "warm",
+      "clip": "Cast",
+      "frame": 1,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59897,
+        "updateMs": 17.099999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59897,
+        "updateMs": 0
+      },
+      "before": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59897,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      }
+    },
+    {
+      "group": "warm",
+      "clip": "Reel",
+      "frame": 81,
+      "view": "reverse-grip",
+      "mode": "toon",
+      "after": {
+        "calls": 100,
+        "triangles": 13023,
+        "coverage": 418908,
+        "updateMs": 12.400000005960464
+      },
+      "reference": {
+        "calls": 150,
+        "triangles": 18966,
+        "coverage": 418908,
+        "updateMs": 0
+      },
+      "before": {
+        "calls": 101,
+        "triangles": 13037,
+        "coverage": 418908,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      }
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 245,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 70,
+        "triangles": 10425,
+        "coverage": 113524,
+        "updateMs": 10.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 113524,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 245,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59859,
+        "updateMs": 6.700000017881393
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59859,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 246,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 71,
+        "triangles": 10469,
+        "coverage": 115666,
+        "updateMs": 9.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 115666,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 246,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59906,
+        "updateMs": 12.800000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59906,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 247,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 74,
+        "triangles": 11003,
+        "coverage": 121274,
+        "updateMs": 11.699999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 121274,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 247,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59848,
+        "updateMs": 8.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59848,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 248,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 76,
+        "triangles": 11203,
+        "coverage": 129963,
+        "updateMs": 7.799999982118607
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 129963,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 248,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59839,
+        "updateMs": 11.299999982118607
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59839,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 249,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 78,
+        "triangles": 11373,
+        "coverage": 135976,
+        "updateMs": 8.200000017881393
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 135976,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 249,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60053,
+        "updateMs": 8.200000017881393
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60053,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 250,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 87,
+        "triangles": 13135,
+        "coverage": 145042,
+        "updateMs": 8.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 145042,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 250,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59803,
+        "updateMs": 11.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59803,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 251,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 91,
+        "triangles": 13567,
+        "coverage": 161386,
+        "updateMs": 8.200000017881393
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 161386,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 251,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59751,
+        "updateMs": 12.300000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59751,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 252,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 94,
+        "triangles": 13639,
+        "coverage": 193725,
+        "updateMs": 11.699999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 193725,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 252,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59884,
+        "updateMs": 12.099999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59884,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 253,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13737,
+        "coverage": 213408,
+        "updateMs": 10.800000011920929
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 213408,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 253,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60391,
+        "updateMs": 12
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60391,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 254,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 96,
+        "triangles": 13775,
+        "coverage": 229136,
+        "updateMs": 11.199999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 229136,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 254,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60272,
+        "updateMs": 8.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60272,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 255,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 96,
+        "triangles": 13775,
+        "coverage": 231420,
+        "updateMs": 8.199999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 231420,
+        "updateMs": 0
+      },
+      "before": {
+        "calls": 89,
+        "triangles": 11903,
+        "coverage": 231142,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": {
+        "pixels": 279,
+        "alphaPixels": 278,
+        "zeroAlphaMismatch": 278,
+        "maxChannel": 255,
+        "overTwo": 279
+      }
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 255,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60189,
+        "updateMs": 10.299999982118607
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60189,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 256,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 97,
+        "triangles": 13885,
+        "coverage": 220431,
+        "updateMs": 7.799999982118607
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 220431,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 256,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60208,
+        "updateMs": 8.700000017881393
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60208,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 257,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13827,
+        "coverage": 209579,
+        "updateMs": 7.9000000059604645
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 209579,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 257,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60083,
+        "updateMs": 11.099999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60083,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 258,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13859,
+        "coverage": 208238,
+        "updateMs": 8.199999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 208238,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 258,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59612,
+        "updateMs": 11.199999988079071
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59612,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 259,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 92,
+        "triangles": 13013,
+        "coverage": 212576,
+        "updateMs": 11.200000017881393
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 212576,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 259,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59630,
+        "updateMs": 11.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59630,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 260,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 92,
+        "triangles": 12985,
+        "coverage": 219351,
+        "updateMs": 14.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 219351,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 260,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59576,
+        "updateMs": 11.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59576,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 261,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 92,
+        "triangles": 13459,
+        "coverage": 224283,
+        "updateMs": 11.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 224283,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 261,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59742,
+        "updateMs": 11.599999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59742,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 262,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 93,
+        "triangles": 13497,
+        "coverage": 226232,
+        "updateMs": 7.799999982118607
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 226232,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 262,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59763,
+        "updateMs": 10.899999976158142
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59763,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 263,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 92,
+        "triangles": 13277,
+        "coverage": 225734,
+        "updateMs": 8.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 225734,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 263,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59808,
+        "updateMs": 11.300000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59808,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 264,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 92,
+        "triangles": 13277,
+        "coverage": 224877,
+        "updateMs": 11.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 224877,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 264,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59834,
+        "updateMs": 8.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59834,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 265,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 90,
+        "triangles": 13129,
+        "coverage": 224639,
+        "updateMs": 8
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 224639,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 265,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59878,
+        "updateMs": 11.199999988079071
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59878,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 266,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 89,
+        "triangles": 13061,
+        "coverage": 224721,
+        "updateMs": 11
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 224721,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 266,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59851,
+        "updateMs": 11.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59851,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 267,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 89,
+        "triangles": 13061,
+        "coverage": 225078,
+        "updateMs": 11.299999982118607
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 225078,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 267,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59770,
+        "updateMs": 11.300000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59770,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 268,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 89,
+        "triangles": 13061,
+        "coverage": 225537,
+        "updateMs": 11.199999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 225537,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 268,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59652,
+        "updateMs": 8
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59652,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 269,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 90,
+        "triangles": 13129,
+        "coverage": 226144,
+        "updateMs": 11.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 226144,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 269,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59561,
+        "updateMs": 11.299999982118607
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59561,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 270,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 92,
+        "triangles": 13277,
+        "coverage": 227240,
+        "updateMs": 10.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 227240,
+        "updateMs": 0
+      },
+      "before": {
+        "calls": 105,
+        "triangles": 13207,
+        "coverage": 216589,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": {
+        "pixels": 16748,
+        "alphaPixels": 10765,
+        "zeroAlphaMismatch": 10651,
+        "maxChannel": 255,
+        "overTwo": 16720
+      }
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 270,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59583,
+        "updateMs": 11.199999988079071
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59583,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 271,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 93,
+        "triangles": 13497,
+        "coverage": 229117,
+        "updateMs": 10
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 229117,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 271,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59626,
+        "updateMs": 9.199999988079071
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59626,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 272,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 93,
+        "triangles": 13497,
+        "coverage": 231578,
+        "updateMs": 15
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 231578,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 272,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59742,
+        "updateMs": 8.300000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59742,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 273,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 93,
+        "triangles": 13497,
+        "coverage": 234318,
+        "updateMs": 10.900000005960464
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 234318,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 273,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59839,
+        "updateMs": 9.900000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59839,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 274,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13651,
+        "coverage": 236690,
+        "updateMs": 11.599999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 236690,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 274,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59902,
+        "updateMs": 10.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59902,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 275,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 96,
+        "triangles": 13663,
+        "coverage": 238017,
+        "updateMs": 12.799999982118607
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 238017,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 275,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59938,
+        "updateMs": 11.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59938,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 276,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 97,
+        "triangles": 13979,
+        "coverage": 238488,
+        "updateMs": 8
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 238488,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 276,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59911,
+        "updateMs": 8.599999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59911,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 277,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 97,
+        "triangles": 13979,
+        "coverage": 238642,
+        "updateMs": 10.699999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 238642,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 277,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59903,
+        "updateMs": 12.599999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59903,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 278,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 97,
+        "triangles": 13979,
+        "coverage": 238530,
+        "updateMs": 8
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 238530,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 278,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59902,
+        "updateMs": 9.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59902,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 279,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13825,
+        "coverage": 238124,
+        "updateMs": 7.9000000059604645
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 238124,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 279,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59852,
+        "updateMs": 16.099999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59852,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 280,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13825,
+        "coverage": 237497,
+        "updateMs": 10.899999976158142
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 237497,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 280,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59785,
+        "updateMs": 11.199999988079071
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59785,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 281,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13825,
+        "coverage": 236798,
+        "updateMs": 10.599999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 236798,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 281,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59757,
+        "updateMs": 8.099999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59757,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 282,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13825,
+        "coverage": 235841,
+        "updateMs": 7.799999982118607
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 235841,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 282,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59739,
+        "updateMs": 14.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59739,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 283,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13825,
+        "coverage": 233802,
+        "updateMs": 13.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 233802,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 283,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59777,
+        "updateMs": 7.700000017881393
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59777,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 284,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13825,
+        "coverage": 231135,
+        "updateMs": 10.900000005960464
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 231135,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 284,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59783,
+        "updateMs": 7.9000000059604645
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59783,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 285,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 94,
+        "triangles": 13485,
+        "coverage": 228544,
+        "updateMs": 12
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 228544,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 285,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59740,
+        "updateMs": 11.600000023841858
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59740,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 286,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 94,
+        "triangles": 13485,
+        "coverage": 226415,
+        "updateMs": 12.599999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 226415,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 286,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59789,
+        "updateMs": 8.800000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59789,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 287,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 94,
+        "triangles": 13485,
+        "coverage": 224759,
+        "updateMs": 8
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 224759,
+        "updateMs": 0
+      },
+      "before": {
+        "calls": 107,
+        "triangles": 14125,
+        "coverage": 224744,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": {
+        "pixels": 23,
+        "alphaPixels": 20,
+        "zeroAlphaMismatch": 15,
+        "maxChannel": 255,
+        "overTwo": 23
+      }
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 287,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59906,
+        "updateMs": 8.199999988079071
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59906,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 288,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 95,
+        "triangles": 13581,
+        "coverage": 220944,
+        "updateMs": 12.399999976158142
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 220944,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 288,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60047,
+        "updateMs": 12.599999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60047,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 289,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 94,
+        "triangles": 13095,
+        "coverage": 214947,
+        "updateMs": 8
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 214947,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 289,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60498,
+        "updateMs": 11.099999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60498,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 290,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 91,
+        "triangles": 12967,
+        "coverage": 211125,
+        "updateMs": 10.800000011920929
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 211125,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 290,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60632,
+        "updateMs": 12.799999982118607
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60632,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 291,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 89,
+        "triangles": 12639,
+        "coverage": 207304,
+        "updateMs": 11.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 207304,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 291,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60653,
+        "updateMs": 11.099999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60653,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 292,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 88,
+        "triangles": 12627,
+        "coverage": 202179,
+        "updateMs": 10.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 202179,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 292,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60499,
+        "updateMs": 8.100000023841858
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60499,
+        "updateMs": 0.10000002384185791
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 293,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 88,
+        "triangles": 12627,
+        "coverage": 195746,
+        "updateMs": 8.199999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 195746,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 293,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60510,
+        "updateMs": 8.199999988079071
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60510,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 294,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 87,
+        "triangles": 12407,
+        "coverage": 189016,
+        "updateMs": 8.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 189016,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 294,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60608,
+        "updateMs": 10.799999982118607
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60608,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 295,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 85,
+        "triangles": 12079,
+        "coverage": 177099,
+        "updateMs": 9.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 177099,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 295,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60629,
+        "updateMs": 10.200000017881393
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60629,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 296,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 80,
+        "triangles": 11877,
+        "coverage": 162474,
+        "updateMs": 11.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 162474,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 296,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60575,
+        "updateMs": 8.099999994039536
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60575,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 297,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 79,
+        "triangles": 11831,
+        "coverage": 147982,
+        "updateMs": 11.299999982118607
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 147982,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 297,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60282,
+        "updateMs": 12.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60282,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 298,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 76,
+        "triangles": 11565,
+        "coverage": 135549,
+        "updateMs": 11.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 135549,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 298,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60308,
+        "updateMs": 11.300000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60308,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 299,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 73,
+        "triangles": 10847,
+        "coverage": 124103,
+        "updateMs": 7.9000000059604645
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 124103,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 299,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60107,
+        "updateMs": 11.5
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60107,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 300,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 72,
+        "triangles": 10801,
+        "coverage": 119455,
+        "updateMs": 7.9000000059604645
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 119455,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 300,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59998,
+        "updateMs": 9.200000017881393
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59998,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 301,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 72,
+        "triangles": 10801,
+        "coverage": 116550,
+        "updateMs": 11.300000011920929
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 116550,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 301,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59920,
+        "updateMs": 11.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59920,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 302,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 70,
+        "triangles": 10425,
+        "coverage": 114285,
+        "updateMs": 8.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 114285,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 302,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59892,
+        "updateMs": 10.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59892,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 303,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 70,
+        "triangles": 10425,
+        "coverage": 113524,
+        "updateMs": 12.200000017881393
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 113524,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "forward",
+      "clip": "Pull",
+      "frame": 303,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59859,
+        "updateMs": 11.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59859,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "direct",
+      "clip": "Pull",
+      "frame": 270,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 92,
+        "triangles": 13277,
+        "coverage": 227240,
+        "updateMs": 34.70000001788139
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 227240,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Pull",
+      "frame": 303,
+      "view": "gameplay",
+      "mode": "portable",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59859,
+        "updateMs": 21.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59859,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Pull",
+      "frame": 287,
+      "view": "transfer",
+      "mode": "portable",
+      "after": {
+        "calls": 94,
+        "triangles": 13485,
+        "coverage": 224759,
+        "updateMs": 10.400000005960464
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 224759,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Cast",
+      "frame": 31,
+      "view": "gameplay",
+      "mode": "portable",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59849,
+        "updateMs": 8.800000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 59849,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Pull",
+      "frame": 255,
+      "view": "transfer",
+      "mode": "portable",
+      "after": {
+        "calls": 96,
+        "triangles": 13775,
+        "coverage": 231420,
+        "updateMs": 13.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 231420,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Reel",
+      "frame": 117,
+      "view": "reverse-grip",
+      "mode": "portable",
+      "after": {
+        "calls": 100,
+        "triangles": 13023,
+        "coverage": 418908,
+        "updateMs": 9.799999982118607
+      },
+      "reference": {
+        "calls": 150,
+        "triangles": 18966,
+        "coverage": 418908,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Pull",
+      "frame": 270,
+      "view": "transfer",
+      "mode": "portable",
+      "after": {
+        "calls": 92,
+        "triangles": 13277,
+        "coverage": 227240,
+        "updateMs": 11.800000011920929
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 227240,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Cast",
+      "frame": 30,
+      "view": "gameplay",
+      "mode": "portable",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60191,
+        "updateMs": 11.800000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60191,
+        "updateMs": 0.09999999403953552
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Pull",
+      "frame": 245,
+      "view": "transfer",
+      "mode": "portable",
+      "after": {
+        "calls": 70,
+        "triangles": 10425,
+        "coverage": 113524,
+        "updateMs": 9.900000005960464
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 113524,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Pull",
+      "frame": 300.95703125,
+      "view": "transfer",
+      "mode": "portable",
+      "after": {
+        "calls": 72,
+        "triangles": 10801,
+        "coverage": 116657,
+        "updateMs": 12.399999976158142
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 116657,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "jumps",
+      "clip": "Pull",
+      "frame": 302.33203125,
+      "view": "transfer",
+      "mode": "portable",
+      "after": {
+        "calls": 70,
+        "triangles": 10425,
+        "coverage": 113865,
+        "updateMs": 13.300000011920929
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 113865,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "moving-root",
+      "clip": "Pull",
+      "frame": 255,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 96,
+        "triangles": 13775,
+        "coverage": 231420,
+        "updateMs": 9.099999994039536
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 231420,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "moving-root",
+      "clip": "Pull",
+      "frame": 255,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 61282,
+        "updateMs": 11.400000005960464
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 61282,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "moving-root",
+      "clip": "Pull",
+      "frame": 270,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 44,
+        "triangles": 9218,
+        "coverage": 235147,
+        "updateMs": 9.900000005960464
+      },
+      "reference": {
+        "calls": 130,
+        "triangles": 17831,
+        "coverage": 235147,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "moving-root",
+      "clip": "Pull",
+      "frame": 270,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 56385,
+        "updateMs": 11
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 56385,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "moving-root",
+      "clip": "Pull",
+      "frame": 287,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 94,
+        "triangles": 13485,
+        "coverage": 224759,
+        "updateMs": 11.400000005960464
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 224759,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "moving-root",
+      "clip": "Pull",
+      "frame": 287,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 61070,
+        "updateMs": 9.800000011920929
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 61070,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "moving-root",
+      "clip": "Pull",
+      "frame": 303,
+      "view": "transfer",
+      "mode": "toon",
+      "after": {
+        "calls": 69,
+        "triangles": 11323,
+        "coverage": 110410,
+        "updateMs": 8.800000011920929
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 110410,
+        "updateMs": 0
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    },
+    {
+      "group": "moving-root",
+      "clip": "Pull",
+      "frame": 303,
+      "view": "gameplay",
+      "mode": "toon",
+      "after": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60625,
+        "updateMs": 13.299999982118607
+      },
+      "reference": {
+        "calls": 167,
+        "triangles": 19460,
+        "coverage": 60625,
+        "updateMs": 0.09999999403953552
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "beforeDiff": null
+    }
+  ],
+  "console": [],
+  "failures": [],
+  "perf": {
+    "samples": 240,
+    "medianMs": 6.300000011920929,
+    "p95Ms": 10.900000005960464,
+    "maxMs": 12.599999994039536,
+    "minMs": 5.799999982118607,
+    "sortedMs": [
+      5.799999982118607,
+      5.799999982118607,
+      5.800000011920929,
+      5.800000011920929,
+      5.800000011920929,
+      5.800000011920929,
+      5.800000011920929,
+      5.800000011920929,
+      5.800000011920929,
+      5.899999976158142,
+      5.899999976158142,
+      5.899999976158142,
+      5.899999976158142,
+      5.899999976158142,
+      5.899999976158142,
+      5.899999976158142,
+      5.899999976158142,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      5.9000000059604645,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6.0999999940395355,
+      6.0999999940395355,
+      6.0999999940395355,
+      6.0999999940395355,
+      6.0999999940395355,
+      6.0999999940395355,
+      6.0999999940395355,
+      6.0999999940395355,
+      6.0999999940395355,
+      6.100000023841858,
+      6.199999988079071,
+      6.199999988079071,
+      6.199999988079071,
+      6.199999988079071,
+      6.199999988079071,
+      6.199999988079071,
+      6.199999988079071,
+      6.199999988079071,
+      6.200000017881393,
+      6.200000017881393,
+      6.200000017881393,
+      6.200000017881393,
+      6.200000017881393,
+      6.299999982118607,
+      6.299999982118607,
+      6.299999982118607,
+      6.300000011920929,
+      6.300000011920929,
+      6.300000011920929,
+      6.300000011920929,
+      6.300000011920929,
+      6.300000011920929,
+      6.300000011920929,
+      6.300000011920929,
+      6.300000011920929,
+      6.399999976158142,
+      6.399999976158142,
+      6.4000000059604645,
+      6.4000000059604645,
+      6.4000000059604645,
+      6.5,
+      6.5,
+      6.5,
+      6.5,
+      6.5,
+      6.5,
+      6.5999999940395355,
+      6.5999999940395355,
+      6.699999988079071,
+      6.699999988079071,
+      6.699999988079071,
+      6.799999982118607,
+      6.799999982118607,
+      6.800000011920929,
+      6.899999976158142,
+      6.9000000059604645,
+      6.9000000059604645,
+      7,
+      7,
+      7.0999999940395355,
+      7.0999999940395355,
+      7.199999988079071,
+      7.299999982118607,
+      7.300000011920929,
+      7.4000000059604645,
+      7.4000000059604645,
+      7.5,
+      7.5,
+      7.5,
+      7.5999999940395355,
+      7.5999999940395355,
+      7.5999999940395355,
+      7.5999999940395355,
+      7.700000017881393,
+      7.800000011920929,
+      7.9000000059604645,
+      7.9000000059604645,
+      8,
+      8,
+      8,
+      8,
+      8.099999994039536,
+      8.099999994039536,
+      8.099999994039536,
+      8.099999994039536,
+      8.099999994039536,
+      8.099999994039536,
+      8.100000023841858,
+      8.199999988079071,
+      8.199999988079071,
+      8.199999988079071,
+      8.199999988079071,
+      8.199999988079071,
+      8.300000011920929,
+      8.400000005960464,
+      8.400000005960464,
+      8.5,
+      8.599999994039536,
+      8.599999994039536,
+      8.600000023841858,
+      8.799999982118607,
+      8.800000011920929,
+      8.800000011920929,
+      8.800000011920929,
+      8.900000005960464,
+      9,
+      9.099999994039536,
+      9.199999988079071,
+      9.300000011920929,
+      9.400000005960464,
+      9.5,
+      9.599999994039536,
+      9.699999988079071,
+      9.700000017881393,
+      9.900000005960464,
+      9.900000005960464,
+      10,
+      10.099999994039536,
+      10.099999994039536,
+      10.300000011920929,
+      10.300000011920929,
+      10.300000011920929,
+      10.599999994039536,
+      10.599999994039536,
+      10.699999988079071,
+      10.700000017881393,
+      10.700000017881393,
+      10.799999982118607,
+      10.799999982118607,
+      10.800000011920929,
+      10.899999976158142,
+      10.899999976158142,
+      10.900000005960464,
+      10.900000005960464,
+      10.900000005960464,
+      10.900000005960464,
+      10.900000005960464,
+      10.900000005960464,
+      11.599999994039536,
+      11.800000011920929,
+      12,
+      12,
+      12.099999994039536,
+      12.199999988079071,
+      12.199999988079071,
+      12.5,
+      12.599999994039536
+    ]
+  },
+  "browser": "Chrome/158.0.8127.36",
+  "standalone": {
+    "meshes": 39,
+    "skinned": 0
+  },
+  "gpu": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+}

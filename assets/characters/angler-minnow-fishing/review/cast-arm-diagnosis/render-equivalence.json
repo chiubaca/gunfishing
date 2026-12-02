@@ -1,0 +1,18 @@
+{
+  "scene_frame": 42,
+  "comparison": "reopened frozen source Workbench, 704x572, same neutral review override; vs original GStreamer RGB decode",
+  "body_roi_decoded_pixels": [
+    219,
+    217,
+    565,
+    546
+  ],
+  "full": {
+    "mae_luma_8bit": 2.9147255443420215,
+    "rmse_luma_8bit": 3.019493988843987
+  },
+  "body": {
+    "mae_luma_8bit": 2.9698684048702497,
+    "rmse_luma_8bit": 3.1924965175301416
+  }
+}

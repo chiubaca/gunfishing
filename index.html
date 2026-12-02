@@ -3,15 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
 <title>Gunfishing · Angler demos</title>
 <link rel="icon" href="data:,">
-<meta http-equiv="refresh" content="0; url=/demos/angler-v4/technique-demo.html">
 <style>
-  body { margin: 0; background: #2e323f; color: #f4e6d1; font: 15px system-ui, sans-serif; display: grid; place-items: center; height: 100vh; }
-  a { color: #87c9d6; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 1.25rem;
+    background: radial-gradient(ellipse at 45% 0%, #285256, #172c32 66%);
+    color: #fff3dd; font: 1rem/1.5 system-ui, sans-serif;
+  }
+  main { width: min(100%, 36rem); }
+  h1 { margin: 0; font: 700 clamp(2.6rem, 8vw, 5rem)/1 Georgia, serif; }
+  .eyebrow { color: #ffd389; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+  p { color: #c4d9d6; }
+  nav { display: grid; gap: .75rem; margin-top: 2rem; }
+  a { display: block; padding: 1rem 1.25rem; border: 1px solid #618585; border-radius: .65rem; color: inherit; text-decoration: none; }
+  a:first-child { background: #ffdc9c; border-color: #ffdc9c; color: #24302a; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 3px solid #fff3dd; outline-offset: 4px; }
+  small { display: block; }
 </style>
 </head>
 <body>
-  <p>Loading the cel-shading demo… <a href="/demos/angler-v4/technique-demo.html">open directly</a></p>
+  <main>
+    <p class="eyebrow">Gunfishing</p>
+    <h1>Meet the Angler</h1>
+    <p>Take the Angler for a spin or get a closer look at the character’s painted finish.</p>
+    <nav aria-label="Angler demos">
+      <a href="./demos/angler-locomotion/movement-demo.html"><strong>Go fishing at the river</strong><small>Explore the bank, cast the Minnow rod, and land three fish. Keyboard or touch.</small></a>
+      <a href="./demos/angler-v4/technique-demo.html"><strong>Open the cel-shading demo</strong><small>Inspect the painted atlas, lighting, and equipment.</small></a>
+    </nav>
+  </main>
 </body>
 </html>

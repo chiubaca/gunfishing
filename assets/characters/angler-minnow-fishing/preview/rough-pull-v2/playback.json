@@ -1,0 +1,40 @@
+{
+  "candidate_sha256": "d55d9be6af156578e89f46f3527092951bdd7ba8ae64bd2cdd097d33e2b1a75d",
+  "frozen_comparison_sha256": "263839145673e5062080647aadaa316e62ce2c9e5e50e348bb21eaa04aa99382",
+  "encoding": "H.264/MP4 yuv420p at 24 fps, no audio",
+  "clips": {
+    "pull-wide.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "c3e5c1d2a14bcadb82e3eee535784d010a0ec6b5fb4907864fb625099850bb9d"
+    },
+    "pull-support-side.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "421f47c847a85a9c9712033547f4bf976f781289d28812f8d94eb2618d5e2047"
+    },
+    "pull-matched-gameplay.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "29999a798c0b7d151d0641c23276217caa4d68f8c321b4a25fe5166283e27fb5"
+    }
+  }
+}

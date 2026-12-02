@@ -1,0 +1,189 @@
+{
+  "all": {
+    "frames": 139,
+    "diffMax": {
+      "pixels": 0,
+      "alphaPixels": 0,
+      "zeroAlphaMismatch": 0,
+      "maxChannel": 0,
+      "overTwo": 0
+    },
+    "fixedCallsMinMax": [
+      44,
+      167
+    ],
+    "referenceCallsMinMax": [
+      130,
+      167
+    ],
+    "fixedCallsTotal": 17507,
+    "referenceCallsTotal": 21900
+  },
+  "forwardDorsal": {
+    "frames": 59,
+    "diffMax": {
+      "pixels": 0,
+      "alphaPixels": 0,
+      "zeroAlphaMismatch": 0,
+      "maxChannel": 0,
+      "overTwo": 0
+    },
+    "fixedCallsMinMax": [
+      70,
+      97
+    ],
+    "referenceCallsMinMax": [
+      149,
+      149
+    ],
+    "fixedCallsTotal": 5229,
+    "referenceCallsTotal": 8791
+  },
+  "forwardGameplay": {
+    "frames": 59,
+    "diffMax": {
+      "pixels": 0,
+      "alphaPixels": 0,
+      "zeroAlphaMismatch": 0,
+      "maxChannel": 0,
+      "overTwo": 0
+    },
+    "fixedCallsMinMax": [
+      167,
+      167
+    ],
+    "referenceCallsMinMax": [
+      167,
+      167
+    ],
+    "fixedCallsTotal": 9853,
+    "referenceCallsTotal": 9853
+  },
+  "movingRoot": {
+    "frames": 8,
+    "diffMax": {
+      "pixels": 0,
+      "alphaPixels": 0,
+      "zeroAlphaMismatch": 0,
+      "maxChannel": 0,
+      "overTwo": 0
+    },
+    "fixedCallsMinMax": [
+      44,
+      167
+    ],
+    "referenceCallsMinMax": [
+      130,
+      167
+    ],
+    "fixedCallsTotal": 971,
+    "referenceCallsTotal": 1245
+  },
+  "baselineDorsal": [
+    {
+      "frame": 255,
+      "beforeDiff": {
+        "pixels": 279,
+        "alphaPixels": 278,
+        "zeroAlphaMismatch": 278,
+        "maxChannel": 255,
+        "overTwo": 279
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "before": {
+        "calls": 89,
+        "triangles": 11903,
+        "coverage": 231142,
+        "updateMs": 0
+      },
+      "after": {
+        "calls": 96,
+        "triangles": 13775,
+        "coverage": 231420,
+        "updateMs": 8.199999988079071
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 231420,
+        "updateMs": 0
+      }
+    },
+    {
+      "frame": 270,
+      "beforeDiff": {
+        "pixels": 16748,
+        "alphaPixels": 10765,
+        "zeroAlphaMismatch": 10651,
+        "maxChannel": 255,
+        "overTwo": 16720
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "before": {
+        "calls": 105,
+        "triangles": 13207,
+        "coverage": 216589,
+        "updateMs": 0
+      },
+      "after": {
+        "calls": 92,
+        "triangles": 13277,
+        "coverage": 227240,
+        "updateMs": 10.5
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 227240,
+        "updateMs": 0
+      }
+    },
+    {
+      "frame": 287,
+      "beforeDiff": {
+        "pixels": 23,
+        "alphaPixels": 20,
+        "zeroAlphaMismatch": 15,
+        "maxChannel": 255,
+        "overTwo": 23
+      },
+      "afterDiff": {
+        "pixels": 0,
+        "alphaPixels": 0,
+        "zeroAlphaMismatch": 0,
+        "maxChannel": 0,
+        "overTwo": 0
+      },
+      "before": {
+        "calls": 107,
+        "triangles": 14125,
+        "coverage": 224744,
+        "updateMs": 0
+      },
+      "after": {
+        "calls": 94,
+        "triangles": 13485,
+        "coverage": 224759,
+        "updateMs": 8
+      },
+      "reference": {
+        "calls": 149,
+        "triangles": 18928,
+        "coverage": 224759,
+        "updateMs": 0
+      }
+    }
+  ]
+}

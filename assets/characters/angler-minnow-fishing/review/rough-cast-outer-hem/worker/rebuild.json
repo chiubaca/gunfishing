@@ -1,0 +1,19 @@
+{
+  "checked": "scratch rebuild, all sampled contacts/geometry/ray rows and scene contextual depth grids exact at the ten listed frames",
+  "control": "55f0740ea79b96f42c3ed86fa47d2d81dc758efebf6f5dbf5610149b41df6374",
+  "delivered": "f185aae251940f04ce3e3c918263f1f4bf581a3c5ab84a96c8b65a0ff290e1aa",
+  "rebuild": "962687799db432b43a4293e1ccf5ae6a49feb02f7b79fb0bde36fb309869fcb7",
+  "frames": [
+    36.0,
+    41.0,
+    42.0,
+    42.625,
+    43.0,
+    46.25,
+    48.0,
+    49.84375,
+    49.875,
+    51.65625
+  ],
+  "matched_frames": 10
+}

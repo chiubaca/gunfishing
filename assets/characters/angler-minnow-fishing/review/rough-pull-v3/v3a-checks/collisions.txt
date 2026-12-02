@@ -1,0 +1,24 @@
+context 250 294
+Glove • squared gauntlet.001 × Hood • rolled throat 1 [[276.5, 283.25]] count 55, peak (16, 280.5), frozen []; new [[276.5, 283.25]]
+gear 250 294
+Digit 3 • glove sleeve.001 × External bail arch.001 [[254.125, 287.75]] count 270, peak (46, 287.375), frozen []; new [[254.125, 287.75]]
+Digit 3 • tip.001 × External bail arch.001 [[253.0, 253.25], [288.75, 288.875]] count 5, peak (40, 288.875), frozen []; new [[253.0, 253.25], [288.75, 288.875]]
+Fingerless palm.001 × External bail arch.001 [[254.25, 287.5]] count 267, peak (32, 287.125), frozen []; new [[254.25, 287.5]]
+cross-finger 250 294
+Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001 [[250.0, 294.0]] count 353, peak (50, 293.125), frozen [[250.0, 294.0]]; new []
+Digit 0 • tip.001 × Digit 1 • glove sleeve.001 [[250.0, 251.5], [291.875, 294.0]] count 31, peak (24, 293.375), frozen [[250.0, 294.0]]; new []
+Digit 0 • tip.001 × Digit 1 • tip.001 [[250.0, 251.375], [292.0, 294.0]] count 29, peak (18, 293.125), frozen [[250.0, 294.0]]; new []
+Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001 [[250.0, 294.0]] count 353, peak (47, 293.625), frozen [[250.0, 294.0]]; new []
+Digit 1 • tip.001 × Digit 0 • glove sleeve.001 [[250.0, 251.5], [291.875, 294.0]] count 31, peak (18, 293.0), frozen [[250.0, 294.0]]; new []
+Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001 [[250.0, 294.0]] count 353, peak (32, 293.875), frozen [[250.0, 294.0]]; new []
+Thumb • exposed tip.001 × Digit 0 • glove sleeve.001 [[250.75, 254.25], [254.5, 293.25]] count 340, peak (20, 292.0), frozen []; new [[250.75, 254.25], [254.5, 293.25]]
+context 255 287
+Glove • squared gauntlet.001 × Hood • rolled throat 1 [[276.5, 283.25]] count 55, peak (16, 280.5), frozen []; new [[276.5, 283.25]]
+gear 255 287
+Digit 3 • glove sleeve.001 × External bail arch.001 [[255.0, 287.0]] count 257, peak (44, 287.0), frozen []; new [[255.0, 287.0]]
+Fingerless palm.001 × External bail arch.001 [[255.0, 287.0]] count 257, peak (32, 287.0), frozen []; new [[255.0, 287.0]]
+cross-finger 255 287
+Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001 [[255.0, 287.0]] count 257, peak (28, 267.0), frozen [[255.0, 287.0]]; new []
+Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001 [[255.0, 287.0]] count 257, peak (30, 270.625), frozen [[255.0, 287.0]]; new []
+Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001 [[255.0, 287.0]] count 257, peak (31, 267.875), frozen [[255.0, 287.0]]; new []
+Thumb • exposed tip.001 × Digit 0 • glove sleeve.001 [[255.0, 287.0]] count 257, peak (8, 287.0), frozen []; new [[255.0, 287.0]]

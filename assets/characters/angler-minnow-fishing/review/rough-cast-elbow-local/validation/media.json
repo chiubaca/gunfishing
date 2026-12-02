@@ -1,0 +1,92 @@
+{
+  "blends": {
+    "source": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+    "candidate": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032"
+  },
+  "stills": {
+    "gameplay-f42-native.png": "462f3c93239404ad3dad2017b0332a08ae5d8855730fc3f458f5844d698a7d6a",
+    "gameplay-f36-crop.png": "9c1e89a24d2f3a017614106cfc1d3ec048bdd2cc4ca545f5c45767303e8fd12f",
+    "gameplay-f41-crop.png": "ae29fa5cb551a217eaa9ead4295dcfc2ba098bb3ecf13157c8f6d58cd73edb76",
+    "gameplay-f42-crop.png": "1642d03a1e53df0f693c8b6684b0c3642baa302c9391dd050c15e99d1e237c0e",
+    "gameplay-f43-crop.png": "00094b7cbedaf32137a924f0228ec74a92c1813d287f609957aad838c422d80c",
+    "gameplay-f48-crop.png": "db87289d0b99b9899a7e231c6779ddba9afe2226b14ecd6b0b95f9474d820470",
+    "reverse-detail.png": "8740a7fe709afe845eb0e715ca11c01f56d82d2bd8aa5798b48e81ede0a407fb",
+    "throwing-side-detail.png": "800beebc852afc091e6e63de4a94d66d40e6d09e2ddbeeb08b982f5e2fbc92ab",
+    "f42-right-elbow-silhouette-supplement.png": "eaffd9a4abc791d305b428515b7e9e22a70d5f42cfacc57eae1f7cdc76cc947e"
+  },
+  "clips": {
+    "cast-matched-1x.mp4": {
+      "sha256": "5c3d7d396f806b1e456168f3cb165e78f5d6f077e90c4e2efd340b4b6f6215a1",
+      "decoded_frames": 61,
+      "decode_exit": 0,
+      "decoded_RGB_bytes": 155629056,
+      "size_px": [
+        1408,
+        604
+      ],
+      "fps": 24,
+      "gst_discoverer": "Analyzing file:///home/chiubaca/Projects/gunfishing/assets/characters/angler-minnow-fishing/preview/rough-cast-elbow-local/cast-matched-1x.mp4\nDone discovering file:///home/chiubaca/Projects/gunfishing/assets/characters/angler-minnow-fishing/preview/rough-cast-elbow-local/cast-matched-1x.mp4\n\nProperties:\n  Duration: 0:00:02.541666666\n  Seekable: yes\n  Live: no\n  container #0: Quicktime\n    video #1: H.264 (High Profile)\n      Stream ID: 4da7d69b48cb51535b606834c95c81309e1397d902ea73b184d0fc285ef386d0/001\n      Width: 1408\n      Height: 604\n      Depth: 24\n      Frame rate: 24/1\n      Pixel aspect ratio: 1/1\n      Interlaced: false\n      Bitrate: 1874443\n      Max bitrate: 2097152\n\n"
+    },
+    "cast-candidate-1x.mp4": {
+      "sha256": "9ab8cb4e54be89043e3de6984d3d666db187d50e10c03006d58cfe105e653400",
+      "decoded_frames": 61,
+      "decode_exit": 0,
+      "decoded_RGB_bytes": 73691904,
+      "size_px": [
+        704,
+        572
+      ],
+      "fps": 24,
+      "gst_discoverer": "Analyzing file:///home/chiubaca/Projects/gunfishing/assets/characters/angler-minnow-fishing/preview/rough-cast-elbow-local/cast-candidate-1x.mp4\nDone discovering file:///home/chiubaca/Projects/gunfishing/assets/characters/angler-minnow-fishing/preview/rough-cast-elbow-local/cast-candidate-1x.mp4\n\nProperties:\n  Duration: 0:00:02.541666666\n  Seekable: yes\n  Live: no\n  container #0: Quicktime\n    video #1: H.264 (High Profile)\n      Stream ID: 87b3a538ac3ba70cf02743ae49663f1b31add4b58ab6ded763f8feaf78f22aaa/001\n      Width: 704\n      Height: 572\n      Depth: 24\n      Frame rate: 24/1\n      Pixel aspect ratio: 1/1\n      Interlaced: false\n      Bitrate: 1052273\n      Max bitrate: 2097152\n\n"
+    }
+  },
+  "reference": {
+    "sha256": "62e1ffaf23edc2cbdba7e69cc75e664c27e340f8bc2ea0659afd913e460a115d"
+  },
+  "manifest_only_not_independent_raw_render_claim": {
+    "exact_exterior_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ]
+  }
+}

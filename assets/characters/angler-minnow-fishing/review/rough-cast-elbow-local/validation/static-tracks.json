@@ -1,0 +1,124 @@
+{
+  "pins_before": {
+    "source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+    "source/rough-cast-elbow-local/cast-elbow-local.blend": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032",
+    "source/rough-cast-arms-v2/angler-minnow-rough-cast-arms-v2.blend": "4cfc88f6637f5fa76328b3714e577250c819483348f1c1f66fcbe7c03d889a85"
+  },
+  "pins_after": {
+    "source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+    "source/rough-cast-elbow-local/cast-elbow-local.blend": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032",
+    "source/rough-cast-arms-v2/angler-minnow-rough-cast-arms-v2.blend": "4cfc88f6637f5fa76328b3714e577250c819483348f1c1f66fcbe7c03d889a85"
+  },
+  "Cast_channels": 95,
+  "Cast_exterior_key_records_hold": [
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+      3
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"forearm.L\"].rotation_quaternion",
+      3
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      0
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      1
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      2
+    ],
+    [
+      "pose.bones[\"hand.L\"].rotation_quaternion",
+      3
+    ]
+  ],
+  "one_sided_key_handles_masked_at_anchors": [
+    32,
+    52
+  ],
+  "left_non_evaluating_metadata_changed_key_records": 3828,
+  "interior_left_curve_modes": {
+    "BEZIER/AUTO": 3828
+  },
+  "release": {
+    "30.75": {
+      "rig_flag": 1.0,
+      "drop": true,
+      "guide": true
+    },
+    "30.9921875": {
+      "rig_flag": 1.0,
+      "drop": true,
+      "guide": true
+    },
+    "31": {
+      "rig_flag": 0.0,
+      "drop": false,
+      "guide": true
+    },
+    "31.9921875": {
+      "rig_flag": 0.0,
+      "drop": false,
+      "guide": true
+    },
+    "32": {
+      "rig_flag": 0.0,
+      "drop": false,
+      "guide": true
+    },
+    "32.0078125": {
+      "rig_flag": 0.0,
+      "drop": false,
+      "guide": true
+    },
+    "51.9921875": {
+      "rig_flag": 0.0,
+      "drop": false,
+      "guide": true
+    },
+    "52": {
+      "rig_flag": 0.0,
+      "drop": false,
+      "guide": true
+    },
+    "52.0078125": {
+      "rig_flag": 0.0,
+      "drop": false,
+      "guide": true
+    }
+  },
+  "scene_units_and_fps": [
+    "NONE",
+    1.0,
+    24,
+    1.0
+  ]
+}

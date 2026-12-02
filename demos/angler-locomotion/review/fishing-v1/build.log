@@ -1,0 +1,29 @@
+
+> gunfishing-angler-demo@1.0.0 build
+> vite build --outDir /tmp/opencode/gunfishing-final-qa/rebuild
+
+vite v6.4.6 building for production...
+
+(!) outDir /tmp/opencode/gunfishing-final-qa/rebuild is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+transforming...
+✓ 26 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/index.html                                       1.80 kB │ gzip:   0.98 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/demos/angler-locomotion/movement-demo.html       3.60 kB │ gzip:   1.36 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/demos/angler-v4/technique-demo.html              5.53 kB │ gzip:   2.30 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/assets/angler-locomotion-rnKTNv_G.glb        3,945.12 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/assets/angler-v4-C3GMkUrP.glb                4,122.44 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/assets/angler-minnow-fishing-CtoD-O_k.glb   18,675.21 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/assets/movement-demo-B40Fqwtk.css                7.97 kB │ gzip:   2.52 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/assets/movement-demo-B7zxj6ix.js                22.17 kB │ gzip:  10.24 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/assets/technique-demo-sm0pJA4j.js               43.56 kB │ gzip:  11.96 kB
+../../../../tmp/opencode/gunfishing-final-qa/rebuild/assets/GLTFLoader-CIjO9zzx.js                  602.48 kB │ gzip: 155.76 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 3.29s

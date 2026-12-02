@@ -1,0 +1,683 @@
+{
+  "pins_before": {
+    "source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+    "source/rough-cast-elbow-local/cast-elbow-local.blend": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032",
+    "source/rough-cast-arms-v2/angler-minnow-rough-cast-arms-v2.blend": "4cfc88f6637f5fa76328b3714e577250c819483348f1c1f66fcbe7c03d889a85",
+    "source/rough-cast-elbow-isolation/left-only.blend": "55f0740ea79b96f42c3ed86fa47d2d81dc758efebf6f5dbf5610149b41df6374",
+    "source/rough-cast-elbow-isolation/skin-only.blend": "20ad15aed327f84eae22340e60dd86e34d4c35299b414a61a5460622c2d086a8",
+    "source/rough-cast-elbow-isolation/sleeve-only.blend": "6efd80f1f650f0917da0aeeaf34a1b1cc4f92c202aa8296e400ae6812a9e848b"
+  },
+  "pins_after": {
+    "source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+    "source/rough-cast-elbow-local/cast-elbow-local.blend": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032",
+    "source/rough-cast-arms-v2/angler-minnow-rough-cast-arms-v2.blend": "4cfc88f6637f5fa76328b3714e577250c819483348f1c1f66fcbe7c03d889a85",
+    "source/rough-cast-elbow-isolation/left-only.blend": "55f0740ea79b96f42c3ed86fa47d2d81dc758efebf6f5dbf5610149b41df6374",
+    "source/rough-cast-elbow-isolation/skin-only.blend": "20ad15aed327f84eae22340e60dd86e34d4c35299b414a61a5460622c2d086a8",
+    "source/rough-cast-elbow-isolation/sleeve-only.blend": "6efd80f1f650f0917da0aeeaf34a1b1cc4f92c202aa8296e400ae6812a9e848b"
+  },
+  "modes": {
+    "left-only": {
+      "saved_shape": {},
+      "Cast_curves": 95,
+      "Cast_changes_vs_stock": [
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          3
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          3
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          3
+        ]
+      ],
+      "static": {
+        "protected_Pull_curves": "c1b9ce5702f8eafb7890dc44f20f613856854f1a46ca6d8a0b1eb8b1f7987d4a",
+        "exterior_quaternion_keys_and_handles": "711420af13f7fefd53d15a0634368239635c585aec58b77d320d7a0f7702f320",
+        "original_objects_and_drivers": "c872c51f91d7c055899af6b1a7e1e05215341f48cd57e645a89380752c9e4061",
+        "rest_mesh_weights_socket": "0bc363a5c32cd094b0bb165a50807142e5b7ec4b7b013c6edfae6e5e8c1ef40b",
+        "scene_and_NLA_timing": "d52a385755e139f3ca38e7a0b24667e441b608515a45b1a0be31950a1463f6ab",
+        "scenes/cameras/materials inventory": "7895840fdf5d14c03b3ba99d3f220117408e4b55da4f3260d6717a5a4f65ba78",
+        "material definitions": "42475815d3185debeda71eff109de4c7348aa105ae0f8120e2dac506770d1cf5",
+        "protected actions": "b2f54ff51a5426a53f85bc3677c30381532e572a0f08ea0cb320716ba5af56b6",
+        "rest mesh UV topology weights slots and protected shape data": "ef474842c410f70c2a5b23f7813ba14f715460e035d2c96a576bd980b0c536fe",
+        "bind": "2a3ae135bbfbd1925ecb8d8cf08a0c9315b8f18d367558333eae85f4c578f990",
+        "images": "cccd2e16578e416b5ddda53e08e631764e2a28f0e42870a3225e00d0427178ec",
+        "clock": "8ab2de29fd5c7516df7c8e15cc649e4bc58595686c3c5d84e519e2b31ae87218"
+      },
+      "evaluated": {
+        "dense": {
+          "count": 2561,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "0f205af71e594afa386296d7e0a5a6014baccd44d1119ffc8980e2a093c619c6"
+        },
+        "inside": {
+          "count": 161,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "80d2418c791c37aa99aac04706e76496321119ab435d10992f70c5a43679b37e"
+        },
+        "cast_exterior": {
+          "count": 322,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "82a377c5ea60d5c3b5f15da211920ff163ae8d0f131d7997641deeeb5ad4cf75"
+        },
+        "handoff": {
+          "count": 5,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "658eee9d800c32707c7d460a8f609d3ebfa3e00b2fa1a654ec1c71d2a1f9c644"
+        },
+        "reel": {
+          "count": 1153,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "dd50071b18b04fef4353ab1c0f7dd6806e44fc61e346ca5204f715f195f420fc"
+        },
+        "pull": {
+          "count": 1593,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "683eecfafedc060f0e5d4d4d324167a0a11cb5998704840ce338df95c260fbf7"
+        }
+      }
+    },
+    "skin-only": {
+      "saved_shape": {
+        "Arm • bending loops": {
+          "metadata": [
+            "Basis",
+            "Right elbow — round follow-through",
+            "Basis",
+            false,
+            "",
+            0.0,
+            1.0
+          ],
+          "vertex_ids": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ],
+          "coordinate_hash": "bdbbd5f16b0da60bce6f430c76ac688e6e81ac61397dbfd15ef17f80eb4c9bbf",
+          "action_hash": "26f51d540712db8bd4a918d87c6f92335cac4e7b0a648c1846f37c2aefae0e29",
+          "action_name": "Cast | Right elbow — round follow-through",
+          "slot": "KEKey.017"
+        }
+      },
+      "Cast_curves": 95,
+      "Cast_changes_vs_stock": [
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          3
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          3
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          3
+        ]
+      ],
+      "static": {
+        "protected_Pull_curves": "c1b9ce5702f8eafb7890dc44f20f613856854f1a46ca6d8a0b1eb8b1f7987d4a",
+        "exterior_quaternion_keys_and_handles": "711420af13f7fefd53d15a0634368239635c585aec58b77d320d7a0f7702f320",
+        "original_objects_and_drivers": "c872c51f91d7c055899af6b1a7e1e05215341f48cd57e645a89380752c9e4061",
+        "rest_mesh_weights_socket": "0bc363a5c32cd094b0bb165a50807142e5b7ec4b7b013c6edfae6e5e8c1ef40b",
+        "scene_and_NLA_timing": "d52a385755e139f3ca38e7a0b24667e441b608515a45b1a0be31950a1463f6ab",
+        "scenes/cameras/materials inventory": "7895840fdf5d14c03b3ba99d3f220117408e4b55da4f3260d6717a5a4f65ba78",
+        "material definitions": "42475815d3185debeda71eff109de4c7348aa105ae0f8120e2dac506770d1cf5",
+        "protected actions": "b2f54ff51a5426a53f85bc3677c30381532e572a0f08ea0cb320716ba5af56b6",
+        "rest mesh UV topology weights slots and protected shape data": "ef474842c410f70c2a5b23f7813ba14f715460e035d2c96a576bd980b0c536fe",
+        "bind": "2a3ae135bbfbd1925ecb8d8cf08a0c9315b8f18d367558333eae85f4c578f990",
+        "images": "cccd2e16578e416b5ddda53e08e631764e2a28f0e42870a3225e00d0427178ec",
+        "clock": "8ab2de29fd5c7516df7c8e15cc649e4bc58595686c3c5d84e519e2b31ae87218"
+      },
+      "evaluated": {
+        "dense": {
+          "count": 2561,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "0f205af71e594afa386296d7e0a5a6014baccd44d1119ffc8980e2a093c619c6"
+        },
+        "inside": {
+          "count": 161,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "80d2418c791c37aa99aac04706e76496321119ab435d10992f70c5a43679b37e"
+        },
+        "cast_exterior": {
+          "count": 322,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "82a377c5ea60d5c3b5f15da211920ff163ae8d0f131d7997641deeeb5ad4cf75"
+        },
+        "handoff": {
+          "count": 5,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "658eee9d800c32707c7d460a8f609d3ebfa3e00b2fa1a654ec1c71d2a1f9c644"
+        },
+        "reel": {
+          "count": 1153,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "dd50071b18b04fef4353ab1c0f7dd6806e44fc61e346ca5204f715f195f420fc"
+        },
+        "pull": {
+          "count": 1593,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "683eecfafedc060f0e5d4d4d324167a0a11cb5998704840ce338df95c260fbf7"
+        }
+      }
+    },
+    "sleeve-only": {
+      "saved_shape": {
+        "Sleeve • folded cotton": {
+          "metadata": [
+            "Basis",
+            "Right sleeve hem — follow elbow",
+            "Basis",
+            false,
+            "",
+            0.0,
+            1.0
+          ],
+          "vertex_ids": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ],
+          "coordinate_hash": "ccdaafa86ef8777067abad8bf2a95978448ea5e4062edf8ce1a210a73cfdde30",
+          "action_hash": "40587d43c2cfdb36848e23b6477c6e8f179be725ecd3f99404e76be40e16188d",
+          "action_name": "Cast | Right sleeve hem — follow elbow",
+          "slot": "KEKey.018"
+        }
+      },
+      "Cast_curves": 95,
+      "Cast_changes_vs_stock": [
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          3
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          3
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          3
+        ]
+      ],
+      "static": {
+        "protected_Pull_curves": "c1b9ce5702f8eafb7890dc44f20f613856854f1a46ca6d8a0b1eb8b1f7987d4a",
+        "exterior_quaternion_keys_and_handles": "711420af13f7fefd53d15a0634368239635c585aec58b77d320d7a0f7702f320",
+        "original_objects_and_drivers": "c872c51f91d7c055899af6b1a7e1e05215341f48cd57e645a89380752c9e4061",
+        "rest_mesh_weights_socket": "0bc363a5c32cd094b0bb165a50807142e5b7ec4b7b013c6edfae6e5e8c1ef40b",
+        "scene_and_NLA_timing": "d52a385755e139f3ca38e7a0b24667e441b608515a45b1a0be31950a1463f6ab",
+        "scenes/cameras/materials inventory": "7895840fdf5d14c03b3ba99d3f220117408e4b55da4f3260d6717a5a4f65ba78",
+        "material definitions": "42475815d3185debeda71eff109de4c7348aa105ae0f8120e2dac506770d1cf5",
+        "protected actions": "b2f54ff51a5426a53f85bc3677c30381532e572a0f08ea0cb320716ba5af56b6",
+        "rest mesh UV topology weights slots and protected shape data": "ef474842c410f70c2a5b23f7813ba14f715460e035d2c96a576bd980b0c536fe",
+        "bind": "2a3ae135bbfbd1925ecb8d8cf08a0c9315b8f18d367558333eae85f4c578f990",
+        "images": "cccd2e16578e416b5ddda53e08e631764e2a28f0e42870a3225e00d0427178ec",
+        "clock": "8ab2de29fd5c7516df7c8e15cc649e4bc58595686c3c5d84e519e2b31ae87218"
+      },
+      "evaluated": {
+        "dense": {
+          "count": 2561,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "0f205af71e594afa386296d7e0a5a6014baccd44d1119ffc8980e2a093c619c6"
+        },
+        "inside": {
+          "count": 161,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "80d2418c791c37aa99aac04706e76496321119ab435d10992f70c5a43679b37e"
+        },
+        "cast_exterior": {
+          "count": 322,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "82a377c5ea60d5c3b5f15da211920ff163ae8d0f131d7997641deeeb5ad4cf75"
+        },
+        "handoff": {
+          "count": 5,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "658eee9d800c32707c7d460a8f609d3ebfa3e00b2fa1a654ec1c71d2a1f9c644"
+        },
+        "reel": {
+          "count": 1153,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "dd50071b18b04fef4353ab1c0f7dd6806e44fc61e346ca5204f715f195f420fc"
+        },
+        "pull": {
+          "count": 1593,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "683eecfafedc060f0e5d4d4d324167a0a11cb5998704840ce338df95c260fbf7"
+        }
+      }
+    },
+    "both": {
+      "saved_shape": {
+        "Arm • bending loops": {
+          "metadata": [
+            "Basis",
+            "Right elbow — round follow-through",
+            "Basis",
+            false,
+            "",
+            0.0,
+            1.0
+          ],
+          "vertex_ids": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ],
+          "coordinate_hash": "bdbbd5f16b0da60bce6f430c76ac688e6e81ac61397dbfd15ef17f80eb4c9bbf",
+          "action_hash": "26f51d540712db8bd4a918d87c6f92335cac4e7b0a648c1846f37c2aefae0e29",
+          "action_name": "Cast | Right elbow — round follow-through",
+          "slot": "KEKey.017"
+        },
+        "Sleeve • folded cotton": {
+          "metadata": [
+            "Basis",
+            "Right sleeve hem — follow elbow",
+            "Basis",
+            false,
+            "",
+            0.0,
+            1.0
+          ],
+          "vertex_ids": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ],
+          "coordinate_hash": "ccdaafa86ef8777067abad8bf2a95978448ea5e4062edf8ce1a210a73cfdde30",
+          "action_hash": "40587d43c2cfdb36848e23b6477c6e8f179be725ecd3f99404e76be40e16188d",
+          "action_name": "Cast | Right sleeve hem — follow elbow",
+          "slot": "KEKey.018"
+        }
+      },
+      "Cast_curves": 95,
+      "Cast_changes_vs_stock": [
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+          3
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"forearm.L\"].rotation_quaternion",
+          3
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          0
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          1
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          2
+        ],
+        [
+          "pose.bones[\"hand.L\"].rotation_quaternion",
+          3
+        ]
+      ],
+      "static": {
+        "protected_Pull_curves": "c1b9ce5702f8eafb7890dc44f20f613856854f1a46ca6d8a0b1eb8b1f7987d4a",
+        "exterior_quaternion_keys_and_handles": "711420af13f7fefd53d15a0634368239635c585aec58b77d320d7a0f7702f320",
+        "original_objects_and_drivers": "c872c51f91d7c055899af6b1a7e1e05215341f48cd57e645a89380752c9e4061",
+        "rest_mesh_weights_socket": "0bc363a5c32cd094b0bb165a50807142e5b7ec4b7b013c6edfae6e5e8c1ef40b",
+        "scene_and_NLA_timing": "d52a385755e139f3ca38e7a0b24667e441b608515a45b1a0be31950a1463f6ab",
+        "scenes/cameras/materials inventory": "7895840fdf5d14c03b3ba99d3f220117408e4b55da4f3260d6717a5a4f65ba78",
+        "material definitions": "42475815d3185debeda71eff109de4c7348aa105ae0f8120e2dac506770d1cf5",
+        "protected actions": "b2f54ff51a5426a53f85bc3677c30381532e572a0f08ea0cb320716ba5af56b6",
+        "rest mesh UV topology weights slots and protected shape data": "ef474842c410f70c2a5b23f7813ba14f715460e035d2c96a576bd980b0c536fe",
+        "bind": "2a3ae135bbfbd1925ecb8d8cf08a0c9315b8f18d367558333eae85f4c578f990",
+        "images": "cccd2e16578e416b5ddda53e08e631764e2a28f0e42870a3225e00d0427178ec",
+        "clock": "8ab2de29fd5c7516df7c8e15cc649e4bc58595686c3c5d84e519e2b31ae87218"
+      },
+      "evaluated": {
+        "dense": {
+          "count": 2561,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "0f205af71e594afa386296d7e0a5a6014baccd44d1119ffc8980e2a093c619c6"
+        },
+        "inside": {
+          "count": 161,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "80d2418c791c37aa99aac04706e76496321119ab435d10992f70c5a43679b37e"
+        },
+        "cast_exterior": {
+          "count": 322,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "82a377c5ea60d5c3b5f15da211920ff163ae8d0f131d7997641deeeb5ad4cf75"
+        },
+        "handoff": {
+          "count": 5,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "658eee9d800c32707c7d460a8f609d3ebfa3e00b2fa1a654ec1c71d2a1f9c644"
+        },
+        "reel": {
+          "count": 1153,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "dd50071b18b04fef4353ab1c0f7dd6806e44fc61e346ca5204f715f195f420fc"
+        },
+        "pull": {
+          "count": 1593,
+          "protected_mismatch": [],
+          "left_mismatch": [],
+          "shape_mismatch": [],
+          "hash_protected": "683eecfafedc060f0e5d4d4d324167a0a11cb5998704840ce338df95c260fbf7"
+        }
+      }
+    }
+  }
+}

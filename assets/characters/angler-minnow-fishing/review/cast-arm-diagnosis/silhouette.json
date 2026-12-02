@@ -1,0 +1,5032 @@
+{
+  "source_sha256": "093110226fe2cf658678428ccb2d597c6d6d3a2e4097eeeed8b63720d88af4e4",
+  "camera": "Rough | full figure oblique",
+  "resolution": [
+    704,
+    572
+  ],
+  "pixel_box": [
+    239,
+    294,
+    490,
+    463
+  ],
+  "ids": [
+    "other",
+    "vest_and_shirt",
+    "hood",
+    "rod",
+    "sleeve_R",
+    "arm_R",
+    "cuff_R",
+    "hand_R",
+    "sleeve_L",
+    "arm_L",
+    "cuff_L",
+    "hand_L"
+  ],
+  "method": "nearest evaluated triangle at each orthographic pixel center; no antialias, shadow or intensity thresholds",
+  "cast_integer_frames": {
+    "1": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1012,
+          "visible_px": 491,
+          "nearer_other_owner_px": {
+            "hood": 26,
+            "arm_R": 215,
+            "cuff_R": 228,
+            "hand_R": 52
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 829,
+          "visible_px": 215,
+          "nearer_other_owner_px": {
+            "hood": 2,
+            "sleeve_R": 227,
+            "cuff_R": 212,
+            "hand_R": 173
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 544,
+          "visible_px": 262,
+          "nearer_other_owner_px": {
+            "rod": 8,
+            "hand_R": 274
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 666,
+          "visible_px": 651,
+          "nearer_other_owner_px": {
+            "cuff_R": 15
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 957,
+          "visible_px": 12,
+          "nearer_other_owner_px": {
+            "other": 23,
+            "vest_and_shirt": 105,
+            "hood": 112,
+            "rod": 460,
+            "hand_R": 49,
+            "cuff_L": 85,
+            "hand_L": 111
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 723,
+          "visible_px": 13,
+          "nearer_other_owner_px": {
+            "other": 24,
+            "vest_and_shirt": 81,
+            "hood": 27,
+            "rod": 334,
+            "hand_R": 3,
+            "sleeve_L": 1,
+            "cuff_L": 149,
+            "hand_L": 91
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 409,
+          "visible_px": 168,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "rod": 206,
+            "hand_L": 34
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 675,
+          "visible_px": 224,
+          "nearer_other_owner_px": {
+            "rod": 451
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 49,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "2": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1003,
+          "visible_px": 476,
+          "nearer_other_owner_px": {
+            "hood": 31,
+            "arm_R": 211,
+            "cuff_R": 232,
+            "hand_R": 53
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 834,
+          "visible_px": 211,
+          "nearer_other_owner_px": {
+            "hood": 2,
+            "sleeve_R": 227,
+            "cuff_R": 215,
+            "hand_R": 179
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 549,
+          "visible_px": 263,
+          "nearer_other_owner_px": {
+            "rod": 8,
+            "hand_R": 278
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 679,
+          "visible_px": 661,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 17
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 966,
+          "visible_px": 19,
+          "nearer_other_owner_px": {
+            "other": 25,
+            "vest_and_shirt": 98,
+            "hood": 125,
+            "rod": 470,
+            "hand_R": 40,
+            "cuff_L": 75,
+            "hand_L": 114
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 724,
+          "visible_px": 10,
+          "nearer_other_owner_px": {
+            "other": 28,
+            "vest_and_shirt": 71,
+            "hood": 32,
+            "rod": 342,
+            "sleeve_L": 3,
+            "cuff_L": 143,
+            "hand_L": 95
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 413,
+          "visible_px": 161,
+          "nearer_other_owner_px": {
+            "rod": 223,
+            "hand_L": 29
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 670,
+          "visible_px": 217,
+          "nearer_other_owner_px": {
+            "rod": 453
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 40,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "3": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 998,
+          "visible_px": 472,
+          "nearer_other_owner_px": {
+            "hood": 29,
+            "rod": 1,
+            "arm_R": 195,
+            "cuff_R": 232,
+            "hand_R": 69
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 821,
+          "visible_px": 195,
+          "nearer_other_owner_px": {
+            "hood": 2,
+            "sleeve_R": 230,
+            "cuff_R": 214,
+            "hand_R": 180
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 543,
+          "visible_px": 256,
+          "nearer_other_owner_px": {
+            "rod": 7,
+            "hand_R": 280
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 672,
+          "visible_px": 656,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 15
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 960,
+          "visible_px": 38,
+          "nearer_other_owner_px": {
+            "other": 19,
+            "vest_and_shirt": 100,
+            "hood": 129,
+            "rod": 485,
+            "hand_R": 18,
+            "cuff_L": 49,
+            "hand_L": 122
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 737,
+          "visible_px": 3,
+          "nearer_other_owner_px": {
+            "other": 21,
+            "vest_and_shirt": 65,
+            "hood": 27,
+            "rod": 374,
+            "sleeve_L": 8,
+            "cuff_L": 127,
+            "hand_L": 112
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 420,
+          "visible_px": 142,
+          "nearer_other_owner_px": {
+            "rod": 258,
+            "hand_L": 20
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 673,
+          "visible_px": 218,
+          "nearer_other_owner_px": {
+            "rod": 455
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 18,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "4": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1010,
+          "visible_px": 460,
+          "nearer_other_owner_px": {
+            "hood": 35,
+            "rod": 1,
+            "arm_R": 190,
+            "cuff_R": 235,
+            "hand_R": 89
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 816,
+          "visible_px": 190,
+          "nearer_other_owner_px": {
+            "hood": 2,
+            "sleeve_R": 227,
+            "cuff_R": 215,
+            "hand_R": 182
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 532,
+          "visible_px": 247,
+          "nearer_other_owner_px": {
+            "rod": 5,
+            "hand_R": 280
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 677,
+          "visible_px": 661,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 15
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 961,
+          "visible_px": 65,
+          "nearer_other_owner_px": {
+            "other": 12,
+            "vest_and_shirt": 124,
+            "hood": 129,
+            "rod": 478,
+            "hand_R": 5,
+            "cuff_L": 24,
+            "hand_L": 124
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 757,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 5,
+            "vest_and_shirt": 61,
+            "hood": 24,
+            "rod": 428,
+            "sleeve_L": 22,
+            "cuff_L": 95,
+            "hand_L": 122
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 423,
+          "visible_px": 110,
+          "nearer_other_owner_px": {
+            "other": 2,
+            "vest_and_shirt": 2,
+            "rod": 294,
+            "hand_L": 15
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 672,
+          "visible_px": 210,
+          "nearer_other_owner_px": {
+            "rod": 462
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 5,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "5": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1002,
+          "visible_px": 437,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 2,
+            "hood": 30,
+            "rod": 2,
+            "arm_R": 179,
+            "cuff_R": 235,
+            "hand_R": 117
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 818,
+          "visible_px": 179,
+          "nearer_other_owner_px": {
+            "hood": 3,
+            "sleeve_R": 231,
+            "cuff_R": 217,
+            "hand_R": 188
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 538,
+          "visible_px": 243,
+          "nearer_other_owner_px": {
+            "rod": 5,
+            "hand_R": 290
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 676,
+          "visible_px": 663,
+          "nearer_other_owner_px": {
+            "rod": 2,
+            "cuff_R": 11
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 922,
+          "visible_px": 109,
+          "nearer_other_owner_px": {
+            "other": 9,
+            "vest_and_shirt": 141,
+            "hood": 102,
+            "rod": 435,
+            "hand_L": 126
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 774,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 7,
+            "vest_and_shirt": 52,
+            "hood": 19,
+            "rod": 487,
+            "sleeve_L": 57,
+            "cuff_L": 26,
+            "hand_L": 126
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 432,
+          "visible_px": 38,
+          "nearer_other_owner_px": {
+            "other": 5,
+            "vest_and_shirt": 29,
+            "rod": 333,
+            "hand_L": 27
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 667,
+          "visible_px": 216,
+          "nearer_other_owner_px": {
+            "rod": 451
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "6": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1009,
+          "visible_px": 417,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 6,
+            "hood": 30,
+            "rod": 4,
+            "arm_R": 176,
+            "cuff_R": 246,
+            "hand_R": 130
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 826,
+          "visible_px": 176,
+          "nearer_other_owner_px": {
+            "hood": 4,
+            "rod": 2,
+            "sleeve_R": 235,
+            "cuff_R": 225,
+            "hand_R": 184
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 544,
+          "visible_px": 251,
+          "nearer_other_owner_px": {
+            "rod": 8,
+            "hand_R": 285
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 672,
+          "visible_px": 658,
+          "nearer_other_owner_px": {
+            "rod": 2,
+            "cuff_R": 12
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 879,
+          "visible_px": 143,
+          "nearer_other_owner_px": {
+            "other": 8,
+            "vest_and_shirt": 138,
+            "hood": 80,
+            "rod": 354,
+            "hand_L": 156
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 795,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 8,
+            "vest_and_shirt": 83,
+            "hood": 16,
+            "rod": 435,
+            "sleeve_L": 84,
+            "cuff_L": 9,
+            "hand_L": 160
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 419,
+          "visible_px": 14,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 22,
+            "rod": 331,
+            "hand_L": 52
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 662,
+          "visible_px": 278,
+          "nearer_other_owner_px": {
+            "rod": 384
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "7": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1014,
+          "visible_px": 406,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 15,
+            "hood": 26,
+            "rod": 6,
+            "arm_R": 170,
+            "cuff_R": 248,
+            "hand_R": 143
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 831,
+          "visible_px": 170,
+          "nearer_other_owner_px": {
+            "hood": 5,
+            "rod": 2,
+            "sleeve_R": 240,
+            "cuff_R": 235,
+            "hand_R": 179
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 540,
+          "visible_px": 250,
+          "nearer_other_owner_px": {
+            "rod": 10,
+            "hand_R": 280
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 662,
+          "visible_px": 649,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 12
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 956,
+          "visible_px": 212,
+          "nearer_other_owner_px": {
+            "other": 28,
+            "vest_and_shirt": 188,
+            "hood": 86,
+            "rod": 297,
+            "hand_L": 145
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 778,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 18,
+            "vest_and_shirt": 100,
+            "hood": 15,
+            "rod": 341,
+            "sleeve_L": 134,
+            "cuff_L": 1,
+            "hand_L": 169
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 409,
+          "visible_px": 2,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 6,
+            "rod": 278,
+            "hand_L": 123
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 661,
+          "visible_px": 350,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 4,
+            "rod": 307
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "8": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1022,
+          "visible_px": 383,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 16,
+            "hood": 32,
+            "rod": 9,
+            "arm_R": 167,
+            "cuff_R": 262,
+            "hand_R": 153
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 840,
+          "visible_px": 172,
+          "nearer_other_owner_px": {
+            "hood": 7,
+            "rod": 3,
+            "sleeve_R": 237,
+            "cuff_R": 245,
+            "hand_R": 176
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 551,
+          "visible_px": 265,
+          "nearer_other_owner_px": {
+            "rod": 12,
+            "hand_R": 274
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 654,
+          "visible_px": 638,
+          "nearer_other_owner_px": {
+            "rod": 2,
+            "cuff_R": 14
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 935,
+          "visible_px": 289,
+          "nearer_other_owner_px": {
+            "other": 35,
+            "vest_and_shirt": 214,
+            "hood": 91,
+            "rod": 226,
+            "hand_L": 80
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 777,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 5,
+            "vest_and_shirt": 136,
+            "hood": 12,
+            "rod": 266,
+            "sleeve_L": 215,
+            "hand_L": 143
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 382,
+          "visible_px": 2,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 6,
+            "rod": 200,
+            "sleeve_L": 4,
+            "hand_L": 170
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 643,
+          "visible_px": 429,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 9,
+            "rod": 205
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "9": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1014,
+          "visible_px": 365,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 16,
+            "hood": 34,
+            "rod": 14,
+            "arm_R": 168,
+            "cuff_R": 251,
+            "hand_R": 166
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 839,
+          "visible_px": 176,
+          "nearer_other_owner_px": {
+            "hood": 10,
+            "rod": 6,
+            "sleeve_R": 234,
+            "cuff_R": 239,
+            "hand_R": 174
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 548,
+          "visible_px": 252,
+          "nearer_other_owner_px": {
+            "rod": 15,
+            "hand_R": 281
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 650,
+          "visible_px": 638,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 11
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 932,
+          "visible_px": 353,
+          "nearer_other_owner_px": {
+            "other": 28,
+            "vest_and_shirt": 194,
+            "hood": 75,
+            "rod": 222,
+            "cuff_L": 27,
+            "hand_L": 33
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 786,
+          "visible_px": 2,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 118,
+            "hood": 7,
+            "rod": 190,
+            "sleeve_L": 276,
+            "cuff_L": 28,
+            "hand_L": 165
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 375,
+          "visible_px": 28,
+          "nearer_other_owner_px": {
+            "rod": 106,
+            "sleeve_L": 6,
+            "hand_L": 235
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 612,
+          "visible_px": 550,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 2,
+            "rod": 60
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "10": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1008,
+          "visible_px": 341,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 11,
+            "hood": 35,
+            "rod": 21,
+            "arm_R": 164,
+            "cuff_R": 260,
+            "hand_R": 176
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 822,
+          "visible_px": 172,
+          "nearer_other_owner_px": {
+            "hood": 8,
+            "rod": 8,
+            "sleeve_R": 215,
+            "cuff_R": 248,
+            "hand_R": 171
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 551,
+          "visible_px": 261,
+          "nearer_other_owner_px": {
+            "rod": 16,
+            "hand_R": 274
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 649,
+          "visible_px": 635,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 13
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 947,
+          "visible_px": 419,
+          "nearer_other_owner_px": {
+            "other": 25,
+            "vest_and_shirt": 157,
+            "hood": 54,
+            "rod": 247,
+            "cuff_L": 45
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 833,
+          "visible_px": 6,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "vest_and_shirt": 90,
+            "hood": 2,
+            "rod": 131,
+            "sleeve_L": 343,
+            "cuff_L": 76,
+            "hand_L": 184
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 371,
+          "visible_px": 80,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "vest_and_shirt": 21,
+            "rod": 18,
+            "hand_L": 251
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 616,
+          "visible_px": 616,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "11": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 982,
+          "visible_px": 289,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 3,
+            "hood": 33,
+            "rod": 32,
+            "arm_R": 189,
+            "cuff_R": 264,
+            "hand_R": 172
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 811,
+          "visible_px": 195,
+          "nearer_other_owner_px": {
+            "hood": 11,
+            "rod": 15,
+            "sleeve_R": 171,
+            "cuff_R": 255,
+            "hand_R": 164
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 556,
+          "visible_px": 266,
+          "nearer_other_owner_px": {
+            "rod": 24,
+            "hand_R": 266
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 647,
+          "visible_px": 633,
+          "nearer_other_owner_px": {
+            "cuff_R": 14
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 935,
+          "visible_px": 522,
+          "nearer_other_owner_px": {
+            "other": 11,
+            "vest_and_shirt": 109,
+            "hood": 15,
+            "rod": 264,
+            "arm_L": 7,
+            "cuff_L": 7
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 882,
+          "visible_px": 23,
+          "nearer_other_owner_px": {
+            "other": 8,
+            "vest_and_shirt": 49,
+            "rod": 96,
+            "sleeve_L": 428,
+            "cuff_L": 115,
+            "hand_L": 163
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 372,
+          "visible_px": 139,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 1,
+            "hand_L": 232
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 618,
+          "visible_px": 618,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "12": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 959,
+          "visible_px": 237,
+          "nearer_other_owner_px": {
+            "hood": 29,
+            "rod": 49,
+            "arm_R": 222,
+            "cuff_R": 274,
+            "hand_R": 148
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 766,
+          "visible_px": 224,
+          "nearer_other_owner_px": {
+            "hood": 9,
+            "rod": 17,
+            "sleeve_R": 101,
+            "cuff_R": 269,
+            "hand_R": 146
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 559,
+          "visible_px": 278,
+          "nearer_other_owner_px": {
+            "rod": 30,
+            "hand_R": 251
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 663,
+          "visible_px": 643,
+          "nearer_other_owner_px": {
+            "cuff_R": 20
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 914,
+          "visible_px": 575,
+          "nearer_other_owner_px": {
+            "other": 13,
+            "vest_and_shirt": 105,
+            "hood": 35,
+            "rod": 181,
+            "arm_L": 5
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 903,
+          "visible_px": 46,
+          "nearer_other_owner_px": {
+            "other": 6,
+            "vest_and_shirt": 27,
+            "rod": 75,
+            "sleeve_L": 474,
+            "cuff_L": 113,
+            "hand_L": 162
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 372,
+          "visible_px": 138,
+          "nearer_other_owner_px": {
+            "hand_L": 234
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 614,
+          "visible_px": 614,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "13": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 937,
+          "visible_px": 205,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 1,
+            "hood": 6,
+            "rod": 74,
+            "arm_R": 255,
+            "cuff_R": 274,
+            "hand_R": 122
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 697,
+          "visible_px": 255,
+          "nearer_other_owner_px": {
+            "hood": 1,
+            "rod": 28,
+            "sleeve_R": 12,
+            "cuff_R": 271,
+            "hand_R": 130
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 559,
+          "visible_px": 275,
+          "nearer_other_owner_px": {
+            "rod": 46,
+            "hand_R": 238
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 694,
+          "visible_px": 666,
+          "nearer_other_owner_px": {
+            "rod": 3,
+            "cuff_R": 25
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 890,
+          "visible_px": 616,
+          "nearer_other_owner_px": {
+            "other": 24,
+            "vest_and_shirt": 167,
+            "hood": 20,
+            "rod": 57,
+            "arm_L": 6
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 896,
+          "visible_px": 41,
+          "nearer_other_owner_px": {
+            "other": 5,
+            "vest_and_shirt": 50,
+            "rod": 7,
+            "sleeve_L": 515,
+            "cuff_L": 84,
+            "hand_L": 194
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 378,
+          "visible_px": 103,
+          "nearer_other_owner_px": {
+            "hand_L": 275
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 612,
+          "visible_px": 612,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "14": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 918,
+          "visible_px": 240,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 17,
+            "rod": 72,
+            "arm_R": 287,
+            "cuff_R": 228,
+            "hand_R": 74
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 695,
+          "visible_px": 287,
+          "nearer_other_owner_px": {
+            "rod": 44,
+            "sleeve_R": 36,
+            "cuff_R": 220,
+            "hand_R": 108
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 556,
+          "visible_px": 281,
+          "nearer_other_owner_px": {
+            "rod": 60,
+            "hand_R": 215
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 720,
+          "visible_px": 687,
+          "nearer_other_owner_px": {
+            "rod": 8,
+            "cuff_R": 25
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 858,
+          "visible_px": 630,
+          "nearer_other_owner_px": {
+            "other": 16,
+            "vest_and_shirt": 187,
+            "hood": 19,
+            "arm_L": 6
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 894,
+          "visible_px": 37,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "vest_and_shirt": 35,
+            "sleeve_L": 529,
+            "cuff_L": 40,
+            "hand_L": 252
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 396,
+          "visible_px": 51,
+          "nearer_other_owner_px": {
+            "hand_L": 345
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 610,
+          "visible_px": 610,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "15": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 886,
+          "visible_px": 315,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 18,
+            "hood": 1,
+            "rod": 66,
+            "arm_R": 328,
+            "cuff_R": 154,
+            "hand_R": 4
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 781,
+          "visible_px": 331,
+          "nearer_other_owner_px": {
+            "rod": 58,
+            "sleeve_R": 93,
+            "cuff_R": 219,
+            "hand_R": 80
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 543,
+          "visible_px": 282,
+          "nearer_other_owner_px": {
+            "rod": 72,
+            "hand_R": 189
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 747,
+          "visible_px": 702,
+          "nearer_other_owner_px": {
+            "rod": 20,
+            "cuff_R": 25
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 908,
+          "visible_px": 648,
+          "nearer_other_owner_px": {
+            "other": 12,
+            "vest_and_shirt": 164,
+            "hood": 14,
+            "arm_L": 9,
+            "hand_L": 61
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 870,
+          "visible_px": 9,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "vest_and_shirt": 5,
+            "sleeve_L": 532,
+            "cuff_L": 2,
+            "hand_L": 321
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 405,
+          "visible_px": 8,
+          "nearer_other_owner_px": {
+            "hand_L": 397
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 606,
+          "visible_px": 606,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "16": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 863,
+          "visible_px": 379,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 27,
+            "hood": 28,
+            "rod": 3,
+            "arm_R": 348,
+            "cuff_R": 78
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 884,
+          "visible_px": 368,
+          "nearer_other_owner_px": {
+            "hood": 8,
+            "rod": 58,
+            "sleeve_R": 168,
+            "cuff_R": 221,
+            "hand_R": 61
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 532,
+          "visible_px": 283,
+          "nearer_other_owner_px": {
+            "rod": 84,
+            "hand_R": 165
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 764,
+          "visible_px": 709,
+          "nearer_other_owner_px": {
+            "rod": 31,
+            "cuff_R": 24
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 960,
+          "visible_px": 581,
+          "nearer_other_owner_px": {
+            "other": 3,
+            "vest_and_shirt": 142,
+            "hood": 5,
+            "arm_L": 2,
+            "hand_L": 227
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 836,
+          "visible_px": 2,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 1,
+            "sleeve_L": 439,
+            "cuff_L": 8,
+            "hand_L": 386
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 417,
+          "visible_px": 25,
+          "nearer_other_owner_px": {
+            "hand_L": 392
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 608,
+          "visible_px": 608,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "17": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 850,
+          "visible_px": 419,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 47,
+            "hood": 21,
+            "arm_R": 358,
+            "cuff_R": 5
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 917,
+          "visible_px": 407,
+          "nearer_other_owner_px": {
+            "hood": 1,
+            "rod": 71,
+            "sleeve_R": 210,
+            "cuff_R": 190,
+            "hand_R": 38
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 422,
+          "visible_px": 204,
+          "nearer_other_owner_px": {
+            "rod": 91,
+            "hand_R": 127
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 631,
+          "visible_px": 566,
+          "nearer_other_owner_px": {
+            "rod": 45,
+            "cuff_R": 20
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 988,
+          "visible_px": 496,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 111,
+            "hood": 2,
+            "hand_L": 379
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 829,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "sleeve_L": 357,
+            "cuff_L": 23,
+            "hand_L": 449
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 429,
+          "visible_px": 45,
+          "nearer_other_owner_px": {
+            "hand_L": 384
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 610,
+          "visible_px": 610,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "18": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 894,
+          "visible_px": 482,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 76,
+            "hood": 25,
+            "arm_R": 311
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 794,
+          "visible_px": 401,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 1,
+            "rod": 54,
+            "sleeve_R": 240,
+            "cuff_R": 98
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 206,
+          "visible_px": 116,
+          "nearer_other_owner_px": {
+            "rod": 65,
+            "hand_R": 25
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 172,
+          "visible_px": 143,
+          "nearer_other_owner_px": {
+            "rod": 29
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1001,
+          "visible_px": 431,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 70,
+            "cuff_L": 22,
+            "hand_L": 478
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 823,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "sleeve_L": 292,
+            "cuff_L": 70,
+            "hand_L": 461
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 429,
+          "visible_px": 97,
+          "nearer_other_owner_px": {
+            "hand_L": 332
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 607,
+          "visible_px": 607,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "19": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 968,
+          "visible_px": 568,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 117,
+            "hood": 42,
+            "arm_R": 241
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 759,
+          "visible_px": 393,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 14,
+            "sleeve_R": 302,
+            "cuff_R": 50
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 67,
+          "visible_px": 67,
+          "nearer_other_owner_px": {}
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 0,
+          "visible_px": 0,
+          "nearer_other_owner_px": {}
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1024,
+          "visible_px": 360,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 38,
+            "arm_L": 1,
+            "cuff_L": 47,
+            "hand_L": 578
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 817,
+          "visible_px": 8,
+          "nearer_other_owner_px": {
+            "sleeve_L": 217,
+            "cuff_L": 133,
+            "hand_L": 459
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 424,
+          "visible_px": 151,
+          "nearer_other_owner_px": {
+            "hand_L": 273
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 612,
+          "visible_px": 612,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "20": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1011,
+          "visible_px": 619,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 166,
+            "hood": 64,
+            "arm_R": 162
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 822,
+          "visible_px": 385,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 36,
+            "hood": 5,
+            "sleeve_R": 374,
+            "cuff_R": 22
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 30,
+          "visible_px": 30,
+          "nearer_other_owner_px": {}
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 0,
+          "visible_px": 0,
+          "nearer_other_owner_px": {}
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1036,
+          "visible_px": 273,
+          "nearer_other_owner_px": {
+            "other": 11,
+            "vest_and_shirt": 33,
+            "cuff_L": 110,
+            "hand_L": 609
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 810,
+          "visible_px": 24,
+          "nearer_other_owner_px": {
+            "sleeve_L": 144,
+            "cuff_L": 176,
+            "hand_L": 466
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 414,
+          "visible_px": 192,
+          "nearer_other_owner_px": {
+            "hand_L": 222
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 611,
+          "visible_px": 611,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "21": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1017,
+          "visible_px": 625,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 209,
+            "hood": 87,
+            "arm_R": 96
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 871,
+          "visible_px": 384,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 71,
+            "hood": 28,
+            "sleeve_R": 372,
+            "cuff_R": 16
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 22,
+          "visible_px": 22,
+          "nearer_other_owner_px": {}
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 0,
+          "visible_px": 0,
+          "nearer_other_owner_px": {}
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1048,
+          "visible_px": 201,
+          "nearer_other_owner_px": {
+            "other": 30,
+            "vest_and_shirt": 42,
+            "arm_L": 1,
+            "cuff_L": 146,
+            "hand_L": 628
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 800,
+          "visible_px": 35,
+          "nearer_other_owner_px": {
+            "sleeve_L": 82,
+            "cuff_L": 184,
+            "hand_L": 499
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 415,
+          "visible_px": 210,
+          "nearer_other_owner_px": {
+            "hand_L": 205
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 630,
+          "visible_px": 630,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "22": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1001,
+          "visible_px": 619,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 226,
+            "hood": 103,
+            "arm_R": 53
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 891,
+          "visible_px": 385,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 85,
+            "hood": 45,
+            "sleeve_R": 362,
+            "cuff_R": 14
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 18,
+          "visible_px": 18,
+          "nearer_other_owner_px": {}
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 0,
+          "visible_px": 0,
+          "nearer_other_owner_px": {}
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1054,
+          "visible_px": 178,
+          "nearer_other_owner_px": {
+            "other": 26,
+            "vest_and_shirt": 64,
+            "arm_L": 6,
+            "cuff_L": 155,
+            "hand_L": 625
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 798,
+          "visible_px": 49,
+          "nearer_other_owner_px": {
+            "sleeve_L": 60,
+            "cuff_L": 178,
+            "hand_L": 511
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 406,
+          "visible_px": 210,
+          "nearer_other_owner_px": {
+            "hand_L": 196
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 639,
+          "visible_px": 639,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "23": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 993,
+          "visible_px": 618,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 231,
+            "hood": 106,
+            "arm_R": 38
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 902,
+          "visible_px": 386,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 90,
+            "hood": 49,
+            "sleeve_R": 362,
+            "cuff_R": 15
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 19,
+          "visible_px": 19,
+          "nearer_other_owner_px": {}
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 0,
+          "visible_px": 0,
+          "nearer_other_owner_px": {}
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1053,
+          "visible_px": 212,
+          "nearer_other_owner_px": {
+            "other": 25,
+            "vest_and_shirt": 64,
+            "arm_L": 15,
+            "cuff_L": 149,
+            "hand_L": 588
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 810,
+          "visible_px": 66,
+          "nearer_other_owner_px": {
+            "sleeve_L": 64,
+            "cuff_L": 172,
+            "hand_L": 508
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 401,
+          "visible_px": 214,
+          "nearer_other_owner_px": {
+            "hand_L": 187
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 629,
+          "visible_px": 629,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "24": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1003,
+          "visible_px": 622,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 221,
+            "hood": 103,
+            "arm_R": 57
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 960,
+          "visible_px": 418,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 82,
+            "hood": 44,
+            "sleeve_R": 365,
+            "cuff_R": 51
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 58,
+          "visible_px": 58,
+          "nearer_other_owner_px": {}
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 0,
+          "visible_px": 0,
+          "nearer_other_owner_px": {}
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1047,
+          "visible_px": 259,
+          "nearer_other_owner_px": {
+            "other": 30,
+            "vest_and_shirt": 65,
+            "arm_L": 14,
+            "cuff_L": 112,
+            "hand_L": 567
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 821,
+          "visible_px": 65,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 1,
+            "sleeve_L": 97,
+            "cuff_L": 158,
+            "hand_L": 500
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 399,
+          "visible_px": 199,
+          "nearer_other_owner_px": {
+            "hand_L": 200
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 633,
+          "visible_px": 633,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "25": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1007,
+          "visible_px": 605,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 189,
+            "hood": 96,
+            "arm_R": 117
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1032,
+          "visible_px": 434,
+          "nearer_other_owner_px": {
+            "other": 2,
+            "vest_and_shirt": 68,
+            "hood": 35,
+            "sleeve_R": 345,
+            "cuff_R": 148
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 153,
+          "visible_px": 153,
+          "nearer_other_owner_px": {}
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 0,
+          "visible_px": 0,
+          "nearer_other_owner_px": {}
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1017,
+          "visible_px": 346,
+          "nearer_other_owner_px": {
+            "other": 29,
+            "vest_and_shirt": 78,
+            "arm_L": 10,
+            "cuff_L": 35,
+            "hand_L": 519
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 842,
+          "visible_px": 54,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 2,
+            "sleeve_L": 187,
+            "cuff_L": 129,
+            "hand_L": 470
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 404,
+          "visible_px": 170,
+          "nearer_other_owner_px": {
+            "hand_L": 234
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 618,
+          "visible_px": 618,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "26": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1032,
+          "visible_px": 577,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 153,
+            "hood": 85,
+            "arm_R": 217
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1102,
+          "visible_px": 429,
+          "nearer_other_owner_px": {
+            "other": 8,
+            "vest_and_shirt": 50,
+            "hood": 18,
+            "rod": 57,
+            "sleeve_R": 317,
+            "cuff_R": 201,
+            "hand_R": 22
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 319,
+          "visible_px": 235,
+          "nearer_other_owner_px": {
+            "rod": 61,
+            "hand_R": 23
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 66,
+          "visible_px": 23,
+          "nearer_other_owner_px": {
+            "rod": 36,
+            "cuff_R": 7
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 972,
+          "visible_px": 478,
+          "nearer_other_owner_px": {
+            "other": 27,
+            "vest_and_shirt": 106,
+            "arm_L": 9,
+            "cuff_L": 3,
+            "hand_L": 349
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 859,
+          "visible_px": 38,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 4,
+            "sleeve_L": 327,
+            "cuff_L": 70,
+            "hand_L": 420
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 412,
+          "visible_px": 99,
+          "nearer_other_owner_px": {
+            "hand_L": 313
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 611,
+          "visible_px": 611,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "27": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 976,
+          "visible_px": 528,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 85,
+            "hood": 37,
+            "arm_R": 326
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1001,
+          "visible_px": 412,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 12,
+            "rod": 71,
+            "sleeve_R": 251,
+            "cuff_R": 174,
+            "hand_R": 81
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 475,
+          "visible_px": 221,
+          "nearer_other_owner_px": {
+            "rod": 83,
+            "hand_R": 171
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 314,
+          "visible_px": 274,
+          "nearer_other_owner_px": {
+            "rod": 40
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 885,
+          "visible_px": 587,
+          "nearer_other_owner_px": {
+            "other": 20,
+            "vest_and_shirt": 137,
+            "hood": 5,
+            "arm_L": 3,
+            "cuff_L": 1,
+            "hand_L": 132
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 879,
+          "visible_px": 38,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 8,
+            "sleeve_L": 469,
+            "cuff_L": 38,
+            "hand_L": 326
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 404,
+          "visible_px": 48,
+          "nearer_other_owner_px": {
+            "hand_L": 356
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 615,
+          "visible_px": 615,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "28": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 888,
+          "visible_px": 437,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 33,
+            "hood": 8,
+            "rod": 1,
+            "arm_R": 357,
+            "cuff_R": 52
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 845,
+          "visible_px": 363,
+          "nearer_other_owner_px": {
+            "rod": 72,
+            "sleeve_R": 134,
+            "cuff_R": 140,
+            "hand_R": 136
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 521,
+          "visible_px": 190,
+          "nearer_other_owner_px": {
+            "rod": 76,
+            "hand_R": 255
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 674,
+          "visible_px": 642,
+          "nearer_other_owner_px": {
+            "rod": 30,
+            "cuff_R": 2
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 899,
+          "visible_px": 635,
+          "nearer_other_owner_px": {
+            "other": 20,
+            "vest_and_shirt": 182,
+            "hood": 19,
+            "arm_L": 7,
+            "cuff_L": 22,
+            "hand_L": 14
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 879,
+          "visible_px": 49,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 29,
+            "sleeve_L": 523,
+            "cuff_L": 77,
+            "hand_L": 201
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 382,
+          "visible_px": 87,
+          "nearer_other_owner_px": {
+            "hand_L": 295
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 603,
+          "visible_px": 603,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "29": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 850,
+          "visible_px": 390,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 2,
+            "hood": 1,
+            "rod": 57,
+            "arm_R": 273,
+            "cuff_R": 124,
+            "hand_R": 3
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 711,
+          "visible_px": 273,
+          "nearer_other_owner_px": {
+            "rod": 60,
+            "sleeve_R": 69,
+            "cuff_R": 127,
+            "hand_R": 182
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 526,
+          "visible_px": 162,
+          "nearer_other_owner_px": {
+            "rod": 62,
+            "hand_R": 302
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 677,
+          "visible_px": 663,
+          "nearer_other_owner_px": {
+            "rod": 9,
+            "cuff_R": 5
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 949,
+          "visible_px": 562,
+          "nearer_other_owner_px": {
+            "other": 40,
+            "vest_and_shirt": 251,
+            "hood": 70,
+            "arm_L": 14,
+            "cuff_L": 12
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 921,
+          "visible_px": 69,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "vest_and_shirt": 108,
+            "hood": 10,
+            "sleeve_L": 462,
+            "cuff_L": 161,
+            "hand_L": 110
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 351,
+          "visible_px": 192,
+          "nearer_other_owner_px": {
+            "hand_L": 159
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 620,
+          "visible_px": 620,
+          "nearer_other_owner_px": {}
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "30": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 950,
+          "visible_px": 429,
+          "nearer_other_owner_px": {
+            "hood": 7,
+            "rod": 42,
+            "arm_R": 175,
+            "cuff_R": 165,
+            "hand_R": 132
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 714,
+          "visible_px": 175,
+          "nearer_other_owner_px": {
+            "hood": 1,
+            "rod": 26,
+            "sleeve_R": 138,
+            "cuff_R": 154,
+            "hand_R": 220
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 520,
+          "visible_px": 188,
+          "nearer_other_owner_px": {
+            "rod": 19,
+            "hand_R": 313
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 643,
+          "visible_px": 628,
+          "nearer_other_owner_px": {
+            "rod": 14,
+            "cuff_R": 1
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 972,
+          "visible_px": 463,
+          "nearer_other_owner_px": {
+            "other": 43,
+            "vest_and_shirt": 270,
+            "hood": 142,
+            "rod": 42,
+            "arm_L": 12
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 964,
+          "visible_px": 77,
+          "nearer_other_owner_px": {
+            "other": 19,
+            "vest_and_shirt": 150,
+            "hood": 67,
+            "rod": 9,
+            "sleeve_L": 378,
+            "cuff_L": 190,
+            "hand_L": 74
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 349,
+          "visible_px": 232,
+          "nearer_other_owner_px": {
+            "hand_L": 117
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 671,
+          "visible_px": 663,
+          "nearer_other_owner_px": {
+            "cuff_L": 8
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "31": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1037,
+          "visible_px": 589,
+          "nearer_other_owner_px": {
+            "hood": 25,
+            "arm_R": 124,
+            "cuff_R": 191,
+            "hand_R": 108
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 807,
+          "visible_px": 124,
+          "nearer_other_owner_px": {
+            "hood": 3,
+            "sleeve_R": 303,
+            "cuff_R": 167,
+            "hand_R": 210
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 500,
+          "visible_px": 202,
+          "nearer_other_owner_px": {
+            "hand_R": 298
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 730,
+          "visible_px": 714,
+          "nearer_other_owner_px": {
+            "rod": 3,
+            "cuff_R": 13
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 979,
+          "visible_px": 185,
+          "nearer_other_owner_px": {
+            "other": 38,
+            "vest_and_shirt": 200,
+            "hood": 107,
+            "rod": 365,
+            "hand_R": 76,
+            "arm_L": 8
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 989,
+          "visible_px": 81,
+          "nearer_other_owner_px": {
+            "other": 35,
+            "vest_and_shirt": 123,
+            "hood": 90,
+            "rod": 230,
+            "hand_R": 17,
+            "sleeve_L": 158,
+            "cuff_L": 195,
+            "hand_L": 60
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 351,
+          "visible_px": 243,
+          "nearer_other_owner_px": {
+            "hand_L": 108
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 731,
+          "visible_px": 718,
+          "nearer_other_owner_px": {
+            "cuff_L": 13
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 76,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "32": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1101,
+          "visible_px": 744,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 4,
+            "hood": 41,
+            "arm_R": 144,
+            "cuff_R": 168
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 986,
+          "visible_px": 144,
+          "nearer_other_owner_px": {
+            "hood": 11,
+            "sleeve_R": 447,
+            "cuff_R": 224,
+            "hand_R": 160
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 499,
+          "visible_px": 259,
+          "nearer_other_owner_px": {
+            "hand_R": 240
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 783,
+          "visible_px": 752,
+          "nearer_other_owner_px": {
+            "rod": 2,
+            "cuff_R": 29
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 991,
+          "visible_px": 83,
+          "nearer_other_owner_px": {
+            "other": 70,
+            "vest_and_shirt": 204,
+            "hood": 177,
+            "rod": 134,
+            "cuff_R": 10,
+            "hand_R": 309,
+            "arm_L": 4
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1002,
+          "visible_px": 50,
+          "nearer_other_owner_px": {
+            "other": 22,
+            "vest_and_shirt": 120,
+            "hood": 141,
+            "rod": 153,
+            "hand_R": 254,
+            "sleeve_L": 62,
+            "cuff_L": 159,
+            "hand_L": 41
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 340,
+          "visible_px": 183,
+          "nearer_other_owner_px": {
+            "rod": 63,
+            "hand_L": 94
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 767,
+          "visible_px": 736,
+          "nearer_other_owner_px": {
+            "rod": 12,
+            "cuff_L": 19
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 365,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 22
+    },
+    "33": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1119,
+          "visible_px": 829,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 6,
+            "hood": 63,
+            "arm_R": 166,
+            "cuff_R": 55
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1135,
+          "visible_px": 199,
+          "nearer_other_owner_px": {
+            "hood": 25,
+            "sleeve_R": 536,
+            "cuff_R": 256,
+            "hand_R": 119
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 502,
+          "visible_px": 304,
+          "nearer_other_owner_px": {
+            "hand_R": 198
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 808,
+          "visible_px": 752,
+          "nearer_other_owner_px": {
+            "rod": 16,
+            "cuff_R": 40
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1008,
+          "visible_px": 31,
+          "nearer_other_owner_px": {
+            "other": 244,
+            "vest_and_shirt": 207,
+            "hood": 194,
+            "arm_R": 39,
+            "cuff_R": 161,
+            "hand_R": 132
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1022,
+          "visible_px": 11,
+          "nearer_other_owner_px": {
+            "other": 124,
+            "vest_and_shirt": 185,
+            "hood": 160,
+            "rod": 104,
+            "arm_R": 8,
+            "cuff_R": 91,
+            "hand_R": 272,
+            "sleeve_L": 10,
+            "cuff_L": 36,
+            "hand_L": 21
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 321,
+          "visible_px": 52,
+          "nearer_other_owner_px": {
+            "rod": 114,
+            "hand_R": 87,
+            "hand_L": 68
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 784,
+          "visible_px": 588,
+          "nearer_other_owner_px": {
+            "rod": 165,
+            "hand_R": 31
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 532,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 35
+    },
+    "34": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1105,
+          "visible_px": 856,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 15,
+            "hood": 82,
+            "arm_R": 147,
+            "cuff_R": 5
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1223,
+          "visible_px": 245,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 2,
+            "hood": 39,
+            "sleeve_R": 573,
+            "cuff_R": 275,
+            "hand_R": 89
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 496,
+          "visible_px": 334,
+          "nearer_other_owner_px": {
+            "hand_R": 162
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 803,
+          "visible_px": 725,
+          "nearer_other_owner_px": {
+            "rod": 30,
+            "cuff_R": 48
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1029,
+          "visible_px": 1,
+          "nearer_other_owner_px": {
+            "other": 347,
+            "vest_and_shirt": 168,
+            "hood": 138,
+            "sleeve_R": 45,
+            "arm_R": 210,
+            "cuff_R": 120
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1040,
+          "visible_px": 20,
+          "nearer_other_owner_px": {
+            "other": 236,
+            "vest_and_shirt": 162,
+            "hood": 84,
+            "rod": 3,
+            "sleeve_R": 4,
+            "arm_R": 139,
+            "cuff_R": 206,
+            "hand_R": 156,
+            "sleeve_L": 1,
+            "cuff_L": 19,
+            "hand_L": 10
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 328,
+          "visible_px": 28,
+          "nearer_other_owner_px": {
+            "other": 13,
+            "rod": 40,
+            "cuff_R": 25,
+            "hand_R": 200,
+            "arm_L": 6,
+            "hand_L": 16
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 809,
+          "visible_px": 354,
+          "nearer_other_owner_px": {
+            "rod": 308,
+            "hand_R": 147
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 788,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 47
+    },
+    "35": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1081,
+          "visible_px": 874,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 21,
+            "hood": 91,
+            "arm_R": 95
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1270,
+          "visible_px": 258,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 3,
+            "hood": 45,
+            "sleeve_R": 597,
+            "cuff_R": 301,
+            "hand_R": 66
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 496,
+          "visible_px": 362,
+          "nearer_other_owner_px": {
+            "hand_R": 134
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 814,
+          "visible_px": 713,
+          "nearer_other_owner_px": {
+            "rod": 52,
+            "cuff_R": 49
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1056,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 386,
+            "vest_and_shirt": 156,
+            "hood": 59,
+            "sleeve_R": 189,
+            "arm_R": 235,
+            "cuff_R": 31
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1058,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 261,
+            "vest_and_shirt": 133,
+            "hood": 10,
+            "sleeve_R": 96,
+            "arm_R": 251,
+            "cuff_R": 258,
+            "hand_R": 20,
+            "cuff_L": 21,
+            "hand_L": 8
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 344,
+          "visible_px": 40,
+          "nearer_other_owner_px": {
+            "other": 9,
+            "vest_and_shirt": 4,
+            "hood": 5,
+            "arm_R": 3,
+            "cuff_R": 198,
+            "hand_R": 72,
+            "hand_L": 13
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 813,
+          "visible_px": 276,
+          "nearer_other_owner_px": {
+            "rod": 201,
+            "cuff_R": 32,
+            "hand_R": 299,
+            "cuff_L": 5
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 1080,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 51
+    },
+    "36": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1061,
+          "visible_px": 863,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 22,
+            "hood": 100,
+            "arm_R": 76
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1281,
+          "visible_px": 267,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 7,
+            "hood": 54,
+            "sleeve_R": 592,
+            "cuff_R": 306,
+            "hand_R": 55
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 494,
+          "visible_px": 373,
+          "nearer_other_owner_px": {
+            "hand_R": 121
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 806,
+          "visible_px": 694,
+          "nearer_other_owner_px": {
+            "rod": 59,
+            "cuff_R": 53
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1056,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 396,
+            "vest_and_shirt": 181,
+            "hood": 63,
+            "sleeve_R": 213,
+            "arm_R": 203
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1055,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 266,
+            "vest_and_shirt": 121,
+            "sleeve_R": 176,
+            "arm_R": 258,
+            "cuff_R": 233,
+            "cuff_L": 1
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 335,
+          "visible_px": 10,
+          "nearer_other_owner_px": {
+            "other": 3,
+            "vest_and_shirt": 4,
+            "hood": 5,
+            "arm_R": 25,
+            "cuff_R": 264,
+            "hand_R": 21,
+            "hand_L": 3
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 817,
+          "visible_px": 260,
+          "nearer_other_owner_px": {
+            "rod": 159,
+            "cuff_R": 95,
+            "hand_R": 303
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 1179,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 50
+    },
+    "37": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1050,
+          "visible_px": 859,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 20,
+            "hood": 102,
+            "arm_R": 69
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1279,
+          "visible_px": 263,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 5,
+            "hood": 57,
+            "sleeve_R": 594,
+            "cuff_R": 304,
+            "hand_R": 56
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 495,
+          "visible_px": 372,
+          "nearer_other_owner_px": {
+            "hand_R": 123
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 812,
+          "visible_px": 700,
+          "nearer_other_owner_px": {
+            "rod": 58,
+            "cuff_R": 54
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1055,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 395,
+            "vest_and_shirt": 204,
+            "hood": 78,
+            "sleeve_R": 200,
+            "arm_R": 178
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1057,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 263,
+            "vest_and_shirt": 138,
+            "hood": 6,
+            "sleeve_R": 178,
+            "arm_R": 256,
+            "cuff_R": 216
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 329,
+          "visible_px": 9,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "vest_and_shirt": 4,
+            "hood": 4,
+            "arm_R": 28,
+            "cuff_R": 265,
+            "hand_R": 17,
+            "hand_L": 1
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 818,
+          "visible_px": 250,
+          "nearer_other_owner_px": {
+            "rod": 153,
+            "cuff_R": 112,
+            "hand_R": 303
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 1175,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 52
+    },
+    "38": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1045,
+          "visible_px": 852,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 21,
+            "hood": 110,
+            "arm_R": 62
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1279,
+          "visible_px": 258,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 6,
+            "hood": 59,
+            "sleeve_R": 593,
+            "cuff_R": 303,
+            "hand_R": 60
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 499,
+          "visible_px": 370,
+          "nearer_other_owner_px": {
+            "hand_R": 129
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 816,
+          "visible_px": 704,
+          "nearer_other_owner_px": {
+            "rod": 59,
+            "cuff_R": 53
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1051,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 389,
+            "vest_and_shirt": 233,
+            "hood": 86,
+            "sleeve_R": 178,
+            "arm_R": 165
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1055,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 259,
+            "vest_and_shirt": 170,
+            "hood": 12,
+            "sleeve_R": 160,
+            "arm_R": 251,
+            "cuff_R": 203
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 315,
+          "visible_px": 11,
+          "nearer_other_owner_px": {
+            "other": 2,
+            "vest_and_shirt": 7,
+            "hood": 5,
+            "arm_R": 23,
+            "cuff_R": 252,
+            "hand_R": 15
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 822,
+          "visible_px": 254,
+          "nearer_other_owner_px": {
+            "rod": 159,
+            "cuff_R": 113,
+            "hand_R": 296
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 1131,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 54
+    },
+    "39": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1042,
+          "visible_px": 838,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 24,
+            "hood": 125,
+            "arm_R": 55
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1272,
+          "visible_px": 248,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 8,
+            "hood": 66,
+            "sleeve_R": 586,
+            "cuff_R": 297,
+            "hand_R": 67
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 493,
+          "visible_px": 362,
+          "nearer_other_owner_px": {
+            "hand_R": 131
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 812,
+          "visible_px": 708,
+          "nearer_other_owner_px": {
+            "rod": 53,
+            "cuff_R": 51
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1050,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 376,
+            "vest_and_shirt": 259,
+            "hood": 103,
+            "sleeve_R": 150,
+            "arm_R": 162
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1054,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 252,
+            "vest_and_shirt": 212,
+            "hood": 20,
+            "sleeve_R": 128,
+            "arm_R": 234,
+            "cuff_R": 201,
+            "cuff_L": 7
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 323,
+          "visible_px": 25,
+          "nearer_other_owner_px": {
+            "other": 7,
+            "vest_and_shirt": 10,
+            "hood": 5,
+            "arm_R": 21,
+            "cuff_R": 231,
+            "hand_R": 15,
+            "hand_L": 9
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 825,
+          "visible_px": 281,
+          "nearer_other_owner_px": {
+            "rod": 176,
+            "cuff_R": 90,
+            "hand_R": 276,
+            "cuff_L": 2
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 1033,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 53
+    },
+    "40": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1046,
+          "visible_px": 831,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 26,
+            "hood": 139,
+            "arm_R": 50
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1267,
+          "visible_px": 233,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 9,
+            "hood": 73,
+            "sleeve_R": 584,
+            "cuff_R": 294,
+            "hand_R": 74
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 498,
+          "visible_px": 356,
+          "nearer_other_owner_px": {
+            "hand_R": 142
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 807,
+          "visible_px": 706,
+          "nearer_other_owner_px": {
+            "rod": 49,
+            "cuff_R": 52
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1040,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 351,
+            "vest_and_shirt": 282,
+            "hood": 128,
+            "sleeve_R": 122,
+            "arm_R": 157
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1044,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 237,
+            "vest_and_shirt": 258,
+            "hood": 29,
+            "sleeve_R": 99,
+            "arm_R": 210,
+            "cuff_R": 186,
+            "cuff_L": 13,
+            "hand_L": 12
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 333,
+          "visible_px": 33,
+          "nearer_other_owner_px": {
+            "other": 12,
+            "vest_and_shirt": 19,
+            "hood": 6,
+            "arm_R": 13,
+            "cuff_R": 199,
+            "hand_R": 22,
+            "hand_L": 29
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 814,
+          "visible_px": 310,
+          "nearer_other_owner_px": {
+            "rod": 205,
+            "cuff_R": 61,
+            "hand_R": 237,
+            "cuff_L": 1
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 902,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 48
+    },
+    "41": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1046,
+          "visible_px": 820,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 25,
+            "hood": 149,
+            "arm_R": 52
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1258,
+          "visible_px": 221,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 11,
+            "hood": 75,
+            "sleeve_R": 580,
+            "cuff_R": 290,
+            "hand_R": 81
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 500,
+          "visible_px": 348,
+          "nearer_other_owner_px": {
+            "hand_R": 152
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 804,
+          "visible_px": 716,
+          "nearer_other_owner_px": {
+            "rod": 38,
+            "cuff_R": 50
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1041,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 322,
+            "vest_and_shirt": 303,
+            "hood": 163,
+            "sleeve_R": 95,
+            "arm_R": 158
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1042,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 218,
+            "vest_and_shirt": 301,
+            "hood": 57,
+            "sleeve_R": 63,
+            "arm_R": 185,
+            "cuff_R": 167,
+            "cuff_L": 25,
+            "hand_L": 26
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 334,
+          "visible_px": 43,
+          "nearer_other_owner_px": {
+            "other": 15,
+            "vest_and_shirt": 35,
+            "hood": 2,
+            "arm_R": 9,
+            "cuff_R": 159,
+            "hand_R": 37,
+            "hand_L": 34
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 814,
+          "visible_px": 329,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 2,
+            "rod": 244,
+            "cuff_R": 34,
+            "hand_R": 200,
+            "cuff_L": 5
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 764,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 43
+    },
+    "42": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1051,
+          "visible_px": 811,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 27,
+            "hood": 160,
+            "arm_R": 53
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1241,
+          "visible_px": 202,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 10,
+            "hood": 79,
+            "sleeve_R": 583,
+            "cuff_R": 280,
+            "hand_R": 87
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 499,
+          "visible_px": 338,
+          "nearer_other_owner_px": {
+            "hand_R": 161
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 802,
+          "visible_px": 724,
+          "nearer_other_owner_px": {
+            "rod": 29,
+            "cuff_R": 49
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1035,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 286,
+            "vest_and_shirt": 327,
+            "hood": 203,
+            "sleeve_R": 69,
+            "arm_R": 145,
+            "cuff_R": 5
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1031,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 194,
+            "vest_and_shirt": 337,
+            "hood": 106,
+            "sleeve_R": 28,
+            "arm_R": 148,
+            "cuff_R": 142,
+            "hand_R": 22,
+            "cuff_L": 32,
+            "hand_L": 22
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 334,
+          "visible_px": 49,
+          "nearer_other_owner_px": {
+            "other": 19,
+            "vest_and_shirt": 56,
+            "arm_R": 4,
+            "cuff_R": 114,
+            "hand_R": 67,
+            "hand_L": 25
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 821,
+          "visible_px": 348,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 8,
+            "rod": 287,
+            "cuff_R": 10,
+            "hand_R": 166,
+            "cuff_L": 2
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 618,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 39
+    },
+    "43": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1065,
+          "visible_px": 804,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 29,
+            "hood": 172,
+            "arm_R": 60
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1226,
+          "visible_px": 187,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 10,
+            "hood": 80,
+            "sleeve_R": 577,
+            "cuff_R": 273,
+            "hand_R": 99
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 498,
+          "visible_px": 328,
+          "nearer_other_owner_px": {
+            "hand_R": 170
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 806,
+          "visible_px": 733,
+          "nearer_other_owner_px": {
+            "rod": 24,
+            "cuff_R": 49
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1032,
+          "visible_px": 6,
+          "nearer_other_owner_px": {
+            "other": 247,
+            "vest_and_shirt": 362,
+            "hood": 221,
+            "sleeve_R": 45,
+            "arm_R": 134,
+            "cuff_R": 17
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1020,
+          "visible_px": 1,
+          "nearer_other_owner_px": {
+            "other": 162,
+            "vest_and_shirt": 366,
+            "hood": 153,
+            "sleeve_R": 3,
+            "arm_R": 108,
+            "cuff_R": 122,
+            "hand_R": 55,
+            "cuff_L": 41,
+            "hand_L": 9
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 341,
+          "visible_px": 62,
+          "nearer_other_owner_px": {
+            "other": 17,
+            "vest_and_shirt": 67,
+            "arm_R": 1,
+            "cuff_R": 77,
+            "hand_R": 93,
+            "hand_L": 24
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 819,
+          "visible_px": 350,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 5,
+            "rod": 334,
+            "hand_R": 129,
+            "cuff_L": 1
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 496,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 41
+    },
+    "44": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1073,
+          "visible_px": 797,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 26,
+            "hood": 174,
+            "arm_R": 76
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1209,
+          "visible_px": 177,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 9,
+            "hood": 77,
+            "sleeve_R": 574,
+            "cuff_R": 262,
+            "hand_R": 110
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 493,
+          "visible_px": 312,
+          "nearer_other_owner_px": {
+            "hand_R": 181
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 800,
+          "visible_px": 738,
+          "nearer_other_owner_px": {
+            "rod": 22,
+            "cuff_R": 40
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1033,
+          "visible_px": 28,
+          "nearer_other_owner_px": {
+            "other": 207,
+            "vest_and_shirt": 385,
+            "hood": 245,
+            "sleeve_R": 17,
+            "arm_R": 117,
+            "cuff_R": 34
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 1007,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 128,
+            "vest_and_shirt": 383,
+            "hood": 174,
+            "arm_R": 73,
+            "cuff_R": 105,
+            "hand_R": 85,
+            "sleeve_L": 4,
+            "cuff_L": 47,
+            "hand_L": 8
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 348,
+          "visible_px": 69,
+          "nearer_other_owner_px": {
+            "other": 20,
+            "vest_and_shirt": 64,
+            "cuff_R": 39,
+            "hand_R": 111,
+            "hand_L": 45
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 814,
+          "visible_px": 359,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 1,
+            "rod": 366,
+            "hand_R": 88
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 396,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 32
+    },
+    "45": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1090,
+          "visible_px": 801,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 24,
+            "hood": 171,
+            "arm_R": 87,
+            "cuff_R": 7
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1192,
+          "visible_px": 166,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 7,
+            "hood": 72,
+            "sleeve_R": 576,
+            "cuff_R": 255,
+            "hand_R": 116
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 494,
+          "visible_px": 304,
+          "nearer_other_owner_px": {
+            "hand_R": 190
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 808,
+          "visible_px": 750,
+          "nearer_other_owner_px": {
+            "rod": 18,
+            "cuff_R": 40
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1032,
+          "visible_px": 47,
+          "nearer_other_owner_px": {
+            "other": 171,
+            "vest_and_shirt": 414,
+            "hood": 256,
+            "arm_R": 87,
+            "cuff_R": 51,
+            "cuff_L": 6
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 997,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 96,
+            "vest_and_shirt": 398,
+            "hood": 186,
+            "arm_R": 40,
+            "cuff_R": 86,
+            "hand_R": 94,
+            "sleeve_L": 11,
+            "cuff_L": 49,
+            "hand_L": 37
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 352,
+          "visible_px": 75,
+          "nearer_other_owner_px": {
+            "other": 22,
+            "vest_and_shirt": 50,
+            "cuff_R": 14,
+            "hand_R": 117,
+            "hand_L": 74
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 816,
+          "visible_px": 362,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 2,
+            "rod": 405,
+            "hand_R": 47
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 320,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 27
+    },
+    "46": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1102,
+          "visible_px": 804,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 21,
+            "hood": 158,
+            "arm_R": 102,
+            "cuff_R": 17
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1174,
+          "visible_px": 161,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 3,
+            "hood": 62,
+            "sleeve_R": 575,
+            "cuff_R": 252,
+            "hand_R": 121
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 493,
+          "visible_px": 298,
+          "nearer_other_owner_px": {
+            "hand_R": 195
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 807,
+          "visible_px": 750,
+          "nearer_other_owner_px": {
+            "rod": 15,
+            "cuff_R": 42
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1041,
+          "visible_px": 71,
+          "nearer_other_owner_px": {
+            "other": 131,
+            "vest_and_shirt": 437,
+            "hood": 257,
+            "arm_R": 56,
+            "cuff_R": 64,
+            "cuff_L": 25
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 974,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 61,
+            "vest_and_shirt": 390,
+            "hood": 190,
+            "arm_R": 14,
+            "cuff_R": 61,
+            "hand_R": 102,
+            "sleeve_L": 30,
+            "cuff_L": 51,
+            "hand_L": 75
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 355,
+          "visible_px": 79,
+          "nearer_other_owner_px": {
+            "other": 15,
+            "vest_and_shirt": 30,
+            "rod": 1,
+            "hand_R": 115,
+            "hand_L": 115
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 809,
+          "visible_px": 388,
+          "nearer_other_owner_px": {
+            "rod": 406,
+            "hand_R": 15
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 264,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 23
+    },
+    "47": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1114,
+          "visible_px": 796,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 16,
+            "hood": 155,
+            "arm_R": 116,
+            "cuff_R": 31
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1159,
+          "visible_px": 155,
+          "nearer_other_owner_px": {
+            "hood": 58,
+            "sleeve_R": 568,
+            "cuff_R": 249,
+            "hand_R": 129
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 502,
+          "visible_px": 295,
+          "nearer_other_owner_px": {
+            "hand_R": 207
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 805,
+          "visible_px": 756,
+          "nearer_other_owner_px": {
+            "rod": 12,
+            "cuff_R": 37
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1033,
+          "visible_px": 91,
+          "nearer_other_owner_px": {
+            "other": 79,
+            "vest_and_shirt": 441,
+            "hood": 262,
+            "arm_R": 21,
+            "cuff_R": 73,
+            "hand_R": 19,
+            "cuff_L": 47
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 958,
+          "visible_px": 0,
+          "nearer_other_owner_px": {
+            "other": 45,
+            "vest_and_shirt": 362,
+            "hood": 194,
+            "arm_R": 1,
+            "cuff_R": 34,
+            "hand_R": 100,
+            "sleeve_L": 51,
+            "cuff_L": 75,
+            "hand_L": 96
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 352,
+          "visible_px": 108,
+          "nearer_other_owner_px": {
+            "other": 14,
+            "vest_and_shirt": 12,
+            "rod": 7,
+            "hand_R": 75,
+            "hand_L": 136
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 791,
+          "visible_px": 449,
+          "nearer_other_owner_px": {
+            "rod": 342
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 204,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 20
+    },
+    "48": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1122,
+          "visible_px": 791,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 18,
+            "hood": 137,
+            "arm_R": 131,
+            "cuff_R": 45
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1144,
+          "visible_px": 155,
+          "nearer_other_owner_px": {
+            "hood": 45,
+            "sleeve_R": 561,
+            "cuff_R": 248,
+            "hand_R": 135
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 500,
+          "visible_px": 288,
+          "nearer_other_owner_px": {
+            "hand_R": 212
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 795,
+          "visible_px": 751,
+          "nearer_other_owner_px": {
+            "rod": 8,
+            "cuff_R": 36
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1019,
+          "visible_px": 110,
+          "nearer_other_owner_px": {
+            "other": 46,
+            "vest_and_shirt": 422,
+            "hood": 252,
+            "arm_R": 4,
+            "cuff_R": 54,
+            "hand_R": 52,
+            "cuff_L": 71,
+            "hand_L": 8
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 965,
+          "visible_px": 6,
+          "nearer_other_owner_px": {
+            "other": 39,
+            "vest_and_shirt": 315,
+            "hood": 194,
+            "rod": 1,
+            "cuff_R": 7,
+            "hand_R": 90,
+            "sleeve_L": 72,
+            "cuff_L": 144,
+            "hand_L": 97
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 352,
+          "visible_px": 153,
+          "nearer_other_owner_px": {
+            "other": 10,
+            "rod": 25,
+            "hand_R": 23,
+            "sleeve_L": 4,
+            "hand_L": 137
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 767,
+          "visible_px": 512,
+          "nearer_other_owner_px": {
+            "rod": 250,
+            "cuff_L": 5
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 153,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 14
+    },
+    "49": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1134,
+          "visible_px": 789,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 12,
+            "hood": 128,
+            "arm_R": 138,
+            "cuff_R": 67
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1122,
+          "visible_px": 152,
+          "nearer_other_owner_px": {
+            "hood": 36,
+            "sleeve_R": 550,
+            "cuff_R": 243,
+            "hand_R": 141
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 503,
+          "visible_px": 281,
+          "nearer_other_owner_px": {
+            "hand_R": 222
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 791,
+          "visible_px": 749,
+          "nearer_other_owner_px": {
+            "rod": 6,
+            "cuff_R": 36
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 1004,
+          "visible_px": 143,
+          "nearer_other_owner_px": {
+            "other": 42,
+            "vest_and_shirt": 358,
+            "hood": 245,
+            "cuff_R": 19,
+            "hand_R": 89,
+            "cuff_L": 93,
+            "hand_L": 15
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 966,
+          "visible_px": 21,
+          "nearer_other_owner_px": {
+            "other": 41,
+            "vest_and_shirt": 225,
+            "hood": 198,
+            "rod": 49,
+            "hand_R": 82,
+            "sleeve_L": 104,
+            "cuff_L": 151,
+            "hand_L": 95
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 353,
+          "visible_px": 154,
+          "nearer_other_owner_px": {
+            "other": 4,
+            "rod": 53,
+            "sleeve_L": 7,
+            "hand_L": 135
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 735,
+          "visible_px": 550,
+          "nearer_other_owner_px": {
+            "rod": 182,
+            "cuff_L": 3
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 121,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 9
+    },
+    "50": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1141,
+          "visible_px": 776,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 6,
+            "hood": 121,
+            "arm_R": 150,
+            "cuff_R": 88
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1089,
+          "visible_px": 154,
+          "nearer_other_owner_px": {
+            "hood": 28,
+            "sleeve_R": 526,
+            "cuff_R": 230,
+            "hand_R": 151
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 501,
+          "visible_px": 266,
+          "nearer_other_owner_px": {
+            "hand_R": 235
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 782,
+          "visible_px": 745,
+          "nearer_other_owner_px": {
+            "rod": 3,
+            "cuff_R": 34
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 987,
+          "visible_px": 178,
+          "nearer_other_owner_px": {
+            "other": 41,
+            "vest_and_shirt": 297,
+            "hood": 244,
+            "cuff_R": 3,
+            "hand_R": 103,
+            "arm_L": 1,
+            "cuff_L": 100,
+            "hand_L": 20
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 982,
+          "visible_px": 23,
+          "nearer_other_owner_px": {
+            "other": 39,
+            "vest_and_shirt": 184,
+            "hood": 186,
+            "rod": 122,
+            "hand_R": 69,
+            "sleeve_L": 143,
+            "cuff_L": 126,
+            "hand_L": 90
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 361,
+          "visible_px": 133,
+          "nearer_other_owner_px": {
+            "rod": 93,
+            "sleeve_L": 8,
+            "hand_L": 127
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 713,
+          "visible_px": 548,
+          "nearer_other_owner_px": {
+            "rod": 160,
+            "cuff_L": 5
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 108,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 7
+    },
+    "51": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1132,
+          "visible_px": 754,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 5,
+            "hood": 105,
+            "arm_R": 155,
+            "cuff_R": 113
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1055,
+          "visible_px": 155,
+          "nearer_other_owner_px": {
+            "hood": 19,
+            "sleeve_R": 499,
+            "cuff_R": 225,
+            "hand_R": 157
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 510,
+          "visible_px": 264,
+          "nearer_other_owner_px": {
+            "hand_R": 246
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 779,
+          "visible_px": 747,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 31
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 969,
+          "visible_px": 187,
+          "nearer_other_owner_px": {
+            "other": 34,
+            "vest_and_shirt": 254,
+            "hood": 247,
+            "rod": 6,
+            "cuff_R": 1,
+            "hand_R": 114,
+            "arm_L": 3,
+            "cuff_L": 94,
+            "hand_L": 29
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 977,
+          "visible_px": 37,
+          "nearer_other_owner_px": {
+            "other": 32,
+            "vest_and_shirt": 158,
+            "hood": 175,
+            "rod": 187,
+            "hand_R": 59,
+            "sleeve_L": 148,
+            "cuff_L": 100,
+            "hand_L": 81
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 361,
+          "visible_px": 117,
+          "nearer_other_owner_px": {
+            "rod": 122,
+            "sleeve_L": 5,
+            "hand_L": 117
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 684,
+          "visible_px": 517,
+          "nearer_other_owner_px": {
+            "rod": 164,
+            "cuff_L": 3
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 115,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "52": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1124,
+          "visible_px": 739,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 1,
+            "hood": 79,
+            "arm_R": 163,
+            "cuff_R": 142
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 1029,
+          "visible_px": 163,
+          "nearer_other_owner_px": {
+            "hood": 11,
+            "sleeve_R": 471,
+            "cuff_R": 221,
+            "hand_R": 163
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 517,
+          "visible_px": 260,
+          "nearer_other_owner_px": {
+            "hand_R": 257
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 765,
+          "visible_px": 736,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 28
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 947,
+          "visible_px": 172,
+          "nearer_other_owner_px": {
+            "other": 29,
+            "vest_and_shirt": 219,
+            "hood": 235,
+            "rod": 84,
+            "hand_R": 116,
+            "cuff_L": 60,
+            "hand_L": 32
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 947,
+          "visible_px": 49,
+          "nearer_other_owner_px": {
+            "other": 28,
+            "vest_and_shirt": 151,
+            "hood": 161,
+            "rod": 233,
+            "hand_R": 50,
+            "sleeve_L": 131,
+            "cuff_L": 83,
+            "hand_L": 61
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 362,
+          "visible_px": 94,
+          "nearer_other_owner_px": {
+            "rod": 163,
+            "sleeve_L": 4,
+            "hand_L": 101
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 673,
+          "visible_px": 478,
+          "nearer_other_owner_px": {
+            "rod": 194,
+            "cuff_L": 1
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 116,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "53": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1112,
+          "visible_px": 710,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 1,
+            "hood": 59,
+            "arm_R": 174,
+            "cuff_R": 168
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 993,
+          "visible_px": 174,
+          "nearer_other_owner_px": {
+            "hood": 9,
+            "sleeve_R": 431,
+            "cuff_R": 209,
+            "hand_R": 170
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 522,
+          "visible_px": 258,
+          "nearer_other_owner_px": {
+            "hand_R": 264
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 755,
+          "visible_px": 729,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 25
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 932,
+          "visible_px": 149,
+          "nearer_other_owner_px": {
+            "other": 34,
+            "vest_and_shirt": 185,
+            "hood": 219,
+            "rod": 171,
+            "hand_R": 123,
+            "cuff_L": 27,
+            "hand_L": 24
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 920,
+          "visible_px": 36,
+          "nearer_other_owner_px": {
+            "other": 36,
+            "vest_and_shirt": 159,
+            "hood": 135,
+            "rod": 278,
+            "hand_R": 51,
+            "sleeve_L": 108,
+            "cuff_L": 64,
+            "hand_L": 53
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 365,
+          "visible_px": 64,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "rod": 209,
+            "sleeve_L": 7,
+            "hand_L": 84
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 670,
+          "visible_px": 429,
+          "nearer_other_owner_px": {
+            "rod": 241
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 135,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "54": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1090,
+          "visible_px": 672,
+          "nearer_other_owner_px": {
+            "hood": 43,
+            "arm_R": 185,
+            "cuff_R": 186,
+            "hand_R": 4
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 960,
+          "visible_px": 185,
+          "nearer_other_owner_px": {
+            "hood": 5,
+            "sleeve_R": 390,
+            "cuff_R": 205,
+            "hand_R": 175
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 523,
+          "visible_px": 255,
+          "nearer_other_owner_px": {
+            "hand_R": 268
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 739,
+          "visible_px": 715,
+          "nearer_other_owner_px": {
+            "cuff_R": 24
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 930,
+          "visible_px": 134,
+          "nearer_other_owner_px": {
+            "other": 34,
+            "vest_and_shirt": 166,
+            "hood": 202,
+            "rod": 205,
+            "hand_R": 133,
+            "cuff_L": 28,
+            "hand_L": 28
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 881,
+          "visible_px": 19,
+          "nearer_other_owner_px": {
+            "other": 36,
+            "vest_and_shirt": 184,
+            "hood": 111,
+            "rod": 299,
+            "hand_R": 42,
+            "sleeve_L": 90,
+            "cuff_L": 55,
+            "hand_L": 45
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 372,
+          "visible_px": 55,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "vest_and_shirt": 2,
+            "rod": 246,
+            "sleeve_L": 4,
+            "hand_L": 64
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 665,
+          "visible_px": 356,
+          "nearer_other_owner_px": {
+            "rod": 309
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 150,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "55": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1077,
+          "visible_px": 628,
+          "nearer_other_owner_px": {
+            "hood": 38,
+            "arm_R": 190,
+            "cuff_R": 205,
+            "hand_R": 16
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 923,
+          "visible_px": 191,
+          "nearer_other_owner_px": {
+            "hood": 3,
+            "sleeve_R": 345,
+            "cuff_R": 208,
+            "hand_R": 176
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 535,
+          "visible_px": 260,
+          "nearer_other_owner_px": {
+            "hand_R": 275
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 730,
+          "visible_px": 707,
+          "nearer_other_owner_px": {
+            "cuff_R": 23
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 902,
+          "visible_px": 97,
+          "nearer_other_owner_px": {
+            "other": 14,
+            "vest_and_shirt": 182,
+            "hood": 170,
+            "rod": 237,
+            "hand_R": 123,
+            "cuff_L": 43,
+            "hand_L": 36
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 848,
+          "visible_px": 9,
+          "nearer_other_owner_px": {
+            "other": 14,
+            "vest_and_shirt": 224,
+            "hood": 84,
+            "rod": 349,
+            "hand_R": 22,
+            "sleeve_L": 55,
+            "cuff_L": 59,
+            "hand_L": 32
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 377,
+          "visible_px": 59,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 14,
+            "rod": 252,
+            "hand_L": 52
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 675,
+          "visible_px": 313,
+          "nearer_other_owner_px": {
+            "rod": 362
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 130,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "56": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1053,
+          "visible_px": 584,
+          "nearer_other_owner_px": {
+            "hood": 32,
+            "arm_R": 199,
+            "cuff_R": 213,
+            "hand_R": 25
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 887,
+          "visible_px": 199,
+          "nearer_other_owner_px": {
+            "hood": 1,
+            "sleeve_R": 304,
+            "cuff_R": 203,
+            "hand_R": 180
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 540,
+          "visible_px": 263,
+          "nearer_other_owner_px": {
+            "hand_R": 277
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 707,
+          "visible_px": 688,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 18
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 874,
+          "visible_px": 66,
+          "nearer_other_owner_px": {
+            "other": 3,
+            "vest_and_shirt": 187,
+            "hood": 155,
+            "rod": 287,
+            "hand_R": 97,
+            "cuff_L": 29,
+            "hand_L": 50
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 825,
+          "visible_px": 15,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "vest_and_shirt": 239,
+            "hood": 74,
+            "rod": 379,
+            "hand_R": 15,
+            "sleeve_L": 25,
+            "cuff_L": 40,
+            "hand_L": 37
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 382,
+          "visible_px": 40,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 37,
+            "rod": 264,
+            "hand_L": 41
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 674,
+          "visible_px": 266,
+          "nearer_other_owner_px": {
+            "rod": 408
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 98,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "57": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1043,
+          "visible_px": 553,
+          "nearer_other_owner_px": {
+            "hood": 31,
+            "arm_R": 204,
+            "cuff_R": 220,
+            "hand_R": 35
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 869,
+          "visible_px": 204,
+          "nearer_other_owner_px": {
+            "hood": 2,
+            "sleeve_R": 276,
+            "cuff_R": 209,
+            "hand_R": 178
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 539,
+          "visible_px": 260,
+          "nearer_other_owner_px": {
+            "rod": 2,
+            "hand_R": 277
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 699,
+          "visible_px": 679,
+          "nearer_other_owner_px": {
+            "rod": 1,
+            "cuff_R": 19
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 900,
+          "visible_px": 44,
+          "nearer_other_owner_px": {
+            "other": 18,
+            "vest_and_shirt": 177,
+            "hood": 141,
+            "rod": 352,
+            "hand_R": 74,
+            "cuff_L": 29,
+            "hand_L": 65
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 796,
+          "visible_px": 17,
+          "nearer_other_owner_px": {
+            "other": 16,
+            "vest_and_shirt": 206,
+            "hood": 59,
+            "rod": 364,
+            "hand_R": 9,
+            "sleeve_L": 9,
+            "cuff_L": 65,
+            "hand_L": 51
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 388,
+          "visible_px": 68,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 39,
+            "rod": 259,
+            "hand_L": 22
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 672,
+          "visible_px": 237,
+          "nearer_other_owner_px": {
+            "rod": 435
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 75,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "58": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1022,
+          "visible_px": 519,
+          "nearer_other_owner_px": {
+            "hood": 30,
+            "arm_R": 207,
+            "cuff_R": 225,
+            "hand_R": 41
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 853,
+          "visible_px": 207,
+          "nearer_other_owner_px": {
+            "sleeve_R": 257,
+            "cuff_R": 211,
+            "hand_R": 178
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 548,
+          "visible_px": 263,
+          "nearer_other_owner_px": {
+            "rod": 4,
+            "hand_R": 281
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 688,
+          "visible_px": 671,
+          "nearer_other_owner_px": {
+            "cuff_R": 17
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 932,
+          "visible_px": 31,
+          "nearer_other_owner_px": {
+            "other": 31,
+            "vest_and_shirt": 149,
+            "hood": 130,
+            "rod": 409,
+            "hand_R": 61,
+            "cuff_L": 42,
+            "hand_L": 79
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 775,
+          "visible_px": 18,
+          "nearer_other_owner_px": {
+            "other": 33,
+            "vest_and_shirt": 148,
+            "hood": 48,
+            "rod": 355,
+            "hand_R": 5,
+            "sleeve_L": 4,
+            "cuff_L": 101,
+            "hand_L": 63
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 395,
+          "visible_px": 113,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 26,
+            "rod": 237,
+            "hand_L": 19
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 673,
+          "visible_px": 224,
+          "nearer_other_owner_px": {
+            "rod": 449
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 61,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "59": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1016,
+          "visible_px": 499,
+          "nearer_other_owner_px": {
+            "hood": 27,
+            "arm_R": 213,
+            "cuff_R": 227,
+            "hand_R": 50
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 836,
+          "visible_px": 213,
+          "nearer_other_owner_px": {
+            "hood": 1,
+            "sleeve_R": 232,
+            "cuff_R": 214,
+            "hand_R": 176
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 546,
+          "visible_px": 264,
+          "nearer_other_owner_px": {
+            "rod": 6,
+            "hand_R": 276
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 681,
+          "visible_px": 663,
+          "nearer_other_owner_px": {
+            "cuff_R": 18
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 955,
+          "visible_px": 21,
+          "nearer_other_owner_px": {
+            "other": 28,
+            "vest_and_shirt": 129,
+            "hood": 126,
+            "rod": 440,
+            "hand_R": 52,
+            "cuff_L": 67,
+            "hand_L": 92
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 747,
+          "visible_px": 17,
+          "nearer_other_owner_px": {
+            "other": 30,
+            "vest_and_shirt": 114,
+            "hood": 34,
+            "rod": 338,
+            "hand_R": 4,
+            "sleeve_L": 4,
+            "cuff_L": 132,
+            "hand_L": 74
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 398,
+          "visible_px": 149,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 11,
+            "rod": 216,
+            "hand_L": 22
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 675,
+          "visible_px": 222,
+          "nearer_other_owner_px": {
+            "rod": 453
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 52,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "60": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1010,
+          "visible_px": 491,
+          "nearer_other_owner_px": {
+            "hood": 25,
+            "arm_R": 216,
+            "cuff_R": 228,
+            "hand_R": 50
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 836,
+          "visible_px": 216,
+          "nearer_other_owner_px": {
+            "hood": 2,
+            "sleeve_R": 230,
+            "cuff_R": 213,
+            "hand_R": 175
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 547,
+          "visible_px": 261,
+          "nearer_other_owner_px": {
+            "rod": 8,
+            "hand_R": 278
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 672,
+          "visible_px": 656,
+          "nearer_other_owner_px": {
+            "cuff_R": 16
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 957,
+          "visible_px": 13,
+          "nearer_other_owner_px": {
+            "other": 27,
+            "vest_and_shirt": 109,
+            "hood": 118,
+            "rod": 455,
+            "hand_R": 48,
+            "cuff_L": 83,
+            "hand_L": 104
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 727,
+          "visible_px": 18,
+          "nearer_other_owner_px": {
+            "other": 29,
+            "vest_and_shirt": 83,
+            "hood": 30,
+            "rod": 331,
+            "hand_R": 3,
+            "sleeve_L": 2,
+            "cuff_L": 148,
+            "hand_L": 83
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 405,
+          "visible_px": 167,
+          "nearer_other_owner_px": {
+            "vest_and_shirt": 2,
+            "rod": 207,
+            "hand_L": 29
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 678,
+          "visible_px": 220,
+          "nearer_other_owner_px": {
+            "rod": 458
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 48,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    },
+    "61": {
+      "parts": {
+        "sleeve_R": {
+          "unoccluded_projection_px": 1012,
+          "visible_px": 491,
+          "nearer_other_owner_px": {
+            "hood": 26,
+            "arm_R": 215,
+            "cuff_R": 228,
+            "hand_R": 52
+          }
+        },
+        "arm_R": {
+          "unoccluded_projection_px": 829,
+          "visible_px": 215,
+          "nearer_other_owner_px": {
+            "hood": 2,
+            "sleeve_R": 227,
+            "cuff_R": 212,
+            "hand_R": 173
+          }
+        },
+        "cuff_R": {
+          "unoccluded_projection_px": 544,
+          "visible_px": 262,
+          "nearer_other_owner_px": {
+            "rod": 8,
+            "hand_R": 274
+          }
+        },
+        "hand_R": {
+          "unoccluded_projection_px": 666,
+          "visible_px": 651,
+          "nearer_other_owner_px": {
+            "cuff_R": 15
+          }
+        },
+        "sleeve_L": {
+          "unoccluded_projection_px": 957,
+          "visible_px": 12,
+          "nearer_other_owner_px": {
+            "other": 23,
+            "vest_and_shirt": 105,
+            "hood": 112,
+            "rod": 460,
+            "hand_R": 49,
+            "cuff_L": 85,
+            "hand_L": 111
+          }
+        },
+        "arm_L": {
+          "unoccluded_projection_px": 723,
+          "visible_px": 13,
+          "nearer_other_owner_px": {
+            "other": 24,
+            "vest_and_shirt": 81,
+            "hood": 27,
+            "rod": 334,
+            "hand_R": 3,
+            "sleeve_L": 1,
+            "cuff_L": 149,
+            "hand_L": 91
+          }
+        },
+        "cuff_L": {
+          "unoccluded_projection_px": 409,
+          "visible_px": 168,
+          "nearer_other_owner_px": {
+            "other": 1,
+            "rod": 206,
+            "hand_L": 34
+          }
+        },
+        "hand_L": {
+          "unoccluded_projection_px": 675,
+          "visible_px": 224,
+          "nearer_other_owner_px": {
+            "rod": 451
+          }
+        }
+      },
+      "R_and_L_unoccluded_limb_projection_overlap_px": 49,
+      "visible_R_and_L_meet_4_connected_pixel_edges": 0
+    }
+  }
+}

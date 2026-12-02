@@ -1,0 +1,5297 @@
+{
+  "preflight": {
+    "CastQuarterSamples": 241,
+    "rough_v1": "507d322be02d5e364aa02a05a580de9372e580d24889a313677ab87627538e81",
+    "approved_base": "507d322be02d5e364aa02a05a580de9372e580d24889a313677ab87627538e81"
+  },
+  "file_sha256": {
+    "pull-sleeve-pressure-study.blend": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+    "angler-minnow-rough-cast-arms-v2.blend": "4cfc88f6637f5fa76328b3714e577250c819483348f1c1f66fcbe7c03d889a85"
+  },
+  "channels": {
+    "added": [
+      [
+        "pose.bones[\"clavicle.R\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"clavicle.R\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"clavicle.R\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"clavicle.R\"].rotation_quaternion",
+        3
+      ]
+    ],
+    "changed": [
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"forearm.R\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"forearm.R\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"forearm.R\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"forearm.R\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"hand.R\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"hand.R\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"hand.R\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"hand.R\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"upper_arm.R\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"upper_arm.R\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"upper_arm.R\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"upper_arm.R\"].rotation_quaternion",
+        3
+      ]
+    ]
+  },
+  "exact": {
+    "Cast exterior including anchors": {
+      "samples": 162,
+      "exact": true,
+      "evaluated_hash": "a67b8c186d2e876b0c341d19fc449b64224bd0016e0ef250dc4e6ebc603b8c05"
+    },
+    "Reel": {
+      "samples": 577,
+      "exact": true,
+      "evaluated_hash": "3170fd813b03458da801f9780627f3270fa0c00cce192f97dd0a17eee35ddd54"
+    },
+    "Pull including pressure keys": {
+      "samples": 233,
+      "exact": true,
+      "evaluated_hash": "e32f173c4b3f14b091d52cdc60c4e0f72da682c80a0ea30f766a09939c4a8609"
+    }
+  },
+  "static": {
+    "protected_Pull_curves": "c1b9ce5702f8eafb7890dc44f20f613856854f1a46ca6d8a0b1eb8b1f7987d4a",
+    "exterior_quaternion_keys_and_handles": "711420af13f7fefd53d15a0634368239635c585aec58b77d320d7a0f7702f320",
+    "original_objects_and_drivers": "c872c51f91d7c055899af6b1a7e1e05215341f48cd57e645a89380752c9e4061",
+    "rest_mesh_weights_socket": "0bc363a5c32cd094b0bb165a50807142e5b7ec4b7b013c6edfae6e5e8c1ef40b",
+    "scene_and_NLA_timing": "d52a385755e139f3ca38e7a0b24667e441b608515a45b1a0be31950a1463f6ab",
+    "rest mesh/UV/slots/weights/other shape keys": "f21b5040a381c8caa517eb755c16625b17cc98a59b6012da5de0e25c5f5dbf08",
+    "scenes/cameras/materials inventory": "7895840fdf5d14c03b3ba99d3f220117408e4b55da4f3260d6717a5a4f65ba78",
+    "material definitions": "42475815d3185debeda71eff109de4c7348aa105ae0f8120e2dac506770d1cf5",
+    "all actions except Cast": {
+      "Pull": "399f2a3bc6bb8543d5c13dbadded433b3d12832a1d64eaecf84ec401bf3f40ae",
+      "Pull | folded cotton — local pressure": "6f822dd60daae19cbc2309cf1c2df05c8b05d7a727e0bb743e429463f9474efd",
+      "Pull | rolled throat — local relief": "63ada95815fdeb9c59ed83c01c4fe176ff4724044704f5ad98d697288fbc9445",
+      "Reel": "656663f1d8d6e09a8515599133054019f31998511de59d6050372997cac333d3"
+    },
+    "all shape rest geometry": "e1e10f07e5994adb89cf61dcc75d9b36626779667c19861e279103a409d61d42"
+  },
+  "release": {
+    "30.75": {
+      "rig_flag": 1.0,
+      "hidden": {
+        "Line | spool to tip guide.001": false,
+        "Line | static drop.001": false,
+        "Lure | dorsal fin.001": false,
+        "Lure | eye proxy +1.001": false,
+        "Lure | eye proxy -1.001": false,
+        "Lure | forked tail.001": false,
+        "Lure | nose eye.001": false,
+        "Lure | plump fish proxy.001": false,
+        "Lure | single hook.001": false
+      }
+    },
+    "31.0": {
+      "rig_flag": 0.0,
+      "hidden": {
+        "Line | spool to tip guide.001": false,
+        "Line | static drop.001": true,
+        "Lure | dorsal fin.001": true,
+        "Lure | eye proxy +1.001": true,
+        "Lure | eye proxy -1.001": true,
+        "Lure | forked tail.001": true,
+        "Lure | nose eye.001": true,
+        "Lure | plump fish proxy.001": true,
+        "Lure | single hook.001": true
+      }
+    }
+  },
+  "extrema": {
+    "right_hand_and_digits_translation_BU": {
+      "value": 8.085167387873254e-07,
+      "frame": 43.5,
+      "object": "digit4.R"
+    },
+    "right_hand_and_digits_axis_angle_deg": {
+      "value": 4.323164444804989e-05,
+      "frame": 45.5,
+      "object": "digit3.R"
+    },
+    "rod_socket_and_digit_meshes_BU": {
+      "value": 2.870928782869989e-06,
+      "frame": 45.5,
+      "object": "Blank | bowed taper.001"
+    },
+    "outsole_max_delta_BU": {
+      "value": 0.0,
+      "frame": 1.0,
+      "object": "Sole • moulded arch notch .L"
+    },
+    "held_equipment_origin_BU": {
+      "value": 6.594332068414369e-06,
+      "frame": 45.5,
+      "object": "Rough | fixed pad-side relative to reel"
+    },
+    "edited_mesh_world_delta_BU": {
+      "value": 0.34048540391065996,
+      "frame": 36.0,
+      "object": "Glove • squared gauntlet.001"
+    }
+  },
+  "soles": {
+    "Sole • moulded arch notch .R": {
+      "minimum_Z_BU": 0.0029417762998491526,
+      "baseline_and_candidate_exact_at_all_samples": true,
+      "foremost_ready_toe_drift_BU": 0.00019362059312496666,
+      "minimum_floor_gap_BU": 0.0009417762998491525
+    },
+    "Sole • moulded arch notch .L": {
+      "minimum_Z_BU": 0.003922291565686464,
+      "baseline_and_candidate_exact_at_all_samples": true,
+      "foremost_ready_toe_drift_BU": 0.00011258781003162686,
+      "minimum_floor_gap_BU": 0.0019222915656864643
+    }
+  },
+  "endpoint_steps": {
+    "32": {
+      "clavicle.R": [
+        0.029745028442401903,
+        0.029745028442401903
+      ],
+      "upper_arm.R": [
+        0.04112406792654185,
+        0.04027646041954127
+      ],
+      "forearm.R": [
+        0.0505890919080873,
+        0.049032374065093864
+      ],
+      "hand.R": [
+        0.06497187594671515,
+        0.0649718809208968
+      ],
+      "upper_arm.L": [
+        0.016499986546462505,
+        0.016499986546462505
+      ],
+      "forearm.L": [
+        0.008205134087814318,
+        0.010578137441449614
+      ],
+      "hand.L": [
+        0.02791286498861671,
+        0.029683123259956753
+      ]
+    },
+    "52": {
+      "clavicle.R": [
+        0.00832050592823525,
+        0.00832050592823525
+      ],
+      "upper_arm.R": [
+        0.010318625535966403,
+        0.010077919038319996
+      ],
+      "forearm.R": [
+        0.01380828381964509,
+        0.013496793871979065
+      ],
+      "hand.R": [
+        0.014151816107490773,
+        0.014151672259399764
+      ],
+      "upper_arm.L": [
+        0.00464807752387338,
+        0.00464807752387338
+      ],
+      "forearm.L": [
+        0.00666279371438113,
+        0.007945812648240248
+      ],
+      "hand.L": [
+        0.01098085658130992,
+        0.012151326023275177
+      ]
+    }
+  },
+  "pairs": {
+    "Arm • bending loops × Fingerless palm": {
+      "base_peak": [
+        46,
+        30.75
+      ],
+      "candidate_peak": [
+        46,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Arm • bending loops × Glove • squared gauntlet": {
+      "base_peak": [
+        36,
+        30.75
+      ],
+      "candidate_peak": [
+        36,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Arm • bending loops × Hood • rolled throat -1": {
+      "base_peak": [
+        75,
+        39.75
+      ],
+      "candidate_peak": [
+        74,
+        34.5
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.0,
+        33.5,
+        34.0,
+        34.25,
+        34.5,
+        34.75,
+        35.0,
+        35.25,
+        35.75,
+        37.0
+      ]
+    },
+    "Arm • bending loops × Shirt • collar binding": {
+      "base_peak": [
+        24,
+        40.5
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        33.25,
+        33.5,
+        33.75,
+        34.0,
+        34.25,
+        34.5,
+        34.75,
+        35.0,
+        35.25,
+        35.5,
+        35.75,
+        36.0,
+        36.25,
+        36.5,
+        36.75,
+        37.0,
+        37.25,
+        37.5,
+        37.75,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        39.5,
+        39.75,
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        42.25
+      ],
+      "increased": []
+    },
+    "Arm • bending loops × Sleeve • folded cotton": {
+      "base_peak": [
+        91,
+        36.0
+      ],
+      "candidate_peak": [
+        84,
+        35.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        39.0,
+        39.25,
+        39.5,
+        40.0,
+        40.5,
+        43.0,
+        43.25,
+        43.5,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0,
+        46.5,
+        47.0,
+        47.25,
+        48.0,
+        49.75,
+        50.0,
+        50.5,
+        50.75,
+        51.0,
+        51.75
+      ]
+    },
+    "Arm • bending loops × Undershirt • fitted linen": {
+      "base_peak": [
+        77,
+        37.25
+      ],
+      "candidate_peak": [
+        67,
+        33.25
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        32.5,
+        32.75,
+        33.0,
+        33.25,
+        47.25,
+        47.5,
+        47.75,
+        50.0,
+        51.5
+      ]
+    },
+    "Arm • bending loops × Vest • bound inside edge": {
+      "base_peak": [
+        20,
+        47.25
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        42.25,
+        42.5,
+        42.75,
+        43.0,
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        46.75,
+        47.0,
+        47.25,
+        47.5,
+        47.75,
+        48.0
+      ],
+      "increased": []
+    },
+    "Arm • bending loops × Vest • right leaf": {
+      "base_peak": [
+        81,
+        49.5
+      ],
+      "candidate_peak": [
+        87,
+        49.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        32.25,
+        34.0,
+        34.25,
+        34.75,
+        35.0,
+        35.25,
+        35.5,
+        35.75,
+        46.25,
+        46.75,
+        47.0,
+        47.25,
+        47.5,
+        47.75,
+        48.0,
+        48.25,
+        48.5,
+        48.75,
+        49.0,
+        49.25,
+        49.5,
+        50.0,
+        50.25
+      ]
+    },
+    "Arm • bending loops.001 × Fingerless palm.001": {
+      "base_peak": [
+        32,
+        30.75
+      ],
+      "candidate_peak": [
+        36,
+        39.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.75,
+        34.0,
+        34.25,
+        34.5,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.75,
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        42.25,
+        42.5,
+        42.75,
+        43.0,
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75
+      ]
+    },
+    "Arm • bending loops.001 × Glove • squared gauntlet.001": {
+      "base_peak": [
+        76,
+        31.5
+      ],
+      "candidate_peak": [
+        81,
+        38.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        34.75,
+        35.0,
+        35.25,
+        35.5,
+        35.75,
+        36.0,
+        36.25,
+        36.5,
+        36.75,
+        37.0,
+        37.25,
+        37.5,
+        37.75,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        39.5,
+        39.75,
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        42.25,
+        42.5,
+        42.75,
+        43.0,
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0
+      ]
+    },
+    "Arm • bending loops.001 × Sleeve • folded cotton.001": {
+      "base_peak": [
+        112,
+        52.25
+      ],
+      "candidate_peak": [
+        112,
+        52.25
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Arm • bending loops.001 × Undershirt • fitted linen": {
+      "base_peak": [
+        70,
+        46.0
+      ],
+      "candidate_peak": [
+        68,
+        53.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        50.5
+      ]
+    },
+    "Arm • bending loops.001 × Vest • left leaf": {
+      "base_peak": [
+        94,
+        44.5
+      ],
+      "candidate_peak": [
+        78,
+        53.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        32.25,
+        32.5,
+        32.75,
+        33.0,
+        33.25,
+        33.5,
+        33.75
+      ]
+    },
+    "Arm • bending loops.001 × Vest • slanted welt.001": {
+      "base_peak": [
+        21,
+        51.75
+      ],
+      "candidate_peak": [
+        21,
+        51.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        46.75,
+        47.0,
+        47.25,
+        47.5,
+        47.75,
+        48.0,
+        48.25,
+        48.5,
+        48.75,
+        49.0,
+        49.25,
+        49.5,
+        49.75,
+        50.0,
+        50.25,
+        50.5,
+        50.75,
+        51.0
+      ],
+      "increased": []
+    },
+    "Arm • bending loops.001 × Welt • topstitch.001": {
+      "base_peak": [
+        12,
+        52.75
+      ],
+      "candidate_peak": [
+        12,
+        52.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 0 • glove sleeve × Cork profile proxy.001": {
+      "base_peak": [
+        4,
+        30.75
+      ],
+      "candidate_peak": [
+        4,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 0 • glove sleeve × Digit 0 • tip": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 0 • glove sleeve × Digit 1 • glove sleeve": {
+      "base_peak": [
+        37,
+        52.0
+      ],
+      "candidate_peak": [
+        38,
+        33.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        32.5,
+        32.75,
+        33.0,
+        33.25,
+        33.5,
+        33.75,
+        34.0,
+        34.5,
+        34.75,
+        35.0,
+        36.0,
+        36.75,
+        37.25,
+        37.5,
+        37.75,
+        38.0,
+        38.5,
+        39.5,
+        40.25,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        47.0,
+        48.25,
+        48.5,
+        49.0,
+        50.25,
+        50.5,
+        51.0,
+        51.75
+      ]
+    },
+    "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": {
+      "base_peak": [
+        58,
+        49.75
+      ],
+      "candidate_peak": [
+        58,
+        48.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.25,
+        34.25,
+        34.75,
+        35.0,
+        35.5,
+        36.0,
+        38.5,
+        39.0,
+        39.5,
+        41.25,
+        41.5,
+        42.0,
+        43.75,
+        44.25,
+        46.5,
+        47.0,
+        47.25,
+        47.75,
+        48.0,
+        48.25,
+        48.75,
+        50.25,
+        50.5
+      ]
+    },
+    "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": {
+      "base_peak": [
+        18,
+        30.75
+      ],
+      "candidate_peak": [
+        18,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": {
+      "base_peak": [
+        21,
+        30.75
+      ],
+      "candidate_peak": [
+        21,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 0 • tip × Cork profile proxy.001": {
+      "base_peak": [
+        32,
+        30.75
+      ],
+      "candidate_peak": [
+        32,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": {
+      "base_peak": [
+        24,
+        30.75
+      ],
+      "candidate_peak": [
+        24,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 0 • tip.001 × Digit 1 • tip.001": {
+      "base_peak": [
+        23,
+        30.75
+      ],
+      "candidate_peak": [
+        23,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 1 • glove sleeve × Digit 1 • tip": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 1 • glove sleeve × Digit 2 • glove sleeve": {
+      "base_peak": [
+        37,
+        36.25
+      ],
+      "candidate_peak": [
+        35,
+        39.5
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.25,
+        33.5,
+        34.5,
+        34.75,
+        36.5,
+        36.75,
+        37.0,
+        37.25,
+        37.75,
+        39.5,
+        40.25,
+        40.75,
+        41.5,
+        41.75,
+        43.0,
+        44.25,
+        44.5,
+        45.0,
+        45.25,
+        47.5,
+        47.75,
+        48.0,
+        48.5,
+        49.0,
+        49.75,
+        50.25,
+        50.5
+      ]
+    },
+    "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": {
+      "base_peak": [
+        42,
+        41.25
+      ],
+      "candidate_peak": [
+        43,
+        49.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        32.5,
+        35.0,
+        37.0,
+        37.25,
+        37.5,
+        38.0,
+        38.5,
+        39.25,
+        41.75,
+        42.75,
+        44.0,
+        44.25,
+        46.25,
+        46.75,
+        47.25,
+        47.5,
+        49.75,
+        50.0,
+        51.25
+      ]
+    },
+    "Digit 1 • tip × Cork profile proxy.001": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 2 • glove sleeve × Digit 2 • tip": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 2 • glove sleeve × Digit 3 • glove sleeve": {
+      "base_peak": [
+        41,
+        52.25
+      ],
+      "candidate_peak": [
+        41,
+        44.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        32.5,
+        33.0,
+        36.25,
+        36.5,
+        37.0,
+        38.25,
+        38.5,
+        40.25,
+        41.5,
+        42.5,
+        43.0,
+        43.25,
+        44.0,
+        45.5,
+        46.75,
+        47.5,
+        48.0,
+        48.25,
+        48.75,
+        49.0,
+        49.5,
+        49.75,
+        50.25,
+        50.75,
+        51.5,
+        51.75
+      ]
+    },
+    "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": {
+      "base_peak": [
+        36,
+        44.0
+      ],
+      "candidate_peak": [
+        34,
+        33.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.75,
+        34.0,
+        34.5,
+        34.75,
+        35.5,
+        37.0,
+        37.5,
+        37.75,
+        38.5,
+        38.75,
+        39.25,
+        41.0,
+        41.25,
+        41.5,
+        42.0,
+        42.75,
+        43.5,
+        44.5,
+        45.25,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        47.5,
+        49.25,
+        50.0,
+        51.0,
+        51.75
+      ]
+    },
+    "Digit 2 • tip × Cork profile proxy.001": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 3 • glove sleeve × Digit 3 • tip": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Digit 3 • tip × Cork profile proxy.001": {
+      "base_peak": [
+        10,
+        30.75
+      ],
+      "candidate_peak": [
+        10,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm × Cork profile proxy.001": {
+      "base_peak": [
+        20,
+        30.75
+      ],
+      "candidate_peak": [
+        20,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm × Digit 0 • glove sleeve": {
+      "base_peak": [
+        32,
+        30.75
+      ],
+      "candidate_peak": [
+        32,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm × Digit 1 • glove sleeve": {
+      "base_peak": [
+        38,
+        30.75
+      ],
+      "candidate_peak": [
+        38,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm × Digit 2 • glove sleeve": {
+      "base_peak": [
+        38,
+        30.75
+      ],
+      "candidate_peak": [
+        38,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm × Digit 3 • glove sleeve": {
+      "base_peak": [
+        34,
+        30.75
+      ],
+      "candidate_peak": [
+        34,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm × Thumb • exposed tip": {
+      "base_peak": [
+        28,
+        30.75
+      ],
+      "candidate_peak": [
+        28,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm.001 × Digit 0 • glove sleeve.001": {
+      "base_peak": [
+        41,
+        50.75
+      ],
+      "candidate_peak": [
+        41,
+        50.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm.001 × Digit 1 • glove sleeve.001": {
+      "base_peak": [
+        39,
+        50.75
+      ],
+      "candidate_peak": [
+        39,
+        50.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm.001 × Digit 2 • glove sleeve.001": {
+      "base_peak": [
+        33,
+        30.75
+      ],
+      "candidate_peak": [
+        33,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm.001 × Digit 3 • glove sleeve.001": {
+      "base_peak": [
+        29,
+        30.75
+      ],
+      "candidate_peak": [
+        29,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm.001 × Tackle case • bevelled leather": {
+      "base_peak": [
+        20,
+        38.5
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        39.5,
+        39.75,
+        40.0
+      ],
+      "increased": []
+    },
+    "Fingerless palm.001 × Tackle case • overlapping flap": {
+      "base_peak": [
+        26,
+        37.75
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        37.0,
+        37.25,
+        37.5,
+        37.75,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        39.5,
+        39.75,
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25
+      ],
+      "increased": []
+    },
+    "Fingerless palm.001 × Thumb • exposed tip.001": {
+      "base_peak": [
+        28,
+        48.0
+      ],
+      "candidate_peak": [
+        28,
+        48.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Fingerless palm.001 × Vest • left leaf": {
+      "base_peak": [
+        9,
+        43.0
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        42.25,
+        42.5,
+        42.75,
+        43.0,
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25
+      ],
+      "increased": []
+    },
+    "Glove • squared gauntlet × Fingerless palm": {
+      "base_peak": [
+        44,
+        30.75
+      ],
+      "candidate_peak": [
+        50,
+        34.25
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.5,
+        33.75,
+        34.0,
+        34.25,
+        34.5,
+        34.75,
+        35.0,
+        35.25,
+        35.5,
+        35.75,
+        36.0,
+        36.25,
+        36.5,
+        36.75,
+        37.0,
+        37.25,
+        37.5,
+        37.75,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        39.5,
+        39.75,
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        42.25,
+        42.5,
+        42.75,
+        43.0,
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0
+      ]
+    },
+    "Glove • squared gauntlet × Thumb • exposed tip": {
+      "base_peak": [
+        20,
+        30.75
+      ],
+      "candidate_peak": [
+        20,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Glove • squared gauntlet.001 × Fingerless palm.001": {
+      "base_peak": [
+        42,
+        53.0
+      ],
+      "candidate_peak": [
+        42,
+        53.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.75,
+        34.5,
+        34.75,
+        35.0,
+        35.25,
+        35.5,
+        36.0,
+        42.25,
+        42.5,
+        43.0,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        46.75,
+        48.25
+      ]
+    },
+    "Glove • squared gauntlet.001 × Undershirt • fitted linen": {
+      "base_peak": [
+        26,
+        41.25
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        37.25,
+        37.5,
+        37.75,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        39.5,
+        39.75,
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        42.25,
+        42.5,
+        42.75,
+        43.0,
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        46.75,
+        47.0,
+        47.25
+      ],
+      "increased": []
+    },
+    "Glove • squared gauntlet.001 × Vest • left leaf": {
+      "base_peak": [
+        29,
+        45.25
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        35.75,
+        36.0,
+        36.25,
+        36.5,
+        36.75,
+        37.0,
+        37.25,
+        37.5,
+        37.75,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        39.5,
+        39.75,
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5,
+        41.75,
+        42.0,
+        42.25,
+        42.5,
+        42.75,
+        43.0,
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        46.75,
+        47.0,
+        47.25,
+        47.5,
+        47.75,
+        48.0
+      ],
+      "increased": []
+    },
+    "Glove • squared gauntlet.001 × Vest • slanted welt.001": {
+      "base_peak": [
+        36,
+        47.75
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        46.75,
+        47.0,
+        47.25,
+        47.5,
+        47.75,
+        48.0
+      ],
+      "increased": []
+    },
+    "Glove • squared gauntlet.001 × Welt • topstitch.001": {
+      "base_peak": [
+        14,
+        47.0
+      ],
+      "candidate_peak": [
+        0,
+        null
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        46.0,
+        46.25,
+        46.5,
+        46.75,
+        47.0,
+        47.25,
+        47.5
+      ],
+      "increased": []
+    },
+    "Sleeve • folded cotton × Hood • rolled throat -1": {
+      "base_peak": [
+        86,
+        42.75
+      ],
+      "candidate_peak": [
+        85,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Sleeve • folded cotton × Neck": {
+      "base_peak": [
+        20,
+        33.5
+      ],
+      "candidate_peak": [
+        10,
+        36.5
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        32.75,
+        35.25,
+        35.5,
+        35.75,
+        37.75,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        39.5,
+        39.75,
+        40.0,
+        40.25,
+        40.5,
+        40.75,
+        41.0,
+        41.25,
+        41.5
+      ],
+      "increased": []
+    },
+    "Sleeve • folded cotton × Shirt • collar binding": {
+      "base_peak": [
+        20,
+        49.25
+      ],
+      "candidate_peak": [
+        16,
+        31.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        47.0,
+        47.25,
+        47.5,
+        47.75,
+        48.0,
+        48.25,
+        48.5,
+        48.75,
+        49.0,
+        49.25,
+        49.5,
+        49.75,
+        50.0
+      ],
+      "increased": []
+    },
+    "Sleeve • folded cotton × Undershirt • fitted linen": {
+      "base_peak": [
+        80,
+        46.0
+      ],
+      "candidate_peak": [
+        83,
+        37.0
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.25,
+        36.0,
+        36.25,
+        36.5,
+        36.75,
+        37.0,
+        37.25,
+        37.5,
+        37.75,
+        38.0,
+        38.25,
+        38.5,
+        38.75,
+        39.0,
+        42.25,
+        43.25,
+        49.5,
+        49.75,
+        50.25,
+        50.5,
+        51.0,
+        51.25,
+        51.5
+      ]
+    },
+    "Sleeve • folded cotton × Vest • right leaf": {
+      "base_peak": [
+        99,
+        35.5
+      ],
+      "candidate_peak": [
+        102,
+        34.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": [
+        33.5,
+        33.75,
+        34.0,
+        34.25,
+        34.5,
+        34.75,
+        36.75,
+        38.5,
+        38.75,
+        39.0,
+        39.25,
+        47.75,
+        48.0,
+        48.25,
+        48.5,
+        48.75
+      ]
+    },
+    "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": {
+      "base_peak": [
+        32,
+        47.25
+      ],
+      "candidate_peak": [
+        32,
+        52.5
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        42.5,
+        42.75,
+        43.0,
+        43.25,
+        43.5,
+        43.75,
+        44.0,
+        44.25,
+        44.5,
+        44.75,
+        45.0,
+        45.25,
+        45.5,
+        45.75,
+        46.0,
+        46.25,
+        46.5,
+        46.75,
+        47.0,
+        47.25,
+        47.5,
+        47.75
+      ],
+      "increased": []
+    },
+    "Sleeve • folded cotton.001 × Undershirt • fitted linen": {
+      "base_peak": [
+        78,
+        30.75
+      ],
+      "candidate_peak": [
+        78,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Sleeve • folded cotton.001 × Vest • left leaf": {
+      "base_peak": [
+        102,
+        36.0
+      ],
+      "candidate_peak": [
+        88,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    },
+    "Sleeve • folded cotton.001 × Vest • slanted welt.001": {
+      "base_peak": [
+        22,
+        50.75
+      ],
+      "candidate_peak": [
+        22,
+        51.25
+      ],
+      "candidate_only": [],
+      "baseline_only": [
+        47.5,
+        47.75,
+        48.0,
+        48.25,
+        48.5,
+        48.75,
+        49.0,
+        49.25,
+        49.5
+      ],
+      "increased": [
+        51.25
+      ]
+    },
+    "Thumb • exposed tip × Cork profile proxy.001": {
+      "base_peak": [
+        8,
+        30.75
+      ],
+      "candidate_peak": [
+        8,
+        30.75
+      ],
+      "candidate_only": [],
+      "baseline_only": [],
+      "increased": []
+    }
+  },
+  "before": {
+    "max_end_gap_BU": 0.0,
+    "max_limb_length_error_BU": 1.9883740581816411e-07,
+    "worst_cap_center_signed_BU": {
+      "R": [
+        -0.10087120532989502,
+        -0.10543420165777206,
+        -0.058288879692554474
+      ],
+      "L": [
+        -0.02949189394712448,
+        -0.07269320636987686,
+        -0.05809281766414642
+      ]
+    },
+    "cap_join_zero_crossings": {
+      "R": [],
+      "L": []
+    },
+    "min_gauntlet_cork_gap_BU": [
+      0.0003062950272578746,
+      32.5
+    ],
+    "max_pad_cork_signed_sample_BU": {
+      "Digit 0 • tip": -0.006340017542243004,
+      "Digit 1 • tip": -0.003701640758663416,
+      "Digit 2 • tip": -0.003678680397570133,
+      "Digit 3 • tip": -0.00016609084559604526,
+      "Thumb • exposed tip": 0.0009086301433853805,
+      "Fingerless palm": -0.0017995699308812618
+    },
+    "unobscured_skin_cloth_samples": {
+      "38.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 9
+      },
+      "38.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 11
+      },
+      "39.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 17
+      },
+      "39.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 15
+      },
+      "39.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 17
+      },
+      "39.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 17
+      },
+      "40.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 14
+      },
+      "40.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 16
+      },
+      "40.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "40.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 27
+      },
+      "41.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "41.25": {
+        "Arm • bending loops × Vest • right leaf": 6,
+        "Arm • bending loops × Hood • rolled throat -1": 33
+      },
+      "41.5": {
+        "Arm • bending loops × Vest • right leaf": 8,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "41.75": {
+        "Arm • bending loops × Vest • right leaf": 6,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "42.0": {
+        "Arm • bending loops × Vest • right leaf": 2,
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "42.25": {
+        "Arm • bending loops × Vest • right leaf": 4,
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "42.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "42.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "43.0": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 27
+      },
+      "43.25": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 27
+      },
+      "43.5": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "43.75": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "44.0": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "44.25": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "44.5": {
+        "Arm • bending loops × Vest • right leaf": 1,
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "44.75": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "45.0": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "45.25": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "45.5": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "45.75": {
+        "Arm • bending loops × Vest • right leaf": 1,
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "46.0": {
+        "Arm • bending loops × Vest • right leaf": 5,
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "46.25": {
+        "Arm • bending loops × Vest • right leaf": 3,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "46.5": {
+        "Arm • bending loops × Vest • right leaf": 5,
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "46.75": {
+        "Arm • bending loops × Vest • right leaf": 7,
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "47.0": {
+        "Arm • bending loops × Vest • right leaf": 9,
+        "Arm • bending loops × Hood • rolled throat -1": 24
+      },
+      "47.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 21
+      },
+      "47.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 23
+      },
+      "47.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 23
+      },
+      "48.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 20
+      },
+      "48.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 17
+      },
+      "48.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 17
+      },
+      "48.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 12
+      },
+      "49.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 12
+      },
+      "49.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 9
+      },
+      "49.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 9
+      },
+      "49.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 6
+      },
+      "51.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 1
+      }
+    },
+    "detail": {
+      "36": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 71,
+            "Arm • bending loops × Vest • right leaf": 61,
+            "Arm • bending loops × Hood • rolled throat -1": 67,
+            "Arm • bending loops × Shirt • collar binding": 14,
+            "Sleeve • folded cotton × Neck": 20,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 74,
+            "Sleeve • folded cotton × Vest • right leaf": 99,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 76,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 55,
+            "Arm • bending loops.001 × Vest • left leaf": 52,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 78,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 102,
+            "Glove • squared gauntlet.001 × Vest • left leaf": 8,
+            "Arm • bending loops × Sleeve • folded cotton": 91,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 46,
+            "Glove • squared gauntlet × Fingerless palm": 44,
+            "Glove • squared gauntlet × Thumb • exposed tip": 20,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 25,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 32,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 31,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 88,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 74,
+            "Arm • bending loops.001 × Fingerless palm.001": 32,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 38,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 29,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 26,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 43,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 21,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 24,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 23,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 32,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 23,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 30,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 14,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 90,
+              "unobscured_in_gameplay": 0
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                337.4229145050049,
+                364.39052188396454,
+                8.859753608703613
+              ],
+              [
+                369.17742919921875,
+                373.6559706926346,
+                8.836054801940918
+              ],
+              [
+                378.0349922180176,
+                398.5660675764084,
+                8.574089050292969
+              ]
+            ],
+            "projected_bend_deg": 54.159185288111,
+            "bend_deg": 60.111600130500946,
+            "length_error_BU": 6.52025824998681e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.21671298224389562,
+              0.2341208896992716,
+              0.250321354965853
+            ],
+            "edges_r2_r3_ratio": [
+              0.6652602900316594,
+              1.2485961011501763,
+              1.980087140086508
+            ],
+            "join_center_signed_BU": [
+              -0.10145417600870132,
+              -0.10543426871299744,
+              -0.05828910320997238
+            ],
+            "join_pairs": [
+              91,
+              36,
+              44
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                377.60794830322266,
+                352.46687734127045,
+                9.550836563110352
+              ],
+              [
+                363.5819664001465,
+                367.666481256485,
+                9.887201309204102
+              ],
+              [
+                383.08570861816406,
+                394.58682012557983,
+                9.891611099243164
+              ]
+            ],
+            "projected_bend_deg": 78.62365823384431,
+            "bend_deg": 82.46618090654904,
+            "length_error_BU": 6.627688081684013e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.18722750276186656,
+              0.2176270507598207,
+              0.2444477816952321
+            ],
+            "edges_r2_r3_ratio": [
+              0.5081184065281547,
+              1.1921631199035314,
+              2.0276015978208273
+            ],
+            "join_center_signed_BU": [
+              -0.06492992490530014,
+              -0.1054343581199646,
+              -0.05998542532324791
+            ],
+            "join_pairs": [
+              88,
+              74,
+              38
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.0063405423425138,
+            "Digit 1 • tip": -0.003702038200572133,
+            "Digit 2 • tip": -0.0036791120655834675,
+            "Digit 3 • tip": -0.000166653873748146,
+            "Thumb • exposed tip": 0.0009081188472919166,
+            "Fingerless palm": -0.0017999334959313273
+          },
+          "right_gauntlet_cork_gap_BU": 0.0003066649369429797,
+          "left_shirt_sample_BU": {
+            "cuff": 0.018925443291664124,
+            "palm": 0.1162719652056694
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1061,
+              "visible_px": 863,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 22,
+                "hood": 100,
+                "arm_R": 76
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1281,
+              "visible_px": 267,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 7,
+                "hood": 54,
+                "sleeve_R": 592,
+                "cuff_R": 306,
+                "hand_R": 55
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 494,
+              "visible_px": 373,
+              "nearer_other_owner_px": {
+                "hand_R": 121
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 806,
+              "visible_px": 694,
+              "nearer_other_owner_px": {
+                "rod": 59,
+                "cuff_R": 53
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 1056,
+              "visible_px": 0,
+              "nearer_other_owner_px": {
+                "other": 396,
+                "vest_and_shirt": 181,
+                "hood": 63,
+                "sleeve_R": 213,
+                "arm_R": 203
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 1055,
+              "visible_px": 0,
+              "nearer_other_owner_px": {
+                "other": 266,
+                "vest_and_shirt": 121,
+                "sleeve_R": 176,
+                "arm_R": 258,
+                "cuff_R": 233,
+                "cuff_L": 1
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 335,
+              "visible_px": 10,
+              "nearer_other_owner_px": {
+                "other": 3,
+                "vest_and_shirt": 4,
+                "hood": 5,
+                "arm_R": 25,
+                "cuff_R": 264,
+                "hand_R": 21,
+                "hand_L": 3
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 817,
+              "visible_px": 260,
+              "nearer_other_owner_px": {
+                "rod": 159,
+                "cuff_R": 95,
+                "hand_R": 303
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 1179,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 50,
+          "visible_L_join_pixel_edges": [
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "41": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 73,
+            "Arm • bending loops × Vest • right leaf": 64,
+            "Arm • bending loops × Hood • rolled throat -1": 69,
+            "Arm • bending loops × Shirt • collar binding": 22,
+            "Arm • bending loops × Vest • bound inside edge": 14,
+            "Sleeve • folded cotton × Neck": 14,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 76,
+            "Sleeve • folded cotton × Vest • right leaf": 88,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 78,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 56,
+            "Arm • bending loops.001 × Vest • left leaf": 75,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 76,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 100,
+            "Glove • squared gauntlet.001 × Undershirt • fitted linen": 24,
+            "Glove • squared gauntlet.001 × Vest • left leaf": 18,
+            "Fingerless palm.001 × Vest • left leaf": 8,
+            "Fingerless palm.001 × Tackle case • overlapping flap": 16,
+            "Arm • bending loops × Sleeve • folded cotton": 79,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 46,
+            "Glove • squared gauntlet × Fingerless palm": 44,
+            "Glove • squared gauntlet × Thumb • exposed tip": 20,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 26,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 35,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 26,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 94,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 62,
+            "Arm • bending loops.001 × Fingerless palm.001": 32,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 40,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 29,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 26,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 47,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 21,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 24,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 23,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 31,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 23,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 44,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 31,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 122,
+              "unobscured_in_gameplay": 29
+            },
+            "Arm • bending loops.001 × Undershirt • fitted linen": {
+              "outside_sleeve": 26,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops.001 × Vest • left leaf": {
+              "outside_sleeve": 59,
+              "unobscured_in_gameplay": 0
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                330.0474796295166,
+                363.25920248031616,
+                8.913405418395996
+              ],
+              [
+                360.0565986633301,
+                377.2930692434311,
+                8.911389350891113
+              ],
+              [
+                367.7156105041504,
+                399.67930018901825,
+                8.607852935791016
+              ]
+            ],
+            "projected_bend_deg": 46.049317902393575,
+            "bend_deg": 60.18326247527272,
+            "length_error_BU": 9.811119217051356e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.21741624726562592,
+              0.23751434306940677,
+              0.2563285531921791
+            ],
+            "edges_r2_r3_ratio": [
+              0.6194386650649211,
+              1.2503975366200053,
+              1.9641811620150662
+            ],
+            "join_center_signed_BU": [
+              -0.10498934239149094,
+              -0.10543431341648102,
+              -0.058289121836423874
+            ],
+            "join_pairs": [
+              79,
+              36,
+              44
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                373.1494369506836,
+                351.99529111385345,
+                9.576082229614258
+              ],
+              [
+                362.1679000854492,
+                369.332852602005,
+                9.914092063903809
+              ],
+              [
+                378.5370216369629,
+                396.34725642204285,
+                9.779339790344238
+              ]
+            ],
+            "projected_bend_deg": 63.56336359212638,
+            "bend_deg": 89.01275330146619,
+            "length_error_BU": 4.284134699772402e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.19329667298765849,
+              0.2248667679201544,
+              0.252522616832182
+            ],
+            "edges_r2_r3_ratio": [
+              0.4509254641734333,
+              1.0598573275799703,
+              2.034666584193502
+            ],
+            "join_center_signed_BU": [
+              -0.061634358018636703,
+              -0.10543444007635117,
+              -0.06066618114709854
+            ],
+            "join_pairs": [
+              94,
+              62,
+              40
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.006340393330901861,
+            "Digit 1 • tip": -0.0037022277247160673,
+            "Digit 2 • tip": -0.0036790610756725073,
+            "Digit 3 • tip": -0.0001665385061642155,
+            "Thumb • exposed tip": 0.0009084464400075376,
+            "Fingerless palm": -0.001799986232072115
+          },
+          "right_gauntlet_cork_gap_BU": 0.0003069714002776891,
+          "left_shirt_sample_BU": {
+            "cuff": -0.028565801680088043,
+            "palm": 0.020069420337677002
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1046,
+              "visible_px": 820,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 25,
+                "hood": 149,
+                "arm_R": 52
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1258,
+              "visible_px": 221,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 11,
+                "hood": 75,
+                "sleeve_R": 580,
+                "cuff_R": 290,
+                "hand_R": 81
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 500,
+              "visible_px": 348,
+              "nearer_other_owner_px": {
+                "hand_R": 152
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 804,
+              "visible_px": 716,
+              "nearer_other_owner_px": {
+                "rod": 38,
+                "cuff_R": 50
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 1041,
+              "visible_px": 0,
+              "nearer_other_owner_px": {
+                "other": 322,
+                "vest_and_shirt": 303,
+                "hood": 163,
+                "sleeve_R": 95,
+                "arm_R": 158
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 1042,
+              "visible_px": 0,
+              "nearer_other_owner_px": {
+                "other": 218,
+                "vest_and_shirt": 301,
+                "hood": 57,
+                "sleeve_R": 63,
+                "arm_R": 185,
+                "cuff_R": 167,
+                "cuff_L": 25,
+                "hand_L": 26
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 334,
+              "visible_px": 43,
+              "nearer_other_owner_px": {
+                "other": 15,
+                "vest_and_shirt": 35,
+                "hood": 2,
+                "arm_R": 9,
+                "cuff_R": 159,
+                "hand_R": 37,
+                "hand_L": 34
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 814,
+              "visible_px": 329,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 2,
+                "rod": 244,
+                "cuff_R": 34,
+                "hand_R": 200,
+                "cuff_L": 5
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 764,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 43,
+          "visible_L_join_pixel_edges": [
+            0,
+            0,
+            7
+          ]
+        }
+      },
+      "42": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 73,
+            "Arm • bending loops × Vest • right leaf": 69,
+            "Arm • bending loops × Hood • rolled throat -1": 61,
+            "Arm • bending loops × Shirt • collar binding": 12,
+            "Arm • bending loops × Vest • bound inside edge": 16,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 78,
+            "Sleeve • folded cotton × Vest • right leaf": 89,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 80,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 58,
+            "Arm • bending loops.001 × Vest • left leaf": 82,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 78,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 98,
+            "Glove • squared gauntlet.001 × Undershirt • fitted linen": 26,
+            "Glove • squared gauntlet.001 × Vest • left leaf": 18,
+            "Fingerless palm.001 × Vest • left leaf": 8,
+            "Arm • bending loops × Sleeve • folded cotton": 83,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 46,
+            "Glove • squared gauntlet × Fingerless palm": 44,
+            "Glove • squared gauntlet × Thumb • exposed tip": 20,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 25,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 32,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 34,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 100,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 58,
+            "Arm • bending loops.001 × Fingerless palm.001": 28,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 40,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 29,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 26,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 44,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 21,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 24,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 23,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 30,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 23,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 48,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 38,
+              "unobscured_in_gameplay": 2
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 116,
+              "unobscured_in_gameplay": 29
+            },
+            "Arm • bending loops.001 × Undershirt • fitted linen": {
+              "outside_sleeve": 32,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops.001 × Vest • left leaf": {
+              "outside_sleeve": 70,
+              "unobscured_in_gameplay": 0
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                327.59996032714844,
+                362.11913800239563,
+                8.931463241577148
+              ],
+              [
+                357.3352584838867,
+                376.7171046733856,
+                8.925186157226562
+              ],
+              [
+                365.0406799316406,
+                397.87517261505127,
+                8.607305526733398
+              ]
+            ],
+            "projected_bend_deg": 43.84137301484308,
+            "bend_deg": 60.05294929609805,
+            "length_error_BU": 7.921268685429084e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.2189468386138434,
+              0.23894530172269418,
+              0.25772022691838153
+            ],
+            "edges_r2_r3_ratio": [
+              0.6093027270579944,
+              1.239379938562799,
+              1.9528209861910584
+            ],
+            "join_center_signed_BU": [
+              -0.10552865266799927,
+              -0.10543430596590042,
+              -0.058289263397455215
+            ],
+            "join_pairs": [
+              83,
+              36,
+              44
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                371.811279296875,
+                351.106379032135,
+                9.582403182983398
+              ],
+              [
+                362.26541900634766,
+                369.80607533454895,
+                9.915474891662598
+              ],
+              [
+                378.9316711425781,
+                395.272464632988,
+                9.741625785827637
+              ]
+            ],
+            "projected_bend_deg": 60.24588299549425,
+            "bend_deg": 91.33493565700049,
+            "length_error_BU": 6.891144321841125e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.19136239458993692,
+              0.2242631038576986,
+              0.2529196716502059
+            ],
+            "edges_r2_r3_ratio": [
+              0.4378625630029584,
+              1.0476921522843712,
+              2.0469428357265773
+            ],
+            "join_center_signed_BU": [
+              -0.05930415168404579,
+              -0.10543426871299744,
+              -0.06072521209716797
+            ],
+            "join_pairs": [
+              100,
+              58,
+              40
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.006340332329273224,
+            "Digit 1 • tip": -0.003702013287693262,
+            "Digit 2 • tip": -0.003679113695397973,
+            "Digit 3 • tip": -0.00016671224148012698,
+            "Thumb • exposed tip": 0.0009079216397367418,
+            "Fingerless palm": -0.0017999322153627872
+          },
+          "right_gauntlet_cork_gap_BU": 0.0003066818171646446,
+          "left_shirt_sample_BU": {
+            "cuff": -0.03617735579609871,
+            "palm": 0.01331200823187828
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1051,
+              "visible_px": 811,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 27,
+                "hood": 160,
+                "arm_R": 53
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1241,
+              "visible_px": 202,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 10,
+                "hood": 79,
+                "sleeve_R": 583,
+                "cuff_R": 280,
+                "hand_R": 87
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 499,
+              "visible_px": 338,
+              "nearer_other_owner_px": {
+                "hand_R": 161
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 802,
+              "visible_px": 724,
+              "nearer_other_owner_px": {
+                "rod": 29,
+                "cuff_R": 49
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 1035,
+              "visible_px": 0,
+              "nearer_other_owner_px": {
+                "other": 286,
+                "vest_and_shirt": 327,
+                "hood": 203,
+                "sleeve_R": 69,
+                "arm_R": 145,
+                "cuff_R": 5
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 1031,
+              "visible_px": 0,
+              "nearer_other_owner_px": {
+                "other": 194,
+                "vest_and_shirt": 337,
+                "hood": 106,
+                "sleeve_R": 28,
+                "arm_R": 148,
+                "cuff_R": 142,
+                "hand_R": 22,
+                "cuff_L": 32,
+                "hand_L": 22
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 334,
+              "visible_px": 49,
+              "nearer_other_owner_px": {
+                "other": 19,
+                "vest_and_shirt": 56,
+                "arm_R": 4,
+                "cuff_R": 114,
+                "hand_R": 67,
+                "hand_L": 25
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 821,
+              "visible_px": 348,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 8,
+                "rod": 287,
+                "cuff_R": 10,
+                "hand_R": 166,
+                "cuff_L": 2
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 618,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 39,
+          "visible_L_join_pixel_edges": [
+            0,
+            0,
+            9
+          ]
+        }
+      },
+      "43": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 73,
+            "Arm • bending loops × Vest • right leaf": 70,
+            "Arm • bending loops × Hood • rolled throat -1": 57,
+            "Arm • bending loops × Vest • bound inside edge": 16,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 76,
+            "Sleeve • folded cotton × Vest • right leaf": 93,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 86,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 64,
+            "Arm • bending loops.001 × Vest • left leaf": 86,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 78,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 98,
+            "Glove • squared gauntlet.001 × Undershirt • fitted linen": 24,
+            "Glove • squared gauntlet.001 × Vest • left leaf": 22,
+            "Fingerless palm.001 × Vest • left leaf": 9,
+            "Arm • bending loops × Sleeve • folded cotton": 73,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 46,
+            "Glove • squared gauntlet × Fingerless palm": 44,
+            "Glove • squared gauntlet × Thumb • exposed tip": 20,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 31,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 27,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 32,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 95,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 36,
+            "Arm • bending loops.001 × Fingerless palm.001": 26,
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 14,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 38,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 29,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 26,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 43,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 21,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 24,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 23,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 31,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 23,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 49,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 43,
+              "unobscured_in_gameplay": 3
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 94,
+              "unobscured_in_gameplay": 27
+            },
+            "Arm • bending loops.001 × Undershirt • fitted linen": {
+              "outside_sleeve": 50,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops.001 × Vest • left leaf": {
+              "outside_sleeve": 82,
+              "unobscured_in_gameplay": 0
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                324.46957778930664,
+                360.6506474018097,
+                8.955132484436035
+              ],
+              [
+                354.04475021362305,
+                375.5323942899704,
+                8.939950942993164
+              ],
+              [
+                361.8185272216797,
+                395.384343624115,
+                8.608412742614746
+              ]
+            ],
+            "projected_bend_deg": 41.904506697417474,
+            "bend_deg": 59.73199870699915,
+            "length_error_BU": 7.059108425577776e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.2209795800552026,
+              0.24064632396913327,
+              0.2590602519193088
+            ],
+            "edges_r2_r3_ratio": [
+              0.6068612022994406,
+              1.219956805884515,
+              1.9397472742150421
+            ],
+            "join_center_signed_BU": [
+              -0.10640265792608261,
+              -0.10543444007635117,
+              -0.05828911438584328
+            ],
+            "join_pairs": [
+              73,
+              36,
+              44
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                369.89581298828125,
+                349.91150867938995,
+                9.592573165893555
+              ],
+              [
+                361.98498916625977,
+                370.15137791633606,
+                9.917576789855957
+              ],
+              [
+                378.8551330566406,
+                393.60495114326477,
+                9.703797340393066
+              ]
+            ],
+            "projected_bend_deg": 57.07566372073362,
+            "bend_deg": 93.64713227596822,
+            "length_error_BU": 8.508988630362424e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.18833803503114793,
+              0.22346315737173372,
+              0.25377444263490734
+            ],
+            "edges_r2_r3_ratio": [
+              0.4302225483659509,
+              1.0378712194170467,
+              2.059265093238798
+            ],
+            "join_center_signed_BU": [
+              -0.05691210925579071,
+              -0.10543431341648102,
+              -0.060747187584638596
+            ],
+            "join_pairs": [
+              95,
+              36,
+              38
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.006340719293802977,
+            "Digit 1 • tip": -0.0037020714953541756,
+            "Digit 2 • tip": -0.003678935347124934,
+            "Digit 3 • tip": -0.00016656638763379306,
+            "Thumb • exposed tip": 0.0009081356693059206,
+            "Fingerless palm": -0.001799816731363535
+          },
+          "right_gauntlet_cork_gap_BU": 0.0003070309467148036,
+          "left_shirt_sample_BU": {
+            "cuff": -0.04307993873953819,
+            "palm": 0.0011136280372738838
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1065,
+              "visible_px": 804,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 29,
+                "hood": 172,
+                "arm_R": 60
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1226,
+              "visible_px": 187,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 10,
+                "hood": 80,
+                "sleeve_R": 577,
+                "cuff_R": 273,
+                "hand_R": 99
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 498,
+              "visible_px": 328,
+              "nearer_other_owner_px": {
+                "hand_R": 170
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 806,
+              "visible_px": 733,
+              "nearer_other_owner_px": {
+                "rod": 24,
+                "cuff_R": 49
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 1032,
+              "visible_px": 6,
+              "nearer_other_owner_px": {
+                "other": 247,
+                "vest_and_shirt": 362,
+                "hood": 221,
+                "sleeve_R": 45,
+                "arm_R": 134,
+                "cuff_R": 17
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 1020,
+              "visible_px": 1,
+              "nearer_other_owner_px": {
+                "other": 162,
+                "vest_and_shirt": 366,
+                "hood": 153,
+                "sleeve_R": 3,
+                "arm_R": 108,
+                "cuff_R": 122,
+                "hand_R": 55,
+                "cuff_L": 41,
+                "hand_L": 9
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 341,
+              "visible_px": 62,
+              "nearer_other_owner_px": {
+                "other": 17,
+                "vest_and_shirt": 67,
+                "arm_R": 1,
+                "cuff_R": 77,
+                "hand_R": 93,
+                "hand_L": 24
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 819,
+              "visible_px": 350,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 5,
+                "rod": 334,
+                "hand_R": 129,
+                "cuff_L": 1
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 496,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 41,
+          "visible_L_join_pixel_edges": [
+            0,
+            0,
+            11
+          ]
+        }
+      },
+      "48": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 60,
+            "Arm • bending loops × Vest • right leaf": 71,
+            "Arm • bending loops × Hood • rolled throat -1": 45,
+            "Arm • bending loops × Vest • bound inside edge": 11,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 76,
+            "Sleeve • folded cotton × Vest • right leaf": 89,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 82,
+            "Sleeve • folded cotton × Shirt • collar binding": 10,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 50,
+            "Arm • bending loops.001 × Vest • left leaf": 82,
+            "Arm • bending loops.001 × Vest • slanted welt.001": 9,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 74,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 92,
+            "Sleeve • folded cotton.001 × Vest • slanted welt.001": 10,
+            "Glove • squared gauntlet.001 × Vest • left leaf": 6,
+            "Glove • squared gauntlet.001 × Vest • slanted welt.001": 16,
+            "Arm • bending loops × Sleeve • folded cotton": 73,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 46,
+            "Glove • squared gauntlet × Fingerless palm": 44,
+            "Glove • squared gauntlet × Thumb • exposed tip": 20,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 35,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 33,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 31,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 96,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 36,
+            "Arm • bending loops.001 × Fingerless palm.001": 26,
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 32,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 38,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 27,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 28,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 54,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 19,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 22,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 19,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 31,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 33,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 43,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 45,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 73,
+              "unobscured_in_gameplay": 20
+            },
+            "Arm • bending loops.001 × Undershirt • fitted linen": {
+              "outside_sleeve": 18,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops.001 × Vest • left leaf": {
+              "outside_sleeve": 66,
+              "unobscured_in_gameplay": 0
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                304.6627254486084,
+                351.5637992620468,
+                9.120122909545898
+              ],
+              [
+                333.34982109069824,
+                365.03203189373016,
+                8.994662284851074
+              ],
+              [
+                343.59877014160156,
+                378.0922974348068,
+                8.620306968688965
+              ]
+            ],
+            "projected_bend_deg": 26.727737811703797,
+            "bend_deg": 47.226011129165016,
+            "length_error_BU": 4.6200528791562334e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.24116736402694217,
+              0.25273087529743404,
+              0.263814967442906
+            ],
+            "edges_r2_r3_ratio": [
+              0.6315506482343629,
+              1.0730721671173225,
+              1.767654891423389
+            ],
+            "join_center_signed_BU": [
+              -0.10936427116394043,
+              -0.10543438047170639,
+              -0.05828936770558357
+            ],
+            "join_pairs": [
+              73,
+              36,
+              44
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                356.80200958251953,
+                342.3005665540695,
+                9.668464660644531
+              ],
+              [
+                360.32737731933594,
+                371.02772641181946,
+                9.877974510192871
+              ],
+              [
+                378.48939514160156,
+                369.9982453584671,
+                9.516312599182129
+              ]
+            ],
+            "projected_bend_deg": 86.24793756921352,
+            "bend_deg": 112.08515963852594,
+            "length_error_BU": 7.00789431207216e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.15490717435038062,
+              0.20763710576542765,
+              0.2494595470917865
+            ],
+            "edges_r2_r3_ratio": [
+              0.38844414158516155,
+              1.2654415526975866,
+              2.156297500313237
+            ],
+            "join_center_signed_BU": [
+              -0.033895377069711685,
+              -0.07530654966831207,
+              -0.059100810438394547
+            ],
+            "join_pairs": [
+              96,
+              36,
+              38
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.006340655963867903,
+            "Digit 1 • tip": -0.0037019974552094936,
+            "Digit 2 • tip": -0.0036787474527955055,
+            "Digit 3 • tip": -0.00016610612510703504,
+            "Thumb • exposed tip": 0.0009078529546968639,
+            "Fingerless palm": -0.0018000233685597777
+          },
+          "right_gauntlet_cork_gap_BU": 0.00030636173323728144,
+          "left_shirt_sample_BU": {
+            "cuff": 0.03066631592810154,
+            "palm": 0.14479143917560577
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1122,
+              "visible_px": 791,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 18,
+                "hood": 137,
+                "arm_R": 131,
+                "cuff_R": 45
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1144,
+              "visible_px": 155,
+              "nearer_other_owner_px": {
+                "hood": 45,
+                "sleeve_R": 561,
+                "cuff_R": 248,
+                "hand_R": 135
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 500,
+              "visible_px": 288,
+              "nearer_other_owner_px": {
+                "hand_R": 212
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 795,
+              "visible_px": 751,
+              "nearer_other_owner_px": {
+                "rod": 8,
+                "cuff_R": 36
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 1019,
+              "visible_px": 110,
+              "nearer_other_owner_px": {
+                "other": 46,
+                "vest_and_shirt": 422,
+                "hood": 252,
+                "arm_R": 4,
+                "cuff_R": 54,
+                "hand_R": 52,
+                "cuff_L": 71,
+                "hand_L": 8
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 965,
+              "visible_px": 6,
+              "nearer_other_owner_px": {
+                "other": 39,
+                "vest_and_shirt": 315,
+                "hood": 194,
+                "rod": 1,
+                "cuff_R": 7,
+                "hand_R": 90,
+                "sleeve_L": 72,
+                "cuff_L": 144,
+                "hand_L": 97
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 352,
+              "visible_px": 153,
+              "nearer_other_owner_px": {
+                "other": 10,
+                "rod": 25,
+                "hand_R": 23,
+                "sleeve_L": 4,
+                "hand_L": 137
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 767,
+              "visible_px": 512,
+              "nearer_other_owner_px": {
+                "rod": 250,
+                "cuff_L": 5
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 153,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 14,
+          "visible_L_join_pixel_edges": [
+            0,
+            5,
+            24
+          ]
+        }
+      }
+    }
+  },
+  "after": {
+    "max_end_gap_BU": 0.0,
+    "max_limb_length_error_BU": 1.8030308868155487e-07,
+    "worst_cap_center_signed_BU": {
+      "R": [
+        -0.10973592847585678,
+        -0.10543423146009445,
+        -0.05732719600200653
+      ],
+      "L": [
+        -0.03198721632361412,
+        -0.07279980182647705,
+        -0.0582876019179821
+      ]
+    },
+    "cap_join_zero_crossings": {
+      "R": [],
+      "L": []
+    },
+    "min_gauntlet_cork_gap_BU": [
+      0.00030662983772344887,
+      30.75
+    ],
+    "max_pad_cork_signed_sample_BU": {
+      "Digit 0 • tip": -0.006339948158711195,
+      "Digit 1 • tip": -0.003701518289744854,
+      "Digit 2 • tip": -0.003678737673908472,
+      "Digit 3 • tip": -0.00016608467558398843,
+      "Thumb • exposed tip": 0.0009086301433853805,
+      "Fingerless palm": -0.001799495192244649
+    },
+    "unobscured_skin_cloth_samples": {
+      "34.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 3
+      },
+      "34.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 14
+      },
+      "34.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 31
+      },
+      "34.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 35
+      },
+      "35.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 33
+      },
+      "35.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 41
+      },
+      "35.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 44
+      },
+      "35.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 44
+      },
+      "36.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 44
+      },
+      "36.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 42
+      },
+      "36.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 44
+      },
+      "36.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 39
+      },
+      "37.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 41
+      },
+      "37.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 39
+      },
+      "37.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 35
+      },
+      "37.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "38.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "38.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "38.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "38.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "39.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 33
+      },
+      "39.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 33
+      },
+      "39.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 38
+      },
+      "39.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 38
+      },
+      "40.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 36
+      },
+      "40.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 41
+      },
+      "40.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 41
+      },
+      "40.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 40
+      },
+      "41.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 38
+      },
+      "41.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 40
+      },
+      "41.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 41
+      },
+      "41.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 44
+      },
+      "42.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 47
+      },
+      "42.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 42
+      },
+      "42.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 42
+      },
+      "42.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 39
+      },
+      "43.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 39
+      },
+      "43.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 38
+      },
+      "43.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "43.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "44.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "44.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "44.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "44.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 32
+      },
+      "45.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "45.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "45.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 30
+      },
+      "45.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 29
+      },
+      "46.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 27
+      },
+      "46.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 27
+      },
+      "46.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 26
+      },
+      "46.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 24
+      },
+      "47.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 24
+      },
+      "47.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 24
+      },
+      "47.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 24
+      },
+      "47.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 23
+      },
+      "48.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 18
+      },
+      "48.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 20
+      },
+      "48.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 14
+      },
+      "48.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 12
+      },
+      "49.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 11
+      },
+      "49.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 9
+      },
+      "49.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 9
+      },
+      "49.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 6
+      },
+      "50.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 8
+      },
+      "50.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 8
+      },
+      "50.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 6
+      },
+      "50.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 5
+      },
+      "51.0": {
+        "Arm • bending loops × Hood • rolled throat -1": 3
+      },
+      "51.25": {
+        "Arm • bending loops × Hood • rolled throat -1": 8
+      },
+      "51.5": {
+        "Arm • bending loops × Hood • rolled throat -1": 5
+      },
+      "51.75": {
+        "Arm • bending loops × Hood • rolled throat -1": 3
+      }
+    },
+    "detail": {
+      "36": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 63,
+            "Arm • bending loops × Vest • right leaf": 58,
+            "Arm • bending loops × Hood • rolled throat -1": 66,
+            "Sleeve • folded cotton × Neck": 8,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 78,
+            "Sleeve • folded cotton × Vest • right leaf": 98,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 60,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 42,
+            "Arm • bending loops.001 × Vest • left leaf": 46,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 43,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 72,
+            "Arm • bending loops × Sleeve • folded cotton": 78,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 42,
+            "Glove • squared gauntlet × Fingerless palm": 50,
+            "Glove • squared gauntlet × Thumb • exposed tip": 6,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 32,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 27,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 31,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 32,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 77,
+            "Arm • bending loops.001 × Fingerless palm.001": 32,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 40,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 29,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 26,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 50,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 21,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 24,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 23,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 30,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 23,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 40,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 34,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 152,
+              "unobscured_in_gameplay": 44
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                332.96368980407715,
+                365.65453457832336,
+                8.952542304992676
+              ],
+              [
+                362.7074851989746,
+                375.39174008369446,
+                8.811348915100098
+              ],
+              [
+                378.0349922180176,
+                398.5660675764084,
+                8.574089050292969
+              ]
+            ],
+            "projected_bend_deg": 38.39248004262994,
+            "bend_deg": 36.97644484553629,
+            "length_error_BU": 5.97837229165954e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.2542689205209351,
+              0.25901638850420794,
+              0.2636787138074472
+            ],
+            "edges_r2_r3_ratio": [
+              0.6417782107516988,
+              1.050641102985494,
+              1.6142431861154578
+            ],
+            "join_center_signed_BU": [
+              -0.11103438585996628,
+              -0.10543438047170639,
+              -0.057341963052749634
+            ],
+            "join_pairs": [
+              78,
+              36,
+              50
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                377.60794830322266,
+                352.46687734127045,
+                9.550836563110352
+              ],
+              [
+                387.0064392089844,
+                364.7971593141556,
+                9.931356430053711
+              ],
+              [
+                403.0814514160156,
+                391.52227675914764,
+                10.081009864807129
+              ]
+            ],
+            "projected_bend_deg": 6.288999469909177,
+            "bend_deg": 42.05876811637527,
+            "length_error_BU": 5.597136815138626e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.2017657668624148,
+              0.20830447253976486,
+              0.21466040880240114
+            ],
+            "edges_r2_r3_ratio": [
+              1.149959623039161,
+              1.41942270343266,
+              1.788759142288697
+            ],
+            "join_center_signed_BU": [
+              -0.08214525133371353,
+              -0.1054343432188034,
+              -0.0586404986679554
+            ],
+            "join_pairs": [
+              32,
+              77,
+              40
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.00634029321372509,
+            "Digit 1 • tip": -0.003702194429934025,
+            "Digit 2 • tip": -0.0036792904138565063,
+            "Digit 3 • tip": -0.0001665745658101514,
+            "Thumb • exposed tip": 0.000908143469132483,
+            "Fingerless palm": -0.0017997584072872996
+          },
+          "right_gauntlet_cork_gap_BU": 0.0021060872647580445,
+          "left_shirt_sample_BU": {
+            "cuff": 0.3139168918132782,
+            "palm": 0.43794557452201843
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1070,
+              "visible_px": 601,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 140,
+                "hood": 160,
+                "arm_R": 169
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1241,
+              "visible_px": 322,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 95,
+                "hood": 62,
+                "sleeve_R": 395,
+                "cuff_R": 307,
+                "hand_R": 60
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 498,
+              "visible_px": 370,
+              "nearer_other_owner_px": {
+                "hand_R": 128
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 806,
+              "visible_px": 703,
+              "nearer_other_owner_px": {
+                "rod": 59,
+                "cuff_R": 44
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 999,
+              "visible_px": 143,
+              "nearer_other_owner_px": {
+                "other": 466,
+                "vest_and_shirt": 226,
+                "hood": 140,
+                "arm_R": 24
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 991,
+              "visible_px": 162,
+              "nearer_other_owner_px": {
+                "other": 320,
+                "vest_and_shirt": 102,
+                "hood": 126,
+                "hand_R": 6,
+                "sleeve_L": 118,
+                "cuff_L": 133,
+                "hand_L": 24
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 405,
+              "visible_px": 183,
+              "nearer_other_owner_px": {
+                "other": 5,
+                "hand_R": 17,
+                "sleeve_L": 2,
+                "arm_L": 133,
+                "hand_L": 65
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 819,
+              "visible_px": 493,
+              "nearer_other_owner_px": {
+                "rod": 248,
+                "hand_R": 23,
+                "cuff_L": 55
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 54,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 18,
+          "visible_L_join_pixel_edges": [
+            28,
+            33,
+            16
+          ]
+        }
+      },
+      "41": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 61,
+            "Arm • bending loops × Vest • right leaf": 63,
+            "Arm • bending loops × Hood • rolled throat -1": 48,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 75,
+            "Sleeve • folded cotton × Vest • right leaf": 85,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 34,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 44,
+            "Arm • bending loops.001 × Vest • left leaf": 46,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 43,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 70,
+            "Arm • bending loops × Sleeve • folded cotton": 78,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 42,
+            "Glove • squared gauntlet × Fingerless palm": 48,
+            "Glove • squared gauntlet × Thumb • exposed tip": 8,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 31,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 29,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 26,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 54,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 79,
+            "Arm • bending loops.001 × Fingerless palm.001": 36,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 39,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 29,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 26,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 44,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 21,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 24,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 23,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 30,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 27,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 54,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 48,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 121,
+              "unobscured_in_gameplay": 38
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                326.1831874847412,
+                365.2019727230072,
+                9.008687019348145
+              ],
+              [
+                355.5169334411621,
+                377.4120397567749,
+                8.886786460876465
+              ],
+              [
+                367.7156105041504,
+                399.67931723594666,
+                8.607852935791016
+              ]
+            ],
+            "projected_bend_deg": 38.685415121325185,
+            "bend_deg": 41.016430022612546,
+            "length_error_BU": 5.848248355033725e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.24937278114537068,
+              0.25706077477566347,
+              0.2645647608357993
+            ],
+            "edges_r2_r3_ratio": [
+              0.6310875197393443,
+              1.0650931604201723,
+              1.665142083982388
+            ],
+            "join_center_signed_BU": [
+              -0.11034832894802094,
+              -0.10543429851531982,
+              -0.057745274156332016
+            ],
+            "join_pairs": [
+              78,
+              36,
+              48
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                373.1494369506836,
+                351.99529111385345,
+                9.576082229614258
+              ],
+              [
+                384.02527236938477,
+                363.3915207386017,
+                9.954869270324707
+              ],
+              [
+                399.3067054748535,
+                392.915624499321,
+                9.952947616577148
+              ]
+            ],
+            "projected_bend_deg": 16.295796615528644,
+            "bend_deg": 63.09658404309328,
+            "length_error_BU": 7.648174832342036e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.20028411843282395,
+              0.21603064910418596,
+              0.23070743672017158
+            ],
+            "edges_r2_r3_ratio": [
+              0.8160529852121414,
+              1.2787623845216447,
+              1.9035035688111017
+            ],
+            "join_center_signed_BU": [
+              -0.07180628180503845,
+              -0.1054343581199646,
+              -0.0599520169198513
+            ],
+            "join_pairs": [
+              54,
+              79,
+              39
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.006340368185192347,
+            "Digit 1 • tip": -0.0037017259746789932,
+            "Digit 2 • tip": -0.003679066663607955,
+            "Digit 3 • tip": -0.00016653133207000792,
+            "Thumb • exposed tip": 0.0009081614552997053,
+            "Fingerless palm": -0.001799888676032424
+          },
+          "right_gauntlet_cork_gap_BU": 0.002533898919739017,
+          "left_shirt_sample_BU": {
+            "cuff": 0.2547062039375305,
+            "palm": 0.3412882089614868
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1063,
+              "visible_px": 558,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 173,
+                "hood": 185,
+                "arm_R": 147
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1215,
+              "visible_px": 268,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 132,
+                "hood": 65,
+                "sleeve_R": 376,
+                "cuff_R": 297,
+                "hand_R": 77
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 506,
+              "visible_px": 356,
+              "nearer_other_owner_px": {
+                "hand_R": 150
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 804,
+              "visible_px": 719,
+              "nearer_other_owner_px": {
+                "rod": 38,
+                "cuff_R": 47
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 979,
+              "visible_px": 205,
+              "nearer_other_owner_px": {
+                "other": 366,
+                "vest_and_shirt": 231,
+                "hood": 177
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 1004,
+              "visible_px": 132,
+              "nearer_other_owner_px": {
+                "other": 232,
+                "vest_and_shirt": 108,
+                "hood": 152,
+                "sleeve_L": 168,
+                "cuff_L": 173,
+                "hand_L": 39
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 339,
+              "visible_px": 223,
+              "nearer_other_owner_px": {
+                "arm_L": 30,
+                "hand_L": 86
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 818,
+              "visible_px": 573,
+              "nearer_other_owner_px": {
+                "rod": 211,
+                "cuff_L": 34
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 0,
+          "visible_L_join_pixel_edges": [
+            26,
+            27,
+            19
+          ]
+        }
+      },
+      "42": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 63,
+            "Arm • bending loops × Vest • right leaf": 67,
+            "Arm • bending loops × Hood • rolled throat -1": 42,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 77,
+            "Sleeve • folded cotton × Vest • right leaf": 85,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 30,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 44,
+            "Arm • bending loops.001 × Vest • left leaf": 46,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 43,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 70,
+            "Arm • bending loops × Sleeve • folded cotton": 78,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 44,
+            "Glove • squared gauntlet × Fingerless palm": 48,
+            "Glove • squared gauntlet × Thumb • exposed tip": 8,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 31,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 29,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 34,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 50,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 74,
+            "Arm • bending loops.001 × Fingerless palm.001": 34,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 39,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 29,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 26,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 51,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 21,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 24,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 23,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 30,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 32,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 62,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 48,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 110,
+              "unobscured_in_gameplay": 47
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                323.9742622375488,
+                364.309583067894,
+                9.02741813659668
+              ],
+              [
+                353.1718635559082,
+                376.5731774568558,
+                8.900986671447754
+              ],
+              [
+                365.0406799316406,
+                397.8751896619797,
+                8.607305526733398
+              ]
+            ],
+            "projected_bend_deg": 38.09140297658211,
+            "bend_deg": 41.286686947691614,
+            "length_error_BU": 6.913540470665502e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.2486093997203939,
+              0.2566278664071687,
+              0.2644609575755179
+            ],
+            "edges_r2_r3_ratio": [
+              0.6279423586719458,
+              1.0666410978850216,
+              1.6736376859361701
+            ],
+            "join_center_signed_BU": [
+              -0.11022630333900452,
+              -0.105434350669384,
+              -0.05781453475356102
+            ],
+            "join_pairs": [
+              78,
+              36,
+              48
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                371.811279296875,
+                351.106379032135,
+                9.582403182983398
+              ],
+              [
+                383.9006462097168,
+                362.80648720264435,
+                9.953329086303711
+              ],
+              [
+                399.9766654968262,
+                391.7059403657913,
+                9.909063339233398
+              ]
+            ],
+            "projected_bend_deg": 16.851369587603056,
+            "bend_deg": 66.72045702045943,
+            "length_error_BU": 2.1076199813174767e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.1974785698328577,
+              0.215096579035,
+              0.2313773100863852
+            ],
+            "edges_r2_r3_ratio": [
+              0.7829019687776686,
+              1.2755501958908417,
+              1.9292710331678316
+            ],
+            "join_center_signed_BU": [
+              -0.0689874142408371,
+              -0.10543426871299744,
+              -0.06016324460506439
+            ],
+            "join_pairs": [
+              50,
+              74,
+              39
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.006340461317449808,
+            "Digit 1 • tip": -0.003702017944306135,
+            "Digit 2 • tip": -0.0036792184691876173,
+            "Digit 3 • tip": -0.0001668445038376376,
+            "Thumb • exposed tip": 0.0009081921889446676,
+            "Fingerless palm": -0.0018000757554545999
+          },
+          "right_gauntlet_cork_gap_BU": 0.0026080474818890786,
+          "left_shirt_sample_BU": {
+            "cuff": 0.25555258989334106,
+            "palm": 0.3318023085594177
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1067,
+              "visible_px": 556,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 180,
+                "hood": 182,
+                "arm_R": 149
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1194,
+              "visible_px": 254,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 129,
+                "hood": 62,
+                "sleeve_R": 375,
+                "cuff_R": 285,
+                "hand_R": 89
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 507,
+              "visible_px": 344,
+              "nearer_other_owner_px": {
+                "hand_R": 163
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 802,
+              "visible_px": 730,
+              "nearer_other_owner_px": {
+                "rod": 29,
+                "cuff_R": 43
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 986,
+              "visible_px": 244,
+              "nearer_other_owner_px": {
+                "other": 327,
+                "vest_and_shirt": 229,
+                "hood": 186
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 1016,
+              "visible_px": 126,
+              "nearer_other_owner_px": {
+                "other": 198,
+                "vest_and_shirt": 115,
+                "hood": 155,
+                "sleeve_L": 204,
+                "cuff_L": 180,
+                "hand_L": 38
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 323,
+              "visible_px": 230,
+              "nearer_other_owner_px": {
+                "hand_L": 93
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 822,
+              "visible_px": 543,
+              "nearer_other_owner_px": {
+                "rod": 249,
+                "cuff_L": 30
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 0,
+          "visible_L_join_pixel_edges": [
+            25,
+            26,
+            20
+          ]
+        }
+      },
+      "43": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 63,
+            "Arm • bending loops × Vest • right leaf": 66,
+            "Arm • bending loops × Hood • rolled throat -1": 38,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 75,
+            "Sleeve • folded cotton × Vest • right leaf": 85,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 30,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 44,
+            "Arm • bending loops.001 × Vest • left leaf": 46,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 43,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 70,
+            "Arm • bending loops × Sleeve • folded cotton": 76,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 42,
+            "Glove • squared gauntlet × Fingerless palm": 48,
+            "Glove • squared gauntlet × Thumb • exposed tip": 8,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 31,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 32,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 36,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 60,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 74,
+            "Arm • bending loops.001 × Fingerless palm.001": 32,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 40,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 29,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 26,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 43,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 21,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 24,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 23,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 30,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 23,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 58,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 51,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 95,
+              "unobscured_in_gameplay": 39
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                321.22231101989746,
+                363.0767151117325,
+                9.048161506652832
+              ],
+              [
+                350.39112663269043,
+                375.1107726097107,
+                8.916972160339355
+              ],
+              [
+                361.8185272216797,
+                395.384343624115,
+                8.608412742614746
+              ]
+            ],
+            "projected_bend_deg": 38.17241196671133,
+            "bend_deg": 42.12007247927072,
+            "length_error_BU": 9.378530330117485e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.2473263181281683,
+              0.25584868157260154,
+              0.26414757211486223
+            ],
+            "edges_r2_r3_ratio": [
+              0.6251976299818766,
+              1.0750646385392664,
+              1.6886940578911025
+            ],
+            "join_center_signed_BU": [
+              -0.11006703227758408,
+              -0.10543432086706161,
+              -0.057902079075574875
+            ],
+            "join_pairs": [
+              76,
+              36,
+              48
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                369.89581298828125,
+                349.91150867938995,
+                9.592573165893555
+              ],
+              [
+                383.35770416259766,
+                362.0476772785187,
+                9.952998161315918
+              ],
+              [
+                400.19029235839844,
+                389.8930847644806,
+                9.864356994628906
+              ]
+            ],
+            "projected_bend_deg": 16.811676403492843,
+            "bend_deg": 70.07090386497164,
+            "length_error_BU": 7.597618706389753e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.19411984922841932,
+              0.2139592194896647,
+              0.23210969000587234
+            ],
+            "edges_r2_r3_ratio": [
+              0.7571353785597952,
+              1.2772173875678599,
+              1.9528116821837862
+            ],
+            "join_center_signed_BU": [
+              -0.06622975319623947,
+              -0.1054343432188034,
+              -0.06034720689058304
+            ],
+            "join_pairs": [
+              60,
+              74,
+              40
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.0063403998501598835,
+            "Digit 1 • tip": -0.0037022153846919537,
+            "Digit 2 • tip": -0.003679068060591817,
+            "Digit 3 • tip": -0.00016639965178910643,
+            "Thumb • exposed tip": 0.000908113201148808,
+            "Fingerless palm": -0.00179971382021904
+          },
+          "right_gauntlet_cork_gap_BU": 0.002665425842653931,
+          "left_shirt_sample_BU": {
+            "cuff": 0.25741347670555115,
+            "palm": 0.32431527972221375
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1070,
+              "visible_px": 554,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 177,
+                "hood": 178,
+                "arm_R": 161
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1174,
+              "visible_px": 244,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 128,
+                "hood": 55,
+                "sleeve_R": 375,
+                "cuff_R": 279,
+                "hand_R": 93
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 507,
+              "visible_px": 336,
+              "nearer_other_owner_px": {
+                "hand_R": 171
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 806,
+              "visible_px": 737,
+              "nearer_other_owner_px": {
+                "rod": 24,
+                "cuff_R": 45
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 1004,
+              "visible_px": 281,
+              "nearer_other_owner_px": {
+                "other": 287,
+                "vest_and_shirt": 237,
+                "hood": 199
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 1028,
+              "visible_px": 122,
+              "nearer_other_owner_px": {
+                "other": 158,
+                "vest_and_shirt": 120,
+                "hood": 164,
+                "sleeve_L": 236,
+                "cuff_L": 183,
+                "hand_L": 45
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 332,
+              "visible_px": 231,
+              "nearer_other_owner_px": {
+                "hand_L": 101
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 816,
+              "visible_px": 531,
+              "nearer_other_owner_px": {
+                "rod": 266,
+                "cuff_L": 19
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 0,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 0,
+          "visible_L_join_pixel_edges": [
+            28,
+            26,
+            21
+          ]
+        }
+      },
+      "48": {
+        "geometry": {
+          "pairs": {
+            "Arm • bending loops × Undershirt • fitted linen": 57,
+            "Arm • bending loops × Vest • right leaf": 83,
+            "Arm • bending loops × Hood • rolled throat -1": 32,
+            "Sleeve • folded cotton × Undershirt • fitted linen": 72,
+            "Sleeve • folded cotton × Vest • right leaf": 92,
+            "Sleeve • folded cotton × Hood • rolled throat -1": 42,
+            "Fingerless palm × Cork profile proxy.001": 20,
+            "Digit 0 • glove sleeve × Cork profile proxy.001": 4,
+            "Digit 0 • tip × Cork profile proxy.001": 32,
+            "Digit 1 • tip × Cork profile proxy.001": 34,
+            "Digit 2 • tip × Cork profile proxy.001": 34,
+            "Digit 3 • tip × Cork profile proxy.001": 10,
+            "Thumb • exposed tip × Cork profile proxy.001": 8,
+            "Arm • bending loops.001 × Undershirt • fitted linen": 38,
+            "Arm • bending loops.001 × Vest • left leaf": 50,
+            "Sleeve • folded cotton.001 × Undershirt • fitted linen": 58,
+            "Sleeve • folded cotton.001 × Vest • left leaf": 78,
+            "Arm • bending loops × Sleeve • folded cotton": 75,
+            "Arm • bending loops × Glove • squared gauntlet": 36,
+            "Arm • bending loops × Fingerless palm": 42,
+            "Glove • squared gauntlet × Fingerless palm": 44,
+            "Glove • squared gauntlet × Thumb • exposed tip": 14,
+            "Fingerless palm × Digit 0 • glove sleeve": 32,
+            "Fingerless palm × Digit 1 • glove sleeve": 38,
+            "Fingerless palm × Digit 2 • glove sleeve": 38,
+            "Fingerless palm × Digit 3 • glove sleeve": 34,
+            "Fingerless palm × Thumb • exposed tip": 28,
+            "Digit 0 • glove sleeve × Digit 0 • tip": 34,
+            "Digit 0 • glove sleeve × Digit 1 • glove sleeve": 34,
+            "Digit 1 • glove sleeve × Digit 1 • tip": 34,
+            "Digit 1 • glove sleeve × Digit 2 • glove sleeve": 35,
+            "Digit 2 • glove sleeve × Digit 2 • tip": 34,
+            "Digit 2 • glove sleeve × Digit 3 • glove sleeve": 36,
+            "Digit 3 • glove sleeve × Digit 3 • tip": 34,
+            "Arm • bending loops.001 × Sleeve • folded cotton.001": 80,
+            "Arm • bending loops.001 × Glove • squared gauntlet.001": 36,
+            "Arm • bending loops.001 × Fingerless palm.001": 24,
+            "Sleeve • folded cotton.001 × Glove • squared gauntlet.001": 12,
+            "Glove • squared gauntlet.001 × Fingerless palm.001": 36,
+            "Fingerless palm.001 × Digit 0 • glove sleeve.001": 39,
+            "Fingerless palm.001 × Digit 1 • glove sleeve.001": 35,
+            "Fingerless palm.001 × Digit 2 • glove sleeve.001": 33,
+            "Fingerless palm.001 × Digit 3 • glove sleeve.001": 27,
+            "Fingerless palm.001 × Thumb • exposed tip.001": 28,
+            "Digit 0 • glove sleeve.001 × Digit 0 • tip.001": 34,
+            "Digit 0 • glove sleeve.001 × Digit 1 • glove sleeve.001": 58,
+            "Digit 0 • glove sleeve.001 × Digit 1 • tip.001": 18,
+            "Digit 0 • glove sleeve.001 × Thumb • exposed tip.001": 19,
+            "Digit 0 • tip.001 × Digit 1 • glove sleeve.001": 22,
+            "Digit 0 • tip.001 × Digit 1 • tip.001": 19,
+            "Digit 1 • glove sleeve.001 × Digit 1 • tip.001": 34,
+            "Digit 1 • glove sleeve.001 × Digit 2 • glove sleeve.001": 29,
+            "Digit 2 • glove sleeve.001 × Digit 2 • tip.001": 34,
+            "Digit 2 • glove sleeve.001 × Digit 3 • glove sleeve.001": 23,
+            "Digit 3 • glove sleeve.001 × Digit 3 • tip.001": 34
+          },
+          "skin_wardrobe_witnesses": {
+            "Arm • bending loops × Undershirt • fitted linen": {
+              "outside_sleeve": 48,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Vest • right leaf": {
+              "outside_sleeve": 63,
+              "unobscured_in_gameplay": 0
+            },
+            "Arm • bending loops × Hood • rolled throat -1": {
+              "outside_sleeve": 58,
+              "unobscured_in_gameplay": 18
+            }
+          },
+          "R": {
+            "joint_px": [
+              [
+                303.6315383911133,
+                354.28552889823914,
+                9.175689697265625
+              ],
+              [
+                331.3635444641113,
+                364.5114698410034,
+                8.981215476989746
+              ],
+              [
+                343.59877014160156,
+                378.09231448173523,
+                8.620306968688965
+              ]
+            ],
+            "projected_bend_deg": 27.742722641939636,
+            "bend_deg": 35.76428775843954,
+            "length_error_BU": 6.35040825480715e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.2504811957868623,
+              0.25650536945283486,
+              0.2623941146081393
+            ],
+            "edges_r2_r3_ratio": [
+              0.6505791938535579,
+              1.1005643729248777,
+              1.6193457824702875
+            ],
+            "join_center_signed_BU": [
+              -0.11027131229639053,
+              -0.10543441772460938,
+              -0.05809725821018219
+            ],
+            "join_pairs": [
+              75,
+              36,
+              44
+            ]
+          },
+          "L": {
+            "joint_px": [
+              [
+                356.80200958251953,
+                342.3005665540695,
+                9.668464660644531
+              ],
+              [
+                373.25526428222656,
+                362.2944827079773,
+                9.937054634094238
+              ],
+              [
+                392.2824058532715,
+                367.3058705329895,
+                9.58877182006836
+              ]
+            ],
+            "projected_bend_deg": 35.79307158225479,
+            "bend_deg": 97.3295809556564,
+            "length_error_BU": 3.9776493709897665e-08,
+            "gaps_BU": [
+              0.0,
+              0.0
+            ],
+            "span_r3_BU": [
+              0.14783863992193,
+              0.19651271636602874,
+              0.23715143613905762
+            ],
+            "edges_r2_r3_ratio": [
+              0.573437001500387,
+              1.3963470273894463,
+              2.1237584253181536
+            ],
+            "join_center_signed_BU": [
+              -0.03781912475824356,
+              -0.10083567351102829,
+              -0.0597708486020565
+            ],
+            "join_pairs": [
+              80,
+              36,
+              36
+            ]
+          },
+          "right_pad_cork_signed_sample_BU": {
+            "Digit 0 • tip": -0.00634032441303134,
+            "Digit 1 • tip": -0.0037019660230726004,
+            "Digit 2 • tip": -0.003679047804325819,
+            "Digit 3 • tip": -0.0001667190808802843,
+            "Thumb • exposed tip": 0.000908100395463407,
+            "Fingerless palm": -0.0018002846045419574
+          },
+          "right_gauntlet_cork_gap_BU": 0.0021562322282102885,
+          "left_shirt_sample_BU": {
+            "cuff": 0.21630233526229858,
+            "palm": 0.32326221466064453
+          }
+        },
+        "visibility": {
+          "parts": {
+            "sleeve_R": {
+              "unoccluded_projection_px": 1102,
+              "visible_px": 614,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 115,
+                "hood": 136,
+                "arm_R": 178,
+                "cuff_R": 59
+              }
+            },
+            "arm_R": {
+              "unoccluded_projection_px": 1095,
+              "visible_px": 194,
+              "nearer_other_owner_px": {
+                "vest_and_shirt": 75,
+                "hood": 22,
+                "sleeve_R": 424,
+                "cuff_R": 249,
+                "hand_R": 131
+              }
+            },
+            "cuff_R": {
+              "unoccluded_projection_px": 503,
+              "visible_px": 294,
+              "nearer_other_owner_px": {
+                "hand_R": 209
+              }
+            },
+            "hand_R": {
+              "unoccluded_projection_px": 795,
+              "visible_px": 752,
+              "nearer_other_owner_px": {
+                "rod": 8,
+                "cuff_R": 35
+              }
+            },
+            "sleeve_L": {
+              "unoccluded_projection_px": 1042,
+              "visible_px": 366,
+              "nearer_other_owner_px": {
+                "other": 55,
+                "vest_and_shirt": 312,
+                "hood": 245,
+                "hand_R": 25,
+                "arm_L": 4,
+                "cuff_L": 35
+              }
+            },
+            "arm_L": {
+              "unoccluded_projection_px": 979,
+              "visible_px": 22,
+              "nearer_other_owner_px": {
+                "other": 23,
+                "vest_and_shirt": 179,
+                "hood": 183,
+                "sleeve_L": 302,
+                "cuff_L": 179,
+                "hand_L": 91
+              }
+            },
+            "cuff_L": {
+              "unoccluded_projection_px": 347,
+              "visible_px": 216,
+              "nearer_other_owner_px": {
+                "hand_L": 131
+              }
+            },
+            "hand_L": {
+              "unoccluded_projection_px": 769,
+              "visible_px": 593,
+              "nearer_other_owner_px": {
+                "rod": 172,
+                "cuff_L": 4
+              }
+            }
+          },
+          "R_and_L_unoccluded_limb_projection_overlap_px": 25,
+          "visible_R_and_L_meet_4_connected_pixel_edges": 7,
+          "visible_L_join_pixel_edges": [
+            14,
+            13,
+            29
+          ]
+        }
+      }
+    }
+  },
+  "off_grid": {
+    "samples": 320,
+    "subdivisions": 16,
+    "limit_BU": 5e-05,
+    "passed": false,
+    "max_right_hand_origin_delta_BU_frame": [
+      1.3458512332348057e-05,
+      32.03125
+    ],
+    "max_blank_vertex_delta_BU_frame": [
+      0.0001436997824410521,
+      32.96875
+    ]
+  },
+  "off_grid_retry": {
+    "file_sha256": "51bb31cb18ff1c02bd7f6f08c412b224d83326550c145abe77c5953e731960e0",
+    "samples": 1280,
+    "subdivisions": 64,
+    "limit_BU": 5e-05,
+    "passed": false,
+    "max_right_hand_origin_delta_BU_frame": [
+      2.300739770880584e-05,
+      32.8046875
+    ],
+    "max_blank_vertex_delta_BU_frame": [
+      0.00021757192741128295,
+      32.3515625
+    ]
+  },
+  "hood_or_torso_exposure_regression": {
+    "34.0": {
+      "Arm • bending loops × Hood • rolled throat -1": 3
+    },
+    "34.25": {
+      "Arm • bending loops × Hood • rolled throat -1": 14
+    },
+    "34.5": {
+      "Arm • bending loops × Hood • rolled throat -1": 31
+    },
+    "34.75": {
+      "Arm • bending loops × Hood • rolled throat -1": 35
+    },
+    "35.0": {
+      "Arm • bending loops × Hood • rolled throat -1": 33
+    },
+    "35.25": {
+      "Arm • bending loops × Hood • rolled throat -1": 41
+    },
+    "35.5": {
+      "Arm • bending loops × Hood • rolled throat -1": 44
+    },
+    "35.75": {
+      "Arm • bending loops × Hood • rolled throat -1": 44
+    },
+    "36.0": {
+      "Arm • bending loops × Hood • rolled throat -1": 44
+    },
+    "36.25": {
+      "Arm • bending loops × Hood • rolled throat -1": 42
+    },
+    "36.5": {
+      "Arm • bending loops × Hood • rolled throat -1": 44
+    },
+    "36.75": {
+      "Arm • bending loops × Hood • rolled throat -1": 39
+    },
+    "37.0": {
+      "Arm • bending loops × Hood • rolled throat -1": 41
+    },
+    "37.25": {
+      "Arm • bending loops × Hood • rolled throat -1": 39
+    },
+    "37.5": {
+      "Arm • bending loops × Hood • rolled throat -1": 35
+    },
+    "37.75": {
+      "Arm • bending loops × Hood • rolled throat -1": 32
+    },
+    "38.0": {
+      "Arm • bending loops × Hood • rolled throat -1": 30
+    },
+    "38.25": {
+      "Arm • bending loops × Hood • rolled throat -1": 30
+    },
+    "50.0": {
+      "Arm • bending loops × Hood • rolled throat -1": 8
+    },
+    "50.25": {
+      "Arm • bending loops × Hood • rolled throat -1": 8
+    },
+    "50.5": {
+      "Arm • bending loops × Hood • rolled throat -1": 6
+    },
+    "50.75": {
+      "Arm • bending loops × Hood • rolled throat -1": 5
+    },
+    "51.0": {
+      "Arm • bending loops × Hood • rolled throat -1": 3
+    },
+    "51.25": {
+      "Arm • bending loops × Hood • rolled throat -1": 8
+    },
+    "51.5": {
+      "Arm • bending loops × Hood • rolled throat -1": 5
+    }
+  }
+}

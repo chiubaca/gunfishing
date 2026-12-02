@@ -1,0 +1,428 @@
+{
+  "blender": "4.5.16 LTS",
+  "render_engine": "BLENDER_WORKBENCH",
+  "neutral_reference": "review/cast-arm-diagnosis/evaluate.py:set_neutral",
+  "source_files": {
+    "source": {
+      "asset_relative_path": "source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend",
+      "sha256_before_render": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+      "sha256_after_render": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+      "sha256_after_pack": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e"
+    },
+    "candidate": {
+      "asset_relative_path": "source/rough-cast-elbow-local/cast-elbow-local.blend",
+      "sha256_before_render": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032",
+      "sha256_after_render": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032",
+      "sha256_after_pack": "8e2a7844c56bea2c6652283d7dfa7016c888b090846b2cc88baa632d16017032"
+    }
+  },
+  "scene_fps": 24,
+  "camera_and_frame_matches": {
+    "game": {
+      "name": "Rough | full figure oblique",
+      "type": "ORTHO",
+      "ortho_scale": 9.149999618530273,
+      "shift_xy": [
+        0.0,
+        0.0
+      ],
+      "world_matrix": [
+        [
+          0.8384436368942261,
+          0.07246161997318268,
+          -0.5401495695114136,
+          -4.731346607208252
+        ],
+        [
+          -0.5449883341789246,
+          0.11147928982973099,
+          -0.8309994339942932,
+          -8.158994674682617
+        ],
+        [
+          -7.457002482169628e-08,
+          0.9911214113235474,
+          0.13295984268188477,
+          4.536639213562012
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "native_px": [
+        704,
+        572
+      ],
+      "scene_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ]
+    },
+    "reverse": {
+      "name": "Review | fixed reverse",
+      "type": "ORTHO",
+      "ortho_scale": 2.3499999046325684,
+      "shift_xy": [
+        0.0,
+        0.0
+      ],
+      "world_matrix": [
+        [
+          0.30420684814453125,
+          -0.09449891746044159,
+          0.9479072690010071,
+          9.850749969482422
+        ],
+        [
+          0.9526060223579407,
+          0.03017754852771759,
+          -0.3027063310146332,
+          -3.6609790325164795
+        ],
+        [
+          -9.48093372699077e-08,
+          0.9950674772262573,
+          0.09920045733451843,
+          3.1115636825561523
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "native_px": [
+        650,
+        560
+      ],
+      "scene_frames": [
+        36,
+        41,
+        42,
+        43,
+        48
+      ]
+    },
+    "right": {
+      "name": "Review | fixed right",
+      "type": "ORTHO",
+      "ortho_scale": 1.7000000476837158,
+      "shift_xy": [
+        0.0,
+        0.0
+      ],
+      "world_matrix": [
+        [
+          -0.01025591604411602,
+          0.11418132483959198,
+          -0.9934070110321045,
+          -10.009963035583496
+        ],
+        [
+          -0.9999474287033081,
+          -0.001171004376374185,
+          0.010188844986259937,
+          -0.9369824528694153
+        ],
+        [
+          9.18674203376213e-08,
+          0.9934592247009277,
+          0.1141873300075531,
+          3.268867015838623
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "native_px": [
+        650,
+        560
+      ],
+      "scene_frames": [
+        36,
+        41,
+        42,
+        43,
+        48
+      ]
+    }
+  },
+  "panel_order": [
+    "Source: Pull sleeve pressure",
+    "Candidate: Cast elbow local"
+  ],
+  "speed": "1\u00d7; one scene frame per video frame at 24 fps",
+  "gameplay_crop_native_px_ltrb": [
+    269,
+    303,
+    470,
+    456
+  ],
+  "gameplay_crop_scale_nearest": 3,
+  "right_elbow_supplement_native_px_ltrb": [
+    303,
+    336,
+    389,
+    413
+  ],
+  "right_elbow_supplement_scale": 5,
+  "screenshot_registration": {
+    "asset_relative_diagnosis": "review/cast-arm-diagnosis/README.md",
+    "jpeg_sha256": "62e1ffaf23edc2cbdba7e69cc75e664c27e340f8bc2ea0659afd913e460a115d",
+    "scene_frame": 42,
+    "decode_index_zero_based": 41,
+    "published_rough_v1_framing_check_vs_pressure_source_rerender": {
+      "sha256": "08737600ee02c3fdfbe7db4fcd6db9bfa8b2d61180799a25909223f222613999",
+      "size_px": [
+        704,
+        572
+      ],
+      "fps": 24,
+      "decoded_frame_count": 61,
+      "scene_frames_inclusive": [
+        1,
+        61
+      ],
+      "duration_s": 2.541666666,
+      "decoder": "GStreamer avdec_h264",
+      "f42_luma_error_vs_native_rgb": {
+        "scene_frame": 42,
+        "mae": 2.9147255420684814,
+        "rmse": 3.01949405670166
+      },
+      "worst_luma_error_vs_native_rgb": {
+        "scene_frame": 23,
+        "mae": 2.9382052421569824,
+        "rmse": 3.1040427684783936
+      }
+    }
+  },
+  "identical_source_candidate_gameplay_rgb_scene_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "clips": {
+    "cast-matched-1x.mp4": {
+      "sha256": "5c3d7d396f806b1e456168f3cb165e78f5d6f077e90c4e2efd340b4b6f6215a1",
+      "size_px": [
+        1408,
+        604
+      ],
+      "fps": 24,
+      "decoded_frame_count": 61,
+      "scene_frames_inclusive": [
+        1,
+        61
+      ],
+      "duration_s": 2.541666666,
+      "decoder": "GStreamer avdec_h264",
+      "f42_luma_error_vs_native_rgb": {
+        "scene_frame": 42,
+        "mae": 2.977936029434204,
+        "rmse": 3.111769676208496
+      },
+      "worst_luma_error_vs_native_rgb": {
+        "scene_frame": 28,
+        "mae": 3.0255374908447266,
+        "rmse": 3.270596742630005
+      }
+    },
+    "cast-candidate-1x.mp4": {
+      "sha256": "9ab8cb4e54be89043e3de6984d3d666db187d50e10c03006d58cfe105e653400",
+      "size_px": [
+        704,
+        572
+      ],
+      "fps": 24,
+      "decoded_frame_count": 61,
+      "scene_frames_inclusive": [
+        1,
+        61
+      ],
+      "duration_s": 2.541666666,
+      "decoder": "GStreamer avdec_h264",
+      "f42_luma_error_vs_native_rgb": {
+        "scene_frame": 42,
+        "mae": 2.9146063327789307,
+        "rmse": 3.0209500789642334
+      },
+      "worst_luma_error_vs_native_rgb": {
+        "scene_frame": 12,
+        "mae": 2.924926996231079,
+        "rmse": 3.1012380123138428
+      }
+    }
+  },
+  "stills": {
+    "gameplay-f42-native.png": {
+      "size_px": [
+        1408,
+        604
+      ],
+      "sha256": "462f3c93239404ad3dad2017b0332a08ae5d8855730fc3f458f5844d698a7d6a"
+    },
+    "gameplay-f36-crop.png": {
+      "size_px": [
+        1206,
+        491
+      ],
+      "sha256": "9c1e89a24d2f3a017614106cfc1d3ec048bdd2cc4ca545f5c45767303e8fd12f"
+    },
+    "gameplay-f41-crop.png": {
+      "size_px": [
+        1206,
+        491
+      ],
+      "sha256": "ae29fa5cb551a217eaa9ead4295dcfc2ba098bb3ecf13157c8f6d58cd73edb76"
+    },
+    "gameplay-f42-crop.png": {
+      "size_px": [
+        1206,
+        491
+      ],
+      "sha256": "1642d03a1e53df0f693c8b6684b0c3642baa302c9391dd050c15e99d1e237c0e"
+    },
+    "gameplay-f43-crop.png": {
+      "size_px": [
+        1206,
+        491
+      ],
+      "sha256": "00094b7cbedaf32137a924f0228ec74a92c1813d287f609957aad838c422d80c"
+    },
+    "gameplay-f48-crop.png": {
+      "size_px": [
+        1206,
+        491
+      ],
+      "sha256": "db87289d0b99b9899a7e231c6779ddba9afe2226b14ecd6b0b95f9474d820470"
+    },
+    "reverse-detail.png": {
+      "size_px": [
+        1300,
+        1216
+      ],
+      "sha256": "8740a7fe709afe845eb0e715ca11c01f56d82d2bd8aa5798b48e81ede0a407fb"
+    },
+    "throwing-side-detail.png": {
+      "size_px": [
+        1300,
+        1216
+      ],
+      "sha256": "800beebc852afc091e6e63de4a94d66d40e6d09e2ddbeeb08b982f5e2fbc92ab"
+    },
+    "f42-right-elbow-silhouette-supplement.png": {
+      "size_px": [
+        1290,
+        500
+      ],
+      "sha256": "eaffd9a4abc791d305b428515b7e9e22a70d5f42cfacc57eae1f7cdc76cc947e"
+    }
+  },
+  "scope": "Neutral image and playback evidence only. Not a pose, geometry, clearance, or export audit. The supplement isolates projected silhouette only and does not model scene occlusion or depth."
+}

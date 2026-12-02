@@ -1,0 +1,80 @@
+{
+  "blender": "4.5.16 LTS",
+  "base_sha256": "49258f789a2c78b0bbd63a7462225057d08adccfbe5b66730c57c3da234f09fa",
+  "candidate_sha256": "1b966287c1699dcc06dd3a49952c027f1cb8f2bf2d445e9197923121eaed30f5",
+  "exterior_1_8_frame": {
+    "Cast": {
+      "poses": 481,
+      "evaluated_sha256": "02882659e57f3ce76ae9c8b808d690b05d98f60970c1ecf8f71f34eb3caed62b"
+    },
+    "Reel": {
+      "poses": 1153,
+      "evaluated_sha256": "9fb9778f4fb1d6bc0f43f2539fb5635a7a77b63eaa55e1058cd9938c87b1b3d5"
+    },
+    "Pull before gate": {
+      "poses": 29,
+      "evaluated_sha256": "7a37023b052bf0228fa7d68f5dc9bbff4ea50b816a6bd636322d2603602a04a0"
+    },
+    "Pull after gate": {
+      "poses": 61,
+      "evaluated_sha256": "8994dca9dfe069a7080be2a4317c4c2e0472308d1582386c213b160e04d1158b"
+    }
+  },
+  "identical": true,
+  "zero_outside_gate": true,
+  "saved_Bezier_C1_no_overshoot": true,
+  "saved_profiles": {
+    "Pull pressure — loaded": [
+      [
+        251.875,
+        0.0
+      ],
+      [
+        254.0,
+        1.0
+      ],
+      [
+        288.5,
+        1.0
+      ],
+      [
+        291.0,
+        0.0
+      ]
+    ],
+    "Pull pressure — splice": [
+      [
+        248.5,
+        0.0
+      ],
+      [
+        249.5,
+        1.0
+      ],
+      [
+        250.5,
+        1.0
+      ],
+      [
+        251.5,
+        0.0
+      ],
+      [
+        293.0,
+        0.0
+      ],
+      [
+        293.75,
+        1.0
+      ],
+      [
+        294.375,
+        1.0
+      ],
+      [
+        295.5,
+        0.0
+      ]
+    ]
+  }
+}

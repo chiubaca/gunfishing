@@ -1,0 +1,142 @@
+{
+  "candidate_sha256": "724b70640a21275171c34dcc7a9db4cd6ac2c82baa838ba6d7a39774bff7a472",
+  "frozen_comparison_sha256": "d55d9be6af156578e89f46f3527092951bdd7ba8ae64bd2cdd097d33e2b1a75d",
+  "encoding": "H.264/MP4 yuv420p, 24 fps, no audio",
+  "clips": {
+    "pull-v3a-matched-gameplay.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "3a8e7574a3636f27f6eb40ac9d2ea4a3876081a02dcaf86993fac6c85f8bdf39"
+    },
+    "pull-v3a-matched-dorsal.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "cba953578e68f5f5eb99cc89aa308ef2e1841eb9b0fa1578995a07a907aa9688"
+    },
+    "pull-v3a-matched-palmar-close.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "ff29a5fb3310d5a12f000c092c567ac1f0af2c4cf7d9ac97e002b01981e5faf3"
+    }
+  },
+  "sheets": {
+    "matched-gameplay-phases.png": {
+      "view": "gameplay",
+      "scene_frames": [
+        245,
+        248,
+        252,
+        254,
+        255,
+        261,
+        262,
+        275,
+        287,
+        289,
+        294,
+        300,
+        303
+      ],
+      "sha256": "a3da639c3e18cb10112d368aa05d6eb1f836e9a4d8b03eab04eebece356b7eb4"
+    },
+    "matched-dorsal-phases.png": {
+      "view": "dorsal",
+      "scene_frames": [
+        245,
+        248,
+        252,
+        253.5,
+        254.5,
+        255,
+        262,
+        275,
+        287,
+        288.5,
+        289,
+        294,
+        300,
+        303
+      ],
+      "sha256": "3812cbdd4d37781145b267a227fd5e8edcb5b18c0baffabef7b7400cdf6ed4f4"
+    },
+    "matched-underside-phases.png": {
+      "view": "underside",
+      "scene_frames": [
+        252,
+        254,
+        255,
+        262,
+        275,
+        287,
+        289,
+        291
+      ],
+      "sha256": "81faf00bf6f98446bb649e6f4d5d506522958e8e696e475412f7b0a76bce260f"
+    },
+    "matched-gameplay-details.png": {
+      "view": "gameplay-detail",
+      "scene_frames": [
+        245,
+        250,
+        252,
+        253,
+        254,
+        255,
+        262,
+        275,
+        287,
+        289,
+        291,
+        294,
+        303
+      ],
+      "sha256": "85b19e05f006864341f5bac36e66c50a92198dc1b2fea7af9ac41708800c5af1"
+    },
+    "matched-palmar-close-phases.png": {
+      "view": "palmar-close",
+      "scene_frames": [
+        252,
+        254.5,
+        255,
+        262,
+        275,
+        287,
+        288.5,
+        289
+      ],
+      "sha256": "3a5923544146db4a90849bd48e5b35aa1dbed9678bbbd3acd3f257f81c6ebbad"
+    },
+    "matched-knob-return.png": {
+      "view": "dorsal",
+      "scene_frames": [
+        294,
+        296,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "sha256": "fab0aa5f5d09ab97a85c879cb857d0e64ff954d9f9829b5d6d513591168ea115"
+    }
+  }
+}

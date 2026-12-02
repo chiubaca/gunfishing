@@ -1,0 +1,1390 @@
+{
+  "hashes": {
+    "assets/props/minnow-rod/export/runtime-v1/minnow-rod.glb": "d6621840a6cf4a58dbc90b44d7092a7769d391ac6a2c991e708b0f9aab11049e",
+    "assets/characters/angler-minnow-fishing/export/runtime-v1/angler-minnow-fishing.glb": "3414e2d1a6609267c8d3f360391fb05d594f5c1f5b1e787f6f6d957d2d9cc0db",
+    "assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+    "/home/chiubaca/Projects/gunfishing/assets/props/minnow-rod/source/styled-v1/minnow-styled-v1.blend": "6da13c1cf60c28376510a844a83730c082b86d24bb0802609c4c6c9a1e31aa72",
+    "/home/chiubaca/Projects/gunfishing/assets/props/minnow-rod/source/runtime-v1/minnow-runtime-v1.blend": "78e471326ebfdb7b5b845288569799e59331be2e8db2ce6be2d7fceca7d33ae2"
+  },
+  "windows": {
+    "cast_old": {
+      "poses": 51,
+      "interval_off_grid_probes": 48,
+      "vertex_BU": {
+        "Arm • bending loops.001": [
+          9.414432497578673e-06,
+          33.69109323501587
+        ],
+        "Digit 0 • glove sleeve.001": [
+          7.669336810067762e-06,
+          33.69109323501587
+        ],
+        "Digit 0 • tip": [
+          5.332534328772454e-06,
+          22.956719007492065
+        ],
+        "Digit 0 • tip.001": [
+          7.594155704282457e-06,
+          33.69109323501587
+        ],
+        "Digit 1 • glove sleeve.001": [
+          7.584090781165287e-06,
+          33.69109323501587
+        ],
+        "Digit 1 • tip": [
+          4.772095508087659e-06,
+          22.949531617164613
+        ],
+        "Digit 1 • tip.001": [
+          6.904111614858266e-06,
+          33.69109323501587
+        ],
+        "Digit 2 • glove sleeve.001": [
+          7.353386990871513e-06,
+          33.69109323501587
+        ],
+        "Digit 2 • tip": [
+          4.610795713233529e-06,
+          22.965155992507935
+        ],
+        "Digit 2 • tip.001": [
+          7.175617156462977e-06,
+          33.69109323501587
+        ],
+        "Digit 3 • glove sleeve.001": [
+          7.378708232863573e-06,
+          33.69109323501587
+        ],
+        "Digit 3 • tip": [
+          4.42080045104376e-06,
+          22.956719007492065
+        ],
+        "Digit 3 • tip.001": [
+          7.045460733934306e-06,
+          33.69109323501587
+        ],
+        "Fingerless palm.001": [
+          7.89244040788617e-06,
+          33.69109323501587
+        ],
+        "Glove • squared gauntlet.001": [
+          8.577479093219154e-06,
+          33.69109323501587
+        ],
+        "Hood • rolled throat 1": [
+          2.0392826627357863e-06,
+          22.972343382835387
+        ],
+        "Sleeve • folded cotton.001": [
+          9.135712389252149e-06,
+          33.69109323501587
+        ],
+        "Thumb • exposed tip": [
+          4.638834525394486e-06,
+          22.941093859672545
+        ],
+        "Thumb • exposed tip.001": [
+          7.133657618396683e-06,
+          33.69109323501587
+        ]
+      },
+      "guide_and_hanging_origin_BU": {
+        "Hanging set | tip departure.001": [
+          1.4219223547594988e-05,
+          22.987968859672545
+        ],
+        "Minnow | fit-v3 attachment offset": [
+          4.942054525194696e-06,
+          22.956719007492065
+        ],
+        "Minnow rough | Flex guide 1": [
+          8.876277451022798e-06,
+          22.987968859672545
+        ],
+        "Minnow rough | Flex guide 2": [
+          1.1318266519879285e-05,
+          22.987968859672545
+        ],
+        "Minnow rough | Flex guide 3": [
+          1.3373395225833825e-05,
+          22.987968859672545
+        ],
+        "Minnow rough | Flex guide 4": [
+          1.4219223547594988e-05,
+          22.987968859672545
+        ]
+      },
+      "former_anchors": {
+        "7.9375": {
+          "v2": {
+            "Arm • bending loops.001": 8.60695251958532e-07,
+            "Digit 0 • glove sleeve.001": 1.294944354413019e-06,
+            "Digit 0 • tip": 6.848052294117224e-07,
+            "Digit 0 • tip.001": 1.366039100503258e-06,
+            "Digit 1 • glove sleeve.001": 1.0345312375648064e-06,
+            "Digit 1 • tip": 5.397430413722759e-07,
+            "Digit 1 • tip.001": 9.4666364702789e-07,
+            "Digit 2 • glove sleeve.001": 1.0307683169230586e-06,
+            "Digit 2 • tip": 5.127385520609096e-07,
+            "Digit 2 • tip.001": 1.0994593822033494e-06,
+            "Digit 3 • glove sleeve.001": 1.027207872539293e-06,
+            "Digit 3 • tip": 4.842304406338371e-07,
+            "Digit 3 • tip.001": 1.0460572639203747e-06,
+            "Fingerless palm.001": 1.0946016573143424e-06,
+            "Glove • squared gauntlet.001": 8.183437785191927e-07,
+            "Hood • rolled throat 1": 2.6697625798988156e-07,
+            "Sleeve • folded cotton.001": 7.808038731127454e-07,
+            "Thumb • exposed tip": 4.500051886680012e-07,
+            "Thumb • exposed tip.001": 8.085167451099551e-07
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 0.00031588462297804654,
+            "Digit 2 • tip.001": 0.0003176730824634433,
+            "Digit 0 • tip": 3.561077028280124e-05,
+            "Hood • rolled throat 1": 4.695995812653564e-05,
+            "Sleeve • folded cotton.001": 0.00028916646260768175
+          },
+          "gate": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "8.0625": {
+          "v2": {
+            "Arm • bending loops.001": 6.435162731577293e-07,
+            "Digit 0 • glove sleeve.001": 9.685754776000977e-07,
+            "Digit 0 • tip": 9.329602903562773e-07,
+            "Digit 0 • tip.001": 9.834766387939453e-07,
+            "Digit 1 • glove sleeve.001": 5.990192448734888e-07,
+            "Digit 1 • tip": 8.344650268554688e-07,
+            "Digit 1 • tip.001": 7.27567396552331e-07,
+            "Digit 2 • glove sleeve.001": 7.715578931311029e-07,
+            "Digit 2 • tip": 9.329602903562773e-07,
+            "Digit 2 • tip.001": 8.642673492431641e-07,
+            "Digit 3 • glove sleeve.001": 8.805565130387549e-07,
+            "Digit 3 • tip": 8.800520276963653e-07,
+            "Digit 3 • tip.001": 8.221336997848994e-07,
+            "Fingerless palm.001": 4.500051886680012e-07,
+            "Glove • squared gauntlet.001": 5.780805736321781e-07,
+            "Hood • rolled throat 1": 2.4755667027420714e-07,
+            "Sleeve • folded cotton.001": 4.953375309924013e-07,
+            "Thumb • exposed tip": 5.840038852511498e-07,
+            "Thumb • exposed tip.001": 5.840038852511498e-07
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 0.0002895159996114671,
+            "Digit 2 • tip.001": 0.00029933807672932744,
+            "Digit 0 • tip": 3.7703695852542296e-05,
+            "Hood • rolled throat 1": 3.893817847711034e-05,
+            "Sleeve • folded cotton.001": 0.0002953927905764431
+          },
+          "gate": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "22.9375": {
+          "v2": {
+            "Arm • bending loops.001": 7.691078280913644e-07,
+            "Digit 0 • glove sleeve.001": 9.830249609876773e-07,
+            "Digit 0 • tip": 9.405454193256446e-07,
+            "Digit 0 • tip.001": 8.940696716308594e-07,
+            "Digit 1 • glove sleeve.001": 5.399486440182955e-07,
+            "Digit 1 • tip": 8.616943318884296e-07,
+            "Digit 1 • tip.001": 5.97720486439357e-07,
+            "Digit 2 • glove sleeve.001": 3.401253252377501e-07,
+            "Digit 2 • tip": 6.769786295990343e-07,
+            "Digit 2 • tip.001": 3.91155481338501e-07,
+            "Digit 3 • glove sleeve.001": 5.840038852511498e-07,
+            "Digit 3 • tip": 4.915124804938387e-07,
+            "Digit 3 • tip.001": 6.522662943098112e-07,
+            "Fingerless palm.001": 4.349505786649388e-07,
+            "Glove • squared gauntlet.001": 6.461419275183289e-07,
+            "Hood • rolled throat 1": 7.251218221426825e-07,
+            "Sleeve • folded cotton.001": 7.880398129600508e-07,
+            "Thumb • exposed tip": 6.078504952711228e-07,
+            "Thumb • exposed tip.001": 4.4304337620815204e-07
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 0.0002046887093456462,
+            "Digit 2 • tip.001": 0.00018908569472841918,
+            "Digit 0 • tip": 0.00039189751259982586,
+            "Hood • rolled throat 1": 0.00016136688645929098,
+            "Sleeve • folded cotton.001": 0.0001399838802171871
+          },
+          "gate": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "knob_changes": {},
+      "mismatches": [],
+      "exceedances": []
+    },
+    "cast_cue": {
+      "poses": 15,
+      "interval_off_grid_probes": 12,
+      "vertex_BU": {
+        "Arm • bending loops.001": [
+          1.3828406508764601e-06,
+          30.99999
+        ],
+        "Digit 0 • glove sleeve.001": [
+          1.976862449737382e-06,
+          31.00001
+        ],
+        "Digit 0 • tip": [
+          4.3254453885310795e-06,
+          31.00001
+        ],
+        "Digit 0 • tip.001": [
+          2.414539949313621e-06,
+          31.00001
+        ],
+        "Digit 1 • glove sleeve.001": [
+          2.1663643110514386e-06,
+          30.99999
+        ],
+        "Digit 1 • tip": [
+          4.2948445297952276e-06,
+          31.00001
+        ],
+        "Digit 1 • tip.001": [
+          2.259479970234679e-06,
+          30.99999
+        ],
+        "Digit 2 • glove sleeve.001": [
+          2.1573259800788946e-06,
+          31.00001
+        ],
+        "Digit 2 • tip": [
+          3.938532245228998e-06,
+          31.00001
+        ],
+        "Digit 2 • tip.001": [
+          2.2774902390665375e-06,
+          31.00001
+        ],
+        "Digit 3 • glove sleeve.001": [
+          1.9588085251598386e-06,
+          31.00001
+        ],
+        "Digit 3 • tip": [
+          3.955521606258117e-06,
+          31.00001
+        ],
+        "Digit 3 • tip.001": [
+          2.1457672119140625e-06,
+          31.00001
+        ],
+        "Fingerless palm.001": [
+          1.9184919892722974e-06,
+          30.99999
+        ],
+        "Glove • squared gauntlet.001": [
+          1.4901161193847656e-06,
+          31.00001
+        ],
+        "Hood • rolled throat 1": [
+          1.7754281316229026e-06,
+          31.00001
+        ],
+        "Sleeve • folded cotton.001": [
+          1.5312710957005038e-06,
+          30.99999
+        ],
+        "Thumb • exposed tip": [
+          4.136837105761515e-06,
+          30.99999
+        ],
+        "Thumb • exposed tip.001": [
+          2.448873374305549e-06,
+          30.99999
+        ]
+      },
+      "guide_and_hanging_origin_BU": {
+        "Hanging set | tip departure.001": [
+          1.2683445907621427e-05,
+          31.00001
+        ],
+        "Minnow | fit-v3 attachment offset": [
+          4.1986880834390225e-06,
+          31.00001
+        ],
+        "Minnow rough | Flex guide 1": [
+          6.1236917112246006e-06,
+          31.00001
+        ],
+        "Minnow rough | Flex guide 2": [
+          8.337660794250455e-06,
+          31.00001
+        ],
+        "Minnow rough | Flex guide 3": [
+          1.0625765059713643e-05,
+          30.987969484329223
+        ],
+        "Minnow rough | Flex guide 4": [
+          1.2683445907621427e-05,
+          31.00001
+        ]
+      },
+      "former_anchors": {
+        "30.99999": {
+          "v2": {
+            "Arm • bending loops.001": 1.3828406508764601e-06,
+            "Digit 0 • glove sleeve.001": 1.9314111341373064e-06,
+            "Digit 0 • tip": 4.198215265205363e-06,
+            "Digit 0 • tip.001": 2.268111529701855e-06,
+            "Digit 1 • glove sleeve.001": 2.1663643110514386e-06,
+            "Digit 1 • tip": 3.756511432584375e-06,
+            "Digit 1 • tip.001": 2.259479970234679e-06,
+            "Digit 2 • glove sleeve.001": 1.8019934486801503e-06,
+            "Digit 2 • tip": 3.7716131373599637e-06,
+            "Digit 2 • tip.001": 1.7530252307551564e-06,
+            "Digit 3 • glove sleeve.001": 1.8352036477153888e-06,
+            "Digit 3 • tip": 3.4550134841992985e-06,
+            "Digit 3 • tip.001": 1.7811719317251118e-06,
+            "Fingerless palm.001": 1.9184919892722974e-06,
+            "Glove • squared gauntlet.001": 1.447791760256223e-06,
+            "Hood • rolled throat 1": 1.7573581772012403e-06,
+            "Sleeve • folded cotton.001": 1.5312710957005038e-06,
+            "Thumb • exposed tip": 4.136837105761515e-06,
+            "Thumb • exposed tip.001": 2.448873374305549e-06
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 2.348906946281204e-06,
+            "Digit 2 • tip.001": 1.7851566553872544e-06,
+            "Digit 0 • tip": 4.274945695215138e-06,
+            "Hood • rolled throat 1": 1.795739194676571e-06,
+            "Sleeve • folded cotton.001": 1.5350366311395192e-06
+          },
+          "gate": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "31": {
+          "v2": {
+            "Arm • bending loops.001": 7.177349630183016e-07,
+            "Digit 0 • glove sleeve.001": 6.743495646333031e-07,
+            "Digit 0 • tip": 8.018984658519912e-07,
+            "Digit 0 • tip.001": 7.656355478502519e-07,
+            "Digit 1 • glove sleeve.001": 8.860867524163041e-07,
+            "Digit 1 • tip": 5.724839411413996e-07,
+            "Digit 1 • tip.001": 8.678567269271298e-07,
+            "Digit 2 • glove sleeve.001": 7.34855404971313e-07,
+            "Digit 2 • tip": 3.3848931479951716e-07,
+            "Digit 2 • tip.001": 7.929882031021407e-07,
+            "Digit 3 • glove sleeve.001": 6.769786295990343e-07,
+            "Digit 3 • tip": 4.995779363525799e-07,
+            "Digit 3 • tip.001": 6.474721772065095e-07,
+            "Fingerless palm.001": 6.769786295990343e-07,
+            "Glove • squared gauntlet.001": 4.214684850012418e-07,
+            "Hood • rolled throat 1": 2.682209014892578e-07,
+            "Sleeve • folded cotton.001": 7.27567396552331e-07,
+            "Thumb • exposed tip": 6.336060778266983e-07,
+            "Thumb • exposed tip.001": 9.610960205463925e-07
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 8.616943318884296e-07,
+            "Digit 2 • tip.001": 7.839767022232991e-07,
+            "Digit 0 • tip": 8.018984658519912e-07,
+            "Hood • rolled throat 1": 2.682209014892578e-07,
+            "Sleeve • folded cotton.001": 7.27567396552331e-07
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "31.00001": {
+          "v2": {
+            "Arm • bending loops.001": 1.3194051007303642e-06,
+            "Digit 0 • glove sleeve.001": 1.976862449737382e-06,
+            "Digit 0 • tip": 4.3254453885310795e-06,
+            "Digit 0 • tip.001": 2.414539949313621e-06,
+            "Digit 1 • glove sleeve.001": 1.9633375814009923e-06,
+            "Digit 1 • tip": 4.2948445297952276e-06,
+            "Digit 1 • tip.001": 2.0054105789313326e-06,
+            "Digit 2 • glove sleeve.001": 2.1573259800788946e-06,
+            "Digit 2 • tip": 3.938532245228998e-06,
+            "Digit 2 • tip.001": 2.2774902390665375e-06,
+            "Digit 3 • glove sleeve.001": 1.9588085251598386e-06,
+            "Digit 3 • tip": 3.955521606258117e-06,
+            "Digit 3 • tip.001": 2.1457672119140625e-06,
+            "Fingerless palm.001": 1.860199745351565e-06,
+            "Glove • squared gauntlet.001": 1.4901161193847656e-06,
+            "Hood • rolled throat 1": 1.7754281316229026e-06,
+            "Sleeve • folded cotton.001": 1.1170902780577308e-06,
+            "Thumb • exposed tip": 3.830612968158675e-06,
+            "Thumb • exposed tip.001": 2.086162567138672e-06
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 2.457562459312612e-06,
+            "Digit 2 • tip.001": 2.238152319478104e-06,
+            "Digit 0 • tip": 4.0810687096382026e-06,
+            "Hood • rolled throat 1": 1.7420981066607055e-06,
+            "Sleeve • folded cotton.001": 1.10067037439876e-06
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "knob_changes": {},
+      "mismatches": [],
+      "exceedances": []
+    },
+    "pull_old": {
+      "poses": 139,
+      "interval_off_grid_probes": 136,
+      "vertex_BU": {
+        "Arm • bending loops.001": [
+          3.6816725241806125e-06,
+          297.5564833450317
+        ],
+        "Digit 0 • glove sleeve.001": [
+          3.4050701742671663e-06,
+          297.56429834365844
+        ],
+        "Digit 0 • tip": [
+          1.969660615941393e-06,
+          247.56550782620906
+        ],
+        "Digit 0 • tip.001": [
+          3.905156063410686e-06,
+          297.56429834365844
+        ],
+        "Digit 1 • glove sleeve.001": [
+          3.213714535377221e-06,
+          297.6033583450317
+        ],
+        "Digit 1 • tip": [
+          1.7380145891365828e-06,
+          247.46785159468652
+        ],
+        "Digit 1 • tip.001": [
+          2.941573711723322e-06,
+          297.6189839363098
+        ],
+        "Digit 2 • glove sleeve.001": [
+          3.183691660524346e-06,
+          297.6033583450317
+        ],
+        "Digit 2 • tip": [
+          1.7891325114760548e-06,
+          247.94621090531348
+        ],
+        "Digit 2 • tip.001": [
+          2.96604230243247e-06,
+          297.6189839363098
+        ],
+        "Digit 3 • glove sleeve.001": [
+          2.9757959509879583e-06,
+          297.6075791549683
+        ],
+        "Digit 3 • tip": [
+          1.7318714071734576e-06,
+          247.94832034468652
+        ],
+        "Digit 3 • tip.001": [
+          2.795228965624119e-06,
+          297.56429834365844
+        ],
+        "Fingerless palm.001": [
+          3.402436277610832e-06,
+          297.5955464363098
+        ],
+        "Glove • squared gauntlet.001": [
+          2.3739191874483367e-06,
+          247.99308590531348
+        ],
+        "Hood • rolled throat 1": [
+          9.657055670686532e-07,
+          247.5342577666044
+        ],
+        "Sleeve • folded cotton.001": [
+          3.5352200029592495e-06,
+          297.5564833450317
+        ],
+        "Thumb • exposed tip": [
+          1.5280775187420659e-06,
+          247.55949215531348
+        ],
+        "Thumb • exposed tip.001": [
+          2.7502230750542367e-06,
+          247.5225390166044
+        ]
+      },
+      "guide_and_hanging_origin_BU": {
+        "Hanging set | tip departure.001": [
+          2.9454421419021935e-06,
+          247.5928515166044
+        ],
+        "Minnow | fit-v3 attachment offset": [
+          2.2001242516043016e-06,
+          247.9912890166044
+        ],
+        "Minnow rough | Flex guide 1": [
+          2.457640103075952e-06,
+          247.97746092379094
+        ],
+        "Minnow rough | Flex guide 2": [
+          2.4335874253163963e-06,
+          247.5928515166044
+        ],
+        "Minnow rough | Flex guide 3": [
+          2.4898834579395634e-06,
+          247.97566407620906
+        ],
+        "Minnow rough | Flex guide 4": [
+          2.9454421419021935e-06,
+          247.5928515166044
+        ]
+      },
+      "former_anchors": {
+        "247.53125": {
+          "v2": {
+            "Arm • bending loops.001": 8.221336997848994e-07,
+            "Digit 0 • glove sleeve.001": 6.172750772748259e-07,
+            "Digit 0 • tip": 1.327792915617465e-06,
+            "Digit 0 • tip.001": 4.951133405484143e-07,
+            "Digit 1 • glove sleeve.001": 6.364034561556764e-07,
+            "Digit 1 • tip": 9.866324717222597e-07,
+            "Digit 1 • tip.001": 6.078504952711228e-07,
+            "Digit 2 • glove sleeve.001": 6.875557687635592e-07,
+            "Digit 2 • tip": 1.0460572639203747e-06,
+            "Digit 2 • tip.001": 7.00196039815637e-07,
+            "Digit 3 • glove sleeve.001": 8.616943318884296e-07,
+            "Digit 3 • tip": 1.10550149656774e-06,
+            "Digit 3 • tip.001": 4.588009119288472e-07,
+            "Fingerless palm.001": 7.058810638227442e-07,
+            "Glove • squared gauntlet.001": 8.344650268554688e-07,
+            "Hood • rolled throat 1": 2.682209014892578e-07,
+            "Sleeve • folded cotton.001": 5.306152388584451e-07,
+            "Thumb • exposed tip": 6.828569780736871e-07,
+            "Thumb • exposed tip.001": 1.0962232863676036e-06
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 0.0008624608744867146,
+            "Digit 2 • tip.001": 0.0006240503280423582,
+            "Digit 0 • tip": 1.2848119695263449e-05,
+            "Hood • rolled throat 1": 5.276081083138706e-06,
+            "Sleeve • folded cotton.001": 0.00040097496821545064
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "247.96875": {
+          "v2": {
+            "Arm • bending loops.001": 9.74403747022734e-07,
+            "Digit 0 • glove sleeve.001": 5.031211003370117e-07,
+            "Digit 0 • tip": 9.429032843399909e-07,
+            "Digit 0 • tip.001": 5.623090828521526e-07,
+            "Digit 1 • glove sleeve.001": 4.995779363525799e-07,
+            "Digit 1 • tip": 6.906169573994703e-07,
+            "Digit 1 • tip.001": 5.630982968796161e-07,
+            "Digit 2 • glove sleeve.001": 5.748063927057956e-07,
+            "Digit 2 • tip": 3.816559512870299e-07,
+            "Digit 2 • tip.001": 5.654592882819998e-07,
+            "Digit 3 • glove sleeve.001": 5.127385520609096e-07,
+            "Digit 3 • tip": 8.194284077944758e-07,
+            "Digit 3 • tip.001": 3.2098083124765253e-07,
+            "Fingerless palm.001": 5.462856051963172e-07,
+            "Glove • squared gauntlet.001": 9.652457038100692e-07,
+            "Hood • rolled throat 1": 4.814712610823335e-07,
+            "Sleeve • folded cotton.001": 7.754333068987762e-07,
+            "Thumb • exposed tip": 5.066394805908203e-07,
+            "Thumb • exposed tip.001": 4.2981520209650625e-07
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 0.0006632476579397917,
+            "Digit 2 • tip.001": 0.0004985277773812413,
+            "Digit 0 • tip": 2.103514088958036e-05,
+            "Hood • rolled throat 1": 9.74403747022734e-07,
+            "Sleeve • folded cotton.001": 0.0005607795319519937
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "297.59375": {
+          "v2": {
+            "Arm • bending loops.001": 7.214378570097324e-07,
+            "Digit 0 • glove sleeve.001": 9.888804015645292e-07,
+            "Digit 0 • tip": 1.3657139561473741e-06,
+            "Digit 0 • tip.001": 9.62942522164667e-07,
+            "Digit 1 • glove sleeve.001": 7.166513569245581e-07,
+            "Digit 1 • tip": 9.555351425660774e-07,
+            "Digit 1 • tip.001": 4.009492329259956e-07,
+            "Digit 2 • glove sleeve.001": 8.009287739696447e-07,
+            "Digit 2 • tip": 9.866324717222597e-07,
+            "Digit 2 • tip.001": 5.364418029785156e-07,
+            "Digit 3 • glove sleeve.001": 7.426700676660403e-07,
+            "Digit 3 • tip": 8.678567269271298e-07,
+            "Digit 3 • tip.001": 5.990192448734888e-07,
+            "Fingerless palm.001": 7.611270689267258e-07,
+            "Glove • squared gauntlet.001": 5.623090828521526e-07,
+            "Hood • rolled throat 1": 4.805480102731963e-07,
+            "Sleeve • folded cotton.001": 6.861414476588834e-07,
+            "Thumb • exposed tip": 7.27567396552331e-07,
+            "Thumb • exposed tip.001": 4.097142038972379e-07
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 0.00021473191736731678,
+            "Digit 2 • tip.001": 0.00016908672114368528,
+            "Digit 0 • tip": 2.2489362891064957e-05,
+            "Hood • rolled throat 1": 1.4247774515752099e-06,
+            "Sleeve • folded cotton.001": 0.00023233142565004528
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "knob_changes": {
+        "source Digit 0 • tip.001": [
+          [
+            247.46003907620906,
+            false
+          ]
+        ],
+        "v2 Digit 0 • tip.001": [
+          [
+            247.46003907620906,
+            false
+          ]
+        ],
+        "source Thumb • exposed tip.001": [
+          [
+            247.46003907620906,
+            false
+          ]
+        ],
+        "v2 Thumb • exposed tip.001": [
+          [
+            247.46003907620906,
+            false
+          ]
+        ]
+      },
+      "mismatches": [],
+      "exceedances": []
+    },
+    "pull_peel": {
+      "poses": 204,
+      "interval_off_grid_probes": 202,
+      "vertex_BU": {
+        "Arm • bending loops.001": [
+          4.148964580963366e-05,
+          288.75390577316284
+        ],
+        "Digit 0 • glove sleeve.001": [
+          3.7082289054524153e-05,
+          288.75390577316284
+        ],
+        "Digit 0 • tip": [
+          2.2311969587462954e-06,
+          288.46559496879576
+        ],
+        "Digit 0 • tip.001": [
+          3.619680865085684e-05,
+          288.75390577316284
+        ],
+        "Digit 1 • glove sleeve.001": [
+          3.8642108847852796e-05,
+          288.75390577316284
+        ],
+        "Digit 1 • tip": [
+          1.90827972801344e-06,
+          288.4841509056091
+        ],
+        "Digit 1 • tip.001": [
+          3.7585788959404454e-05,
+          288.75390577316284
+        ],
+        "Digit 2 • glove sleeve.001": [
+          3.948564699385315e-05,
+          288.75390577316284
+        ],
+        "Digit 2 • tip": [
+          1.9680817331391154e-06,
+          288.46559496879576
+        ],
+        "Digit 2 • tip.001": [
+          3.8762998883612454e-05,
+          288.75390577316284
+        ],
+        "Digit 3 • glove sleeve.001": [
+          4.1005525417858735e-05,
+          288.75390577316284
+        ],
+        "Digit 3 • tip": [
+          1.8167198732044199e-06,
+          288.4894819068909
+        ],
+        "Digit 3 • tip.001": [
+          4.067083864356391e-05,
+          288.75390577316284
+        ],
+        "Fingerless palm.001": [
+          4.121100573684089e-05,
+          288.75390577316284
+        ],
+        "Glove • squared gauntlet.001": [
+          4.307877679821104e-05,
+          288.75390577316284
+        ],
+        "Hood • rolled throat 1": [
+          1.0683467053240747e-06,
+          288.5163774681091
+        ],
+        "Sleeve • folded cotton.001": [
+          3.1043437047628686e-05,
+          288.75390577316284
+        ],
+        "Thumb • exposed tip": [
+          1.7953270798898302e-06,
+          288.47145434379576
+        ],
+        "Thumb • exposed tip.001": [
+          3.813438888755627e-05,
+          288.75390577316284
+        ]
+      },
+      "guide_and_hanging_origin_BU": {
+        "Hanging set | tip departure.001": [
+          2.572818390248363e-06,
+          288.4792677974701
+        ],
+        "Minnow | fit-v3 attachment offset": [
+          2.0864686118354227e-06,
+          288.4894819068909
+        ],
+        "Minnow rough | Flex guide 1": [
+          2.2661006715891205e-06,
+          288.4836225318909
+        ],
+        "Minnow rough | Flex guide 2": [
+          2.2745343498490285e-06,
+          288.54319409370424
+        ],
+        "Minnow rough | Flex guide 3": [
+          2.431154463565944e-06,
+          288.53590746879576
+        ],
+        "Minnow rough | Flex guide 4": [
+          2.572818390248363e-06,
+          288.4792677974701
+        ]
+      },
+      "former_anchors": {
+        "288.5039067": {
+          "v2": {
+            "Arm • bending loops.001": 6.551429123646813e-07,
+            "Digit 0 • glove sleeve.001": 1.5947071005939506e-06,
+            "Digit 0 • tip": 8.450417112726427e-07,
+            "Digit 0 • tip.001": 1.4510280834656442e-06,
+            "Digit 1 • glove sleeve.001": 8.811866791802458e-07,
+            "Digit 1 • tip": 6.419616624953051e-07,
+            "Digit 1 • tip.001": 7.239342494358425e-07,
+            "Digit 2 • glove sleeve.001": 1.372201950289309e-06,
+            "Digit 2 • tip": 6.802506504755002e-07,
+            "Digit 2 • tip.001": 1.1735314728866797e-06,
+            "Digit 3 • glove sleeve.001": 1.0392425338068279e-06,
+            "Digit 3 • tip": 7.183534194155072e-07,
+            "Digit 3 • tip.001": 1.0779422154882923e-06,
+            "Fingerless palm.001": 4.024865347673767e-07,
+            "Glove • squared gauntlet.001": 4.349505786649388e-07,
+            "Hood • rolled throat 1": 4.924151539853483e-07,
+            "Sleeve • folded cotton.001": 6.337812692436273e-07,
+            "Thumb • exposed tip": 4.915124804938387e-07,
+            "Thumb • exposed tip.001": 9.840408665695577e-07
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 5.240127211436629e-05,
+            "Digit 2 • tip.001": 5.354587847250514e-05,
+            "Digit 0 • tip": 7.402743449347327e-07,
+            "Hood • rolled throat 1": 5.009649726162024e-07,
+            "Sleeve • folded cotton.001": 4.78694710182026e-05
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "288.75390577316284": {
+          "v2": {
+            "Arm • bending loops.001": 4.148964580963366e-05,
+            "Digit 0 • glove sleeve.001": 3.7082289054524153e-05,
+            "Digit 0 • tip": 1.2911665407955297e-06,
+            "Digit 0 • tip.001": 3.619680865085684e-05,
+            "Digit 1 • glove sleeve.001": 3.8642108847852796e-05,
+            "Digit 1 • tip": 8.068672627814522e-07,
+            "Digit 1 • tip.001": 3.7585788959404454e-05,
+            "Digit 2 • glove sleeve.001": 3.948564699385315e-05,
+            "Digit 2 • tip": 7.771494665576029e-07,
+            "Digit 2 • tip.001": 3.8762998883612454e-05,
+            "Digit 3 • glove sleeve.001": 4.1005525417858735e-05,
+            "Digit 3 • tip": 9.55651330514229e-07,
+            "Digit 3 • tip.001": 4.067083864356391e-05,
+            "Fingerless palm.001": 4.121100573684089e-05,
+            "Glove • squared gauntlet.001": 4.307877679821104e-05,
+            "Hood • rolled throat 1": 4.915124804938387e-07,
+            "Sleeve • folded cotton.001": 3.1043437047628686e-05,
+            "Thumb • exposed tip": 8.63785487581481e-07,
+            "Thumb • exposed tip.001": 3.813438888755627e-05
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 3.619680865085684e-05,
+            "Digit 2 • tip.001": 3.8762998883612454e-05,
+            "Digit 0 • tip": 1.2911665407955297e-06,
+            "Hood • rolled throat 1": 4.915124804938387e-07,
+            "Sleeve • folded cotton.001": 3.1043437047628686e-05
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "knob_changes": {
+        "source Digit 0 • tip.001": [
+          [
+            288.4601850318909,
+            false
+          ]
+        ],
+        "v2 Digit 0 • tip.001": [
+          [
+            288.4601850318909,
+            false
+          ]
+        ],
+        "source Thumb • exposed tip.001": [
+          [
+            288.4601850318909,
+            false
+          ]
+        ],
+        "v2 Thumb • exposed tip.001": [
+          [
+            288.4601850318909,
+            false
+          ]
+        ]
+      },
+      "mismatches": [],
+      "exceedances": []
+    },
+    "pull_return": {
+      "poses": 197,
+      "interval_off_grid_probes": 129,
+      "vertex_BU": {
+        "Arm • bending loops.001": [
+          2.126850404238212e-06,
+          299.5085625
+        ],
+        "Digit 0 • glove sleeve.001": [
+          4.060231276525883e-06,
+          299.53515625
+        ],
+        "Digit 0 • tip": [
+          2.0526856587821385e-06,
+          300.04867334365844
+        ],
+        "Digit 0 • tip.001": [
+          4.700686076830607e-06,
+          299.53515625
+        ],
+        "Digit 1 • glove sleeve.001": [
+          3.2885347991395975e-06,
+          299.53515625
+        ],
+        "Digit 1 • tip": [
+          2.212609160778811e-06,
+          300.91586084365844
+        ],
+        "Digit 1 • tip.001": [
+          3.132648089376744e-06,
+          299.53515625
+        ],
+        "Digit 2 • glove sleeve.001": [
+          3.2593713967798976e-06,
+          299.53515625
+        ],
+        "Digit 2 • tip": [
+          1.7570737327332608e-06,
+          300.91586084365844
+        ],
+        "Digit 2 • tip.001": [
+          3.2125742563948734e-06,
+          299.53515625
+        ],
+        "Digit 3 • glove sleeve.001": [
+          3.3165044897032203e-06,
+          299.53515625
+        ],
+        "Digit 3 • tip": [
+          1.8640155303728534e-06,
+          300.91586084365844
+        ],
+        "Digit 3 • tip.001": [
+          3.031974301848095e-06,
+          299.53515625
+        ],
+        "Fingerless palm.001": [
+          3.5991799904877553e-06,
+          299.53515625
+        ],
+        "Glove • squared gauntlet.001": [
+          2.1140751869097585e-06,
+          299.5085625
+        ],
+        "Hood • rolled throat 1": [
+          1.0094368008140009e-06,
+          300.0710625
+        ],
+        "Sleeve • folded cotton.001": [
+          1.7298187913183938e-06,
+          299.5085625
+        ],
+        "Thumb • exposed tip": [
+          1.6913966192078078e-06,
+          299.2585625
+        ],
+        "Thumb • exposed tip.001": [
+          3.6956082567485282e-06,
+          299.53515625
+        ]
+      },
+      "guide_and_hanging_origin_BU": {
+        "Hanging set | tip departure.001": [
+          3.1934420051710736e-06,
+          299.8210625
+        ],
+        "Minnow | fit-v3 attachment offset": [
+          2.0286927478783497e-06,
+          300.0450791549683
+        ],
+        "Minnow rough | Flex guide 1": [
+          2.0913294337846233e-06,
+          300.0216416549683
+        ],
+        "Minnow rough | Flex guide 2": [
+          2.3064544697157286e-06,
+          299.4460625
+        ],
+        "Minnow rough | Flex guide 3": [
+          2.8760555115287327e-06,
+          299.8210625
+        ],
+        "Minnow rough | Flex guide 4": [
+          3.1934420051710736e-06,
+          299.8210625
+        ]
+      },
+      "former_anchors": {
+        "299": {
+          "v2": {
+            "Arm • bending loops.001": 9.0799318286372e-07,
+            "Digit 0 • glove sleeve.001": 1.2072699746568105e-06,
+            "Digit 0 • tip": 1.0958181064779637e-06,
+            "Digit 0 • tip.001": 1.316562020292622e-06,
+            "Digit 1 • glove sleeve.001": 1.2092971246602247e-06,
+            "Digit 1 • tip": 9.76225123849872e-07,
+            "Digit 1 • tip.001": 1.1849937209262862e-06,
+            "Digit 2 • glove sleeve.001": 1.279766024708806e-06,
+            "Digit 2 • tip": 1.1653431783997803e-06,
+            "Digit 2 • tip.001": 1.2755950820064754e-06,
+            "Digit 3 • glove sleeve.001": 1.2276965435376042e-06,
+            "Digit 3 • tip": 9.272306442653644e-07,
+            "Digit 3 • tip.001": 1.2707990890703513e-06,
+            "Fingerless palm.001": 1.2463643770388444e-06,
+            "Glove • squared gauntlet.001": 9.28188057969237e-07,
+            "Hood • rolled throat 1": 4.777675712830387e-07,
+            "Sleeve • folded cotton.001": 7.258964842549176e-07,
+            "Thumb • exposed tip": 1.0699822041715379e-06,
+            "Thumb • exposed tip.001": 1.3552686368711875e-06
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 1.316562020292622e-06,
+            "Digit 2 • tip.001": 1.2755950820064754e-06,
+            "Digit 0 • tip": 1.0958181064779637e-06,
+            "Hood • rolled throat 1": 4.777675712830387e-07,
+            "Sleeve • folded cotton.001": 7.258964842549176e-07
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "299.53515625": {
+          "v2": {
+            "Arm • bending loops.001": 6.963801979509299e-07,
+            "Digit 0 • glove sleeve.001": 4.060231276525883e-06,
+            "Digit 0 • tip": 7.822754923836328e-07,
+            "Digit 0 • tip.001": 4.700686076830607e-06,
+            "Digit 1 • glove sleeve.001": 3.2885347991395975e-06,
+            "Digit 1 • tip": 8.471411661048478e-07,
+            "Digit 1 • tip.001": 3.132648089376744e-06,
+            "Digit 2 • glove sleeve.001": 3.2593713967798976e-06,
+            "Digit 2 • tip": 8.199701824196381e-07,
+            "Digit 2 • tip.001": 3.2125742563948734e-06,
+            "Digit 3 • glove sleeve.001": 3.3165044897032203e-06,
+            "Digit 3 • tip": 1.228781229656306e-06,
+            "Digit 3 • tip.001": 3.031974301848095e-06,
+            "Fingerless palm.001": 3.5991799904877553e-06,
+            "Glove • squared gauntlet.001": 1.1278712008788716e-06,
+            "Hood • rolled throat 1": 2.599174422357464e-07,
+            "Sleeve • folded cotton.001": 5.755784400207631e-07,
+            "Thumb • exposed tip": 3.475518042250769e-07,
+            "Thumb • exposed tip.001": 3.6956082567485282e-06
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 4.700686076830607e-06,
+            "Digit 2 • tip.001": 3.2125742563948734e-06,
+            "Digit 0 • tip": 7.822754923836328e-07,
+            "Hood • rolled throat 1": 2.599174422357464e-07,
+            "Sleeve • folded cotton.001": 5.755784400207631e-07
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "300.015625": {
+          "v2": {
+            "Arm • bending loops.001": 6.147970452730078e-07,
+            "Digit 0 • glove sleeve.001": 9.509930123385857e-07,
+            "Digit 0 • tip": 8.018984658519912e-07,
+            "Digit 0 • tip.001": 8.800520276963653e-07,
+            "Digit 1 • glove sleeve.001": 8.221336997848994e-07,
+            "Digit 1 • tip": 9.834766387939453e-07,
+            "Digit 1 • tip.001": 7.47438434700598e-07,
+            "Digit 2 • glove sleeve.001": 7.675273536733584e-07,
+            "Digit 2 • tip": 1.003148099698592e-06,
+            "Digit 2 • tip.001": 4.851466428590356e-07,
+            "Digit 3 • glove sleeve.001": 7.183534194155072e-07,
+            "Digit 3 • tip": 1.193582079395128e-06,
+            "Digit 3 • tip.001": 5.599347900897556e-07,
+            "Fingerless palm.001": 9.481869938099408e-07,
+            "Glove • squared gauntlet.001": 6.462707915488863e-07,
+            "Hood • rolled throat 1": 2.563692760304548e-07,
+            "Sleeve • folded cotton.001": 6.226936193343136e-07,
+            "Thumb • exposed tip": 1.2215317610753118e-06,
+            "Thumb • exposed tip.001": 1.0254771041218191e-06
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 8.800520276963653e-07,
+            "Digit 2 • tip.001": 4.851466428590356e-07,
+            "Digit 0 • tip": 8.018984658519912e-07,
+            "Hood • rolled throat 1": 2.563692760304548e-07,
+            "Sleeve • folded cotton.001": 6.226936193343136e-07
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "303": {
+          "v2": {
+            "Arm • bending loops.001": 6.230039844012936e-07,
+            "Digit 0 • glove sleeve.001": 9.830249609876773e-07,
+            "Digit 0 • tip": 1.1909747854588204e-06,
+            "Digit 0 • tip.001": 9.638931715016952e-07,
+            "Digit 1 • glove sleeve.001": 6.922628017491661e-07,
+            "Digit 1 • tip": 5.397430413722759e-07,
+            "Digit 1 • tip.001": 7.562981636510813e-07,
+            "Digit 2 • glove sleeve.001": 5.127385520609096e-07,
+            "Digit 2 • tip": 8.920806635615008e-07,
+            "Digit 2 • tip.001": 5.238770199866849e-07,
+            "Digit 3 • glove sleeve.001": 6.476436169577937e-07,
+            "Digit 3 • tip": 7.27567396552331e-07,
+            "Digit 3 • tip.001": 8.134450695251871e-07,
+            "Fingerless palm.001": 7.615736308252963e-07,
+            "Glove • squared gauntlet.001": 6.314999154710677e-07,
+            "Hood • rolled throat 1": 2.528810796320613e-07,
+            "Sleeve • folded cotton.001": 4.341841304267291e-07,
+            "Thumb • exposed tip": 5.81718097691919e-07,
+            "Thumb • exposed tip.001": 1.0546191333560273e-06
+          },
+          "v1_selected": {
+            "Digit 0 • tip.001": 9.638931715016952e-07,
+            "Digit 2 • tip.001": 5.238770199866849e-07,
+            "Digit 0 • tip": 1.1909747854588204e-06,
+            "Hood • rolled throat 1": 2.528810796320613e-07,
+            "Sleeve • folded cotton.001": 4.341841304267291e-07
+          },
+          "gate": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "knob_changes": {
+        "source Digit 0 • tip.001": [
+          [
+            299,
+            false
+          ],
+          [
+            302.3299214363098,
+            true
+          ]
+        ],
+        "v2 Digit 0 • tip.001": [
+          [
+            299,
+            false
+          ],
+          [
+            302.3299214363098,
+            true
+          ]
+        ],
+        "source Thumb • exposed tip.001": [
+          [
+            299,
+            false
+          ],
+          [
+            300.9549208450317,
+            true
+          ]
+        ],
+        "v2 Thumb • exposed tip.001": [
+          [
+            299,
+            false
+          ],
+          [
+            300.9549208450317,
+            true
+          ]
+        ]
+      },
+      "mismatches": [],
+      "exceedances": []
+    }
+  },
+  "switches": [
+    {
+      "clip": "Pull",
+      "time": 1.6770833333333333,
+      "scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feed_det": 1.0000003252647922,
+      "pressure": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "blank": [
+        0.6346376538276672,
+        0.0
+      ]
+    },
+    {
+      "clip": "Cast",
+      "time": 1.24999999,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "feed_det": 0.9999998383837228,
+      "pressure": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "blank": [
+        0.0,
+        0.15000006556510925
+      ]
+    },
+    {
+      "clip": "Cast",
+      "time": 1.25,
+      "scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feed_det": 0.999999839434067,
+      "pressure": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "blank": [
+        0.0,
+        0.15000000596046448
+      ]
+    },
+    {
+      "clip": "Reel",
+      "time": 0.621,
+      "scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feed_det": 0.9999998087482018,
+      "pressure": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "blank": [
+        0.37726685404777527,
+        0.0
+      ]
+    },
+    {
+      "clip": "Pull",
+      "time": 0.669921875,
+      "scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feed_det": 0.9999998424724469,
+      "pressure": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "blank": [
+        1.3604158163070679,
+        0.0
+      ]
+    },
+    {
+      "clip": "Cast",
+      "time": 1.25000001,
+      "scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feed_det": 0.999999249480296,
+      "pressure": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "blank": [
+        0.0,
+        0.1499999314546585
+      ]
+    },
+    {
+      "clip": "Reel",
+      "time": 1.5,
+      "scale": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "feed_det": 1.000000018677724,
+      "pressure": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "blank": [
+        0.1899999976158142,
+        0.0
+      ]
+    },
+    {
+      "clip": "Cast",
+      "time": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "feed_det": 0.9999996763939433,
+      "pressure": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0
+        ]
+      ],
+      "blank": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "axes": {
+    "span": 3.5500000417232513,
+    "cork_span": 0.431999996304512,
+    "spool_X": 0.2669999897480011,
+    "knob_Z": -0.24549999833106995,
+    "palm_identity": true
+  },
+  "equipped_parents": [
+    "Rod | grip socket",
+    "hand.R",
+    "forearm.R"
+  ]
+}

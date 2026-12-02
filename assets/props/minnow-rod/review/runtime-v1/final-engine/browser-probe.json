@@ -1,0 +1,4258 @@
+{
+  "warnings": [],
+  "failures": [],
+  "frames": [
+    {
+      "clip": "Cast",
+      "frame": 30,
+      "total": 167,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Cast",
+      "frame": 30.999,
+      "total": 167,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Cast",
+      "frame": 31,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Cast",
+      "frame": 31.001,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Cast",
+      "frame": 42,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Reel",
+      "frame": 81,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Reel",
+      "frame": 99,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Reel",
+      "frame": 116,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Reel",
+      "frame": 117,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Reel",
+      "frame": 81,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 255,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 270,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 287,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 299.53515625,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 300.94921875,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 300.95703125,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 302.32421875,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 302.33203125,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    },
+    {
+      "clip": "Pull",
+      "frame": 303,
+      "total": 159,
+      "skinned": 128,
+      "morphPositions": 18,
+      "morphNormals": 18,
+      "invalid": 0,
+      "zeroArea": 0,
+      "minBaseNormal": 0.9999999067360218,
+      "maxBaseNormal": 1.0000001286707418
+    }
+  ],
+  "masks": [
+    {
+      "key": "profile-filament",
+      "view": "profile",
+      "mode": "toon",
+      "clip": null,
+      "seconds": null,
+      "evaluatedSeconds": null,
+      "dimensions": [
+        1344,
+        440
+      ],
+      "camera": {
+        "role": "fixed solo",
+        "orthoScale": 3.9100000858306885,
+        "aspect": 3.0545454545454547,
+        "frustum": [
+          -1.9550000429153442,
+          1.9550000429153442,
+          0.640029788017273,
+          -0.640029788017273
+        ],
+        "position": [
+          0.125,
+          1.5500004291534424,
+          10
+        ],
+        "direction": [
+          -4.371138837455534e-8,
+          -4.371138837455534e-8,
+          -0.9999999999999981
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 3328,
+      "opaque": 1861,
+      "bounds": [
+        327,
+        132,
+        1278,
+        262
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 48,
+        "other": 0
+      },
+      "renderedTriangles": 48,
+      "drawCalls": 2,
+      "errors": []
+    },
+    {
+      "key": "profile-guides",
+      "view": "profile",
+      "mode": "toon",
+      "clip": null,
+      "seconds": null,
+      "evaluatedSeconds": null,
+      "dimensions": [
+        1344,
+        440
+      ],
+      "camera": {
+        "role": "fixed solo",
+        "orthoScale": 3.9100000858306885,
+        "aspect": 3.0545454545454547,
+        "frustum": [
+          -1.9550000429153442,
+          1.9550000429153442,
+          0.640029788017273,
+          -0.640029788017273
+        ],
+        "position": [
+          0.125,
+          1.5500004291534424,
+          10
+        ],
+        "direction": [
+          -4.371138837455534e-8,
+          -4.371138837455534e-8,
+          -0.9999999999999981
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 1162,
+      "opaque": 837,
+      "bounds": [
+        493,
+        111,
+        1279,
+        213
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 340,
+        "other": 0
+      },
+      "renderedTriangles": 340,
+      "drawCalls": 12,
+      "errors": []
+    },
+    {
+      "key": "cast-30-feed",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.2083333333333333,
+      "evaluatedSeconds": 1.2083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 435,
+      "opaque": 0,
+      "bounds": [
+        494,
+        168,
+        604,
+        437
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 36,
+        "other": 0
+      },
+      "renderedTriangles": 36,
+      "drawCalls": 1,
+      "errors": []
+    },
+    {
+      "key": "cast-30-hang",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.2083333333333333,
+      "evaluatedSeconds": 1.2083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 321,
+      "opaque": 204,
+      "bounds": [
+        596,
+        168,
+        619,
+        217
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 254,
+        "other": 0
+      },
+      "renderedTriangles": 254,
+      "drawCalls": 8,
+      "errors": []
+    },
+    {
+      "key": "cast-31-feed",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.25,
+      "evaluatedSeconds": 1.25,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 422,
+      "opaque": 13,
+      "bounds": [
+        527,
+        255,
+        683,
+        476
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 36,
+        "other": 0
+      },
+      "renderedTriangles": 36,
+      "drawCalls": 1,
+      "errors": []
+    },
+    {
+      "key": "cast-31-hang",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.25,
+      "evaluatedSeconds": 1.25,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 0,
+      "opaque": 0,
+      "bounds": null,
+      "hierarchyVisibleTriangles": {
+        "rod": 254,
+        "other": 0
+      },
+      "renderedTriangles": 254,
+      "drawCalls": 8,
+      "errors": [
+        "Blank render (no nonzero alpha)"
+      ]
+    },
+    {
+      "key": "cast-42-feed",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.7083333333333333,
+      "evaluatedSeconds": 1.7083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 257,
+      "opaque": 4,
+      "bounds": [
+        566,
+        526,
+        748,
+        572
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 36,
+        "other": 0
+      },
+      "renderedTriangles": 36,
+      "drawCalls": 1,
+      "errors": []
+    },
+    {
+      "key": "cast-42-hang",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.7083333333333333,
+      "evaluatedSeconds": 1.7083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 0,
+      "opaque": 0,
+      "bounds": null,
+      "hierarchyVisibleTriangles": {
+        "rod": 254,
+        "other": 0
+      },
+      "renderedTriangles": 254,
+      "drawCalls": 8,
+      "errors": [
+        "Blank render (no nonzero alpha)"
+      ]
+    }
+  ],
+  "metadata": {
+    "solo": {
+      "three": "164",
+      "console": [],
+      "meshCount": 39,
+      "rodTriangles": 1953
+    },
+    "equipped": {
+      "three": "164",
+      "console": [],
+      "meshCount": 167,
+      "rodTriangles": 1953
+    }
+  },
+  "culling": [
+    {
+      "key": "cull-transfer-255-base",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 0.4166666666666667,
+      "evaluatedSeconds": 0.4166666666666667,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          4.456108386741857,
+          -4.276250248472463,
+          -3.2912045989665764
+        ],
+        "direction": [
+          -0.476133981471919,
+          0.7452880763690262,
+          0.46673559421781285
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.25916071752082753,
+          -0.9631614284398613,
+          0.0718061801854709,
+          0,
+          0.9160419888276614,
+          0.26868280506029457,
+          0.2977860557828936,
+          0,
+          -0.3061090572800409,
+          -0.01139708551038918,
+          0.9519281176263327,
+          0,
+          -0.49263174298605084,
+          2.2427925716801824,
+          0.9143908945697917,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 231142,
+      "opaque": 228957,
+      "bounds": [
+        0,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 11903,
+      "drawCalls": 89,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-255-noSkinCull",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 0.4166666666666667,
+      "evaluatedSeconds": 0.4166666666666667,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          4.456108386741857,
+          -4.276250248472463,
+          -3.2912045989665764
+        ],
+        "direction": [
+          -0.476133981471919,
+          0.7452880763690262,
+          0.46673559421781285
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.25916071752082753,
+          -0.9631614284398613,
+          0.0718061801854709,
+          0,
+          0.9160419888276614,
+          0.26868280506029457,
+          0.2977860557828936,
+          0,
+          -0.3061090572800409,
+          -0.01139708551038918,
+          0.9519281176263327,
+          0,
+          -0.49263174298605084,
+          2.2427925716801824,
+          0.9143908945697917,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 231420,
+      "opaque": 229191,
+      "bounds": [
+        0,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 18928,
+      "drawCalls": 149,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-255-noCull",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 0.4166666666666667,
+      "evaluatedSeconds": 0.4166666666666667,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          4.456108386741857,
+          -4.276250248472463,
+          -3.2912045989665764
+        ],
+        "direction": [
+          -0.476133981471919,
+          0.7452880763690262,
+          0.46673559421781285
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.25916071752082753,
+          -0.9631614284398613,
+          0.0718061801854709,
+          0,
+          0.9160419888276614,
+          0.26868280506029457,
+          0.2977860557828936,
+          0,
+          -0.3061090572800409,
+          -0.01139708551038918,
+          0.9519281176263327,
+          0,
+          -0.49263174298605084,
+          2.2427925716801824,
+          0.9143908945697917,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 231420,
+      "opaque": 229191,
+      "bounds": [
+        0,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-255-updatedSkinBounds",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 0.4166666666666667,
+      "evaluatedSeconds": 0.4166666666666667,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          4.456108386741857,
+          -4.276250248472463,
+          -3.2912045989665764
+        ],
+        "direction": [
+          -0.476133981471919,
+          0.7452880763690262,
+          0.46673559421781285
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.25916071752082753,
+          -0.9631614284398613,
+          0.0718061801854709,
+          0,
+          0.9160419888276614,
+          0.26868280506029457,
+          0.2977860557828936,
+          0,
+          -0.3061090572800409,
+          -0.01139708551038918,
+          0.9519281176263327,
+          0,
+          -0.49263174298605084,
+          2.2427925716801824,
+          0.9143908945697917,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 231420,
+      "opaque": 229191,
+      "bounds": [
+        0,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13775,
+      "drawCalls": 96,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-270-base",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.0416666666666667,
+      "evaluatedSeconds": 1.0416666666666667,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          4.5246768958313135,
+          -2.5450778689314446,
+          5.528562396388539
+        ],
+        "direction": [
+          -0.5373264533293407,
+          0.5832844616564805,
+          -0.6091465499718616
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          -0.018121958639132393,
+          -0.49313088680165557,
+          0.86976658377028,
+          0,
+          0.5001208731061682,
+          0.7487907257950742,
+          0.4349613869081172,
+          0,
+          -0.8657657182132796,
+          0.44287063411799876,
+          0.23305540828503699,
+          0,
+          -0.8218319831023033,
+          2.300597582744506,
+          -0.1818887454894268,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 216589,
+      "opaque": 214174,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13207,
+      "drawCalls": 105,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-270-noSkinCull",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.0416666666666667,
+      "evaluatedSeconds": 1.0416666666666667,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          4.5246768958313135,
+          -2.5450778689314446,
+          5.528562396388539
+        ],
+        "direction": [
+          -0.5373264533293407,
+          0.5832844616564805,
+          -0.6091465499718616
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          -0.018121958639132393,
+          -0.49313088680165557,
+          0.86976658377028,
+          0,
+          0.5001208731061682,
+          0.7487907257950742,
+          0.4349613869081172,
+          0,
+          -0.8657657182132796,
+          0.44287063411799876,
+          0.23305540828503699,
+          0,
+          -0.8218319831023033,
+          2.300597582744506,
+          -0.1818887454894268,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 227240,
+      "opaque": 224734,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 18928,
+      "drawCalls": 149,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-270-noCull",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.0416666666666667,
+      "evaluatedSeconds": 1.0416666666666667,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          4.5246768958313135,
+          -2.5450778689314446,
+          5.528562396388539
+        ],
+        "direction": [
+          -0.5373264533293407,
+          0.5832844616564805,
+          -0.6091465499718616
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          -0.018121958639132393,
+          -0.49313088680165557,
+          0.86976658377028,
+          0,
+          0.5001208731061682,
+          0.7487907257950742,
+          0.4349613869081172,
+          0,
+          -0.8657657182132796,
+          0.44287063411799876,
+          0.23305540828503699,
+          0,
+          -0.8218319831023033,
+          2.300597582744506,
+          -0.1818887454894268,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 227240,
+      "opaque": 224734,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-270-updatedSkinBounds",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.0416666666666667,
+      "evaluatedSeconds": 1.0416666666666667,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          4.5246768958313135,
+          -2.5450778689314446,
+          5.528562396388539
+        ],
+        "direction": [
+          -0.5373264533293407,
+          0.5832844616564805,
+          -0.6091465499718616
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          -0.018121958639132393,
+          -0.49313088680165557,
+          0.86976658377028,
+          0,
+          0.5001208731061682,
+          0.7487907257950742,
+          0.4349613869081172,
+          0,
+          -0.8657657182132796,
+          0.44287063411799876,
+          0.23305540828503699,
+          0,
+          -0.8218319831023033,
+          2.300597582744506,
+          -0.1818887454894268,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 227240,
+      "opaque": 224734,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13277,
+      "drawCalls": 92,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-287-base",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.75,
+      "evaluatedSeconds": 1.75,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          5.152702394461012,
+          -3.590887297656317,
+          3.932188259688869
+        ],
+        "direction": [
+          -0.5870858427994864,
+          0.7009992675291024,
+          -0.40488299557783225
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.10740612445458059,
+          -0.607878253475717,
+          0.7867331686162545,
+          0,
+          0.650431944855,
+          0.641436287549219,
+          0.40681465962165564,
+          0,
+          -0.751932210409219,
+          0.4680216269355807,
+          0.4642775600730509,
+          0,
+          -0.7152352743131292,
+          2.3888894947552126,
+          0.12632657533846764,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 224744,
+      "opaque": 222277,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 14125,
+      "drawCalls": 107,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-287-noSkinCull",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.75,
+      "evaluatedSeconds": 1.75,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          5.152702394461012,
+          -3.590887297656317,
+          3.932188259688869
+        ],
+        "direction": [
+          -0.5870858427994864,
+          0.7009992675291024,
+          -0.40488299557783225
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.10740612445458059,
+          -0.607878253475717,
+          0.7867331686162545,
+          0,
+          0.650431944855,
+          0.641436287549219,
+          0.40681465962165564,
+          0,
+          -0.751932210409219,
+          0.4680216269355807,
+          0.4642775600730509,
+          0,
+          -0.7152352743131292,
+          2.3888894947552126,
+          0.12632657533846764,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 224759,
+      "opaque": 222287,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 18928,
+      "drawCalls": 149,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-287-noCull",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.75,
+      "evaluatedSeconds": 1.75,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          5.152702394461012,
+          -3.590887297656317,
+          3.932188259688869
+        ],
+        "direction": [
+          -0.5870858427994864,
+          0.7009992675291024,
+          -0.40488299557783225
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.10740612445458059,
+          -0.607878253475717,
+          0.7867331686162545,
+          0,
+          0.650431944855,
+          0.641436287549219,
+          0.40681465962165564,
+          0,
+          -0.751932210409219,
+          0.4680216269355807,
+          0.4642775600730509,
+          0,
+          -0.7152352743131292,
+          2.3888894947552126,
+          0.12632657533846764,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 224759,
+      "opaque": 222287,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-287-updatedSkinBounds",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.75,
+      "evaluatedSeconds": 1.75,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          5.152702394461012,
+          -3.590887297656317,
+          3.932188259688869
+        ],
+        "direction": [
+          -0.5870858427994864,
+          0.7009992675291024,
+          -0.40488299557783225
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.10740612445458059,
+          -0.607878253475717,
+          0.7867331686162545,
+          0,
+          0.650431944855,
+          0.641436287549219,
+          0.40681465962165564,
+          0,
+          -0.751932210409219,
+          0.4680216269355807,
+          0.4642775600730509,
+          0,
+          -0.7152352743131292,
+          2.3888894947552126,
+          0.12632657533846764,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 224759,
+      "opaque": 222287,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13485,
+      "drawCalls": 94,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-302.33203125-base",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 2.3888346354166665,
+      "evaluatedSeconds": 2.3888346354166665,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          7.2233133815266575,
+          -2.003771082555125,
+          -1.2544563887841982
+        ],
+        "direction": [
+          -0.7971218828105378,
+          0.5487577348623732,
+          0.25191596291878904
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.53227921630785,
+          -0.8106742360781207,
+          0.24389805562565386,
+          0,
+          0.6679873720885465,
+          0.5791765383683429,
+          0.4672761882360771,
+          0,
+          -0.5200687213406121,
+          -0.08580065637181482,
+          0.8498037592708995,
+          0,
+          -0.4935437290068919,
+          2.5284037859131736,
+          0.8866821981316575,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 113865,
+      "opaque": 111734,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 10425,
+      "drawCalls": 70,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-302.33203125-noSkinCull",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 2.3888346354166665,
+      "evaluatedSeconds": 2.3888346354166665,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          7.2233133815266575,
+          -2.003771082555125,
+          -1.2544563887841982
+        ],
+        "direction": [
+          -0.7971218828105378,
+          0.5487577348623732,
+          0.25191596291878904
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.53227921630785,
+          -0.8106742360781207,
+          0.24389805562565386,
+          0,
+          0.6679873720885465,
+          0.5791765383683429,
+          0.4672761882360771,
+          0,
+          -0.5200687213406121,
+          -0.08580065637181482,
+          0.8498037592708995,
+          0,
+          -0.4935437290068919,
+          2.5284037859131736,
+          0.8866821981316575,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 113865,
+      "opaque": 111734,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 18928,
+      "drawCalls": 149,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-302.33203125-noCull",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 2.3888346354166665,
+      "evaluatedSeconds": 2.3888346354166665,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          7.2233133815266575,
+          -2.003771082555125,
+          -1.2544563887841982
+        ],
+        "direction": [
+          -0.7971218828105378,
+          0.5487577348623732,
+          0.25191596291878904
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.53227921630785,
+          -0.8106742360781207,
+          0.24389805562565386,
+          0,
+          0.6679873720885465,
+          0.5791765383683429,
+          0.4672761882360771,
+          0,
+          -0.5200687213406121,
+          -0.08580065637181482,
+          0.8498037592708995,
+          0,
+          -0.4935437290068919,
+          2.5284037859131736,
+          0.8866821981316575,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 113865,
+      "opaque": 111734,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-transfer-302.33203125-updatedSkinBounds",
+      "view": "transfer",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 2.3888346354166665,
+      "evaluatedSeconds": 2.3888346354166665,
+      "dimensions": [
+        704,
+        540
+      ],
+      "camera": {
+        "role": "rod-relative Pull dorsal",
+        "orthoScale": 1.3899999856948853,
+        "aspect": 1.3037037037037038,
+        "frustum": [
+          -0.6949999928474426,
+          0.6949999928474426,
+          0.5330965518951416,
+          -0.5330965518951416
+        ],
+        "position": [
+          7.2233133815266575,
+          -2.003771082555125,
+          -1.2544563887841982
+        ],
+        "direction": [
+          -0.7971218828105378,
+          0.5487577348623732,
+          0.25191596291878904
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.53227921630785,
+          -0.8106742360781207,
+          0.24389805562565386,
+          0,
+          0.6679873720885465,
+          0.5791765383683429,
+          0.4672761882360771,
+          0,
+          -0.5200687213406121,
+          -0.08580065637181482,
+          0.8498037592708995,
+          0,
+          -0.4935437290068919,
+          2.5284037859131736,
+          0.8866821981316575,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 113865,
+      "opaque": 111734,
+      "bounds": [
+        123,
+        0,
+        703,
+        539
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 10425,
+      "drawCalls": 70,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-255-base",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 0.4166666666666667,
+      "evaluatedSeconds": 0.4166666666666667,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 60189,
+      "opaque": 58037,
+      "bounds": [
+        321,
+        289,
+        763,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-255-noSkinCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 0.4166666666666667,
+      "evaluatedSeconds": 0.4166666666666667,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 60189,
+      "opaque": 58037,
+      "bounds": [
+        321,
+        289,
+        763,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-255-noCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 0.4166666666666667,
+      "evaluatedSeconds": 0.4166666666666667,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 60189,
+      "opaque": 58037,
+      "bounds": [
+        321,
+        289,
+        763,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-255-updatedSkinBounds",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 0.4166666666666667,
+      "evaluatedSeconds": 0.4166666666666667,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 60189,
+      "opaque": 58037,
+      "bounds": [
+        321,
+        289,
+        763,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-270-base",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.0416666666666667,
+      "evaluatedSeconds": 1.0416666666666667,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59583,
+      "opaque": 57817,
+      "bounds": [
+        294,
+        288,
+        600,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-270-noSkinCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.0416666666666667,
+      "evaluatedSeconds": 1.0416666666666667,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59583,
+      "opaque": 57817,
+      "bounds": [
+        294,
+        288,
+        600,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-270-noCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.0416666666666667,
+      "evaluatedSeconds": 1.0416666666666667,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59583,
+      "opaque": 57817,
+      "bounds": [
+        294,
+        288,
+        600,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-270-updatedSkinBounds",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.0416666666666667,
+      "evaluatedSeconds": 1.0416666666666667,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59583,
+      "opaque": 57817,
+      "bounds": [
+        294,
+        288,
+        600,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-287-base",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.75,
+      "evaluatedSeconds": 1.75,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59906,
+      "opaque": 57930,
+      "bounds": [
+        305,
+        283,
+        649,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-287-noSkinCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.75,
+      "evaluatedSeconds": 1.75,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59906,
+      "opaque": 57930,
+      "bounds": [
+        305,
+        283,
+        649,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-287-noCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.75,
+      "evaluatedSeconds": 1.75,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59906,
+      "opaque": 57930,
+      "bounds": [
+        305,
+        283,
+        649,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-287-updatedSkinBounds",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 1.75,
+      "evaluatedSeconds": 1.75,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59906,
+      "opaque": 57930,
+      "bounds": [
+        305,
+        283,
+        649,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-303-base",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 2.4166666666666665,
+      "evaluatedSeconds": 2.4166666666666665,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59859,
+      "opaque": 57705,
+      "bounds": [
+        321,
+        270,
+        714,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-303-noSkinCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 2.4166666666666665,
+      "evaluatedSeconds": 2.4166666666666665,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59859,
+      "opaque": 57705,
+      "bounds": [
+        321,
+        270,
+        714,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-303-noCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 2.4166666666666665,
+      "evaluatedSeconds": 2.4166666666666665,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59859,
+      "opaque": 57705,
+      "bounds": [
+        321,
+        270,
+        714,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-303-updatedSkinBounds",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Pull",
+      "seconds": 2.4166666666666665,
+      "evaluatedSeconds": 2.4166666666666665,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59859,
+      "opaque": 57705,
+      "bounds": [
+        321,
+        270,
+        714,
+        741
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-30-base",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.2083333333333333,
+      "evaluatedSeconds": 1.2083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 60191,
+      "opaque": 58074,
+      "bounds": [
+        321,
+        165,
+        619,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-30-noSkinCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.2083333333333333,
+      "evaluatedSeconds": 1.2083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 60191,
+      "opaque": 58074,
+      "bounds": [
+        321,
+        165,
+        619,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-30-noCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.2083333333333333,
+      "evaluatedSeconds": 1.2083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 60191,
+      "opaque": 58074,
+      "bounds": [
+        321,
+        165,
+        619,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-30-updatedSkinBounds",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.2083333333333333,
+      "evaluatedSeconds": 1.2083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 60191,
+      "opaque": 58074,
+      "bounds": [
+        321,
+        165,
+        619,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-31-base",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.25,
+      "evaluatedSeconds": 1.25,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59849,
+      "opaque": 57640,
+      "bounds": [
+        322,
+        252,
+        684,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-31-noSkinCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.25,
+      "evaluatedSeconds": 1.25,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59849,
+      "opaque": 57640,
+      "bounds": [
+        322,
+        252,
+        684,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-31-noCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.25,
+      "evaluatedSeconds": 1.25,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59849,
+      "opaque": 57640,
+      "bounds": [
+        322,
+        252,
+        684,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-31-updatedSkinBounds",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.25,
+      "evaluatedSeconds": 1.25,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 59849,
+      "opaque": 57640,
+      "bounds": [
+        322,
+        252,
+        684,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-42-base",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.7083333333333333,
+      "evaluatedSeconds": 1.7083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 58965,
+      "opaque": 57044,
+      "bounds": [
+        322,
+        314,
+        749,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-42-noSkinCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.7083333333333333,
+      "evaluatedSeconds": 1.7083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 58965,
+      "opaque": 57044,
+      "bounds": [
+        322,
+        314,
+        749,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-42-noCull",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.7083333333333333,
+      "evaluatedSeconds": 1.7083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 58965,
+      "opaque": 57044,
+      "bounds": [
+        322,
+        314,
+        749,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-gameplay-42-updatedSkinBounds",
+      "view": "gameplay",
+      "mode": "toon",
+      "clip": "Cast",
+      "seconds": 1.7083333333333333,
+      "evaluatedSeconds": 1.7083333333333333,
+      "dimensions": [
+        960,
+        780
+      ],
+      "camera": {
+        "role": "fixed gameplay still",
+        "orthoScale": 9.149999618530273,
+        "aspect": 1.2307692307692308,
+        "frustum": [
+          -4.574999809265137,
+          4.574999809265137,
+          3.7171874046325684,
+          -3.7171874046325684
+        ],
+        "position": [
+          -4.731346607208252,
+          4.53663969039917,
+          8.158994674682617
+        ],
+        "direction": [
+          0.5401496459182012,
+          -0.1329598826816925,
+          -0.8309994161319926
+        ],
+        "anchorIndex": null,
+        "anchorWorld": null
+      },
+      "details": [],
+      "covered": 58965,
+      "opaque": 57044,
+      "bounds": [
+        322,
+        314,
+        749,
+        740
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-81-base",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 0,
+      "evaluatedSeconds": 0,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.033666727535548,
+          4.108477307371091,
+          9.22875227092838
+        ],
+        "direction": [
+          -0.34585414877451603,
+          -0.16246488688631808,
+          -0.9241158305669646
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7183877527555697,
+          -0.6462198647296944,
+          0.2575251899487653,
+          0,
+          0.4544855834245639,
+          0.7162656078571551,
+          0.5295340875352278,
+          0,
+          -0.5266517222309056,
+          -0.2633693467509445,
+          0.8082540085363286,
+          0,
+          -0.5084041256354626,
+          2.487066219735927,
+          0.777999925354738,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418908,
+      "opaque": 416961,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13037,
+      "drawCalls": 101,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-81-noSkinCull",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 0,
+      "evaluatedSeconds": 0,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.033666727535548,
+          4.108477307371091,
+          9.22875227092838
+        ],
+        "direction": [
+          -0.34585414877451603,
+          -0.16246488688631808,
+          -0.9241158305669646
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7183877527555697,
+          -0.6462198647296944,
+          0.2575251899487653,
+          0,
+          0.4544855834245639,
+          0.7162656078571551,
+          0.5295340875352278,
+          0,
+          -0.5266517222309056,
+          -0.2633693467509445,
+          0.8082540085363286,
+          0,
+          -0.5084041256354626,
+          2.487066219735927,
+          0.777999925354738,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418908,
+      "opaque": 416961,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 18966,
+      "drawCalls": 150,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-81-noCull",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 0,
+      "evaluatedSeconds": 0,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.033666727535548,
+          4.108477307371091,
+          9.22875227092838
+        ],
+        "direction": [
+          -0.34585414877451603,
+          -0.16246488688631808,
+          -0.9241158305669646
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7183877527555697,
+          -0.6462198647296944,
+          0.2575251899487653,
+          0,
+          0.4544855834245639,
+          0.7162656078571551,
+          0.5295340875352278,
+          0,
+          -0.5266517222309056,
+          -0.2633693467509445,
+          0.8082540085363286,
+          0,
+          -0.5084041256354626,
+          2.487066219735927,
+          0.777999925354738,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418908,
+      "opaque": 416961,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-81-updatedSkinBounds",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 0,
+      "evaluatedSeconds": 0,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.033666727535548,
+          4.108477307371091,
+          9.22875227092838
+        ],
+        "direction": [
+          -0.34585414877451603,
+          -0.16246488688631808,
+          -0.9241158305669646
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7183877527555697,
+          -0.6462198647296944,
+          0.2575251899487653,
+          0,
+          0.4544855834245639,
+          0.7162656078571551,
+          0.5295340875352278,
+          0,
+          -0.5266517222309056,
+          -0.2633693467509445,
+          0.8082540085363286,
+          0,
+          -0.5084041256354626,
+          2.487066219735927,
+          0.777999925354738,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418908,
+      "opaque": 416961,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13023,
+      "drawCalls": 100,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-90-base",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 0.375,
+      "evaluatedSeconds": 0.375,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.1798177833057424,
+          4.24666890204694,
+          9.161850698385056
+        ],
+        "direction": [
+          -0.35954049653361164,
+          -0.17684387263568013,
+          -0.916218792681955
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7220676397266764,
+          -0.6423314833684883,
+          0.25696071997785197,
+          0,
+          0.4623589881105696,
+          0.7243440449683245,
+          0.5114192333004415,
+          0,
+          -0.514628525294019,
+          -0.25047120463387507,
+          0.8200131117487963,
+          0,
+          -0.4873812658416318,
+          2.493907708001173,
+          0.7910730326330643,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 419181,
+      "opaque": 417240,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 12969,
+      "drawCalls": 100,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-90-noSkinCull",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 0.375,
+      "evaluatedSeconds": 0.375,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.1798177833057424,
+          4.24666890204694,
+          9.161850698385056
+        ],
+        "direction": [
+          -0.35954049653361164,
+          -0.17684387263568013,
+          -0.916218792681955
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7220676397266764,
+          -0.6423314833684883,
+          0.25696071997785197,
+          0,
+          0.4623589881105696,
+          0.7243440449683245,
+          0.5114192333004415,
+          0,
+          -0.514628525294019,
+          -0.25047120463387507,
+          0.8200131117487963,
+          0,
+          -0.4873812658416318,
+          2.493907708001173,
+          0.7910730326330643,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 419181,
+      "opaque": 417240,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 18966,
+      "drawCalls": 150,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-90-noCull",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 0.375,
+      "evaluatedSeconds": 0.375,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.1798177833057424,
+          4.24666890204694,
+          9.161850698385056
+        ],
+        "direction": [
+          -0.35954049653361164,
+          -0.17684387263568013,
+          -0.916218792681955
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7220676397266764,
+          -0.6423314833684883,
+          0.25696071997785197,
+          0,
+          0.4623589881105696,
+          0.7243440449683245,
+          0.5114192333004415,
+          0,
+          -0.514628525294019,
+          -0.25047120463387507,
+          0.8200131117487963,
+          0,
+          -0.4873812658416318,
+          2.493907708001173,
+          0.7910730326330643,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 419181,
+      "opaque": 417240,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-90-updatedSkinBounds",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 0.375,
+      "evaluatedSeconds": 0.375,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.1798177833057424,
+          4.24666890204694,
+          9.161850698385056
+        ],
+        "direction": [
+          -0.35954049653361164,
+          -0.17684387263568013,
+          -0.916218792681955
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7220676397266764,
+          -0.6423314833684883,
+          0.25696071997785197,
+          0,
+          0.4623589881105696,
+          0.7243440449683245,
+          0.5114192333004415,
+          0,
+          -0.514628525294019,
+          -0.25047120463387507,
+          0.8200131117487963,
+          0,
+          -0.4873812658416318,
+          2.493907708001173,
+          0.7910730326330643,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 419181,
+      "opaque": 417240,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13023,
+      "drawCalls": 100,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-116-base",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 1.4583333333333333,
+      "evaluatedSeconds": 1.4583333333333333,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.0082316556064894,
+          4.11062090694592,
+          9.234178870979807
+        ],
+        "direction": [
+          -0.34347083596502853,
+          -0.1626882100716846,
+          -0.9249650432017179
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7177267298303072,
+          -0.6461524612202968,
+          0.2595293265163332,
+          0,
+          0.45311419474935904,
+          0.7163956007502446,
+          0.5305322571553192,
+          0,
+          -0.528730306284935,
+          -0.26318079992933335,
+          0.8069571297092846,
+          0,
+          -0.5120415581042179,
+          2.4871646904195988,
+          0.7747173989490821,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418895,
+      "opaque": 416948,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13037,
+      "drawCalls": 101,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-116-noSkinCull",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 1.4583333333333333,
+      "evaluatedSeconds": 1.4583333333333333,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.0082316556064894,
+          4.11062090694592,
+          9.234178870979807
+        ],
+        "direction": [
+          -0.34347083596502853,
+          -0.1626882100716846,
+          -0.9249650432017179
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7177267298303072,
+          -0.6461524612202968,
+          0.2595293265163332,
+          0,
+          0.45311419474935904,
+          0.7163956007502446,
+          0.5305322571553192,
+          0,
+          -0.528730306284935,
+          -0.26318079992933335,
+          0.8069571297092846,
+          0,
+          -0.5120415581042179,
+          2.4871646904195988,
+          0.7747173989490821,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418895,
+      "opaque": 416948,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 18966,
+      "drawCalls": 150,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-116-noCull",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 1.4583333333333333,
+      "evaluatedSeconds": 1.4583333333333333,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.0082316556064894,
+          4.11062090694592,
+          9.234178870979807
+        ],
+        "direction": [
+          -0.34347083596502853,
+          -0.1626882100716846,
+          -0.9249650432017179
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7177267298303072,
+          -0.6461524612202968,
+          0.2595293265163332,
+          0,
+          0.45311419474935904,
+          0.7163956007502446,
+          0.5305322571553192,
+          0,
+          -0.528730306284935,
+          -0.26318079992933335,
+          0.8069571297092846,
+          0,
+          -0.5120415581042179,
+          2.4871646904195988,
+          0.7747173989490821,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418895,
+      "opaque": 416948,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-116-updatedSkinBounds",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 1.4583333333333333,
+      "evaluatedSeconds": 1.4583333333333333,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.0082316556064894,
+          4.11062090694592,
+          9.234178870979807
+        ],
+        "direction": [
+          -0.34347083596502853,
+          -0.1626882100716846,
+          -0.9249650432017179
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7177267298303072,
+          -0.6461524612202968,
+          0.2595293265163332,
+          0,
+          0.45311419474935904,
+          0.7163956007502446,
+          0.5305322571553192,
+          0,
+          -0.528730306284935,
+          -0.26318079992933335,
+          0.8069571297092846,
+          0,
+          -0.5120415581042179,
+          2.4871646904195988,
+          0.7747173989490821,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418895,
+      "opaque": 416948,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13023,
+      "drawCalls": 100,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-117-base",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 1.5,
+      "evaluatedSeconds": 1.5,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.033666727535548,
+          4.108477307371091,
+          9.22875227092838
+        ],
+        "direction": [
+          -0.34585414877451603,
+          -0.16246488688631808,
+          -0.9241158305669646
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7183877527555697,
+          -0.6462198647296944,
+          0.2575251899487653,
+          0,
+          0.4544855834245639,
+          0.7162656078571551,
+          0.5295340875352278,
+          0,
+          -0.5266517222309056,
+          -0.2633693467509445,
+          0.8082540085363286,
+          0,
+          -0.5084041256354626,
+          2.487066219735927,
+          0.777999925354738,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418908,
+      "opaque": 416961,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13037,
+      "drawCalls": 101,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-117-noSkinCull",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 1.5,
+      "evaluatedSeconds": 1.5,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.033666727535548,
+          4.108477307371091,
+          9.22875227092838
+        ],
+        "direction": [
+          -0.34585414877451603,
+          -0.16246488688631808,
+          -0.9241158305669646
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7183877527555697,
+          -0.6462198647296944,
+          0.2575251899487653,
+          0,
+          0.4544855834245639,
+          0.7162656078571551,
+          0.5295340875352278,
+          0,
+          -0.5266517222309056,
+          -0.2633693467509445,
+          0.8082540085363286,
+          0,
+          -0.5084041256354626,
+          2.487066219735927,
+          0.777999925354738,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418908,
+      "opaque": 416961,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 18966,
+      "drawCalls": 150,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-117-noCull",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 1.5,
+      "evaluatedSeconds": 1.5,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.033666727535548,
+          4.108477307371091,
+          9.22875227092838
+        ],
+        "direction": [
+          -0.34585414877451603,
+          -0.16246488688631808,
+          -0.9241158305669646
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7183877527555697,
+          -0.6462198647296944,
+          0.2575251899487653,
+          0,
+          0.4544855834245639,
+          0.7162656078571551,
+          0.5295340875352278,
+          0,
+          -0.5266517222309056,
+          -0.2633693467509445,
+          0.8082540085363286,
+          0,
+          -0.5084041256354626,
+          2.487066219735927,
+          0.777999925354738,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418908,
+      "opaque": 416961,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 19460,
+      "drawCalls": 167,
+      "errors": []
+    },
+    {
+      "key": "cull-reverse-grip-117-updatedSkinBounds",
+      "view": "reverse-grip",
+      "mode": "toon",
+      "clip": "Reel",
+      "seconds": 1.5,
+      "evaluatedSeconds": 1.5,
+      "dimensions": [
+        880,
+        714
+      ],
+      "camera": {
+        "role": "rod-relative pad-side still",
+        "orthoScale": 1.5499999523162842,
+        "aspect": 1.2324929971988796,
+        "frustum": [
+          -0.7749999761581421,
+          0.7749999761581421,
+          0.6288068294525146,
+          -0.6288068294525146
+        ],
+        "position": [
+          3.033666727535548,
+          4.108477307371091,
+          9.22875227092838
+        ],
+        "direction": [
+          -0.34585414877451603,
+          -0.16246488688631808,
+          -0.9241158305669646
+        ],
+        "anchorIndex": 53,
+        "anchorWorld": [
+          0.7183877527555697,
+          -0.6462198647296944,
+          0.2575251899487653,
+          0,
+          0.4544855834245639,
+          0.7162656078571551,
+          0.5295340875352278,
+          0,
+          -0.5266517222309056,
+          -0.2633693467509445,
+          0.8082540085363286,
+          0,
+          -0.5084041256354626,
+          2.487066219735927,
+          0.777999925354738,
+          1
+        ]
+      },
+      "details": [],
+      "covered": 418908,
+      "opaque": 416961,
+      "bounds": [
+        106,
+        0,
+        879,
+        713
+      ],
+      "hierarchyVisibleTriangles": {
+        "rod": 1953,
+        "other": 17507
+      },
+      "renderedTriangles": 13023,
+      "drawCalls": 100,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+v2 cast: 61 fixed frames
+v2 reel: 144 fixed frames
+v2 reel-grip: 144 fixed frames
+v2 pull: 59 fixed frames
+v2 pull-dorsal: 59 fixed frames
+{"cull":134,"playback":{"cast":{"frames":61,"period":61,"exactRepeats":0,"drawTriangles":[19460,19460]},"reel":{"frames":144,"period":36,"exactRepeats":108,"drawTriangles":[19460,19460]},"reel-grip":{"frames":144,"period":36,"exactRepeats":108,"drawTriangles":[12955,13023]},"pull":{"frames":59,"period":59,"exactRepeats":0,"drawTriangles":[19460,19460]},"pull-dorsal":{"frames":59,"period":59,"exactRepeats":0,"drawTriangles":[10425,13979]}},"errors":[],"console":[]}

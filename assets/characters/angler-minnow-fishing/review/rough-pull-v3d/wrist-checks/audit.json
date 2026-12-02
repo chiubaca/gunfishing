@@ -1,0 +1,549 @@
+{
+  "sha256": {
+    "wrist-corrected-base.blend": "f843ef3677de28b2472814941bbc3c1b345215dcc47fccd1915d4671c49e4db3",
+    "rounded-thumb-base.blend": "65c8c59aa0c7a9b6ea8c5ecd44c0e9dc62abd11f0e39b01b2597bc55d10d9c6c",
+    "angler-minnow-rough-pull-v3c-study.blend": "49258f789a2c78b0bbd63a7462225057d08adccfbe5b66730c57c3da234f09fa"
+  },
+  "checks": {
+    "exact_static_and_expected_Pull_channels": true,
+    "clavicle_exterior_neutral": true,
+    "same_values_at_all_shared_v3c_bake_keys": true,
+    "protected_eval_exact_on_full_grid": true,
+    "splice_eval_exact": true,
+    "planting_gate": true,
+    "loaded_all_hand_gate": true,
+    "wrist_bend_below_45": true,
+    "no_new_face_crossings_vs_v3c": true,
+    "saved_arm_grid_exact": true
+  },
+  "compared_pose_counts": {
+    "total": 8441,
+    "original": 4025,
+    "exterior": 1274,
+    "splice": 2,
+    "Cast": 241,
+    "Reel": 577,
+    "face_per_file": 1409,
+    "middle_points": 1792,
+    "midpoints_not_in_original": 1408,
+    "between_in_edit_window": 7169,
+    "loaded": 4097,
+    "rebake_key_times": 1793,
+    "strictly_between_bake_keys": 5376,
+    "new_strictly_between_not_in_original": 4224
+  },
+  "maxima_vs_rounded": {
+    "original": {
+      "wrist_origin_BU": {
+        "value": 1.7254721089871585e-05,
+        "frame": 288.5078125
+      },
+      "wrist_bound_at_0p25_BU": {
+        "value": 1.8629591471066346e-05,
+        "frame": 288.5078125
+      },
+      "non_index_vertices_BU": {
+        "value": 1.8322588021126605e-05,
+        "frame": 288.5078125
+      },
+      "all_hand_vertices_BU": {
+        "value": 0.00796536914686094,
+        "frame": 253.57421875
+      },
+      "wrist_bend_deg": {
+        "value": 43.63204413507976,
+        "frame": 269.0
+      }
+    },
+    "key_times": {
+      "wrist_origin_BU": {
+        "value": 9.871949002177647e-07,
+        "frame": 287.9375
+      },
+      "wrist_bound_at_0p25_BU": {
+        "value": 1.211635596507963e-06,
+        "frame": 279.4375
+      },
+      "non_index_vertices_BU": {
+        "value": 1.8000207985092997e-06,
+        "frame": 290.171875
+      },
+      "all_hand_vertices_BU": {
+        "value": 0.007962929100111461,
+        "frame": 253.578125
+      },
+      "wrist_bend_deg": {
+        "value": 43.63204413507976,
+        "frame": 269.0
+      }
+    },
+    "all": {
+      "wrist_origin_BU": {
+        "value": 1.7254721089871585e-05,
+        "frame": 288.5078125
+      },
+      "wrist_bound_at_0p25_BU": {
+        "value": 1.8629591471066346e-05,
+        "frame": 288.5078125
+      },
+      "non_index_vertices_BU": {
+        "value": 1.8322588021126605e-05,
+        "frame": 288.5078125
+      },
+      "all_hand_vertices_BU": {
+        "value": 0.00796536914686094,
+        "frame": 253.57421875
+      },
+      "wrist_bend_deg": {
+        "value": 43.63204413507976,
+        "frame": 269.0
+      }
+    },
+    "strictly_between_bake_keys": {
+      "wrist_origin_BU": {
+        "value": 1.7254721089871585e-05,
+        "frame": 288.5078125
+      },
+      "wrist_bound_at_0p25_BU": {
+        "value": 1.8629591471066346e-05,
+        "frame": 288.5078125
+      },
+      "non_index_vertices_BU": {
+        "value": 1.8322588021126605e-05,
+        "frame": 288.5078125
+      },
+      "all_hand_vertices_BU": {
+        "value": 0.00796536914686094,
+        "frame": 253.57421875
+      },
+      "wrist_bend_deg": {
+        "value": 43.63195192752597,
+        "frame": 269.0078125
+      }
+    },
+    "midpoints": {
+      "wrist_origin_BU": {
+        "value": 1.7254721089871585e-05,
+        "frame": 288.5078125
+      },
+      "wrist_bound_at_0p25_BU": {
+        "value": 1.8629591471066346e-05,
+        "frame": 288.5078125
+      },
+      "non_index_vertices_BU": {
+        "value": 1.8322588021126605e-05,
+        "frame": 288.5078125
+      },
+      "all_hand_vertices_BU": {
+        "value": 0.007965278497247163,
+        "frame": 253.5703125
+      },
+      "wrist_bend_deg": {
+        "value": 43.63180166336422,
+        "frame": 269.015625
+      }
+    },
+    "loaded": {
+      "wrist_origin_BU": {
+        "value": 2.723327348869572e-06,
+        "frame": 286.765625
+      },
+      "wrist_bound_at_0p25_BU": {
+        "value": 2.897678533729465e-06,
+        "frame": 286.765625
+      },
+      "non_index_vertices_BU": {
+        "value": 3.3207865422210978e-06,
+        "frame": 286.765625
+      },
+      "all_hand_vertices_BU": {
+        "value": 3.3207865422210978e-06,
+        "frame": 286.765625
+      },
+      "wrist_bend_deg": {
+        "value": 43.63204413507976,
+        "frame": 269.0
+      }
+    }
+  },
+  "splice": {
+    "250.0": {
+      "wrist_origin_BU": 0.0,
+      "wrist_bound_at_0p25_BU": 0.0,
+      "non_index_vertices_BU": 0.0,
+      "all_hand_vertices_BU": 0.0,
+      "wrist_bend_deg": 24.059355011748256
+    },
+    "294.0": {
+      "wrist_origin_BU": 0.0,
+      "wrist_bound_at_0p25_BU": 0.0,
+      "non_index_vertices_BU": 0.0,
+      "all_hand_vertices_BU": 0.0,
+      "wrist_bend_deg": 19.866131125548176
+    }
+  },
+  "exact_diff_frames": [],
+  "static_vs_rounded": {
+    "fixed": [],
+    "shape_keys": [],
+    "non_Pull": [],
+    "protected_exterior": [],
+    "common_pull_exterior_records": 2176,
+    "common_curve_option_diffs": [],
+    "protected_shared_key_record_diffs": [],
+    "common_curve_count": 296,
+    "Pull": [
+      [
+        "pose.bones[\"clavicle.L\"].location",
+        0
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].location",
+        1
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].location",
+        2
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"digit1.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"digit1.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"digit1.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"digit1.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        3
+      ]
+    ]
+  },
+  "static_vs_v3c": {
+    "fixed": [],
+    "shape_keys": [],
+    "non_Pull": [],
+    "protected_exterior": [],
+    "common_pull_exterior_records": 2204,
+    "common_curve_option_diffs": [],
+    "protected_shared_key_record_diffs": [],
+    "common_curve_count": 303,
+    "Pull": [
+      [
+        "pose.bones[\"clavicle.L\"].location",
+        0
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].location",
+        1
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].location",
+        2
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"clavicle.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"forearm.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"hand.L\"].rotation_quaternion",
+        3
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        0
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        1
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        2
+      ],
+      [
+        "pose.bones[\"upper_arm.L\"].rotation_quaternion",
+        3
+      ]
+    ]
+  },
+  "shared_v3c_arm_key_values": 13745,
+  "shared_v3c_key_value_differences": [],
+  "shoulder_pose_maxima_vs_v3c": {
+    "clavicle.L head_BU": {
+      "value": 1.165609997980954e-05,
+      "frame": 252.71484375
+    },
+    "clavicle.L rotation_deg": {
+      "value": 0.003680286538872121,
+      "frame": 289.46484375
+    },
+    "upper_arm.L head_BU": {
+      "value": 2.60968303455615e-05,
+      "frame": 289.46875
+    },
+    "upper_arm.L rotation_deg": {
+      "value": 0.030604187351585484,
+      "frame": 288.51171875
+    },
+    "forearm.L head_BU": {
+      "value": 0.00021683329258693657,
+      "frame": 288.51171875
+    },
+    "forearm.L rotation_deg": {
+      "value": 0.03208560399209741,
+      "frame": 251.71875
+    }
+  },
+  "mesh_vertices": {
+    "Digit 1 • glove sleeve.001": 30,
+    "Digit 1 • tip.001": 40,
+    "Digit 2 • glove sleeve.001": 30,
+    "Digit 2 • tip.001": 40,
+    "Digit 3 • glove sleeve.001": 30,
+    "Digit 3 • tip.001": 40,
+    "Fingerless palm.001": 48,
+    "Thumb • exposed tip.001": 60,
+    "Digit 0 • glove sleeve.001": 30,
+    "Digit 0 • tip.001": 40
+  },
+  "face_inventory": [
+    "Eye • forward cornea L",
+    "Eye • forward cornea R",
+    "Face • cheek and jaw loops"
+  ],
+  "face_crossings": {},
+  "approved_face_crossings": {},
+  "newly_hit_vs_approved": {},
+  "anchor_approved_exact_vs_rounded": {
+    "250.0": true,
+    "294.0": true
+  },
+  "key_grid": {
+    "('pose.bones[\"upper_arm.L\"].rotation_quaternion', 0)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"upper_arm.L\"].rotation_quaternion', 1)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"upper_arm.L\"].rotation_quaternion', 2)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"upper_arm.L\"].rotation_quaternion', 3)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"forearm.L\"].rotation_quaternion', 0)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"forearm.L\"].rotation_quaternion', 1)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"forearm.L\"].rotation_quaternion', 2)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"forearm.L\"].rotation_quaternion', 3)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"hand.L\"].rotation_quaternion', 0)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"hand.L\"].rotation_quaternion', 1)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"hand.L\"].rotation_quaternion', 2)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"hand.L\"].rotation_quaternion', 3)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"clavicle.L\"].rotation_quaternion', 0)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"clavicle.L\"].rotation_quaternion', 1)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"clavicle.L\"].rotation_quaternion', 2)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"clavicle.L\"].rotation_quaternion', 3)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"clavicle.L\"].location', 0)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"clavicle.L\"].location', 1)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    },
+    "('pose.bones[\"clavicle.L\"].location', 2)": {
+      "key_count": 1793,
+      "min_step": 0.015625,
+      "missing_expected": [],
+      "extra": []
+    }
+  },
+  "maximum_absolute_shared_key_delta": 0.0,
+  "face_grid": "1/32 at f250–294 inclusive",
+  "saved_rebake_arm_records_sha256": "06d33132e026dfd53b48f0dac4c7b0d0e794d05c63ebd5d650476991176f895d"
+}

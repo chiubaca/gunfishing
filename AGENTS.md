@@ -16,6 +16,11 @@ Build and refine the Gunfishing Angler assets through a repeatable Blender → P
 - Visual review record: `assets/characters/angler-v4/review/review.md`
 - Animation review record: `assets/characters/angler-locomotion/review/walk-review.md`
 
+## Character activity transitions
+
+- For a character used across activities, decide which skeleton stays on screen before authoring new clips. Prefer one persistent character rig with compatible clips and socketed equipment where practical; clips and equipment need not share one GLB. Test an existing clip on the intended rig for bone bindings, rest pose, facing, and foot contact. If a model swap is intentional, specify where the two poses must match.
+- For an activity change, show the transition in the gameplay camera, not just the destination clip in isolation. For example, compare **idle → Cast** with **sideways walk → Cast** at normal speed, with boots and hands in frame. Check that the planted boot stays put through the turn, the hands meet the grip without a pop, and the release still occurs on its authored cue.
+
 ## Non-negotiable invariants
 
 - Preserve the established palette, silhouette, facial identity, and cel-shaded look unless the user explicitly changes art direction.

@@ -1,0 +1,116 @@
+{
+  "source_sha256": "ba6f1427819c8f191ed31fd39a7a598bf2923390c8ddb435ef438df14d1d32a3",
+  "comparison_sha256": "d55d9be6af156578e89f46f3527092951bdd7ba8ae64bd2cdd097d33e2b1a75d",
+  "frames": [
+    251,
+    293
+  ],
+  "step_frames": 1,
+  "context_meshes": [
+    "Cap \u2022 antique brass slide",
+    "Crown \u2022 covered button",
+    "Crown \u2022 tilted six panels",
+    "Ear shell -1",
+    "Ear shell 1",
+    "Ear \u2022 inner fold",
+    "Ear \u2022 inner fold.001",
+    "Expression \u2022 relaxed smile",
+    "Eye \u2022 forward cornea L",
+    "Eye \u2022 forward cornea R",
+    "Face \u2022 cheek and jaw loops",
+    "Forelock emerging through opening",
+    "Fringe \u2022 central swept lock",
+    "Fringe \u2022 narrow return",
+    "Fringe \u2022 swept cowlick",
+    "Hair \u2022 occipital mass",
+    "Hood \u2022 draped back",
+    "Hood \u2022 overlapping back cowl",
+    "Hood \u2022 rolled throat -1",
+    "Hood \u2022 rolled throat 1",
+    "Nape point",
+    "Nape point.001",
+    "Nape point.002",
+    "Nape point.003",
+    "Nape point.004",
+    "Nape point.005",
+    "Nape \u2022 centre point",
+    "Nape \u2022 overlapping vane",
+    "Nape \u2022 overlapping vane.001",
+    "Nape \u2022 overlapping vane.002",
+    "Nape \u2022 overlapping vane.003",
+    "Nape \u2022 overlapping vane.004",
+    "Nape \u2022 overlapping vane.005",
+    "Rear visor \u2022 cambered bill",
+    "Shirt \u2022 collar binding",
+    "Shirt \u2022 collar binding.001",
+    "Shirt \u2022 zip pull",
+    "Snapback \u2022 curved adjustment strap",
+    "Temple \u2022 layered sweep III",
+    "Temple \u2022 layered sweep III.001",
+    "Temple \u2022 outward swept leaf",
+    "Temple \u2022 outward swept leaf.001",
+    "Temple \u2022 tapered cheek lock",
+    "Temple \u2022 tapered cheek lock.001",
+    "Undershirt \u2022 fitted linen",
+    "Vest \u2022 bound inside edge",
+    "Vest \u2022 bound inside edge.001",
+    "Vest \u2022 brass fry",
+    "Vest \u2022 brass fry \u2022 eye",
+    "Vest \u2022 left leaf",
+    "Vest \u2022 right leaf",
+    "Vest \u2022 slanted welt",
+    "Vest \u2022 slanted welt.001",
+    "Welt \u2022 topstitch",
+    "Welt \u2022 topstitch.001"
+  ],
+  "new_surface_crossings_frame_and_triangle_pair_count": {
+    "Fingerless palm.001 \u00d7 Vest \u2022 brass fry": [
+      [
+        251,
+        18
+      ]
+    ],
+    "Glove \u2022 squared gauntlet.001 \u00d7 Face \u2022 cheek and jaw loops": [
+      [
+        266,
+        10
+      ],
+      [
+        267,
+        18
+      ],
+      [
+        268,
+        22
+      ],
+      [
+        269,
+        24
+      ],
+      [
+        270,
+        24
+      ],
+      [
+        271,
+        22
+      ],
+      [
+        272,
+        22
+      ],
+      [
+        273,
+        22
+      ],
+      [
+        274,
+        20
+      ],
+      [
+        275,
+        10
+      ]
+    ]
+  }
+}

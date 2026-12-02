@@ -1,0 +1,498 @@
+{
+  "scope": "render-only decision evidence; not a clearance pass or accepted revision",
+  "sources": {
+    "wrist-base": {
+      "label": "Wrist base",
+      "asset_path": "source/rough-pull-v3d/wrist-corrected-base.blend",
+      "sha256": "f843ef3677de28b2472814941bbc3c1b345215dcc47fccd1915d4671c49e4db3"
+    },
+    "pressure-study": {
+      "label": "Pressure study",
+      "asset_path": "source/rough-pull-sleeve-pressure/pull-sleeve-pressure-study.blend",
+      "sha256": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e"
+    }
+  },
+  "source_hashes_verified_before_and_after": true,
+  "panel_order_left_to_right_and_sheet_top_to_bottom": [
+    "Wrist base",
+    "Pressure study"
+  ],
+  "encoding": "H.264/MP4 yuv420p, 24 fps, no audio",
+  "speed": 1,
+  "clips": {
+    "pull-v3d-fabric-matched-gameplay.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "335bcb021ccadcd9d1cca49beca4e7c9504f192e712bde7bf3dd9048549b0a2f",
+      "view": "gameplay",
+      "dimensions_px": [
+        1408,
+        640
+      ],
+      "camera_note": "V3 Gameplay | Saved camera, uncropped"
+    },
+    "pull-v3d-fabric-matched-front-shoulder.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "1d29a21b6747e46742a83112f2890bf493a40056a30d317f457441f4047ae7ca",
+      "view": "front-shoulder",
+      "dimensions_px": [
+        1920,
+        1028
+      ],
+      "camera_note": "V3 Front | Widened shoulder detail"
+    }
+  },
+  "review_sheet": {
+    "asset_path": "review/rough-pull-v3d/fabric-media/matched-front-shoulder-phases.png",
+    "sha256": "d5621ca9b37a1a6b0895711c777ecbdf0f6a3791939d7660b336366f8de1d290",
+    "dimensions_px": [
+      2075,
+      2725
+    ],
+    "scene_frames": [
+      250,
+      259,
+      270,
+      287,
+      289,
+      294
+    ]
+  },
+  "render": {
+    "wrist-base": {
+      "source_sha256": "f843ef3677de28b2472814941bbc3c1b345215dcc47fccd1915d4671c49e4db3",
+      "blender": "4.5.16 LTS",
+      "blender_build": "3f6797307da5",
+      "frames": {
+        "gameplay": {
+          "camera": "V3 \u2022 Gameplay",
+          "camera_matrix_world": [
+            [
+              0.5159265995025635,
+              0.3307633101940155,
+              -0.7901995778083801,
+              -7.272282123565674
+            ],
+            [
+              -0.8566328287124634,
+              0.19920971989631653,
+              -0.47591567039489746,
+              -5.498983383178711
+            ],
+            [
+              1.1201720440112695e-08,
+              0.922448456287384,
+              0.3861202895641327,
+              5.957137584686279
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "camera_ortho_scale_bu": 7.443117141723633,
+          "camera_shift": [
+            0.0,
+            0.0
+          ],
+          "per_panel_resolution_px": [
+            704,
+            572
+          ],
+          "scenes_rendered_in_order": [
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303
+          ]
+        },
+        "front-shoulder": {
+          "camera": "V3 \u2022 Front",
+          "camera_matrix_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.1220531314611435
+            ],
+            [
+              0.0,
+              -4.371138828673793e-08,
+              -1.0,
+              -10.911282539367676
+            ],
+            [
+              0.0,
+              1.0,
+              -4.371138828673793e-08,
+              2.855802059173584
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "camera_ortho_scale_bu": 2.240000009536743,
+          "camera_shift": [
+            0.0,
+            0.0
+          ],
+          "per_panel_resolution_px": [
+            960,
+            960
+          ],
+          "scenes_rendered_in_order": [
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303
+          ]
+        }
+      },
+      "front_detail_bounds_xyxy_normalized_y_up": [
+        0.06965744495391846,
+        0.023029904812574387,
+        0.9300843477249146,
+        0.976974368095398
+      ]
+    },
+    "pressure-study": {
+      "source_sha256": "815f2e4c7fa07bca14bb5fea0f34ac54a20d50eb8988559ffd9558fcd0f0b11e",
+      "blender": "4.5.16 LTS",
+      "blender_build": "3f6797307da5",
+      "frames": {
+        "gameplay": {
+          "camera": "V3 \u2022 Gameplay",
+          "camera_matrix_world": [
+            [
+              0.5159265995025635,
+              0.3307633101940155,
+              -0.7901995778083801,
+              -7.272282123565674
+            ],
+            [
+              -0.8566328287124634,
+              0.19920971989631653,
+              -0.47591567039489746,
+              -5.498983383178711
+            ],
+            [
+              1.1201720440112695e-08,
+              0.922448456287384,
+              0.3861202895641327,
+              5.957137584686279
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "camera_ortho_scale_bu": 7.443117141723633,
+          "camera_shift": [
+            0.0,
+            0.0
+          ],
+          "per_panel_resolution_px": [
+            704,
+            572
+          ],
+          "scenes_rendered_in_order": [
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303
+          ]
+        },
+        "front-shoulder": {
+          "camera": "V3 \u2022 Front",
+          "camera_matrix_world": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.1220531314611435
+            ],
+            [
+              0.0,
+              -4.371138828673793e-08,
+              -1.0,
+              -10.911282539367676
+            ],
+            [
+              0.0,
+              1.0,
+              -4.371138828673793e-08,
+              2.855802059173584
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "camera_ortho_scale_bu": 2.240000009536743,
+          "camera_shift": [
+            0.0,
+            0.0
+          ],
+          "per_panel_resolution_px": [
+            960,
+            960
+          ],
+          "scenes_rendered_in_order": [
+            245,
+            246,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            276,
+            277,
+            278,
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286,
+            287,
+            288,
+            289,
+            290,
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303
+          ]
+        }
+      },
+      "front_detail_bounds_xyxy_normalized_y_up": [
+        0.06965744495391846,
+        0.023029904812574387,
+        0.9300843477249146,
+        0.976974368095398
+      ]
+    }
+  }
+}

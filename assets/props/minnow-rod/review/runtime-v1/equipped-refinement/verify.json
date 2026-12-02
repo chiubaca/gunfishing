@@ -1,0 +1,2236 @@
+{
+  "solo": {
+    "rod_triangles": 1953,
+    "parts": {
+      "Bail hinge +1": {
+        "node": 0,
+        "mesh": 0,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Bail hinge -1": {
+        "node": 1,
+        "mesh": 1,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Blank | bowed taper": {
+        "node": 2,
+        "mesh": 2,
+        "triangles": 288,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Butt cap": {
+        "node": 3,
+        "mesh": 3,
+        "triangles": 38,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Cork profile proxy": {
+        "node": 4,
+        "mesh": 4,
+        "triangles": 183,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Crank axle": {
+        "node": 5,
+        "mesh": 5,
+        "triangles": 28,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Crank lever": {
+        "node": 6,
+        "mesh": 6,
+        "triangles": 44,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Exposed neck": {
+        "node": 7,
+        "mesh": 7,
+        "triangles": 8,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "External bail arch": {
+        "node": 8,
+        "mesh": 8,
+        "triangles": 68,
+        "material": "Minnow v1 | warm hardware"
+      },
+      "Forward ferrule": {
+        "node": 9,
+        "mesh": 9,
+        "triangles": 36,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Guide 1 | foot": {
+        "node": 10,
+        "mesh": 10,
+        "triangles": 8,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 1 | open ring": {
+        "node": 11,
+        "mesh": 11,
+        "triangles": 72,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 1 | saddle": {
+        "node": 12,
+        "mesh": 12,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Guide 2 | foot": {
+        "node": 13,
+        "mesh": 13,
+        "triangles": 8,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 2 | open ring": {
+        "node": 14,
+        "mesh": 14,
+        "triangles": 60,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 2 | saddle": {
+        "node": 15,
+        "mesh": 15,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Guide 3 | foot": {
+        "node": 16,
+        "mesh": 16,
+        "triangles": 8,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 3 | open ring": {
+        "node": 17,
+        "mesh": 17,
+        "triangles": 48,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 3 | saddle": {
+        "node": 18,
+        "mesh": 18,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Guide 4 | foot": {
+        "node": 19,
+        "mesh": 19,
+        "triangles": 8,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 4 | open ring": {
+        "node": 20,
+        "mesh": 20,
+        "triangles": 48,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 4 | saddle": {
+        "node": 21,
+        "mesh": 21,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Line | static drop": {
+        "node": 22,
+        "mesh": 22,
+        "triangles": 12,
+        "material": "Minnow v1 | opaque filament"
+      },
+      "Lure | dorsal fin": {
+        "node": 23,
+        "mesh": 23,
+        "triangles": 12,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | eye proxy +1": {
+        "node": 24,
+        "mesh": 24,
+        "triangles": 8,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | eye proxy -1": {
+        "node": 25,
+        "mesh": 25,
+        "triangles": 8,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | forked tail": {
+        "node": 26,
+        "mesh": 26,
+        "triangles": 24,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | nose eye": {
+        "node": 27,
+        "mesh": 27,
+        "triangles": 48,
+        "material": "Minnow v1 | warm hardware"
+      },
+      "Lure | plump fish proxy": {
+        "node": 28,
+        "mesh": 28,
+        "triangles": 92,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | single hook": {
+        "node": 29,
+        "mesh": 29,
+        "triangles": 50,
+        "material": "Minnow v1 | warm hardware"
+      },
+      "Line | spool to tip guide": {
+        "node": 31,
+        "mesh": 30,
+        "triangles": 36,
+        "material": "Minnow v1 | opaque filament"
+      },
+      "Rear collar": {
+        "node": 32,
+        "mesh": 31,
+        "triangles": 36,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Reel foot": {
+        "node": 33,
+        "mesh": 32,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Reel housing": {
+        "node": 34,
+        "mesh": 33,
+        "triangles": 76,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Reel stem": {
+        "node": 35,
+        "mesh": 34,
+        "triangles": 26,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Ring seat": {
+        "node": 36,
+        "mesh": 35,
+        "triangles": 56,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Single winding knob": {
+        "node": 37,
+        "mesh": 36,
+        "triangles": 146,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Spool | front hub": {
+        "node": 38,
+        "mesh": 37,
+        "triangles": 28,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Spool | stepped flange": {
+        "node": 39,
+        "mesh": 38,
+        "triangles": 202,
+        "material": "Minnow v1 | illustrated pigments"
+      }
+    },
+    "sha256": "d6621840a6cf4a58dbc90b44d7092a7769d391ac6a2c991e708b0f9aab11049e",
+    "images": {
+      "minnow-pigments": "b1e06974921cdede70fb7817a51c1b39a893659a864e6d382a0e507a0e48a552"
+    },
+    "sample_UVs": {
+      "Blank | bowed taper": {
+        "UV01_bounds": [
+          [
+            0.012265625409781933,
+            0.015096127986907959
+          ],
+          [
+            0.1439843773841858,
+            0.03298074007034302
+          ]
+        ],
+        "nondegenerate_UV_triangles": 284,
+        "exported_vertices": 580
+      },
+      "Butt cap": {
+        "UV01_bounds": [
+          [
+            0.012265625409781933,
+            0.015096127986907959
+          ],
+          [
+            0.6780024766921997,
+            0.9113876223564148
+          ]
+        ],
+        "nondegenerate_UV_triangles": 38,
+        "exported_vertices": 72
+      },
+      "Cork profile proxy": {
+        "UV01_bounds": [
+          [
+            0.0234375,
+            0.015533804893493652
+          ],
+          [
+            0.4453125,
+            0.432692289352417
+          ]
+        ],
+        "nondegenerate_UV_triangles": 183,
+        "exported_vertices": 109
+      },
+      "Lure | dorsal fin": {
+        "UV01_bounds": [
+          [
+            0.1685156226158142,
+            0.11124998331069946
+          ],
+          [
+            0.2221093773841858,
+            0.12913459539413452
+          ]
+        ],
+        "nondegenerate_UV_triangles": 12,
+        "exported_vertices": 24
+      },
+      "Lure | eye proxy -1": {
+        "UV01_bounds": [
+          [
+            0.762624979019165,
+            0.7117829322814941
+          ],
+          [
+            0.924875020980835,
+            0.9036017060279846
+          ]
+        ],
+        "nondegenerate_UV_triangles": 8,
+        "exported_vertices": 9
+      },
+      "Lure | forked tail": {
+        "UV01_bounds": [
+          [
+            0.16923515498638153,
+            0.11124998331069946
+          ],
+          [
+            0.2221093773841858,
+            0.12913459539413452
+          ]
+        ],
+        "nondegenerate_UV_triangles": 24,
+        "exported_vertices": 42
+      },
+      "Lure | plump fish proxy": {
+        "UV01_bounds": [
+          [
+            0.0234375,
+            0.11124998331069946
+          ],
+          [
+            0.4453125,
+            0.9519230723381042
+          ]
+        ],
+        "nondegenerate_UV_triangles": 92,
+        "exported_vertices": 70
+      },
+      "Single winding knob": {
+        "UV01_bounds": [
+          [
+            0.09074623137712479,
+            0.015096127986907959
+          ],
+          [
+            0.9296875,
+            0.432692289352417
+          ]
+        ],
+        "nondegenerate_UV_triangles": 146,
+        "exported_vertices": 97
+      },
+      "Spool | stepped flange": {
+        "UV01_bounds": [
+          [
+            0.0234375,
+            0.06317305564880371
+          ],
+          [
+            0.9296875,
+            0.6442307829856873
+          ]
+        ],
+        "nondegenerate_UV_triangles": 202,
+        "exported_vertices": 352
+      }
+    },
+    "materials": [
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.3799999952316284
+          }
+        },
+        "name": "Minnow v1 | illustrated pigments",
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7799999713897705
+        },
+        "extras": {
+          "minnowApprovedToonV1": {
+            "space": "gltf-world",
+            "axis": [
+              -0.49,
+              0.73,
+              0.52
+            ],
+            "threshold": 0.65,
+            "dark": [
+              0.61,
+              0.63,
+              0.67
+            ],
+            "light": [
+              1.06,
+              1.045,
+              1.015
+            ],
+            "atOne": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combine": "linear-srgb pigment multiply; unlit result"
+          }
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.3799999952316284
+          }
+        },
+        "name": "Minnow v1 | guide graphite",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.06480326503515244,
+            0.06480326503515244,
+            0.08437620848417282,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7799999713897705
+        },
+        "extras": {
+          "minnowApprovedToonV1": {
+            "space": "gltf-world",
+            "axis": [
+              -0.49,
+              0.73,
+              0.52
+            ],
+            "threshold": 0.65,
+            "dark": [
+              0.61,
+              0.63,
+              0.67
+            ],
+            "light": [
+              1.06,
+              1.045,
+              1.015
+            ],
+            "atOne": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combine": "linear-srgb pigment multiply; unlit result"
+          }
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.3799999952316284
+          }
+        },
+        "name": "Minnow v1 | warm hardware",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.7835378050804138,
+            0.366252601146698,
+            0.05780543014407158,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7799999713897705
+        },
+        "extras": {
+          "minnowApprovedToonV1": {
+            "space": "gltf-world",
+            "axis": [
+              -0.49,
+              0.73,
+              0.52
+            ],
+            "threshold": 0.65,
+            "dark": [
+              0.61,
+              0.63,
+              0.67
+            ],
+            "light": [
+              1.06,
+              1.045,
+              1.015
+            ],
+            "atOne": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combine": "linear-srgb pigment multiply; unlit result"
+          }
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.3799999952316284
+          }
+        },
+        "name": "Minnow v1 | opaque filament",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.37123769521713257,
+            0.2917706370353699,
+            0.20863686501979828,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7799999713897705
+        },
+        "extras": {
+          "minnowApprovedToonV1": {
+            "space": "gltf-world",
+            "axis": [
+              -0.49,
+              0.73,
+              0.52
+            ],
+            "threshold": 0.65,
+            "dark": [
+              0.61,
+              0.63,
+              0.67
+            ],
+            "light": [
+              1.06,
+              1.045,
+              1.015
+            ],
+            "atOne": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combine": "linear-srgb pigment multiply; unlit result"
+          }
+        }
+      }
+    ],
+    "axis_span_Y": 3.5500000417232513,
+    "sampled_surface_delta_BU": {
+      "Butt cap": 0.034999996423721313,
+      "Cork profile proxy": 0.03316531330347061,
+      "Blank | bowed taper": 0.005538507364690304,
+      "External bail arch": 0.006747739389538765,
+      "Line | spool to tip guide": 0.0011148244375362992,
+      "Guide 1 | open ring": 0.006582976784557104,
+      "Lure | single hook": 0.007833387702703476,
+      "Lure | forked tail": 0.005334313027560711,
+      "Lure | dorsal fin": 0.0053250654600560665,
+      "Lure | eye proxy -1": 0.013348517939448357,
+      "Lure | plump fish proxy": 0.005091938655823469,
+      "Spool | stepped flange": 0.0811377614736557,
+      "Single winding knob": 0.008215276524424553
+    }
+  },
+  "equipped": {
+    "rod_triangles": 1953,
+    "parts": {
+      "Bail hinge +1.001": {
+        "node": 7,
+        "mesh": 1,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Bail hinge -1.001": {
+        "node": 8,
+        "mesh": 2,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Blank | bowed taper.001": {
+        "node": 9,
+        "mesh": 3,
+        "triangles": 288,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Butt cap.001": {
+        "node": 10,
+        "mesh": 4,
+        "triangles": 38,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Cork profile proxy.001": {
+        "node": 11,
+        "mesh": 5,
+        "triangles": 183,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Crank axle.001": {
+        "node": 12,
+        "mesh": 6,
+        "triangles": 28,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Exposed neck.001": {
+        "node": 13,
+        "mesh": 7,
+        "triangles": 8,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "External bail arch.001": {
+        "node": 14,
+        "mesh": 8,
+        "triangles": 68,
+        "material": "Minnow v1 | warm hardware"
+      },
+      "Forward ferrule.001": {
+        "node": 15,
+        "mesh": 9,
+        "triangles": 36,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Line | static drop.001": {
+        "node": 16,
+        "mesh": 10,
+        "triangles": 12,
+        "material": "Minnow v1 | opaque filament"
+      },
+      "Lure | dorsal fin.001": {
+        "node": 17,
+        "mesh": 11,
+        "triangles": 12,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | eye proxy +1.001": {
+        "node": 18,
+        "mesh": 12,
+        "triangles": 8,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | eye proxy -1.001": {
+        "node": 19,
+        "mesh": 13,
+        "triangles": 8,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | forked tail.001": {
+        "node": 20,
+        "mesh": 14,
+        "triangles": 24,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | nose eye.001": {
+        "node": 21,
+        "mesh": 15,
+        "triangles": 48,
+        "material": "Minnow v1 | warm hardware"
+      },
+      "Lure | plump fish proxy.001": {
+        "node": 22,
+        "mesh": 16,
+        "triangles": 92,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Lure | single hook.001": {
+        "node": 23,
+        "mesh": 17,
+        "triangles": 50,
+        "material": "Minnow v1 | warm hardware"
+      },
+      "Line | spool to tip guide.001": {
+        "node": 25,
+        "mesh": 18,
+        "triangles": 36,
+        "material": "Minnow v1 | opaque filament"
+      },
+      "Crank lever.001": {
+        "node": 26,
+        "mesh": 19,
+        "triangles": 44,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Single winding knob.001": {
+        "node": 27,
+        "mesh": 20,
+        "triangles": 146,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Guide 1 | foot.001": {
+        "node": 30,
+        "mesh": 21,
+        "triangles": 8,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 1 | open ring.001": {
+        "node": 31,
+        "mesh": 22,
+        "triangles": 72,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 1 | saddle.001": {
+        "node": 32,
+        "mesh": 23,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Guide 2 | foot.001": {
+        "node": 34,
+        "mesh": 24,
+        "triangles": 8,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 2 | open ring.001": {
+        "node": 35,
+        "mesh": 25,
+        "triangles": 60,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 2 | saddle.001": {
+        "node": 36,
+        "mesh": 26,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Guide 3 | foot.001": {
+        "node": 38,
+        "mesh": 27,
+        "triangles": 8,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 3 | open ring.001": {
+        "node": 39,
+        "mesh": 28,
+        "triangles": 48,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 3 | saddle.001": {
+        "node": 40,
+        "mesh": 29,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Guide 4 | foot.001": {
+        "node": 42,
+        "mesh": 30,
+        "triangles": 8,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 4 | open ring.001": {
+        "node": 43,
+        "mesh": 31,
+        "triangles": 48,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Guide 4 | saddle.001": {
+        "node": 44,
+        "mesh": 32,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Rear collar.001": {
+        "node": 46,
+        "mesh": 33,
+        "triangles": 36,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Reel foot.001": {
+        "node": 47,
+        "mesh": 34,
+        "triangles": 20,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Reel housing.001": {
+        "node": 48,
+        "mesh": 35,
+        "triangles": 76,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Reel stem.001": {
+        "node": 49,
+        "mesh": 36,
+        "triangles": 26,
+        "material": "Minnow v1 | guide graphite"
+      },
+      "Ring seat.001": {
+        "node": 50,
+        "mesh": 37,
+        "triangles": 56,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Spool | front hub.001": {
+        "node": 51,
+        "mesh": 38,
+        "triangles": 28,
+        "material": "Minnow v1 | illustrated pigments"
+      },
+      "Spool | stepped flange.001": {
+        "node": 52,
+        "mesh": 39,
+        "triangles": 202,
+        "material": "Minnow v1 | illustrated pigments"
+      }
+    },
+    "sha256": "230e2c5a980f30d94651e755d3ab6a4f9caace13dd6a6f1e11b8a191ba210b38",
+    "images": {
+      "finish": "558860e3ac2e8f165333771c803a709e45015e303e44a1008c48cf6b7e578031",
+      "minnow-pigments": "b1e06974921cdede70fb7817a51c1b39a893659a864e6d382a0e507a0e48a552"
+    },
+    "sample_UVs": {
+      "Blank | bowed taper.001": {
+        "UV01_bounds": [
+          [
+            0.012265625409781933,
+            0.015096127986907959
+          ],
+          [
+            0.1439843773841858,
+            0.03298074007034302
+          ]
+        ],
+        "nondegenerate_UV_triangles": 284,
+        "exported_vertices": 580
+      },
+      "Butt cap.001": {
+        "UV01_bounds": [
+          [
+            0.012265625409781933,
+            0.015096127986907959
+          ],
+          [
+            0.6780024766921997,
+            0.9113876223564148
+          ]
+        ],
+        "nondegenerate_UV_triangles": 38,
+        "exported_vertices": 72
+      },
+      "Cork profile proxy.001": {
+        "UV01_bounds": [
+          [
+            0.0234375,
+            0.015533804893493652
+          ],
+          [
+            0.4453125,
+            0.432692289352417
+          ]
+        ],
+        "nondegenerate_UV_triangles": 183,
+        "exported_vertices": 109
+      },
+      "Lure | dorsal fin.001": {
+        "UV01_bounds": [
+          [
+            0.1685156226158142,
+            0.11124998331069946
+          ],
+          [
+            0.2221093773841858,
+            0.12913459539413452
+          ]
+        ],
+        "nondegenerate_UV_triangles": 12,
+        "exported_vertices": 24
+      },
+      "Lure | eye proxy -1.001": {
+        "UV01_bounds": [
+          [
+            0.762624979019165,
+            0.7117829322814941
+          ],
+          [
+            0.924875020980835,
+            0.9036017060279846
+          ]
+        ],
+        "nondegenerate_UV_triangles": 8,
+        "exported_vertices": 9
+      },
+      "Lure | forked tail.001": {
+        "UV01_bounds": [
+          [
+            0.16923515498638153,
+            0.11124998331069946
+          ],
+          [
+            0.2221093773841858,
+            0.12913459539413452
+          ]
+        ],
+        "nondegenerate_UV_triangles": 24,
+        "exported_vertices": 42
+      },
+      "Lure | plump fish proxy.001": {
+        "UV01_bounds": [
+          [
+            0.0234375,
+            0.11124998331069946
+          ],
+          [
+            0.4453125,
+            0.9519230723381042
+          ]
+        ],
+        "nondegenerate_UV_triangles": 92,
+        "exported_vertices": 70
+      },
+      "Single winding knob.001": {
+        "UV01_bounds": [
+          [
+            0.09074623137712479,
+            0.015096127986907959
+          ],
+          [
+            0.9296875,
+            0.432692289352417
+          ]
+        ],
+        "nondegenerate_UV_triangles": 146,
+        "exported_vertices": 97
+      },
+      "Spool | stepped flange.001": {
+        "UV01_bounds": [
+          [
+            0.0234375,
+            0.06317305564880371
+          ],
+          [
+            0.9296875,
+            0.6442307829856873
+          ]
+        ],
+        "nondegenerate_UV_triangles": 202,
+        "exported_vertices": 352
+      }
+    },
+    "materials": [
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_unlit": {}
+        },
+        "name": "Character • illustrated colour",
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicFactor": 0,
+          "roughnessFactor": 0.9399999976158142
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.3799999952316284
+          }
+        },
+        "name": "Minnow v1 | illustrated pigments",
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 1
+          },
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7799999713897705
+        },
+        "extras": {
+          "minnowApprovedToonV1": {
+            "space": "gltf-world",
+            "axis": [
+              -0.49,
+              0.73,
+              0.52
+            ],
+            "threshold": 0.65,
+            "dark": [
+              0.61,
+              0.63,
+              0.67
+            ],
+            "light": [
+              1.06,
+              1.045,
+              1.015
+            ],
+            "atOne": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combine": "linear-srgb pigment multiply; unlit result"
+          }
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.3799999952316284
+          }
+        },
+        "name": "Minnow v1 | warm hardware",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.7835378050804138,
+            0.366252601146698,
+            0.05780543014407158,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7799999713897705
+        },
+        "extras": {
+          "minnowApprovedToonV1": {
+            "space": "gltf-world",
+            "axis": [
+              -0.49,
+              0.73,
+              0.52
+            ],
+            "threshold": 0.65,
+            "dark": [
+              0.61,
+              0.63,
+              0.67
+            ],
+            "light": [
+              1.06,
+              1.045,
+              1.015
+            ],
+            "atOne": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combine": "linear-srgb pigment multiply; unlit result"
+          }
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.3799999952316284
+          }
+        },
+        "name": "Minnow v1 | opaque filament",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.37123769521713257,
+            0.2917706370353699,
+            0.20863686501979828,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7799999713897705
+        },
+        "extras": {
+          "minnowApprovedToonV1": {
+            "space": "gltf-world",
+            "axis": [
+              -0.49,
+              0.73,
+              0.52
+            ],
+            "threshold": 0.65,
+            "dark": [
+              0.61,
+              0.63,
+              0.67
+            ],
+            "light": [
+              1.06,
+              1.045,
+              1.015
+            ],
+            "atOne": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combine": "linear-srgb pigment multiply; unlit result"
+          }
+        }
+      },
+      {
+        "doubleSided": true,
+        "extensions": {
+          "KHR_materials_specular": {
+            "specularFactor": 0.3799999952316284
+          }
+        },
+        "name": "Minnow v1 | guide graphite",
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            0.06480326503515244,
+            0.06480326503515244,
+            0.08437620848417282,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.7799999713897705
+        },
+        "extras": {
+          "minnowApprovedToonV1": {
+            "space": "gltf-world",
+            "axis": [
+              -0.49,
+              0.73,
+              0.52
+            ],
+            "threshold": 0.65,
+            "dark": [
+              0.61,
+              0.63,
+              0.67
+            ],
+            "light": [
+              1.06,
+              1.045,
+              1.015
+            ],
+            "atOne": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combine": "linear-srgb pigment multiply; unlit result"
+          }
+        }
+      }
+    ],
+    "tracks": {
+      "Cast": {
+        "channels": 95,
+        "channel_scalar_counts": {
+          "2": 25,
+          "3": 1,
+          "3841": 69
+        },
+        "duration": 2.5,
+        "source_frames": [
+          1,
+          61
+        ],
+        "pressure_max": {
+          "Hood • rolled throat 1": [
+            0.0,
+            0.0
+          ],
+          "Sleeve • folded cotton.001": [
+            0.0
+          ]
+        },
+        "weight_nodes": {
+          "Blank | bowed taper.001": [
+            "Rough flex | Load",
+            "Rough flex | Recoil"
+          ],
+          "Line | spool to tip guide.001": [
+            "Runtime feed | -1.000",
+            "Runtime feed | -0.875",
+            "Runtime feed | -0.750",
+            "Runtime feed | -0.625",
+            "Runtime feed | -0.500",
+            "Runtime feed | -0.375",
+            "Runtime feed | -0.250",
+            "Runtime feed | -0.125",
+            "Runtime feed | +0.125",
+            "Runtime feed | +0.250",
+            "Runtime feed | +0.375",
+            "Runtime feed | +0.500",
+            "Runtime feed | +0.625",
+            "Runtime feed | +0.750",
+            "Runtime feed | +0.875",
+            "Runtime feed | +1.000",
+            "Runtime feed | +1.125",
+            "Runtime feed | +1.250",
+            "Runtime feed | +1.375",
+            "Runtime feed | +1.500",
+            "Runtime feed | +1.625",
+            "Runtime feed | +1.750",
+            "Runtime feed | +1.875",
+            "Runtime feed | +2.000"
+          ],
+          "Digit 0 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 0 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 0 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 1 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 1 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 1 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 2 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 2 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 2 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 3 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 3 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 3 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Expression • relaxed smile": [
+            "Reel effort",
+            "Victory grin"
+          ],
+          "Hood • rolled throat 1": [
+            "Pull pressure — roll",
+            "Pull pressure — splice"
+          ],
+          "Sleeve • folded cotton.001": [
+            "Pull pressure — cotton"
+          ],
+          "Thumb • exposed tip.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ]
+        }
+      },
+      "Reel": {
+        "channels": 95,
+        "channel_scalar_counts": {
+          "2": 30,
+          "577": 65
+        },
+        "duration": 1.5,
+        "source_frames": [
+          81,
+          117
+        ],
+        "pressure_max": {
+          "Hood • rolled throat 1": [
+            0.0,
+            0.0
+          ],
+          "Sleeve • folded cotton.001": [
+            0.0
+          ]
+        },
+        "weight_nodes": {
+          "Blank | bowed taper.001": [
+            "Rough flex | Load",
+            "Rough flex | Recoil"
+          ],
+          "Line | spool to tip guide.001": [
+            "Runtime feed | -1.000",
+            "Runtime feed | -0.875",
+            "Runtime feed | -0.750",
+            "Runtime feed | -0.625",
+            "Runtime feed | -0.500",
+            "Runtime feed | -0.375",
+            "Runtime feed | -0.250",
+            "Runtime feed | -0.125",
+            "Runtime feed | +0.125",
+            "Runtime feed | +0.250",
+            "Runtime feed | +0.375",
+            "Runtime feed | +0.500",
+            "Runtime feed | +0.625",
+            "Runtime feed | +0.750",
+            "Runtime feed | +0.875",
+            "Runtime feed | +1.000",
+            "Runtime feed | +1.125",
+            "Runtime feed | +1.250",
+            "Runtime feed | +1.375",
+            "Runtime feed | +1.500",
+            "Runtime feed | +1.625",
+            "Runtime feed | +1.750",
+            "Runtime feed | +1.875",
+            "Runtime feed | +2.000"
+          ],
+          "Digit 0 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 0 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 0 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 1 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 1 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 1 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 2 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 2 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 2 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 3 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 3 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 3 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Expression • relaxed smile": [
+            "Reel effort",
+            "Victory grin"
+          ],
+          "Hood • rolled throat 1": [
+            "Pull pressure — roll",
+            "Pull pressure — splice"
+          ],
+          "Sleeve • folded cotton.001": [
+            "Pull pressure — cotton"
+          ],
+          "Thumb • exposed tip.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ]
+        }
+      },
+      "Pull": {
+        "channels": 95,
+        "channel_scalar_counts": {
+          "2": 16,
+          "8193": 79
+        },
+        "duration": 2.4166667461395264,
+        "source_frames": [
+          245,
+          303
+        ],
+        "pressure_max": {
+          "Hood • rolled throat 1": [
+            1.0,
+            1.0
+          ],
+          "Sleeve • folded cotton.001": [
+            1.0
+          ]
+        },
+        "weight_nodes": {
+          "Blank | bowed taper.001": [
+            "Rough flex | Load",
+            "Rough flex | Recoil"
+          ],
+          "Line | spool to tip guide.001": [
+            "Runtime feed | -1.000",
+            "Runtime feed | -0.875",
+            "Runtime feed | -0.750",
+            "Runtime feed | -0.625",
+            "Runtime feed | -0.500",
+            "Runtime feed | -0.375",
+            "Runtime feed | -0.250",
+            "Runtime feed | -0.125",
+            "Runtime feed | +0.125",
+            "Runtime feed | +0.250",
+            "Runtime feed | +0.375",
+            "Runtime feed | +0.500",
+            "Runtime feed | +0.625",
+            "Runtime feed | +0.750",
+            "Runtime feed | +0.875",
+            "Runtime feed | +1.000",
+            "Runtime feed | +1.125",
+            "Runtime feed | +1.250",
+            "Runtime feed | +1.375",
+            "Runtime feed | +1.500",
+            "Runtime feed | +1.625",
+            "Runtime feed | +1.750",
+            "Runtime feed | +1.875",
+            "Runtime feed | +2.000"
+          ],
+          "Digit 0 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 0 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 0 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 1 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 1 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 1 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 2 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 2 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 2 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 3 • glove sleeve.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Digit 3 • tip": [
+            "Minnow fit v4 | static curl"
+          ],
+          "Digit 3 • tip.001": [
+            "Minnow fit v4 | static curl",
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ],
+          "Expression • relaxed smile": [
+            "Reel effort",
+            "Victory grin"
+          ],
+          "Hood • rolled throat 1": [
+            "Pull pressure — roll",
+            "Pull pressure — splice"
+          ],
+          "Sleeve • folded cotton.001": [
+            "Pull pressure — cotton"
+          ],
+          "Thumb • exposed tip.001": [
+            "Minnow Reel v3 | left knob wrap",
+            "Minnow Pull | left support wrap",
+            "Minnow Pull | left open cup"
+          ]
+        }
+      }
+    },
+    "switch_steps": [
+      [
+        "Pull",
+        1.677,
+        0
+      ],
+      [
+        "Cast",
+        1.24999999,
+        1
+      ],
+      [
+        "Cast",
+        1.25,
+        0
+      ],
+      [
+        "Reel",
+        1.11,
+        0
+      ],
+      [
+        "Cast",
+        0.7483,
+        1
+      ],
+      [
+        "Pull",
+        2.329,
+        0
+      ],
+      [
+        "Cast",
+        1.621,
+        0
+      ],
+      [
+        "Reel",
+        0.317,
+        0
+      ],
+      [
+        "Cast",
+        0,
+        1
+      ]
+    ],
+    "reel_wrap_matrix_max": 3.9835384646469407e-07,
+    "samples": {
+      "Cast": 433,
+      "Reel": 1297,
+      "Pull": 553
+    },
+    "extrema_BU_and_source_frame": {
+      "Cast | Minnow | fit-v3 attachment offset origin": [
+        2.1492936754553843e-06,
+        30.640625
+      ],
+      "Cast | Minnow rough | Knob bearing origin": [
+        2.1976543862853943e-06,
+        30.640625
+      ],
+      "Cast | Minnow rough | Flex guide 1 origin": [
+        2.534125328890265e-06,
+        30.546875
+      ],
+      "Cast | Minnow rough | Flex guide 2 origin": [
+        2.770058290621345e-06,
+        30.546875
+      ],
+      "Cast | Minnow rough | Flex guide 3 origin": [
+        3.343309077918068e-06,
+        30.546875
+      ],
+      "Cast | Minnow rough | Flex guide 4 origin": [
+        3.592058594202704e-06,
+        30.546875
+      ],
+      "Cast | Digit 0 • tip.001 vertices": [
+        1.4913821360096335e-06,
+        2.75
+      ],
+      "Cast | Digit 1 • tip.001 vertices": [
+        1.7691638731776038e-06,
+        27.0
+      ],
+      "Cast | Digit 2 • tip.001 vertices": [
+        1.7408867734047817e-06,
+        27.0
+      ],
+      "Cast | Digit 3 • tip.001 vertices": [
+        1.8143349507226958e-06,
+        27.0
+      ],
+      "Cast | Thumb • exposed tip.001 vertices": [
+        1.727570975162962e-06,
+        27.0
+      ],
+      "Cast | Digit 0 • tip vertices": [
+        1.8768957943393616e-06,
+        50.75
+      ],
+      "Cast | Digit 1 • tip vertices": [
+        1.4996224990682094e-06,
+        30.546875
+      ],
+      "Cast | Digit 2 • tip vertices": [
+        1.6238847138083656e-06,
+        50.75
+      ],
+      "Cast | Digit 3 • tip vertices": [
+        1.665733861955232e-06,
+        50.75
+      ],
+      "Cast | Thumb • exposed tip vertices": [
+        1.709482148726238e-06,
+        48.453125
+      ],
+      "Cast | Hood • rolled throat 1 vertices": [
+        9.667397762314067e-07,
+        30.171875
+      ],
+      "Cast | Sleeve • folded cotton.001 vertices": [
+        1.281846380152274e-06,
+        60.0
+      ],
+      "Cast | Single winding knob.001 surface": [
+        0.008217252790927887,
+        53.0
+      ],
+      "Cast | Cork profile proxy.001 surface": [
+        0.03316706791520119,
+        55.0
+      ],
+      "Cast | Blank | bowed taper.001 surface": [
+        0.006037213373929262,
+        34.0
+      ],
+      "Cast | Line | spool to tip guide.001 surface": [
+        0.0011180685833096504,
+        34.0
+      ],
+      "Reel | Minnow | fit-v3 attachment offset origin": [
+        2.2431658828990226e-06,
+        108.671875
+      ],
+      "Reel | Minnow rough | Knob bearing origin": [
+        4.070660910724849e-06,
+        104.109375
+      ],
+      "Reel | Minnow rough | Flex guide 1 origin": [
+        2.8285251761678616e-06,
+        104.109375
+      ],
+      "Reel | Minnow rough | Flex guide 2 origin": [
+        3.0229405630333957e-06,
+        104.109375
+      ],
+      "Reel | Minnow rough | Flex guide 3 origin": [
+        3.2334227744856307e-06,
+        104.109375
+      ],
+      "Reel | Minnow rough | Flex guide 4 origin": [
+        3.5668969096773437e-06,
+        109.921875
+      ],
+      "Reel | Digit 0 • tip.001 vertices": [
+        4.478114988160087e-06,
+        102.203125
+      ],
+      "Reel | Digit 1 • tip.001 vertices": [
+        5.289240561978659e-06,
+        101.578125
+      ],
+      "Reel | Digit 2 • tip.001 vertices": [
+        5.100291218695929e-06,
+        102.484375
+      ],
+      "Reel | Digit 3 • tip.001 vertices": [
+        4.9786885938374326e-06,
+        101.984375
+      ],
+      "Reel | Thumb • exposed tip.001 vertices": [
+        5.52254414287745e-06,
+        100.078125
+      ],
+      "Reel | Digit 0 • tip vertices": [
+        2.0320289877417963e-06,
+        108.671875
+      ],
+      "Reel | Digit 1 • tip vertices": [
+        2.0793395378859714e-06,
+        114.171875
+      ],
+      "Reel | Digit 2 • tip vertices": [
+        1.8019934486801503e-06,
+        106.921875
+      ],
+      "Reel | Digit 3 • tip vertices": [
+        1.9956432879553176e-06,
+        114.171875
+      ],
+      "Reel | Thumb • exposed tip vertices": [
+        1.7621214283281006e-06,
+        114.171875
+      ],
+      "Reel | Hood • rolled throat 1 vertices": [
+        9.86435452432488e-07,
+        109.046875
+      ],
+      "Reel | Sleeve • folded cotton.001 vertices": [
+        3.1894055609882344e-06,
+        92.359375
+      ],
+      "Reel | Single winding knob.001 surface": [
+        0.0082172192633152,
+        102.0
+      ],
+      "Reel | Cork profile proxy.001 surface": [
+        0.03316686302423477,
+        108.0
+      ],
+      "Reel | Blank | bowed taper.001 surface": [
+        0.005539408884942532,
+        102.0
+      ],
+      "Reel | Line | spool to tip guide.001 surface": [
+        0.0011166207259520888,
+        102.0
+      ],
+      "Pull | Minnow | fit-v3 attachment offset origin": [
+        2.212117785241243e-06,
+        302.640625
+      ],
+      "Pull | Minnow rough | Knob bearing origin": [
+        2.7031013989647944e-06,
+        302.640625
+      ],
+      "Pull | Minnow rough | Flex guide 1 origin": [
+        2.4336241916716845e-06,
+        302.640625
+      ],
+      "Pull | Minnow rough | Flex guide 2 origin": [
+        2.22472303346778e-06,
+        297.25
+      ],
+      "Pull | Minnow rough | Flex guide 3 origin": [
+        2.4951065309067083e-06,
+        287.578125
+      ],
+      "Pull | Minnow rough | Flex guide 4 origin": [
+        2.50187349072312e-06,
+        287.578125
+      ],
+      "Pull | Digit 0 • tip.001 vertices": [
+        2.1007995201216545e-06,
+        253.953125
+      ],
+      "Pull | Digit 1 • tip.001 vertices": [
+        1.8895706261901069e-06,
+        269.5
+      ],
+      "Pull | Digit 2 • tip.001 vertices": [
+        2.021511591010494e-06,
+        253.953125
+      ],
+      "Pull | Digit 3 • tip.001 vertices": [
+        2.1786293018521974e-06,
+        253.640625
+      ],
+      "Pull | Thumb • exposed tip.001 vertices": [
+        2.3990405679796822e-06,
+        253.640625
+      ],
+      "Pull | Digit 0 • tip vertices": [
+        1.8198949192083091e-06,
+        246.5
+      ],
+      "Pull | Digit 1 • tip vertices": [
+        1.7359692492391332e-06,
+        251.0
+      ],
+      "Pull | Digit 2 • tip vertices": [
+        1.6663336737110512e-06,
+        282.0
+      ],
+      "Pull | Digit 3 • tip vertices": [
+        1.7520115989100304e-06,
+        253.0
+      ],
+      "Pull | Thumb • exposed tip vertices": [
+        1.9224230527470354e-06,
+        251.0
+      ],
+      "Pull | Hood • rolled throat 1 vertices": [
+        7.397117087748484e-07,
+        289.546875
+      ],
+      "Pull | Sleeve • folded cotton.001 vertices": [
+        1.3189211358621833e-06,
+        260.75
+      ],
+      "Pull | Single winding knob.001 surface": [
+        0.008217602036893368,
+        253.0
+      ],
+      "Pull | Cork profile proxy.001 surface": [
+        0.03316716477274895,
+        295.0
+      ],
+      "Pull | Blank | bowed taper.001 surface": [
+        0.007657707668840885,
+        261.0
+      ],
+      "Pull | Line | spool to tip guide.001 surface": [
+        0.0011219935258850455,
+        262.0
+      ]
+    },
+    "contact_overlap_counts": {
+      "Cast | Cork profile proxy.001 × Digit 0 • tip": {
+        "samples": 433,
+        "source": 433,
+        "runtime": 433,
+        "lost": 0,
+        "added": 0
+      },
+      "Cast | Cork profile proxy.001 × Digit 1 • tip": {
+        "samples": 433,
+        "source": 433,
+        "runtime": 433,
+        "lost": 0,
+        "added": 0
+      },
+      "Cast | Cork profile proxy.001 × Digit 2 • tip": {
+        "samples": 433,
+        "source": 433,
+        "runtime": 433,
+        "lost": 0,
+        "added": 0
+      },
+      "Cast | Cork profile proxy.001 × Digit 3 • tip": {
+        "samples": 433,
+        "source": 433,
+        "runtime": 433,
+        "lost": 0,
+        "added": 0
+      },
+      "Cast | Cork profile proxy.001 × Thumb • exposed tip": {
+        "samples": 433,
+        "source": 433,
+        "runtime": 433,
+        "lost": 0,
+        "added": 0
+      },
+      "Reel | Cork profile proxy.001 × Digit 0 • tip": {
+        "samples": 1297,
+        "source": 1297,
+        "runtime": 1297,
+        "lost": 0,
+        "added": 0
+      },
+      "Reel | Cork profile proxy.001 × Digit 1 • tip": {
+        "samples": 1297,
+        "source": 1297,
+        "runtime": 1297,
+        "lost": 0,
+        "added": 0
+      },
+      "Reel | Cork profile proxy.001 × Digit 2 • tip": {
+        "samples": 1297,
+        "source": 1297,
+        "runtime": 1297,
+        "lost": 0,
+        "added": 0
+      },
+      "Reel | Cork profile proxy.001 × Digit 3 • tip": {
+        "samples": 1297,
+        "source": 1297,
+        "runtime": 1297,
+        "lost": 0,
+        "added": 0
+      },
+      "Reel | Cork profile proxy.001 × Thumb • exposed tip": {
+        "samples": 1297,
+        "source": 1297,
+        "runtime": 1297,
+        "lost": 0,
+        "added": 0
+      },
+      "Reel | Single winding knob.001 × Digit 0 • tip.001": {
+        "samples": 1297,
+        "source": 1297,
+        "runtime": 1297,
+        "lost": 0,
+        "added": 0
+      },
+      "Reel | Single winding knob.001 × Thumb • exposed tip.001": {
+        "samples": 1297,
+        "source": 1297,
+        "runtime": 1297,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Cork profile proxy.001 × Digit 0 • tip": {
+        "samples": 553,
+        "source": 553,
+        "runtime": 553,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Cork profile proxy.001 × Digit 1 • tip": {
+        "samples": 553,
+        "source": 553,
+        "runtime": 553,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Cork profile proxy.001 × Digit 2 • tip": {
+        "samples": 553,
+        "source": 553,
+        "runtime": 553,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Cork profile proxy.001 × Digit 3 • tip": {
+        "samples": 553,
+        "source": 553,
+        "runtime": 553,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Cork profile proxy.001 × Thumb • exposed tip": {
+        "samples": 553,
+        "source": 553,
+        "runtime": 553,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Blank | bowed taper.001 × Digit 0 • tip.001": {
+        "samples": 161,
+        "source": 161,
+        "runtime": 161,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Blank | bowed taper.001 × Digit 1 • tip.001": {
+        "samples": 161,
+        "source": 161,
+        "runtime": 161,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Blank | bowed taper.001 × Digit 2 • tip.001": {
+        "samples": 161,
+        "source": 161,
+        "runtime": 161,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Blank | bowed taper.001 × Digit 3 • tip.001": {
+        "samples": 161,
+        "source": 161,
+        "runtime": 161,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Blank | bowed taper.001 × Thumb • exposed tip.001": {
+        "samples": 161,
+        "source": 161,
+        "runtime": 161,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Single winding knob.001 × Digit 0 • tip.001": {
+        "samples": 113,
+        "source": 24,
+        "runtime": 24,
+        "lost": 0,
+        "added": 0
+      },
+      "Pull | Single winding knob.001 × Thumb • exposed tip.001": {
+        "samples": 113,
+        "source": 75,
+        "runtime": 75,
+        "lost": 0,
+        "added": 0
+      }
+    },
+    "pad_opposition_deg_contact_centroid_proxy": {
+      "Reel | Single winding knob.001 | source": {
+        "min": [
+          177.28592819900135,
+          113.171875
+        ],
+        "max": [
+          177.29090833732877,
+          116.328125
+        ],
+        "samples": 1297
+      },
+      "Reel | Single winding knob.001 | runtime": {
+        "min": [
+          177.28111095465601,
+          87.703125
+        ],
+        "max": [
+          177.29311881819717,
+          99.703125
+        ],
+        "samples": 1297
+      },
+      "Pull | Blank | bowed taper.001 | source": {
+        "min": [
+          144.37566260697923,
+          286.75
+        ],
+        "max": [
+          156.68959027847123,
+          284.5
+        ],
+        "samples": 161
+      },
+      "Pull | Blank | bowed taper.001 | runtime": {
+        "min": [
+          144.36957988724242,
+          286.75
+        ],
+        "max": [
+          156.68429340831824,
+          284.5
+        ],
+        "samples": 161
+      },
+      "Pull | Single winding knob.001 | source": {
+        "min": [
+          155.25118364478618,
+          302.703125
+        ],
+        "max": [
+          175.04534644503116,
+          302.390625
+        ],
+        "samples": 24
+      },
+      "Pull | Single winding knob.001 | runtime": {
+        "min": [
+          155.24926951070165,
+          302.703125
+        ],
+        "max": [
+          175.0475120805333,
+          302.390625
+        ],
+        "samples": 24
+      }
+    },
+    "pull_transit_gear_pad_crossings": {
+      "Digit 0 • tip.001 × Crank lever.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 1 • tip.001 × Crank lever.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 2 • tip.001 × Crank lever.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 3 • tip.001 × Crank lever.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Thumb • exposed tip.001 × Crank lever.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 0 • tip.001 × External bail arch.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 1 • tip.001 × External bail arch.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 2 • tip.001 × External bail arch.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 3 • tip.001 × External bail arch.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Thumb • exposed tip.001 × External bail arch.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 0 • tip.001 × Spool | stepped flange.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 1 • tip.001 × Spool | stepped flange.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 2 • tip.001 × Spool | stepped flange.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 3 • tip.001 × Spool | stepped flange.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Thumb • exposed tip.001 × Spool | stepped flange.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 0 • tip.001 × Line | spool to tip guide.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 1 • tip.001 × Line | spool to tip guide.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 2 • tip.001 × Line | spool to tip guide.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Digit 3 • tip.001 × Line | spool to tip guide.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "Thumb • exposed tip.001 × Line | spool to tip guide.001": {
+        "samples": 278,
+        "source": 0,
+        "runtime": 0,
+        "lost": 0,
+        "added": 0
+      }
+    },
+    "guide_feed_center_max_BU_and_source_frame": {
+      "1": [
+        7.062989672868618e-07,
+        17.25
+      ],
+      "2": [
+        9.345113468939912e-07,
+        29.453125
+      ],
+      "3": [
+        1.5102639323082008e-06,
+        29.453125
+      ],
+      "4": [
+        1.0566131491849832e-06,
+        47.109375
+      ]
+    }
+  }
+}

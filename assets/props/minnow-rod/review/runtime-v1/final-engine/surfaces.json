@@ -1,0 +1,1118 @@
+{
+  "Cast-30.999": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 1.1071070957768825e-06,
+      "Digit 1 • tip.001": 1.0494480875422596e-06,
+      "Digit 2 • tip.001": 1.241723680323048e-06,
+      "Digit 3 • tip.001": 1.0728836059570312e-06,
+      "Hood • rolled throat 1": 9.117757144849747e-07,
+      "Sleeve • folded cotton.001": 9.978216439776588e-07,
+      "Thumb • exposed tip.001": 9.310543305218744e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005540893878787756,
+      "Single winding knob.001": 0.00821730587631464,
+      "Line | spool to tip guide.001": 0.0011213355464860797
+    }
+  },
+  "Cast-30": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 5.623090828521526e-07,
+      "Digit 1 • tip.001": 7.839767022232991e-07,
+      "Digit 2 • tip.001": 7.907449912636366e-07,
+      "Digit 3 • tip.001": 8.194284077944758e-07,
+      "Hood • rolled throat 1": 5.21380968621088e-07,
+      "Sleeve • folded cotton.001": 3.686343745812337e-07,
+      "Thumb • exposed tip.001": 9.098254167838604e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.00553843704983592,
+      "Single winding knob.001": 0.008215831592679024,
+      "Line | spool to tip guide.001": 0.0011160532012581825
+    }
+  },
+  "Cast-31.001": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 6.976544568715326e-07,
+      "Digit 1 • tip.001": 9.039491715157055e-07,
+      "Digit 2 • tip.001": 8.450417112726427e-07,
+      "Digit 3 • tip.001": 8.596304041930125e-07,
+      "Hood • rolled throat 1": 5.405651677392598e-07,
+      "Sleeve • folded cotton.001": 1.0115243185282452e-06,
+      "Thumb • exposed tip.001": 5.127385520609096e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.00553968595340848,
+      "Single winding knob.001": 0.008217163383960724,
+      "Line | spool to tip guide.001": 0.001119281048886478
+    }
+  },
+  "Cast-31": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 7.725644763922901e-07,
+      "Digit 1 • tip.001": 8.596304041930125e-07,
+      "Digit 2 • tip.001": 7.27567396552331e-07,
+      "Digit 3 • tip.001": 5.623090828521526e-07,
+      "Hood • rolled throat 1": 2.682209014892578e-07,
+      "Sleeve • folded cotton.001": 7.27567396552331e-07,
+      "Thumb • exposed tip.001": 8.678567269271298e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.0055383737199008465,
+      "Single winding knob.001": 0.008215988986194134,
+      "Line | spool to tip guide.001": 0.0011159003479406238
+    }
+  },
+  "Cast-42": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 8.107108442345634e-07,
+      "Digit 1 • tip.001": 5.364418029785156e-07,
+      "Digit 2 • tip.001": 6.078504952711228e-07,
+      "Digit 3 • tip.001": 3.424026147058612e-07,
+      "Hood • rolled throat 1": 2.980232238769531e-07,
+      "Sleeve • folded cotton.001": 3.3848931479951716e-07,
+      "Thumb • exposed tip.001": 3.953724956318183e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538485012948513,
+      "Single winding knob.001": 0.008215893991291523,
+      "Line | spool to tip guide.001": 0.0011160278227180243
+    }
+  },
+  "Pull-255": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        true
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        true
+      ],
+      "sleeve_vs_hood": true
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        true
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        true
+      ],
+      "sleeve_vs_hood": true
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 6.590290126951004e-07,
+      "Digit 1 • tip.001": 5.599347900897556e-07,
+      "Digit 2 • tip.001": 6.769786295990343e-07,
+      "Digit 3 • tip.001": 1.0081161008201889e-06,
+      "Hood • rolled throat 1": 2.563692760304548e-07,
+      "Sleeve • folded cotton.001": 5.057621592641226e-07,
+      "Thumb • exposed tip.001": 1.0254771041218191e-06
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538782104849815,
+      "Single winding knob.001": 0.008216776885092258,
+      "Line | spool to tip guide.001": 0.0011167633347213268
+    }
+  },
+  "Pull-270": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        true
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        true
+      ],
+      "sleeve_vs_hood": true
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        true
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        true
+      ],
+      "sleeve_vs_hood": true
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 1.1849937209262862e-06,
+      "Digit 1 • tip.001": 6.590290126951004e-07,
+      "Digit 2 • tip.001": 7.772923140692001e-07,
+      "Digit 3 • tip.001": 7.750036274956074e-07,
+      "Hood • rolled throat 1": 5.0046611477228e-07,
+      "Sleeve • folded cotton.001": 5.521478669834323e-07,
+      "Thumb • exposed tip.001": 6.447228315664688e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.007033809553831816,
+      "Single winding knob.001": 0.008216344751417637,
+      "Line | spool to tip guide.001": 0.0011197590501978993
+    }
+  },
+  "Pull-287": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        true
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        true
+      ],
+      "sleeve_vs_hood": true
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        true
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        true
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        true
+      ],
+      "sleeve_vs_hood": true
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 1.0084464747706079e-06,
+      "Digit 1 • tip.001": 6.848052294117224e-07,
+      "Digit 2 • tip.001": 1.08154097233637e-06,
+      "Digit 3 • tip.001": 5.051032303526881e-07,
+      "Hood • rolled throat 1": 2.5680196813482326e-07,
+      "Sleeve • folded cotton.001": 7.819915595064231e-07,
+      "Thumb • exposed tip.001": 8.201055265999457e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538697354495525,
+      "Single winding knob.001": 0.008215800859034061,
+      "Line | spool to tip guide.001": 0.001116907806135714
+    }
+  },
+  "Pull-299.53515625": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 4.549445748125436e-06,
+      "Digit 1 • tip.001": 3.077585915889358e-06,
+      "Digit 2 • tip.001": 3.0584792511945125e-06,
+      "Digit 3 • tip.001": 2.983211061291513e-06,
+      "Hood • rolled throat 1": 2.528810796320613e-07,
+      "Sleeve • folded cotton.001": 7.748603820800781e-07,
+      "Thumb • exposed tip.001": 3.4980614600499393e-06
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538910161703825,
+      "Single winding knob.001": 0.008216625079512596,
+      "Line | spool to tip guide.001": 0.0011158855631947517
+    }
+  },
+  "Pull-300.94921875": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        false,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 1.5097310779310646e-06,
+      "Digit 1 • tip.001": 8.134450695251871e-07,
+      "Digit 2 • tip.001": 1.298454776588187e-06,
+      "Digit 3 • tip.001": 1.0447828344695154e-06,
+      "Hood • rolled throat 1": 7.210334729279566e-07,
+      "Sleeve • folded cotton.001": 1.0597649406918208e-06,
+      "Thumb • exposed tip.001": 1.076602416105743e-06
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.0055387914180755615,
+      "Single winding knob.001": 0.0082166139036417,
+      "Line | spool to tip guide.001": 0.0011155371321365237
+    }
+  },
+  "Pull-300.95703125": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 1.140693370871304e-06,
+      "Digit 1 • tip.001": 7.016216159172473e-07,
+      "Digit 2 • tip.001": 7.777206860737351e-07,
+      "Digit 3 • tip.001": 6.590290126951004e-07,
+      "Hood • rolled throat 1": 2.682209014892578e-07,
+      "Sleeve • folded cotton.001": 4.806057631867588e-07,
+      "Thumb • exposed tip.001": 7.633119025740598e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538437981158495,
+      "Single winding knob.001": 0.008215880021452904,
+      "Line | spool to tip guide.001": 0.0011155280517414212
+    }
+  },
+  "Pull-302.32421875": {
+    "source": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 5.136039362696465e-07,
+      "Digit 1 • tip.001": 5.20475168741541e-07,
+      "Digit 2 • tip.001": 3.7814908182554063e-07,
+      "Digit 3 • tip.001": 5.495276695910434e-07,
+      "Hood • rolled throat 1": 7.197430704763974e-07,
+      "Sleeve • folded cotton.001": 7.164964017647435e-07,
+      "Thumb • exposed tip.001": 6.22290770024847e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.0055383057333528996,
+      "Single winding knob.001": 0.00821595173329115,
+      "Line | spool to tip guide.001": 0.0011155680986121297
+    }
+  },
+  "Pull-302.33203125": {
+    "source": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 9.08970832824707e-07,
+      "Digit 1 • tip.001": 3.7490562476705236e-07,
+      "Digit 2 • tip.001": 2.731428025981586e-07,
+      "Digit 3 • tip.001": 5.724839411413996e-07,
+      "Hood • rolled throat 1": 7.183534194155072e-07,
+      "Sleeve • folded cotton.001": 7.403118047477619e-07,
+      "Thumb • exposed tip.001": 4.308471659442148e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538466852158308,
+      "Single winding knob.001": 0.008216004818677902,
+      "Line | spool to tip guide.001": 0.001115527469664812
+    }
+  },
+  "Pull-303": {
+    "source": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": false
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 9.721223932501744e-07,
+      "Digit 1 • tip.001": 6.906169573994703e-07,
+      "Digit 2 • tip.001": 4.460403317807504e-07,
+      "Digit 3 • tip.001": 7.784341278238571e-07,
+      "Hood • rolled throat 1": 2.4620757699267415e-07,
+      "Sleeve • folded cotton.001": 4.6671806330778054e-07,
+      "Thumb • exposed tip.001": 1.0132789611816406e-06
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538699217140675,
+      "Single winding knob.001": 0.008216192945837975,
+      "Line | spool to tip guide.001": 0.001115806051529944
+    }
+  },
+  "Reel-116": {
+    "source": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": true
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": true
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 6.839491106802598e-07,
+      "Digit 1 • tip.001": 4.045328978463658e-07,
+      "Digit 2 • tip.001": 4.4027825651937746e-07,
+      "Digit 3 • tip.001": 6.583547929039923e-07,
+      "Hood • rolled throat 1": 2.4620757699267415e-07,
+      "Sleeve • folded cotton.001": 4.887944555775903e-07,
+      "Thumb • exposed tip.001": 7.362139058386674e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538418423384428,
+      "Single winding knob.001": 0.008215710520744324,
+      "Line | spool to tip guide.001": 0.0011154005769640207
+    }
+  },
+  "Reel-117": {
+    "source": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": true
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": true
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 3.6286698446019727e-07,
+      "Digit 1 • tip.001": 5.075699505141529e-07,
+      "Digit 2 • tip.001": 4.1536569028721715e-07,
+      "Digit 3 • tip.001": 5.724839411413996e-07,
+      "Hood • rolled throat 1": 2.5487628363407566e-07,
+      "Sleeve • folded cotton.001": 5.280984964883828e-07,
+      "Thumb • exposed tip.001": 8.413549608121684e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.00553876580670476,
+      "Single winding knob.001": 0.008216585963964462,
+      "Line | spool to tip guide.001": 0.0011156598338857293
+    }
+  },
+  "Reel-81": {
+    "source": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": true
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": true
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 3.6286698446019727e-07,
+      "Digit 1 • tip.001": 5.075699505141529e-07,
+      "Digit 2 • tip.001": 4.1536569028721715e-07,
+      "Digit 3 • tip.001": 5.724839411413996e-07,
+      "Hood • rolled throat 1": 2.5487628363407566e-07,
+      "Sleeve • folded cotton.001": 5.280984964883828e-07,
+      "Thumb • exposed tip.001": 8.413549608121684e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.00553876580670476,
+      "Single winding knob.001": 0.008216585963964462,
+      "Line | spool to tip guide.001": 0.0011156598338857293
+    }
+  },
+  "Reel-99": {
+    "source": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": true
+    },
+    "three": {
+      "Digit 0 • tip.001": [
+        true,
+        false
+      ],
+      "Digit 1 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 2 • tip.001": [
+        false,
+        false
+      ],
+      "Digit 3 • tip.001": [
+        false,
+        false
+      ],
+      "Thumb • exposed tip.001": [
+        true,
+        false
+      ],
+      "sleeve_vs_hood": true
+    },
+    "character_cloud_delta_BU": {
+      "Digit 0 • tip.001": 6.337812692436273e-07,
+      "Digit 1 • tip.001": 7.62183844926767e-07,
+      "Digit 2 • tip.001": 7.751826842650189e-07,
+      "Digit 3 • tip.001": 7.415105756081175e-07,
+      "Hood • rolled throat 1": 4.81255028716987e-07,
+      "Sleeve • folded cotton.001": 5.247769081506704e-07,
+      "Thumb • exposed tip.001": 7.517336939599772e-07
+    },
+    "optimized_surface_sample_delta_BU": {
+      "Blank | bowed taper.001": 0.005538578145205975,
+      "Single winding knob.001": 0.00821644440293312,
+      "Line | spool to tip guide.001": 0.001116097206249833
+    }
+  }
+}

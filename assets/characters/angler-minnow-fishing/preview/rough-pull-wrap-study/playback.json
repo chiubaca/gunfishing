@@ -1,0 +1,29 @@
+{
+  "candidate_sha256": "ba6f1427819c8f191ed31fd39a7a598bf2923390c8ddb435ef438df14d1d32a3",
+  "frozen_comparison_sha256": "d55d9be6af156578e89f46f3527092951bdd7ba8ae64bd2cdd097d33e2b1a75d",
+  "encoding": "H.264/MP4 yuv420p, 24 fps, no audio",
+  "clips": {
+    "pull-wrap-matched-gameplay.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "0a2d357b38db583dfc92d394367a110f60e908efa666ec632c78b2c97ed22a4d"
+    },
+    "pull-wrap-matched-dorsal.mp4": {
+      "fps": 24,
+      "frames": 59,
+      "decoded_frames_with_clock_sync": 59,
+      "scene_frames_inclusive": [
+        245,
+        303
+      ],
+      "duration_verified_s": 2.458333333,
+      "sha256": "816c673b247e6b91649b42086668da77a6bb3eec946a3cde2effc3d1c254c718"
+    }
+  }
+}
