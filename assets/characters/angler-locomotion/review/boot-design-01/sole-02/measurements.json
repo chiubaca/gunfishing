@@ -1,0 +1,629 @@
+{
+  "sha256": {
+    "angler-boot-design-01.blend": "a469c3e6e3be3d60cf04f899bc93035641c660c39604da546b956be9cc19b0af",
+    "angler-boot-flex-02.glb": "94d57a73c5e597dee32ab22df976cfecfbc8fc2e743a51e2f412dae5e13a2447",
+    "angler-boot-sole-02.blend": "70f2dec8a87d8f5c25ee4e1b76329c412f373fde7a75d4f6eeff887c9d7d7409"
+  },
+  "design_01": {
+    "R": {
+      "mesh": {
+        "vertices": 298,
+        "triangles": 592,
+        "edges": 509,
+        "euler": 2,
+        "min_triangle_area": 0.0,
+        "min_edge": 0.0008529871702194214,
+        "signed_volume": 0.13660517338290937,
+        "all_vertices_rigid_foot_weight": true,
+        "floor_components_area": {
+          "forefoot": [
+            0.39572501
+          ],
+          "heel": [
+            0.21955863
+          ]
+        },
+        "total_floor_area": 0.6152836437322549
+      },
+      "probes": {
+        "bounds": {
+          "min": [
+            -0.8880000114440918,
+            -0.5920000076293945,
+            0.004000000189989805
+          ],
+          "max": [
+            -0.19200000166893005,
+            0.49300000071525574,
+            0.20499999821186066
+          ],
+          "size": [
+            0.6960000097751617,
+            1.0850000083446503,
+            0.20099999802187085
+          ]
+        },
+        "bottom_surface_z": {
+          "toe_center_pad": 0.0040000006556510925,
+          "toe_mouth_inner": 0.004000004380941391,
+          "forefoot_central_pad": 0.003999996930360794,
+          "forefoot_central_channel": 0.004000004380941391,
+          "arch_inside_edge": 0.037186149507761,
+          "arch_core": 0.037186149507761,
+          "arch_outside_edge": 0.037186149507761,
+          "heel_central_pad": 0.0040000006556510925,
+          "heel_center_outlet": 0.0040000081062316895,
+          "rear_outer_pad": 0.004000004380941391
+        },
+        "top_surface_z": {
+          "toe": 0.20499999821186066,
+          "forefoot_shoulder": 0.20499999821186066,
+          "heel": 0.20499999821186066
+        },
+        "toe_skirt_lap": [
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266
+        ],
+        "max_sample_outside_inherited_envelope": null
+      },
+      "full_boot_triangles": 2246
+    },
+    "L": {
+      "mesh": {
+        "vertices": 298,
+        "triangles": 592,
+        "edges": 509,
+        "euler": 2,
+        "min_triangle_area": 3.303543053334579e-06,
+        "min_edge": 0.0008529871702194214,
+        "signed_volume": 0.13660529803743265,
+        "all_vertices_rigid_foot_weight": true,
+        "floor_components_area": {
+          "forefoot": [
+            0.39572501
+          ],
+          "heel": [
+            0.21955863
+          ]
+        },
+        "total_floor_area": 0.6152836470428156
+      },
+      "probes": {
+        "bounds": {
+          "min": [
+            0.19200000166893005,
+            -0.5920000076293945,
+            0.004000000189989805
+          ],
+          "max": [
+            0.8880000114440918,
+            0.49300000071525574,
+            0.20499999821186066
+          ],
+          "size": [
+            0.6960000097751617,
+            1.0850000083446503,
+            0.20099999802187085
+          ]
+        },
+        "bottom_surface_z": {
+          "toe_center_pad": 0.0040000006556510925,
+          "toe_mouth_inner": 0.004000004380941391,
+          "forefoot_central_pad": 0.004000004380941391,
+          "forefoot_central_channel": 0.003999996930360794,
+          "arch_inside_edge": 0.037186149507761,
+          "arch_core": 0.037186149507761,
+          "arch_outside_edge": 0.037186149507761,
+          "heel_central_pad": 0.0040000006556510925,
+          "heel_center_outlet": 0.003999996930360794,
+          "rear_outer_pad": 0.004000004380941391
+        },
+        "top_surface_z": {
+          "toe": 0.20499998331069946,
+          "forefoot_shoulder": 0.20499999821186066,
+          "heel": 0.20499999821186066
+        },
+        "toe_skirt_lap": [
+          0.04599998891353607,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266
+        ],
+        "max_sample_outside_inherited_envelope": null
+      },
+      "full_boot_triangles": 2246
+    }
+  },
+  "exact_saved_file_snapshots": [
+    "nonsole objects",
+    "nonsole meshes including upper and hardware with weights and UVs",
+    "armatures",
+    "action definitions and keys",
+    "materials",
+    "packed images",
+    "sockets",
+    "scene"
+  ],
+  "sole_02": {
+    "R": {
+      "mesh": {
+        "vertices": 559,
+        "triangles": 1114,
+        "edges": 940,
+        "euler": 2,
+        "min_triangle_area": 3.0302533815529387e-08,
+        "min_edge": 0.0010326338233426213,
+        "signed_volume": 0.11240615882914026,
+        "all_vertices_rigid_foot_weight": true,
+        "floor_components_area": {
+          "forefoot": [
+            0.02708516,
+            0.02107415,
+            0.02238594,
+            0.03488296,
+            0.01254546,
+            0.03231536,
+            0.01856154,
+            0.01790541,
+            0.0279385,
+            0.03242105
+          ],
+          "heel": [
+            0.02284685,
+            0.02648021,
+            0.01743425,
+            0.0267406,
+            0.03139973,
+            0.01648309
+          ]
+        },
+        "total_floor_area": 0.3885002606548369
+      },
+      "probes": {
+        "bounds": {
+          "min": [
+            -0.8880000114440918,
+            -0.5920000076293945,
+            0.004000000189989805
+          ],
+          "max": [
+            -0.19200000166893005,
+            0.49300000071525574,
+            0.20499999821186066
+          ],
+          "size": [
+            0.6960000097751617,
+            1.0850000083446503,
+            0.20099999802187085
+          ]
+        },
+        "bottom_surface_z": {
+          "toe_center_pad": 0.0040000081062316895,
+          "toe_mouth_inner": 0.07500000298023224,
+          "forefoot_central_pad": 0.004000004380941391,
+          "forefoot_central_channel": 0.07500000298023224,
+          "arch_inside_edge": 0.11196552217006683,
+          "arch_core": 0.11194819211959839,
+          "arch_outside_edge": 0.1119595617055893,
+          "heel_central_pad": 0.004000004380941391,
+          "heel_center_outlet": 0.07499998807907104,
+          "rear_outer_pad": 0.0040000006556510925
+        },
+        "top_surface_z": {
+          "toe": 0.20499999821186066,
+          "forefoot_shoulder": 0.17970770597457886,
+          "heel": 0.20499999821186066
+        },
+        "toe_skirt_lap": [
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266
+        ],
+        "max_sample_outside_inherited_envelope": 7.840882608434185e-05
+      },
+      "full_boot_triangles": 2768
+    },
+    "L": {
+      "mesh": {
+        "vertices": 559,
+        "triangles": 1114,
+        "edges": 940,
+        "euler": 2,
+        "min_triangle_area": 3.0302533815529387e-08,
+        "min_edge": 0.0010326338233426213,
+        "signed_volume": 0.1124059646309177,
+        "all_vertices_rigid_foot_weight": true,
+        "floor_components_area": {
+          "forefoot": [
+            0.02708516,
+            0.01254546,
+            0.02107415,
+            0.01790541,
+            0.02238594,
+            0.01856154,
+            0.03242105,
+            0.03488296,
+            0.0279385,
+            0.03231536
+          ],
+          "heel": [
+            0.01743425,
+            0.02648021,
+            0.0267406,
+            0.03139973,
+            0.02284685,
+            0.01648309
+          ]
+        },
+        "total_floor_area": 0.38850025986903347
+      },
+      "probes": {
+        "bounds": {
+          "min": [
+            0.19200000166893005,
+            -0.5920000076293945,
+            0.004000000189989805
+          ],
+          "max": [
+            0.8880000114440918,
+            0.49300000071525574,
+            0.20499999821186066
+          ],
+          "size": [
+            0.6960000097751617,
+            1.0850000083446503,
+            0.20099999802187085
+          ]
+        },
+        "bottom_surface_z": {
+          "toe_center_pad": 0.0040000081062316895,
+          "toe_mouth_inner": 0.07500000298023224,
+          "forefoot_central_pad": 0.0040000081062316895,
+          "forefoot_central_channel": 0.07500000298023224,
+          "arch_inside_edge": 0.11196553707122803,
+          "arch_core": 0.11194820702075958,
+          "arch_outside_edge": 0.1119595617055893,
+          "heel_central_pad": 0.0040000006556510925,
+          "heel_center_outlet": 0.07500000298023224,
+          "rear_outer_pad": 0.0040000006556510925
+        },
+        "top_surface_z": {
+          "toe": 0.20499999821186066,
+          "forefoot_shoulder": 0.17970770597457886,
+          "heel": 0.20499998331069946
+        },
+        "toe_skirt_lap": [
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266,
+          0.046000003814697266
+        ],
+        "max_sample_outside_inherited_envelope": 2.4090595616144128e-05
+      },
+      "full_boot_triangles": 2768
+    }
+  },
+  "clearance": {
+    "Run f2.75": {
+      "side": "R",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f3": {
+      "side": "R",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f3.25": {
+      "side": "R",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f3.75": {
+      "side": "R",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f4": {
+      "side": "R",
+      "requested_pose": true,
+      "R": {},
+      "L": {}
+    },
+    "Run f4.25": {
+      "side": "R",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f10.75": {
+      "side": "L",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f11": {
+      "side": "L",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f11.25": {
+      "side": "L",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f11.75": {
+      "side": "L",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Run f12": {
+      "side": "L",
+      "requested_pose": true,
+      "R": {},
+      "L": {}
+    },
+    "Run f12.25": {
+      "side": "L",
+      "requested_pose": false,
+      "R": {},
+      "L": {}
+    },
+    "Sprint f3.75": {
+      "side": "R",
+      "requested_pose": false,
+      "R": {
+        "Denim \u2022 joined seat and inseam": {
+          "design_01": {
+            "triangle_pairs": 44,
+            "cloth_triangles_on_boundary": 20,
+            "sampled_cloth_points_inside": 952,
+            "max_sampled_inside_distance": 0.09760141372680664
+          },
+          "sole_02": {
+            "triangle_pairs": 47,
+            "cloth_triangles_on_boundary": 20,
+            "sampled_cloth_points_inside": 952,
+            "max_sampled_inside_distance": 0.07987506687641144
+          },
+          "newly_inside_sample_points": 0
+        }
+      },
+      "L": {}
+    },
+    "Sprint f4": {
+      "side": "R",
+      "requested_pose": false,
+      "R": {
+        "Denim \u2022 joined seat and inseam": {
+          "design_01": {
+            "triangle_pairs": 46,
+            "cloth_triangles_on_boundary": 20,
+            "sampled_cloth_points_inside": 670,
+            "max_sampled_inside_distance": 0.08075496554374695
+          },
+          "sole_02": {
+            "triangle_pairs": 49,
+            "cloth_triangles_on_boundary": 20,
+            "sampled_cloth_points_inside": 670,
+            "max_sampled_inside_distance": 0.07829441875219345
+          },
+          "newly_inside_sample_points": 0
+        }
+      },
+      "L": {}
+    },
+    "Sprint f4.25": {
+      "side": "R",
+      "requested_pose": true,
+      "R": {
+        "Denim \u2022 joined seat and inseam": {
+          "design_01": {
+            "triangle_pairs": 28,
+            "cloth_triangles_on_boundary": 8,
+            "sampled_cloth_points_inside": 59,
+            "max_sampled_inside_distance": 0.01679280586540699
+          },
+          "sole_02": {
+            "triangle_pairs": 25,
+            "cloth_triangles_on_boundary": 8,
+            "sampled_cloth_points_inside": 59,
+            "max_sampled_inside_distance": 0.01679288223385811
+          },
+          "newly_inside_sample_points": 0
+        }
+      },
+      "L": {}
+    },
+    "Sprint f9.75": {
+      "side": "L",
+      "requested_pose": false,
+      "R": {},
+      "L": {
+        "Denim \u2022 joined seat and inseam": {
+          "design_01": {
+            "triangle_pairs": 52,
+            "cloth_triangles_on_boundary": 20,
+            "sampled_cloth_points_inside": 950,
+            "max_sampled_inside_distance": 0.09801246225833893
+          },
+          "sole_02": {
+            "triangle_pairs": 46,
+            "cloth_triangles_on_boundary": 20,
+            "sampled_cloth_points_inside": 950,
+            "max_sampled_inside_distance": 0.0816025584936142
+          },
+          "newly_inside_sample_points": 0
+        }
+      }
+    },
+    "Sprint f10": {
+      "side": "L",
+      "requested_pose": false,
+      "R": {},
+      "L": {
+        "Denim \u2022 joined seat and inseam": {
+          "design_01": {
+            "triangle_pairs": 50,
+            "cloth_triangles_on_boundary": 18,
+            "sampled_cloth_points_inside": 681,
+            "max_sampled_inside_distance": 0.08101104944944382
+          },
+          "sole_02": {
+            "triangle_pairs": 44,
+            "cloth_triangles_on_boundary": 18,
+            "sampled_cloth_points_inside": 681,
+            "max_sampled_inside_distance": 0.07829398661851883
+          },
+          "newly_inside_sample_points": 0
+        }
+      }
+    },
+    "Sprint f10.25": {
+      "side": "L",
+      "requested_pose": true,
+      "R": {},
+      "L": {
+        "Denim \u2022 joined seat and inseam": {
+          "design_01": {
+            "triangle_pairs": 29,
+            "cloth_triangles_on_boundary": 8,
+            "sampled_cloth_points_inside": 59,
+            "max_sampled_inside_distance": 0.01679232530295849
+          },
+          "sole_02": {
+            "triangle_pairs": 26,
+            "cloth_triangles_on_boundary": 8,
+            "sampled_cloth_points_inside": 59,
+            "max_sampled_inside_distance": 0.016792329028248787
+          },
+          "newly_inside_sample_points": 0
+        }
+      }
+    }
+  },
+  "sole_min_Z": {
+    "poses": 243,
+    "step_frame": 0.25,
+    "clips": "Walk 1\u201333, Run 1\u201317, Sprint 1\u201313, 24 fps",
+    "Walk_f18_sole_bounds": {
+      "design_01": {
+        "R": {
+          "min": [
+            -0.7580006718635559,
+            -1.267014503479004,
+            -3.129243850708008e-07
+          ],
+          "max": [
+            -0.061997443437576294,
+            -0.17110192775726318,
+            0.4057596027851105
+          ],
+          "size": [
+            0.6960032284259796,
+            1.0959125757217407,
+            0.40575991570949554
+          ]
+        },
+        "L": {
+          "min": [
+            0.061997100710868835,
+            -0.04181259870529175,
+            -2.9802322387695312e-08
+          ],
+          "max": [
+            0.7580015659332275,
+            1.0228358507156372,
+            0.6149236559867859
+          ],
+          "size": [
+            0.6960044652223587,
+            1.064648449420929,
+            0.6149236857891083
+          ]
+        }
+      },
+      "sole_02": {
+        "R": {
+          "min": [
+            -0.7580006718635559,
+            -1.267014503479004,
+            -3.129243850708008e-07
+          ],
+          "max": [
+            -0.061997443437576294,
+            -0.17110192775726318,
+            0.4057596027851105
+          ],
+          "size": [
+            0.6960032284259796,
+            1.0959125757217407,
+            0.40575991570949554
+          ]
+        },
+        "L": {
+          "min": [
+            0.061997100710868835,
+            -0.04181259870529175,
+            -2.9802322387695312e-08
+          ],
+          "max": [
+            0.7580015659332275,
+            1.0228358507156372,
+            0.6149236559867859
+          ],
+          "size": [
+            0.6960044652223587,
+            1.064648449420929,
+            0.6149236857891083
+          ]
+        }
+      }
+    },
+    "R": {
+      "max_abs_delta": 0.0,
+      "pose": [
+        "Walk",
+        33.0
+      ]
+    },
+    "L": {
+      "max_abs_delta": 0.0,
+      "pose": [
+        "Walk",
+        33.0
+      ]
+    }
+  },
+  "rebuild_matches_saved_outsole_meshes": true
+}

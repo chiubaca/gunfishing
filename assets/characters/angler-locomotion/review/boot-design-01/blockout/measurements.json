@@ -1,0 +1,3138 @@
+{
+  "sha256": {
+    "angler-boot-flex-02.blend": "af7c9a4ed35d557237494e37bb67b33093421c575853cdf31c46d87a63186c43",
+    "angler-boot-flex-02.glb": "94d57a73c5e597dee32ab22df976cfecfbc8fc2e743a51e2f412dae5e13a2447",
+    "angler-boot-design-01.blend": "a469c3e6e3be3d60cf04f899bc93035641c660c39604da546b956be9cc19b0af"
+  },
+  "rebuild_matches_saved_boot_snapshots": true,
+  "unchanged_snapshots": [
+    "nonboot objects/meshes",
+    "armatures",
+    "actions",
+    "materials",
+    "packed textures",
+    "sockets",
+    "scene"
+  ],
+  "unchanged_evaluated": "upper rows 95+ and whole cuff are point-identical on both boots at every sample",
+  "geometry": {
+    "Boot upper \u2022 panelled last .R": {
+      "moved_foot_only_rows": 95,
+      "unchanged_weight_rows": 343
+    },
+    "Boot upper \u2022 panelled last .L": {
+      "moved_foot_only_rows": 95,
+      "unchanged_weight_rows": 343
+    },
+    "Boot Cuff .R": {
+      "all_mesh_data_exact": true
+    },
+    "Boot Cuff .L": {
+      "all_mesh_data_exact": true
+    }
+  },
+  "triangles": {
+    "R": {
+      "Boot upper \u2022 panelled last .R": 682,
+      "Sole \u2022 moulded arch notch .R": 592,
+      "Boot Cuff .R": 188,
+      "Boot blockout \u2022 faceted toe cap .R": 284,
+      "Boot blockout \u2022 instep strap .R": 376,
+      "Boot blockout \u2022 square buckle .R": 64,
+      "Boot blockout \u2022 heel loop .R": 60
+    },
+    "L": {
+      "Boot upper \u2022 panelled last .L": 682,
+      "Sole \u2022 moulded arch notch .L": 592,
+      "Boot Cuff .L": 188,
+      "Boot blockout \u2022 faceted toe cap .L": 284,
+      "Boot blockout \u2022 instep strap .L": 376,
+      "Boot blockout \u2022 square buckle .L": 64,
+      "Boot blockout \u2022 heel loop .L": 60
+    }
+  },
+  "bind": {
+    "control": {
+      "R": {
+        "boot": {
+          "min": [
+            -0.887999951839447,
+            -0.591999888420105,
+            0.003999990876764059
+          ],
+          "max": [
+            -0.17918935418128967,
+            0.4930000305175781,
+            0.7289998531341553
+          ],
+          "size": [
+            0.7088105976581573,
+            1.084999918937683,
+            0.7249998622573912
+          ]
+        },
+        "sole": {
+          "min": [
+            -0.887999951839447,
+            -0.591999888420105,
+            0.003999990876764059
+          ],
+          "max": [
+            -0.19199997186660767,
+            0.4930000305175781,
+            0.17899999022483826
+          ],
+          "size": [
+            0.6959999799728394,
+            1.084999918937683,
+            0.1749999993480742
+          ]
+        }
+      },
+      "L": {
+        "boot": {
+          "min": [
+            0.17918935418128967,
+            -0.591999888420105,
+            0.003999990876764059
+          ],
+          "max": [
+            0.887999951839447,
+            0.4930000305175781,
+            0.7289998531341553
+          ],
+          "size": [
+            0.7088105976581573,
+            1.084999918937683,
+            0.7249998622573912
+          ]
+        },
+        "sole": {
+          "min": [
+            0.19199997186660767,
+            -0.591999888420105,
+            0.003999990876764059
+          ],
+          "max": [
+            0.887999951839447,
+            0.4930000305175781,
+            0.17899999022483826
+          ],
+          "size": [
+            0.6959999799728394,
+            1.084999918937683,
+            0.1749999993480742
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "R": {
+        "boot": {
+          "min": [
+            -0.887999951839447,
+            -0.593859076499939,
+            0.003999990876764059
+          ],
+          "max": [
+            -0.17918935418128967,
+            0.4930000305175781,
+            0.7289998531341553
+          ],
+          "size": [
+            0.7088105976581573,
+            1.086859107017517,
+            0.7249998622573912
+          ]
+        },
+        "sole": {
+          "min": [
+            -0.887999951839447,
+            -0.591999888420105,
+            0.003999990876764059
+          ],
+          "max": [
+            -0.19199997186660767,
+            0.4930000305175781,
+            0.20499996840953827
+          ],
+          "size": [
+            0.6959999799728394,
+            1.084999918937683,
+            0.2009999775327742
+          ]
+        }
+      },
+      "L": {
+        "boot": {
+          "min": [
+            0.17918935418128967,
+            -0.593859076499939,
+            0.003999990876764059
+          ],
+          "max": [
+            0.887999951839447,
+            0.4930000305175781,
+            0.7289998531341553
+          ],
+          "size": [
+            0.7088105976581573,
+            1.086859107017517,
+            0.7249998622573912
+          ]
+        },
+        "sole": {
+          "min": [
+            0.19199997186660767,
+            -0.591999888420105,
+            0.003999990876764059
+          ],
+          "max": [
+            0.887999951839447,
+            0.4930000305175781,
+            0.20499996840953827
+          ],
+          "size": [
+            0.6959999799728394,
+            1.084999918937683,
+            0.2009999775327742
+          ]
+        }
+      }
+    }
+  },
+  "stance_Walk_18": {
+    "control": {
+      "R": {
+        "boot": {
+          "min": [
+            -0.7580006718635559,
+            -1.267014503479004,
+            -3.129243850708008e-07
+          ],
+          "max": [
+            -0.05768243968486786,
+            -0.12355124950408936,
+            0.816787838935852
+          ],
+          "size": [
+            0.700318232178688,
+            1.1434632539749146,
+            0.8167881518602371
+          ]
+        },
+        "sole": {
+          "min": [
+            -0.7580006718635559,
+            -1.267014503479004,
+            -3.129243850708008e-07
+          ],
+          "max": [
+            -0.061997413635253906,
+            -0.1761571168899536,
+            0.380255788564682
+          ],
+          "size": [
+            0.696003258228302,
+            1.0908573865890503,
+            0.3802561014890671
+          ]
+        },
+        "retained_control_contact_count": 28
+      },
+      "L": {
+        "boot": {
+          "min": [
+            0.056876882910728455,
+            -0.03947848081588745,
+            -2.9802322387695312e-08
+          ],
+          "max": [
+            0.7580015063285828,
+            1.0228358507156372,
+            1.092212200164795
+          ],
+          "size": [
+            0.7011246234178543,
+            1.0623143315315247,
+            1.0922122299671173
+          ]
+        },
+        "sole": {
+          "min": [
+            0.06199707090854645,
+            -0.03137129545211792,
+            -2.9802322387695312e-08
+          ],
+          "max": [
+            0.7580015063285828,
+            1.0228358507156372,
+            0.5911123156547546
+          ],
+          "size": [
+            0.6960044354200363,
+            1.0542071461677551,
+            0.591112345457077
+          ]
+        },
+        "retained_control_contact_count": 28
+      }
+    },
+    "candidate": {
+      "R": {
+        "boot": {
+          "min": [
+            -0.7580006718635559,
+            -1.267014503479004,
+            -3.129243850708008e-07
+          ],
+          "max": [
+            -0.05768243968486786,
+            -0.08619174361228943,
+            0.816787838935852
+          ],
+          "size": [
+            0.700318232178688,
+            1.1808227598667145,
+            0.8167881518602371
+          ]
+        },
+        "sole": {
+          "min": [
+            -0.7580006718635559,
+            -1.267014503479004,
+            -3.129243850708008e-07
+          ],
+          "max": [
+            -0.061997443437576294,
+            -0.17110192775726318,
+            0.4057596027851105
+          ],
+          "size": [
+            0.6960032284259796,
+            1.0959125757217407,
+            0.40575991570949554
+          ]
+        },
+        "retained_control_contact_count": 28
+      },
+      "L": {
+        "boot": {
+          "min": [
+            0.056876882910728455,
+            -0.09853184223175049,
+            -2.9802322387695312e-08
+          ],
+          "max": [
+            0.7580015659332275,
+            1.0228358507156372,
+            1.1221777200698853
+          ],
+          "size": [
+            0.7011246830224991,
+            1.1213676929473877,
+            1.1221777498722076
+          ]
+        },
+        "sole": {
+          "min": [
+            0.061997100710868835,
+            -0.04181259870529175,
+            -2.9802322387695312e-08
+          ],
+          "max": [
+            0.7580015659332275,
+            1.0228358507156372,
+            0.6149236559867859
+          ],
+          "size": [
+            0.6960044652223587,
+            1.064648449420929,
+            0.6149236857891083
+          ]
+        },
+        "retained_control_contact_count": 28
+      }
+    }
+  },
+  "sample_count": 243,
+  "sample_schedule": "Walk f1\u201333, Run f1\u201317, Sprint f1\u201313, step 0.25 frame at 24 fps",
+  "contact_samples": {
+    "R": {
+      "min_retained_sole_witnesses": 28,
+      "max_sole_min_z_change": [
+        0.0,
+        null
+      ],
+      "max_boot_min_z_lowering": [
+        0.0,
+        null
+      ]
+    },
+    "L": {
+      "min_retained_sole_witnesses": 28,
+      "max_sole_min_z_change": [
+        0.0,
+        null
+      ],
+      "max_boot_min_z_lowering": [
+        0.0,
+        null
+      ]
+    }
+  },
+  "accessory_leg_sock_shorts_triangle_overlap": {
+    "Boot blockout \u2022 heel loop .R": [
+      [
+        "Walk",
+        4.0,
+        {
+          "Denim \u2022 joined seat and inseam": 12
+        }
+      ],
+      [
+        "Walk",
+        4.25,
+        {
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ],
+      [
+        "Walk",
+        4.5,
+        {
+          "Denim \u2022 joined seat and inseam": 24
+        }
+      ],
+      [
+        "Walk",
+        4.75,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Walk",
+        5.0,
+        {
+          "Denim \u2022 joined seat and inseam": 31
+        }
+      ],
+      [
+        "Walk",
+        5.25,
+        {
+          "Denim \u2022 joined seat and inseam": 33
+        }
+      ],
+      [
+        "Walk",
+        5.5,
+        {
+          "Denim \u2022 joined seat and inseam": 33
+        }
+      ],
+      [
+        "Walk",
+        5.75,
+        {
+          "Denim \u2022 joined seat and inseam": 35
+        }
+      ],
+      [
+        "Walk",
+        6.0,
+        {
+          "Denim \u2022 joined seat and inseam": 35
+        }
+      ],
+      [
+        "Walk",
+        6.25,
+        {
+          "Denim \u2022 joined seat and inseam": 37
+        }
+      ],
+      [
+        "Walk",
+        6.5,
+        {
+          "Denim \u2022 joined seat and inseam": 37
+        }
+      ],
+      [
+        "Walk",
+        6.75,
+        {
+          "Denim \u2022 joined seat and inseam": 39
+        }
+      ],
+      [
+        "Walk",
+        7.0,
+        {
+          "Denim \u2022 joined seat and inseam": 39
+        }
+      ],
+      [
+        "Walk",
+        7.25,
+        {
+          "Denim \u2022 joined seat and inseam": 39
+        }
+      ],
+      [
+        "Walk",
+        7.5,
+        {
+          "Denim \u2022 joined seat and inseam": 39
+        }
+      ],
+      [
+        "Walk",
+        7.75,
+        {
+          "Denim \u2022 joined seat and inseam": 39
+        }
+      ],
+      [
+        "Walk",
+        8.0,
+        {
+          "Denim \u2022 joined seat and inseam": 39
+        }
+      ],
+      [
+        "Walk",
+        8.25,
+        {
+          "Denim \u2022 joined seat and inseam": 35
+        }
+      ],
+      [
+        "Walk",
+        8.5,
+        {
+          "Denim \u2022 joined seat and inseam": 37
+        }
+      ],
+      [
+        "Walk",
+        8.75,
+        {
+          "Denim \u2022 joined seat and inseam": 37
+        }
+      ],
+      [
+        "Walk",
+        9.0,
+        {
+          "Denim \u2022 joined seat and inseam": 33
+        }
+      ],
+      [
+        "Walk",
+        9.25,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Walk",
+        9.5,
+        {
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ],
+      [
+        "Walk",
+        9.75,
+        {
+          "Denim \u2022 joined seat and inseam": 12
+        }
+      ],
+      [
+        "Run",
+        4.25,
+        {
+          "Denim \u2022 joined seat and inseam": 36
+        }
+      ],
+      [
+        "Run",
+        4.5,
+        {
+          "Denim \u2022 joined seat and inseam": 48
+        }
+      ],
+      [
+        "Run",
+        4.75,
+        {
+          "Denim \u2022 joined seat and inseam": 33
+        }
+      ],
+      [
+        "Run",
+        5.0,
+        {
+          "Denim \u2022 joined seat and inseam": 9
+        }
+      ],
+      [
+        "Run",
+        5.25,
+        {
+          "Denim \u2022 joined seat and inseam": 15
+        }
+      ],
+      [
+        "Run",
+        5.5,
+        {
+          "Denim \u2022 joined seat and inseam": 19
+        }
+      ],
+      [
+        "Run",
+        5.75,
+        {
+          "Denim \u2022 joined seat and inseam": 31
+        }
+      ],
+      [
+        "Run",
+        6.0,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Run",
+        11.75,
+        {
+          "Denim \u2022 joined seat and inseam": 16
+        }
+      ],
+      [
+        "Run",
+        12.0,
+        {
+          "Denim \u2022 joined seat and inseam": 24
+        }
+      ],
+      [
+        "Run",
+        12.25,
+        {
+          "Denim \u2022 joined seat and inseam": 34
+        }
+      ],
+      [
+        "Run",
+        12.5,
+        {
+          "Denim \u2022 joined seat and inseam": 36
+        }
+      ],
+      [
+        "Run",
+        12.75,
+        {
+          "Denim \u2022 joined seat and inseam": 43
+        }
+      ],
+      [
+        "Run",
+        13.0,
+        {
+          "Denim \u2022 joined seat and inseam": 41
+        }
+      ],
+      [
+        "Run",
+        13.25,
+        {
+          "Denim \u2022 joined seat and inseam": 37
+        }
+      ],
+      [
+        "Run",
+        13.5,
+        {
+          "Denim \u2022 joined seat and inseam": 27
+        }
+      ],
+      [
+        "Run",
+        13.75,
+        {
+          "Denim \u2022 joined seat and inseam": 27
+        }
+      ],
+      [
+        "Run",
+        14.0,
+        {
+          "Denim \u2022 joined seat and inseam": 31
+        }
+      ],
+      [
+        "Run",
+        14.25,
+        {
+          "Denim \u2022 joined seat and inseam": 41
+        }
+      ],
+      [
+        "Run",
+        14.5,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Run",
+        14.75,
+        {
+          "Denim \u2022 joined seat and inseam": 12
+        }
+      ],
+      [
+        "Sprint",
+        3.5,
+        {
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ],
+      [
+        "Sprint",
+        3.75,
+        {
+          "Denim \u2022 joined seat and inseam": 49
+        }
+      ],
+      [
+        "Sprint",
+        4.0,
+        {
+          "Denim \u2022 joined seat and inseam": 46
+        }
+      ],
+      [
+        "Sprint",
+        4.25,
+        {
+          "Denim \u2022 joined seat and inseam": 56
+        }
+      ],
+      [
+        "Sprint",
+        4.5,
+        {
+          "Denim \u2022 joined seat and inseam": 17
+        }
+      ],
+      [
+        "Sprint",
+        4.75,
+        {
+          "Denim \u2022 joined seat and inseam": 39
+        }
+      ],
+      [
+        "Sprint",
+        5.0,
+        {
+          "Denim \u2022 joined seat and inseam": 32
+        }
+      ],
+      [
+        "Sprint",
+        9.0,
+        {
+          "Denim \u2022 joined seat and inseam": 28
+        }
+      ],
+      [
+        "Sprint",
+        9.25,
+        {
+          "Denim \u2022 joined seat and inseam": 38
+        }
+      ],
+      [
+        "Sprint",
+        9.5,
+        {
+          "Denim \u2022 joined seat and inseam": 41
+        }
+      ],
+      [
+        "Sprint",
+        9.75,
+        {
+          "Denim \u2022 joined seat and inseam": 29
+        }
+      ],
+      [
+        "Sprint",
+        10.0,
+        {
+          "Denim \u2022 joined seat and inseam": 29
+        }
+      ],
+      [
+        "Sprint",
+        10.25,
+        {
+          "Denim \u2022 joined seat and inseam": 31
+        }
+      ],
+      [
+        "Sprint",
+        10.5,
+        {
+          "Denim \u2022 joined seat and inseam": 41
+        }
+      ],
+      [
+        "Sprint",
+        10.75,
+        {
+          "Denim \u2022 joined seat and inseam": 37
+        }
+      ],
+      [
+        "Sprint",
+        11.0,
+        {
+          "Denim \u2022 joined seat and inseam": 24
+        }
+      ]
+    ],
+    "Boot blockout \u2022 square buckle .R": [
+      [
+        "Walk",
+        5.5,
+        {
+          "Sock \u2022 short cream rib": 8
+        }
+      ],
+      [
+        "Walk",
+        5.75,
+        {
+          "Sock \u2022 short cream rib": 14
+        }
+      ],
+      [
+        "Walk",
+        6.0,
+        {
+          "Sock \u2022 short cream rib": 14
+        }
+      ],
+      [
+        "Walk",
+        6.25,
+        {
+          "Sock \u2022 short cream rib": 16
+        }
+      ],
+      [
+        "Walk",
+        6.5,
+        {
+          "Sock \u2022 short cream rib": 16
+        }
+      ],
+      [
+        "Walk",
+        6.75,
+        {
+          "Sock \u2022 short cream rib": 14
+        }
+      ],
+      [
+        "Walk",
+        7.0,
+        {
+          "Sock \u2022 short cream rib": 10
+        }
+      ],
+      [
+        "Run",
+        1.25,
+        {
+          "Sock \u2022 short cream rib": 14
+        }
+      ],
+      [
+        "Run",
+        1.5,
+        {
+          "Sock \u2022 short cream rib": 18
+        }
+      ],
+      [
+        "Run",
+        1.75,
+        {
+          "Leg \u2022 knee flex rings": 14,
+          "Sock \u2022 short cream rib": 22
+        }
+      ],
+      [
+        "Run",
+        2.0,
+        {
+          "Leg \u2022 knee flex rings": 18,
+          "Sock \u2022 short cream rib": 20
+        }
+      ],
+      [
+        "Run",
+        2.25,
+        {
+          "Leg \u2022 knee flex rings": 24,
+          "Sock \u2022 short cream rib": 22
+        }
+      ],
+      [
+        "Run",
+        2.5,
+        {
+          "Leg \u2022 knee flex rings": 22,
+          "Sock \u2022 short cream rib": 18,
+          "Turned cream cuff": 20
+        }
+      ],
+      [
+        "Run",
+        2.75,
+        {
+          "Leg \u2022 knee flex rings": 14,
+          "Sock \u2022 short cream rib": 22,
+          "Turned cream cuff": 22
+        }
+      ],
+      [
+        "Run",
+        3.0,
+        {
+          "Leg \u2022 knee flex rings": 14,
+          "Sock \u2022 short cream rib": 24,
+          "Turned cream cuff": 24,
+          "Denim \u2022 joined seat and inseam": 8
+        }
+      ],
+      [
+        "Run",
+        3.25,
+        {
+          "Leg \u2022 knee flex rings": 20,
+          "Sock \u2022 short cream rib": 20,
+          "Turned cream cuff": 24,
+          "Denim \u2022 joined seat and inseam": 28
+        }
+      ],
+      [
+        "Run",
+        3.5,
+        {
+          "Leg \u2022 knee flex rings": 24,
+          "Sock \u2022 short cream rib": 20,
+          "Turned cream cuff": 24,
+          "Denim \u2022 joined seat and inseam": 20
+        }
+      ],
+      [
+        "Run",
+        3.75,
+        {
+          "Leg \u2022 knee flex rings": 20,
+          "Sock \u2022 short cream rib": 24,
+          "Turned cream cuff": 22,
+          "Denim \u2022 joined seat and inseam": 20
+        }
+      ],
+      [
+        "Run",
+        4.0,
+        {
+          "Leg \u2022 knee flex rings": 24,
+          "Sock \u2022 short cream rib": 26,
+          "Turned cream cuff": 28,
+          "Denim \u2022 joined seat and inseam": 24
+        }
+      ],
+      [
+        "Run",
+        4.25,
+        {
+          "Sock \u2022 short cream rib": 18,
+          "Turned cream cuff": 24,
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Sprint",
+        1.0,
+        {
+          "Sock \u2022 short cream rib": 8
+        }
+      ],
+      [
+        "Sprint",
+        2.5,
+        {
+          "Denim \u2022 joined seat and inseam": 20
+        }
+      ],
+      [
+        "Sprint",
+        2.75,
+        {
+          "Denim \u2022 joined seat and inseam": 28
+        }
+      ],
+      [
+        "Sprint",
+        3.0,
+        {
+          "Denim \u2022 joined seat and inseam": 28
+        }
+      ],
+      [
+        "Sprint",
+        13.0,
+        {
+          "Sock \u2022 short cream rib": 8
+        }
+      ]
+    ],
+    "Boot blockout \u2022 square buckle .L": [
+      [
+        "Walk",
+        21.5,
+        {
+          "Sock \u2022 short cream rib.001": 6
+        }
+      ],
+      [
+        "Walk",
+        21.75,
+        {
+          "Sock \u2022 short cream rib.001": 18
+        }
+      ],
+      [
+        "Walk",
+        22.0,
+        {
+          "Sock \u2022 short cream rib.001": 18
+        }
+      ],
+      [
+        "Walk",
+        22.25,
+        {
+          "Sock \u2022 short cream rib.001": 18
+        }
+      ],
+      [
+        "Walk",
+        22.5,
+        {
+          "Sock \u2022 short cream rib.001": 20
+        }
+      ],
+      [
+        "Walk",
+        22.75,
+        {
+          "Leg \u2022 knee flex rings.001": 6,
+          "Sock \u2022 short cream rib.001": 22
+        }
+      ],
+      [
+        "Walk",
+        23.0,
+        {
+          "Leg \u2022 knee flex rings.001": 6,
+          "Sock \u2022 short cream rib.001": 24
+        }
+      ],
+      [
+        "Walk",
+        23.25,
+        {
+          "Sock \u2022 short cream rib.001": 24
+        }
+      ],
+      [
+        "Walk",
+        23.5,
+        {
+          "Sock \u2022 short cream rib.001": 20
+        }
+      ],
+      [
+        "Walk",
+        23.75,
+        {
+          "Sock \u2022 short cream rib.001": 18
+        }
+      ],
+      [
+        "Walk",
+        24.0,
+        {
+          "Sock \u2022 short cream rib.001": 12
+        }
+      ],
+      [
+        "Walk",
+        24.25,
+        {
+          "Sock \u2022 short cream rib.001": 6
+        }
+      ],
+      [
+        "Run",
+        9.5,
+        {
+          "Sock \u2022 short cream rib.001": 18
+        }
+      ],
+      [
+        "Run",
+        9.75,
+        {
+          "Sock \u2022 short cream rib.001": 22
+        }
+      ],
+      [
+        "Run",
+        10.0,
+        {
+          "Leg \u2022 knee flex rings.001": 14,
+          "Sock \u2022 short cream rib.001": 24
+        }
+      ],
+      [
+        "Run",
+        10.25,
+        {
+          "Leg \u2022 knee flex rings.001": 16,
+          "Sock \u2022 short cream rib.001": 20
+        }
+      ],
+      [
+        "Run",
+        10.5,
+        {
+          "Leg \u2022 knee flex rings.001": 16,
+          "Sock \u2022 short cream rib.001": 22,
+          "Turned cream cuff.001": 16
+        }
+      ],
+      [
+        "Run",
+        10.75,
+        {
+          "Leg \u2022 knee flex rings.001": 12,
+          "Sock \u2022 short cream rib.001": 26,
+          "Turned cream cuff.001": 16
+        }
+      ],
+      [
+        "Run",
+        11.0,
+        {
+          "Leg \u2022 knee flex rings.001": 10,
+          "Sock \u2022 short cream rib.001": 26,
+          "Turned cream cuff.001": 22,
+          "Denim \u2022 joined seat and inseam": 4
+        }
+      ],
+      [
+        "Run",
+        11.25,
+        {
+          "Leg \u2022 knee flex rings.001": 20,
+          "Sock \u2022 short cream rib.001": 24,
+          "Turned cream cuff.001": 24,
+          "Denim \u2022 joined seat and inseam": 24
+        }
+      ],
+      [
+        "Run",
+        11.5,
+        {
+          "Leg \u2022 knee flex rings.001": 26,
+          "Sock \u2022 short cream rib.001": 20,
+          "Turned cream cuff.001": 30,
+          "Denim \u2022 joined seat and inseam": 28
+        }
+      ],
+      [
+        "Run",
+        11.75,
+        {
+          "Leg \u2022 knee flex rings.001": 22,
+          "Sock \u2022 short cream rib.001": 28,
+          "Turned cream cuff.001": 30,
+          "Denim \u2022 joined seat and inseam": 20
+        }
+      ],
+      [
+        "Run",
+        12.0,
+        {
+          "Leg \u2022 knee flex rings.001": 22,
+          "Sock \u2022 short cream rib.001": 22,
+          "Turned cream cuff.001": 22,
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ],
+      [
+        "Run",
+        12.25,
+        {
+          "Sock \u2022 short cream rib.001": 8,
+          "Turned cream cuff.001": 28,
+          "Denim \u2022 joined seat and inseam": 18
+        }
+      ],
+      [
+        "Sprint",
+        8.5,
+        {
+          "Denim \u2022 joined seat and inseam": 8
+        }
+      ],
+      [
+        "Sprint",
+        8.75,
+        {
+          "Denim \u2022 joined seat and inseam": 26
+        }
+      ],
+      [
+        "Sprint",
+        9.0,
+        {
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ]
+    ],
+    "Boot blockout \u2022 heel loop .L": [
+      [
+        "Walk",
+        21.75,
+        {
+          "Denim \u2022 joined seat and inseam": 8
+        }
+      ],
+      [
+        "Walk",
+        22.0,
+        {
+          "Denim \u2022 joined seat and inseam": 12
+        }
+      ],
+      [
+        "Walk",
+        22.25,
+        {
+          "Denim \u2022 joined seat and inseam": 20
+        }
+      ],
+      [
+        "Walk",
+        22.5,
+        {
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ],
+      [
+        "Walk",
+        22.75,
+        {
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ],
+      [
+        "Walk",
+        23.0,
+        {
+          "Denim \u2022 joined seat and inseam": 25
+        }
+      ],
+      [
+        "Walk",
+        23.25,
+        {
+          "Denim \u2022 joined seat and inseam": 27
+        }
+      ],
+      [
+        "Walk",
+        23.5,
+        {
+          "Denim \u2022 joined seat and inseam": 29
+        }
+      ],
+      [
+        "Walk",
+        23.75,
+        {
+          "Denim \u2022 joined seat and inseam": 33
+        }
+      ],
+      [
+        "Walk",
+        24.0,
+        {
+          "Denim \u2022 joined seat and inseam": 35
+        }
+      ],
+      [
+        "Walk",
+        24.25,
+        {
+          "Denim \u2022 joined seat and inseam": 35
+        }
+      ],
+      [
+        "Walk",
+        24.5,
+        {
+          "Denim \u2022 joined seat and inseam": 33
+        }
+      ],
+      [
+        "Walk",
+        24.75,
+        {
+          "Denim \u2022 joined seat and inseam": 31
+        }
+      ],
+      [
+        "Walk",
+        25.0,
+        {
+          "Denim \u2022 joined seat and inseam": 31
+        }
+      ],
+      [
+        "Walk",
+        25.25,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Walk",
+        25.5,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Walk",
+        25.75,
+        {
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ],
+      [
+        "Walk",
+        26.0,
+        {
+          "Denim \u2022 joined seat and inseam": 14
+        }
+      ],
+      [
+        "Walk",
+        26.25,
+        {
+          "Denim \u2022 joined seat and inseam": 6
+        }
+      ],
+      [
+        "Run",
+        3.75,
+        {
+          "Denim \u2022 joined seat and inseam": 16
+        }
+      ],
+      [
+        "Run",
+        4.0,
+        {
+          "Denim \u2022 joined seat and inseam": 24
+        }
+      ],
+      [
+        "Run",
+        4.25,
+        {
+          "Denim \u2022 joined seat and inseam": 34
+        }
+      ],
+      [
+        "Run",
+        4.5,
+        {
+          "Denim \u2022 joined seat and inseam": 36
+        }
+      ],
+      [
+        "Run",
+        4.75,
+        {
+          "Denim \u2022 joined seat and inseam": 43
+        }
+      ],
+      [
+        "Run",
+        5.0,
+        {
+          "Denim \u2022 joined seat and inseam": 41
+        }
+      ],
+      [
+        "Run",
+        5.25,
+        {
+          "Denim \u2022 joined seat and inseam": 37
+        }
+      ],
+      [
+        "Run",
+        5.5,
+        {
+          "Denim \u2022 joined seat and inseam": 27
+        }
+      ],
+      [
+        "Run",
+        5.75,
+        {
+          "Denim \u2022 joined seat and inseam": 27
+        }
+      ],
+      [
+        "Run",
+        6.0,
+        {
+          "Denim \u2022 joined seat and inseam": 31
+        }
+      ],
+      [
+        "Run",
+        6.25,
+        {
+          "Denim \u2022 joined seat and inseam": 41
+        }
+      ],
+      [
+        "Run",
+        6.5,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Run",
+        6.75,
+        {
+          "Denim \u2022 joined seat and inseam": 12
+        }
+      ],
+      [
+        "Run",
+        12.25,
+        {
+          "Denim \u2022 joined seat and inseam": 36
+        }
+      ],
+      [
+        "Run",
+        12.5,
+        {
+          "Denim \u2022 joined seat and inseam": 48
+        }
+      ],
+      [
+        "Run",
+        12.75,
+        {
+          "Denim \u2022 joined seat and inseam": 33
+        }
+      ],
+      [
+        "Run",
+        13.0,
+        {
+          "Denim \u2022 joined seat and inseam": 9
+        }
+      ],
+      [
+        "Run",
+        13.25,
+        {
+          "Denim \u2022 joined seat and inseam": 15
+        }
+      ],
+      [
+        "Run",
+        13.5,
+        {
+          "Denim \u2022 joined seat and inseam": 19
+        }
+      ],
+      [
+        "Run",
+        13.75,
+        {
+          "Denim \u2022 joined seat and inseam": 31
+        }
+      ],
+      [
+        "Run",
+        14.0,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Sprint",
+        3.0,
+        {
+          "Denim \u2022 joined seat and inseam": 28
+        }
+      ],
+      [
+        "Sprint",
+        3.25,
+        {
+          "Denim \u2022 joined seat and inseam": 38
+        }
+      ],
+      [
+        "Sprint",
+        3.5,
+        {
+          "Denim \u2022 joined seat and inseam": 41
+        }
+      ],
+      [
+        "Sprint",
+        3.75,
+        {
+          "Denim \u2022 joined seat and inseam": 29
+        }
+      ],
+      [
+        "Sprint",
+        4.0,
+        {
+          "Denim \u2022 joined seat and inseam": 29
+        }
+      ],
+      [
+        "Sprint",
+        4.25,
+        {
+          "Denim \u2022 joined seat and inseam": 29
+        }
+      ],
+      [
+        "Sprint",
+        4.5,
+        {
+          "Denim \u2022 joined seat and inseam": 41
+        }
+      ],
+      [
+        "Sprint",
+        4.75,
+        {
+          "Denim \u2022 joined seat and inseam": 37
+        }
+      ],
+      [
+        "Sprint",
+        5.0,
+        {
+          "Denim \u2022 joined seat and inseam": 24
+        }
+      ],
+      [
+        "Sprint",
+        9.5,
+        {
+          "Denim \u2022 joined seat and inseam": 22
+        }
+      ],
+      [
+        "Sprint",
+        9.75,
+        {
+          "Denim \u2022 joined seat and inseam": 43
+        }
+      ],
+      [
+        "Sprint",
+        10.0,
+        {
+          "Denim \u2022 joined seat and inseam": 42
+        }
+      ],
+      [
+        "Sprint",
+        10.25,
+        {
+          "Denim \u2022 joined seat and inseam": 58
+        }
+      ],
+      [
+        "Sprint",
+        10.5,
+        {
+          "Denim \u2022 joined seat and inseam": 17
+        }
+      ],
+      [
+        "Sprint",
+        10.75,
+        {
+          "Denim \u2022 joined seat and inseam": 39
+        }
+      ],
+      [
+        "Sprint",
+        11.0,
+        {
+          "Denim \u2022 joined seat and inseam": 32
+        }
+      ]
+    ],
+    "Boot blockout \u2022 instep strap .L": [
+      [
+        "Walk",
+        22.0,
+        {
+          "Sock \u2022 short cream rib.001": 8
+        }
+      ],
+      [
+        "Walk",
+        22.25,
+        {
+          "Sock \u2022 short cream rib.001": 14
+        }
+      ],
+      [
+        "Walk",
+        22.5,
+        {
+          "Sock \u2022 short cream rib.001": 26
+        }
+      ],
+      [
+        "Walk",
+        22.75,
+        {
+          "Sock \u2022 short cream rib.001": 26
+        }
+      ],
+      [
+        "Walk",
+        23.0,
+        {
+          "Sock \u2022 short cream rib.001": 28
+        }
+      ],
+      [
+        "Walk",
+        23.25,
+        {
+          "Sock \u2022 short cream rib.001": 34
+        }
+      ],
+      [
+        "Walk",
+        23.5,
+        {
+          "Sock \u2022 short cream rib.001": 32
+        }
+      ],
+      [
+        "Walk",
+        23.75,
+        {
+          "Sock \u2022 short cream rib.001": 24
+        }
+      ],
+      [
+        "Walk",
+        24.0,
+        {
+          "Sock \u2022 short cream rib.001": 18
+        }
+      ],
+      [
+        "Walk",
+        24.25,
+        {
+          "Sock \u2022 short cream rib.001": 14
+        }
+      ],
+      [
+        "Run",
+        10.0,
+        {
+          "Sock \u2022 short cream rib.001": 12
+        }
+      ],
+      [
+        "Run",
+        10.25,
+        {
+          "Sock \u2022 short cream rib.001": 8
+        }
+      ],
+      [
+        "Run",
+        11.25,
+        {
+          "Turned cream cuff.001": 14
+        }
+      ],
+      [
+        "Run",
+        11.5,
+        {
+          "Sock \u2022 short cream rib.001": 26,
+          "Turned cream cuff.001": 54,
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ],
+      [
+        "Run",
+        11.75,
+        {
+          "Leg \u2022 knee flex rings.001": 18,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 84,
+          "Denim \u2022 joined seat and inseam": 58
+        }
+      ],
+      [
+        "Run",
+        12.0,
+        {
+          "Sock \u2022 short cream rib.001": 32,
+          "Turned cream cuff.001": 94,
+          "Denim \u2022 joined seat and inseam": 52
+        }
+      ],
+      [
+        "Run",
+        12.25,
+        {
+          "Turned cream cuff.001": 40
+        }
+      ],
+      [
+        "Sprint",
+        8.25,
+        {
+          "Denim \u2022 joined seat and inseam": 42
+        }
+      ],
+      [
+        "Sprint",
+        8.5,
+        {
+          "Denim \u2022 joined seat and inseam": 38
+        }
+      ],
+      [
+        "Sprint",
+        8.75,
+        {
+          "Denim \u2022 joined seat and inseam": 48
+        }
+      ],
+      [
+        "Sprint",
+        9.0,
+        {
+          "Denim \u2022 joined seat and inseam": 48
+        }
+      ],
+      [
+        "Sprint",
+        9.25,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ]
+    ],
+    "Boot blockout \u2022 instep strap .R": [
+      [
+        "Run",
+        2.0,
+        {
+          "Sock \u2022 short cream rib": 12
+        }
+      ],
+      [
+        "Run",
+        2.25,
+        {
+          "Sock \u2022 short cream rib": 16
+        }
+      ],
+      [
+        "Run",
+        3.25,
+        {
+          "Turned cream cuff": 20
+        }
+      ],
+      [
+        "Run",
+        3.5,
+        {
+          "Sock \u2022 short cream rib": 26,
+          "Turned cream cuff": 58,
+          "Denim \u2022 joined seat and inseam": 26
+        }
+      ],
+      [
+        "Run",
+        3.75,
+        {
+          "Leg \u2022 knee flex rings": 18,
+          "Sock \u2022 short cream rib": 36,
+          "Turned cream cuff": 84,
+          "Denim \u2022 joined seat and inseam": 52
+        }
+      ],
+      [
+        "Run",
+        4.0,
+        {
+          "Sock \u2022 short cream rib": 32,
+          "Turned cream cuff": 90,
+          "Denim \u2022 joined seat and inseam": 52
+        }
+      ],
+      [
+        "Run",
+        4.25,
+        {
+          "Turned cream cuff": 40
+        }
+      ],
+      [
+        "Sprint",
+        2.25,
+        {
+          "Denim \u2022 joined seat and inseam": 48
+        }
+      ],
+      [
+        "Sprint",
+        2.5,
+        {
+          "Denim \u2022 joined seat and inseam": 38
+        }
+      ],
+      [
+        "Sprint",
+        2.75,
+        {
+          "Denim \u2022 joined seat and inseam": 48
+        }
+      ],
+      [
+        "Sprint",
+        3.0,
+        {
+          "Denim \u2022 joined seat and inseam": 48
+        }
+      ],
+      [
+        "Sprint",
+        3.25,
+        {
+          "Denim \u2022 joined seat and inseam": 30
+        }
+      ]
+    ],
+    "Boot blockout \u2022 faceted toe cap .R": [
+      [
+        "Run",
+        3.75,
+        {
+          "Turned cream cuff": 14
+        }
+      ],
+      [
+        "Run",
+        4.0,
+        {
+          "Turned cream cuff": 16
+        }
+      ]
+    ],
+    "Boot blockout \u2022 faceted toe cap .L": [
+      [
+        "Run",
+        11.75,
+        {
+          "Turned cream cuff.001": 14
+        }
+      ],
+      [
+        "Run",
+        12.0,
+        {
+          "Turned cream cuff.001": 16
+        }
+      ]
+    ]
+  },
+  "primary_leg_sock_shorts_triangle_overlap": {
+    "control": {
+      "Run 2.5 R": {
+        "Boot upper \u2022 panelled last .R": {},
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 32,
+          "Denim \u2022 joined seat and inseam": 58
+        }
+      },
+      "Run 3 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Denim \u2022 joined seat and inseam": 28
+        },
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 26,
+          "Denim \u2022 joined seat and inseam": 62
+        }
+      },
+      "Run 3.5 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Sock \u2022 short cream rib": 16,
+          "Turned cream cuff": 30,
+          "Denim \u2022 joined seat and inseam": 58
+        },
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 26,
+          "Denim \u2022 joined seat and inseam": 74
+        }
+      },
+      "Run 4 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Sock \u2022 short cream rib": 18,
+          "Turned cream cuff": 46,
+          "Denim \u2022 joined seat and inseam": 104
+        },
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 32,
+          "Denim \u2022 joined seat and inseam": 86
+        }
+      },
+      "Run 10.5 L": {
+        "Boot upper \u2022 panelled last .L": {},
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 34,
+          "Denim \u2022 joined seat and inseam": 56
+        }
+      },
+      "Run 11 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Denim \u2022 joined seat and inseam": 28
+        },
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 26,
+          "Denim \u2022 joined seat and inseam": 66
+        }
+      },
+      "Run 11.5 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Sock \u2022 short cream rib.001": 19,
+          "Turned cream cuff.001": 32,
+          "Denim \u2022 joined seat and inseam": 62
+        },
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 26,
+          "Denim \u2022 joined seat and inseam": 76
+        }
+      },
+      "Run 12 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Sock \u2022 short cream rib.001": 21,
+          "Turned cream cuff.001": 46,
+          "Denim \u2022 joined seat and inseam": 108
+        },
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 34,
+          "Denim \u2022 joined seat and inseam": 88
+        }
+      },
+      "Sprint 3.5 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Denim \u2022 joined seat and inseam": 108
+        },
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 33,
+          "Denim \u2022 joined seat and inseam": 116
+        }
+      },
+      "Sprint 4 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Denim \u2022 joined seat and inseam": 138
+        },
+        "Sole \u2022 moulded arch notch .R": {
+          "Denim \u2022 joined seat and inseam": 38
+        },
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 37,
+          "Denim \u2022 joined seat and inseam": 126
+        }
+      },
+      "Sprint 4.25 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Denim \u2022 joined seat and inseam": 66
+        },
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 33,
+          "Denim \u2022 joined seat and inseam": 98
+        }
+      },
+      "Sprint 4.5 R": {
+        "Boot upper \u2022 panelled last .R": {},
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 36,
+          "Denim \u2022 joined seat and inseam": 58
+        }
+      },
+      "Sprint 9.5 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Denim \u2022 joined seat and inseam": 102
+        },
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 32,
+          "Denim \u2022 joined seat and inseam": 128
+        }
+      },
+      "Sprint 10 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Denim \u2022 joined seat and inseam": 134
+        },
+        "Sole \u2022 moulded arch notch .L": {
+          "Denim \u2022 joined seat and inseam": 37
+        },
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 44,
+          "Denim \u2022 joined seat and inseam": 124
+        }
+      },
+      "Sprint 10.25 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Denim \u2022 joined seat and inseam": 65
+        },
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 34,
+          "Denim \u2022 joined seat and inseam": 96
+        }
+      },
+      "Sprint 10.5 L": {
+        "Boot upper \u2022 panelled last .L": {},
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 40,
+          "Denim \u2022 joined seat and inseam": 58
+        }
+      }
+    },
+    "candidate": {
+      "Run 2.5 R": {
+        "Boot upper \u2022 panelled last .R": {},
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 32,
+          "Denim \u2022 joined seat and inseam": 58
+        }
+      },
+      "Run 3 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Denim \u2022 joined seat and inseam": 28
+        },
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 26,
+          "Denim \u2022 joined seat and inseam": 62
+        }
+      },
+      "Run 3.5 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Sock \u2022 short cream rib": 16,
+          "Turned cream cuff": 30,
+          "Denim \u2022 joined seat and inseam": 58
+        },
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 26,
+          "Denim \u2022 joined seat and inseam": 74
+        }
+      },
+      "Run 4 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Sock \u2022 short cream rib": 18,
+          "Turned cream cuff": 46,
+          "Denim \u2022 joined seat and inseam": 104
+        },
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 32,
+          "Denim \u2022 joined seat and inseam": 86
+        }
+      },
+      "Run 10.5 L": {
+        "Boot upper \u2022 panelled last .L": {},
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 34,
+          "Denim \u2022 joined seat and inseam": 56
+        }
+      },
+      "Run 11 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Denim \u2022 joined seat and inseam": 28
+        },
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 26,
+          "Denim \u2022 joined seat and inseam": 66
+        }
+      },
+      "Run 11.5 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Sock \u2022 short cream rib.001": 19,
+          "Turned cream cuff.001": 32,
+          "Denim \u2022 joined seat and inseam": 62
+        },
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 26,
+          "Denim \u2022 joined seat and inseam": 76
+        }
+      },
+      "Run 12 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Sock \u2022 short cream rib.001": 21,
+          "Turned cream cuff.001": 46,
+          "Denim \u2022 joined seat and inseam": 108
+        },
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 34,
+          "Denim \u2022 joined seat and inseam": 88
+        }
+      },
+      "Sprint 3.5 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Denim \u2022 joined seat and inseam": 108
+        },
+        "Sole \u2022 moulded arch notch .R": {
+          "Denim \u2022 joined seat and inseam": 20
+        },
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 33,
+          "Denim \u2022 joined seat and inseam": 116
+        }
+      },
+      "Sprint 4 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Denim \u2022 joined seat and inseam": 138
+        },
+        "Sole \u2022 moulded arch notch .R": {
+          "Denim \u2022 joined seat and inseam": 46
+        },
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 37,
+          "Denim \u2022 joined seat and inseam": 126
+        }
+      },
+      "Sprint 4.25 R": {
+        "Boot upper \u2022 panelled last .R": {
+          "Denim \u2022 joined seat and inseam": 66
+        },
+        "Sole \u2022 moulded arch notch .R": {
+          "Denim \u2022 joined seat and inseam": 28
+        },
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 33,
+          "Denim \u2022 joined seat and inseam": 98
+        }
+      },
+      "Sprint 4.5 R": {
+        "Boot upper \u2022 panelled last .R": {},
+        "Sole \u2022 moulded arch notch .R": {},
+        "Boot Cuff .R": {
+          "Leg \u2022 knee flex rings": 36,
+          "Sock \u2022 short cream rib": 38,
+          "Turned cream cuff": 36,
+          "Denim \u2022 joined seat and inseam": 58
+        }
+      },
+      "Sprint 9.5 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Denim \u2022 joined seat and inseam": 102
+        },
+        "Sole \u2022 moulded arch notch .L": {
+          "Denim \u2022 joined seat and inseam": 21
+        },
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 32,
+          "Denim \u2022 joined seat and inseam": 128
+        }
+      },
+      "Sprint 10 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Denim \u2022 joined seat and inseam": 134
+        },
+        "Sole \u2022 moulded arch notch .L": {
+          "Denim \u2022 joined seat and inseam": 50
+        },
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 44,
+          "Denim \u2022 joined seat and inseam": 124
+        }
+      },
+      "Sprint 10.25 L": {
+        "Boot upper \u2022 panelled last .L": {
+          "Denim \u2022 joined seat and inseam": 65
+        },
+        "Sole \u2022 moulded arch notch .L": {
+          "Denim \u2022 joined seat and inseam": 29
+        },
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 34,
+          "Denim \u2022 joined seat and inseam": 96
+        }
+      },
+      "Sprint 10.5 L": {
+        "Boot upper \u2022 panelled last .L": {},
+        "Sole \u2022 moulded arch notch .L": {},
+        "Boot Cuff .L": {
+          "Leg \u2022 knee flex rings.001": 36,
+          "Sock \u2022 short cream rib.001": 38,
+          "Turned cream cuff.001": 40,
+          "Denim \u2022 joined seat and inseam": 58
+        }
+      }
+    }
+  },
+  "fit_samples": {
+    "Run 2.5 R": {
+      "control": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.899614691734314,
+            0.23671752214431763,
+            0.3851378560066223
+          ],
+          "max": [
+            -0.19216802716255188,
+            1.1602221727371216,
+            1.522782802581787
+          ],
+          "size": [
+            0.7074466645717621,
+            0.923504650592804,
+            1.1376449465751648
+          ]
+        },
+        "upper_214_215_length": 0.061120849289310046,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.899614691734314,
+            0.23671752214431763,
+            0.3851378560066223
+          ],
+          "max": [
+            -0.1916116625070572,
+            1.1602221727371216,
+            1.522782802581787
+          ],
+          "size": [
+            0.7080030292272568,
+            0.923504650592804,
+            1.1376449465751648
+          ]
+        },
+        "upper_214_215_length": 0.061120849289310046,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .R": {},
+          "Boot blockout \u2022 instep strap .R": {},
+          "Boot blockout \u2022 square buckle .R": {},
+          "Boot blockout \u2022 heel loop .R": {}
+        }
+      }
+    },
+    "Run 3 R": {
+      "control": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8780007362365723,
+            0.19342252612113953,
+            0.4099965989589691
+          ],
+          "max": [
+            -0.18199826776981354,
+            1.1172146797180176,
+            1.5472397804260254
+          ],
+          "size": [
+            0.6960024684667587,
+            0.923792153596878,
+            1.1372431814670563
+          ]
+        },
+        "upper_214_215_length": 0.06037083650828079,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8780008554458618,
+            0.19342252612113953,
+            0.4099965989589691
+          ],
+          "max": [
+            -0.18199829757213593,
+            1.1172146797180176,
+            1.5472397804260254
+          ],
+          "size": [
+            0.6960025578737259,
+            0.923792153596878,
+            1.1372431814670563
+          ]
+        },
+        "upper_214_215_length": 0.06037083650828079,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .R": {},
+          "Boot blockout \u2022 instep strap .R": {},
+          "Boot blockout \u2022 square buckle .R": {},
+          "Boot blockout \u2022 heel loop .R": {}
+        }
+      }
+    },
+    "Run 3.5 R": {
+      "control": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8764075040817261,
+            0.07916629314422607,
+            0.4076981842517853
+          ],
+          "max": [
+            -0.18690447509288788,
+            1.013670563697815,
+            1.543365240097046
+          ],
+          "size": [
+            0.6895030289888382,
+            0.9345042705535889,
+            1.1356670558452606
+          ]
+        },
+        "upper_214_215_length": 0.061560840059938254,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8775805234909058,
+            0.05092954635620117,
+            0.4076981842517853
+          ],
+          "max": [
+            -0.18690447509288788,
+            1.013670563697815,
+            1.543365240097046
+          ],
+          "size": [
+            0.6906760483980179,
+            0.9627410173416138,
+            1.1356670558452606
+          ]
+        },
+        "upper_214_215_length": 0.061560840059938254,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .R": {},
+          "Boot blockout \u2022 instep strap .R": {},
+          "Boot blockout \u2022 square buckle .R": {},
+          "Boot blockout \u2022 heel loop .R": {}
+        }
+      }
+    },
+    "Run 4 R": {
+      "control": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8780002593994141,
+            -0.17433083057403564,
+            0.3799974322319031
+          ],
+          "max": [
+            -0.18199725449085236,
+            0.8031554818153381,
+            1.4711494445800781
+          ],
+          "size": [
+            0.6960030049085617,
+            0.9774863123893738,
+            1.091152012348175
+          ]
+        },
+        "upper_214_215_length": 0.06112784826679996,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8780003190040588,
+            -0.23800629377365112,
+            0.3799974322319031
+          ],
+          "max": [
+            -0.18199726939201355,
+            0.8031554818153381,
+            1.4847228527069092
+          ],
+          "size": [
+            0.6960030496120453,
+            1.0411617755889893,
+            1.104725420475006
+          ]
+        },
+        "upper_214_215_length": 0.06112784826679996,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .R": {},
+          "Boot blockout \u2022 instep strap .R": {},
+          "Boot blockout \u2022 square buckle .R": {},
+          "Boot blockout \u2022 heel loop .R": {}
+        }
+      }
+    },
+    "Run 10.5 L": {
+      "control": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.19047388434410095,
+            0.2369389533996582,
+            0.3838120400905609
+          ],
+          "max": [
+            0.8973178863525391,
+            1.159908652305603,
+            1.5220739841461182
+          ],
+          "size": [
+            0.7068440020084381,
+            0.9229696989059448,
+            1.1382619440555573
+          ]
+        },
+        "upper_214_215_length": 0.061071905627739766,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.1899917870759964,
+            0.2369389533996582,
+            0.3838120400905609
+          ],
+          "max": [
+            0.8973178863525391,
+            1.159908652305603,
+            1.5220739841461182
+          ],
+          "size": [
+            0.7073260992765427,
+            0.9229696989059448,
+            1.1382619440555573
+          ]
+        },
+        "upper_214_215_length": 0.061071905627739766,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .L": {},
+          "Boot blockout \u2022 instep strap .L": {},
+          "Boot blockout \u2022 square buckle .L": {},
+          "Boot blockout \u2022 heel loop .L": {}
+        }
+      }
+    },
+    "Run 11 L": {
+      "control": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.18199774622917175,
+            0.19342252612113953,
+            0.40999647974967957
+          ],
+          "max": [
+            0.8780003786087036,
+            1.1172149181365967,
+            1.5472400188446045
+          ],
+          "size": [
+            0.6960026323795319,
+            0.9237923920154572,
+            1.137243539094925
+          ]
+        },
+        "upper_214_215_length": 0.06037083650828079,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.18199779093265533,
+            0.19342252612113953,
+            0.40999647974967957
+          ],
+          "max": [
+            0.8780003786087036,
+            1.1172149181365967,
+            1.5472400188446045
+          ],
+          "size": [
+            0.6960025876760483,
+            0.9237923920154572,
+            1.137243539094925
+          ]
+        },
+        "upper_214_215_length": 0.06037083650828079,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .L": {},
+          "Boot blockout \u2022 instep strap .L": {},
+          "Boot blockout \u2022 square buckle .L": {},
+          "Boot blockout \u2022 heel loop .L": {}
+        }
+      }
+    },
+    "Run 11.5 L": {
+      "control": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.18687009811401367,
+            0.07917842268943787,
+            0.40769127011299133
+          ],
+          "max": [
+            0.8763922452926636,
+            1.0136874914169312,
+            1.5433568954467773
+          ],
+          "size": [
+            0.6895221471786499,
+            0.9345090687274933,
+            1.135665625333786
+          ]
+        },
+        "upper_214_215_length": 0.0615608919558657,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.18687009811401367,
+            0.05092501640319824,
+            0.40769127011299133
+          ],
+          "max": [
+            0.8775660991668701,
+            1.0136874914169312,
+            1.5433568954467773
+          ],
+          "size": [
+            0.6906960010528564,
+            0.9627624750137329,
+            1.135665625333786
+          ]
+        },
+        "upper_214_215_length": 0.0615608919558657,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .L": {},
+          "Boot blockout \u2022 instep strap .L": {},
+          "Boot blockout \u2022 square buckle .L": {},
+          "Boot blockout \u2022 heel loop .L": {}
+        }
+      }
+    },
+    "Run 12 L": {
+      "control": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.1819971203804016,
+            -0.17433062195777893,
+            0.3799973726272583
+          ],
+          "max": [
+            0.8780001401901245,
+            0.8031560182571411,
+            1.471149206161499
+          ],
+          "size": [
+            0.6960030198097229,
+            0.97748664021492,
+            1.0911518335342407
+          ]
+        },
+        "upper_214_215_length": 0.061127880022639934,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.181997150182724,
+            -0.23800602555274963,
+            0.3799973726272583
+          ],
+          "max": [
+            0.8780001401901245,
+            0.8031560182571411,
+            1.4847228527069092
+          ],
+          "size": [
+            0.6960029900074005,
+            1.0411620438098907,
+            1.1047254800796509
+          ]
+        },
+        "upper_214_215_length": 0.061127880022639934,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .L": {},
+          "Boot blockout \u2022 instep strap .L": {},
+          "Boot blockout \u2022 square buckle .L": {},
+          "Boot blockout \u2022 heel loop .L": {}
+        }
+      }
+    },
+    "Sprint 3.5 R": {
+      "control": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -1.161573886871338,
+            -0.5127971768379211,
+            0.7213430404663086
+          ],
+          "max": [
+            -0.18571828305721283,
+            0.3930579125881195,
+            1.8922066688537598
+          ],
+          "size": [
+            0.9758556038141251,
+            0.9058550894260406,
+            1.1708636283874512
+          ]
+        },
+        "upper_214_215_length": 0.0352210748329377,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -1.161573886871338,
+            -0.5127971768379211,
+            0.7213430404663086
+          ],
+          "max": [
+            -0.18571828305721283,
+            0.3930579125881195,
+            1.9161663055419922
+          ],
+          "size": [
+            0.9758556038141251,
+            0.9058550894260406,
+            1.1948232650756836
+          ]
+        },
+        "upper_214_215_length": 0.0352210748329377,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .R": {},
+          "Boot blockout \u2022 instep strap .R": {},
+          "Boot blockout \u2022 square buckle .R": {},
+          "Boot blockout \u2022 heel loop .R": {}
+        }
+      }
+    },
+    "Sprint 4 R": {
+      "control": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8780001401901245,
+            -0.776380717754364,
+            0.6499983072280884
+          ],
+          "max": [
+            -0.05712273716926575,
+            0.15948235988616943,
+            1.8184163570404053
+          ],
+          "size": [
+            0.8208774030208588,
+            0.9358630776405334,
+            1.168418049812317
+          ]
+        },
+        "upper_214_215_length": 0.016082474406606463,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8780001401901245,
+            -0.829048752784729,
+            0.6499983072280884
+          ],
+          "max": [
+            -0.05712273716926575,
+            0.15948235988616943,
+            1.8184163570404053
+          ],
+          "size": [
+            0.8208774030208588,
+            0.9885311126708984,
+            1.168418049812317
+          ]
+        },
+        "upper_214_215_length": 0.016082474406606463,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .R": {},
+          "Boot blockout \u2022 instep strap .R": {},
+          "Boot blockout \u2022 square buckle .R": {},
+          "Boot blockout \u2022 heel loop .R": {}
+        }
+      }
+    },
+    "Sprint 4.25 R": {
+      "control": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8391887545585632,
+            -0.8774648904800415,
+            0.5792926549911499
+          ],
+          "max": [
+            -0.06152406334877014,
+            0.10691645741462708,
+            1.7499074935913086
+          ],
+          "size": [
+            0.7776646912097931,
+            0.9843813478946686,
+            1.1706148386001587
+          ]
+        },
+        "upper_214_215_length": 0.019159425568012957,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8391510844230652,
+            -0.9396532773971558,
+            0.5792926549911499
+          ],
+          "max": [
+            -0.06152406334877014,
+            0.10691645741462708,
+            1.7499074935913086
+          ],
+          "size": [
+            0.777627021074295,
+            1.0465697348117828,
+            1.1706148386001587
+          ]
+        },
+        "upper_214_215_length": 0.019159425568012957,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .R": {},
+          "Boot blockout \u2022 instep strap .R": {},
+          "Boot blockout \u2022 square buckle .R": {},
+          "Boot blockout \u2022 heel loop .R": {}
+        }
+      }
+    },
+    "Sprint 4.5 R": {
+      "control": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8386272192001343,
+            -0.9602933526039124,
+            0.4827832281589508
+          ],
+          "max": [
+            -0.08351168036460876,
+            0.06627106666564941,
+            1.629699945449829
+          ],
+          "size": [
+            0.7551155388355255,
+            1.0265644192695618,
+            1.1469167172908783
+          ]
+        },
+        "upper_214_215_length": 0.026286426479166285,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "R",
+        "boot": {
+          "min": [
+            -0.8386161923408508,
+            -1.023789882659912,
+            0.4827832281589508
+          ],
+          "max": [
+            -0.08351168036460876,
+            0.06627106666564941,
+            1.629699945449829
+          ],
+          "size": [
+            0.7551045119762421,
+            1.0900609493255615,
+            1.1469167172908783
+          ]
+        },
+        "upper_214_215_length": 0.026286426479166285,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .R": {},
+          "Boot blockout \u2022 instep strap .R": {},
+          "Boot blockout \u2022 square buckle .R": {},
+          "Boot blockout \u2022 heel loop .R": {}
+        }
+      }
+    },
+    "Sprint 9.5 L": {
+      "control": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.18563848733901978,
+            -0.5129629373550415,
+            0.7213240265846252
+          ],
+          "max": [
+            1.1616601943969727,
+            0.39333099126815796,
+            1.8926492929458618
+          ],
+          "size": [
+            0.9760217070579529,
+            0.9062939286231995,
+            1.1713252663612366
+          ]
+        },
+        "upper_214_215_length": 0.03522109370092814,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.18563848733901978,
+            -0.5129629373550415,
+            0.7213240265846252
+          ],
+          "max": [
+            1.1616601943969727,
+            0.39333099126815796,
+            1.916520357131958
+          ],
+          "size": [
+            0.9760217070579529,
+            0.9062939286231995,
+            1.1951963305473328
+          ]
+        },
+        "upper_214_215_length": 0.03522109370092814,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .L": {},
+          "Boot blockout \u2022 instep strap .L": {},
+          "Boot blockout \u2022 square buckle .L": {},
+          "Boot blockout \u2022 heel loop .L": {}
+        }
+      }
+    },
+    "Sprint 10 L": {
+      "control": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.05712270736694336,
+            -0.7763805389404297,
+            0.6499980092048645
+          ],
+          "max": [
+            0.8780005574226379,
+            0.15948247909545898,
+            1.818415880203247
+          ],
+          "size": [
+            0.8208778500556946,
+            0.9358630180358887,
+            1.1684178709983826
+          ]
+        },
+        "upper_214_215_length": 0.01608245574046025,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.05712270736694336,
+            -0.829048752784729,
+            0.6499980092048645
+          ],
+          "max": [
+            0.8780005574226379,
+            0.15948247909545898,
+            1.818415880203247
+          ],
+          "size": [
+            0.8208778500556946,
+            0.988531231880188,
+            1.1684178709983826
+          ]
+        },
+        "upper_214_215_length": 0.01608245574046025,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .L": {},
+          "Boot blockout \u2022 instep strap .L": {},
+          "Boot blockout \u2022 square buckle .L": {},
+          "Boot blockout \u2022 heel loop .L": {}
+        }
+      }
+    },
+    "Sprint 10.25 L": {
+      "control": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.06159549951553345,
+            -0.8774598836898804,
+            0.5792568325996399
+          ],
+          "max": [
+            0.8392415046691895,
+            0.10691967606544495,
+            1.749887228012085
+          ],
+          "size": [
+            0.777646005153656,
+            0.9843795597553253,
+            1.170630395412445
+          ]
+        },
+        "upper_214_215_length": 0.01915945499583222,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.06159549951553345,
+            -0.9396486282348633,
+            0.5792568325996399
+          ],
+          "max": [
+            0.8392049074172974,
+            0.10691967606544495,
+            1.749887228012085
+          ],
+          "size": [
+            0.7776094079017639,
+            1.0465683043003082,
+            1.170630395412445
+          ]
+        },
+        "upper_214_215_length": 0.01915945499583222,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .L": {},
+          "Boot blockout \u2022 instep strap .L": {},
+          "Boot blockout \u2022 square buckle .L": {},
+          "Boot blockout \u2022 heel loop .L": {}
+        }
+      }
+    },
+    "Sprint 10.5 L": {
+      "control": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.08370296657085419,
+            -0.9602881669998169,
+            0.4827515780925751
+          ],
+          "max": [
+            0.8387995362281799,
+            0.06627410650253296,
+            1.6296796798706055
+          ],
+          "size": [
+            0.7550965696573257,
+            1.0265622735023499,
+            1.1469281017780304
+          ]
+        },
+        "upper_214_215_length": 0.026286454200167494,
+        "accessory_other_foot_intersections": {}
+      },
+      "candidate": {
+        "side": "L",
+        "boot": {
+          "min": [
+            0.08370296657085419,
+            -1.02378511428833,
+            0.4827515780925751
+          ],
+          "max": [
+            0.8387894630432129,
+            0.06627410650253296,
+            1.6296796798706055
+          ],
+          "size": [
+            0.7550864964723587,
+            1.090059220790863,
+            1.1469281017780304
+          ]
+        },
+        "upper_214_215_length": 0.026286454200167494,
+        "accessory_other_foot_intersections": {
+          "Boot blockout \u2022 faceted toe cap .L": {},
+          "Boot blockout \u2022 instep strap .L": {},
+          "Boot blockout \u2022 square buckle .L": {},
+          "Boot blockout \u2022 heel loop .L": {}
+        }
+      }
+    }
+  }
+}
