@@ -1,0 +1,1675 @@
+{
+  "variant": "candidate",
+  "stats": {
+    "Initial Idle": {
+      "ticks": 192,
+      "travelXZ": 0.0,
+      "bothLifted": 0,
+      "bothNearFloor": 192,
+      "firstTick": 1,
+      "lastTick": 192,
+      "feet": {
+        "L": {
+          "nearFloor": 192,
+          "lifted": 0,
+          "belowBand": 0,
+          "pairedTicks": 192,
+          "minHeight": 0,
+          "maxHeight": 0,
+          "peakStepXZ": {
+            "tick": 1,
+            "seconds": 0.01667,
+            "phase": 0.53125,
+            "rootXYZ": [
+              -13.85,
+              0,
+              -0.8
+            ],
+            "sourceFrames24Hz": [
+              17.99999,
+              9.50001,
+              7.375
+            ],
+            "yawRad": -1.570796,
+            "movementWeight": 0,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.0,
+            "deltaXZ": [
+              0.0,
+              0.0
+            ],
+            "alongTravel": null,
+            "alongFacing": 0.0,
+            "realTravelThisTick": 0.0,
+            "vertex": 5605
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 0,
+            "toTick": 1,
+            "pathXZ": 0.0,
+            "netXZ": 0.0
+          }
+        },
+        "R": {
+          "nearFloor": 192,
+          "lifted": 0,
+          "belowBand": 0,
+          "pairedTicks": 192,
+          "minHeight": 0,
+          "maxHeight": 0,
+          "peakStepXZ": {
+            "tick": 1,
+            "seconds": 0.01667,
+            "phase": 0.53125,
+            "rootXYZ": [
+              -13.85,
+              0,
+              -0.8
+            ],
+            "sourceFrames24Hz": [
+              17.99999,
+              9.50001,
+              7.375
+            ],
+            "yawRad": -1.570796,
+            "movementWeight": 0,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.0,
+            "deltaXZ": [
+              0.0,
+              0.0
+            ],
+            "alongTravel": null,
+            "alongFacing": 0.0,
+            "realTravelThisTick": 0.0,
+            "vertex": 2743
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 0,
+            "toTick": 1,
+            "pathXZ": 0.0,
+            "netXZ": 0.0
+          }
+        }
+      },
+      "meanTravelSpeed": 0.0
+    },
+    "Idle \u2192 Walk": {
+      "ticks": 20,
+      "travelXZ": 0.594,
+      "bothLifted": 0,
+      "bothNearFloor": 2,
+      "firstTick": 193,
+      "lastTick": 212,
+      "feet": {
+        "L": {
+          "nearFloor": 2,
+          "lifted": 15,
+          "belowBand": 3,
+          "pairedTicks": 1,
+          "minHeight": -0.03983,
+          "maxHeight": 0.352652,
+          "peakStepXZ": {
+            "tick": 197,
+            "seconds": 3.28333,
+            "phase": 0.59375,
+            "rootXYZ": [
+              -13.723708,
+              0,
+              -0.878119
+            ],
+            "sourceFrames24Hz": [
+              20.00001,
+              10.49999,
+              8.125
+            ],
+            "yawRad": -3.836238,
+            "movementWeight": 0.79471,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.03931,
+            "deltaXZ": [
+              0.02579,
+              -0.02966
+            ],
+            "alongTravel": 0.03754,
+            "alongFacing": 0.0393,
+            "realTravelThisTick": 0.0297,
+            "vertex": 5496
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 196,
+            "toTick": 197,
+            "pathXZ": 0.03931,
+            "netXZ": 0.03931
+          }
+        },
+        "R": {
+          "nearFloor": 19,
+          "lifted": 0,
+          "belowBand": 1,
+          "pairedTicks": 18,
+          "minHeight": -0.030329,
+          "maxHeight": -2.7e-05,
+          "peakStepXZ": {
+            "tick": 193,
+            "seconds": 3.21667,
+            "phase": 0.54375,
+            "rootXYZ": [
+              -13.824742,
+              0,
+              -0.815624
+            ],
+            "sourceFrames24Hz": [
+              18.4,
+              9.7,
+              7.525
+            ],
+            "yawRad": -2.452559,
+            "movementWeight": 0.271426,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.23445,
+            "deltaXZ": [
+              0.09526,
+              -0.21422
+            ],
+            "alongTravel": 0.19371,
+            "alongFacing": 0.10479,
+            "realTravelThisTick": 0.0297,
+            "vertex": 2751
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 195,
+            "toTick": 212,
+            "pathXZ": 0.2842,
+            "netXZ": 0.26653
+          }
+        }
+      },
+      "meanTravelSpeed": 1.782
+    },
+    "Steady Walk": {
+      "ticks": 170,
+      "travelXZ": 5.049,
+      "bothLifted": 0,
+      "bothNearFloor": 44,
+      "firstTick": 213,
+      "lastTick": 522,
+      "feet": {
+        "L": {
+          "nearFloor": 94,
+          "lifted": 76,
+          "belowBand": 0,
+          "pairedTicks": 91,
+          "minHeight": -0.001478,
+          "maxHeight": 0.367047,
+          "peakStepXZ": {
+            "tick": 228,
+            "seconds": 3.8,
+            "phase": 0.98125,
+            "rootXYZ": [
+              -12.940697,
+              0,
+              -1.362456
+            ],
+            "sourceFrames24Hz": [
+              32.39999,
+              16.70001,
+              12.775
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 0.999989,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.02865,
+            "deltaXZ": [
+              0.0252,
+              -0.01362
+            ],
+            "alongTravel": 0.0286,
+            "alongFacing": 0.0286,
+            "realTravelThisTick": 0.0297,
+            "vertex": 5558
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 227,
+            "toTick": 275,
+            "pathXZ": 0.12679,
+            "netXZ": 0.0263
+          }
+        },
+        "R": {
+          "nearFloor": 120,
+          "lifted": 50,
+          "belowBand": 0,
+          "pairedTicks": 118,
+          "minHeight": -0.002608,
+          "maxHeight": 0.366951,
+          "peakStepXZ": {
+            "tick": 267,
+            "seconds": 4.45,
+            "phase": 0.46875,
+            "rootXYZ": [
+              -11.955618,
+              0,
+              -1.971782
+            ],
+            "sourceFrames24Hz": [
+              16.0,
+              8.5,
+              6.625
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.04629,
+            "deltaXZ": [
+              0.03632,
+              -0.02869
+            ],
+            "alongTravel": 0.04598,
+            "alongFacing": 0.04598,
+            "realTravelThisTick": 0.0297,
+            "vertex": 2716
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 466,
+            "toTick": 515,
+            "pathXZ": 0.17317,
+            "netXZ": 0.07225
+          }
+        }
+      },
+      "meanTravelSpeed": 1.782
+    },
+    "Walk \u2192 Run": {
+      "ticks": 20,
+      "travelXZ": 1.4,
+      "bothLifted": 7,
+      "bothNearFloor": 0,
+      "firstTick": 313,
+      "lastTick": 332,
+      "feet": {
+        "L": {
+          "nearFloor": 12,
+          "lifted": 8,
+          "belowBand": 0,
+          "pairedTicks": 12,
+          "minHeight": -0.013215,
+          "maxHeight": 0.223676,
+          "peakStepXZ": {
+            "tick": 324,
+            "seconds": 5.4,
+            "phase": 0.296497,
+            "rootXYZ": [
+              -10.10461,
+              0,
+              -3.116736
+            ],
+            "sourceFrames24Hz": [
+              10.48792,
+              5.74396,
+              4.55798
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              0.027324,
+              0.972676,
+              0
+            ],
+            "distanceXZ": 0.09024,
+            "deltaXZ": [
+              -0.07682,
+              0.04734
+            ],
+            "alongTravel": -0.09024,
+            "alongFacing": -0.09024,
+            "realTravelThisTick": 0.07,
+            "vertex": 5496
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 312,
+            "toTick": 324,
+            "pathXZ": 0.36487,
+            "netXZ": 0.13297
+          }
+        },
+        "R": {
+          "nearFloor": 1,
+          "lifted": 19,
+          "belowBand": 0,
+          "pairedTicks": 0,
+          "minHeight": 0.005752,
+          "maxHeight": 0.344524,
+          "peakStepXZ": null,
+          "maxContactWindowByPathXZ": null
+        }
+      },
+      "meanTravelSpeed": 4.2
+    },
+    "Steady Run": {
+      "ticks": 241,
+      "travelXZ": 16.87,
+      "bothLifted": 84,
+      "bothNearFloor": 0,
+      "firstTick": 333,
+      "lastTick": 837,
+      "feet": {
+        "L": {
+          "nearFloor": 76,
+          "lifted": 165,
+          "belowBand": 0,
+          "pairedTicks": 70,
+          "minHeight": -0.000581,
+          "maxHeight": 0.406113,
+          "peakStepXZ": {
+            "tick": 612,
+            "seconds": 10.2,
+            "phase": 0.28125,
+            "rootXYZ": [
+              -12.064051,
+              0,
+              -1.904711
+            ],
+            "sourceFrames24Hz": [
+              10.0,
+              5.5,
+              4.375
+            ],
+            "yawRad": -4.158427,
+            "movementWeight": 0.999925,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              1,
+              0
+            ],
+            "distanceXZ": 0.09181,
+            "deltaXZ": [
+              -0.08026,
+              0.04458
+            ],
+            "alongTravel": -0.09171,
+            "alongFacing": -0.09171,
+            "realTravelThisTick": 0.07,
+            "vertex": 5617
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 776,
+            "toTick": 788,
+            "pathXZ": 0.18125,
+            "netXZ": 0.16778
+          }
+        },
+        "R": {
+          "nearFloor": 81,
+          "lifted": 160,
+          "belowBand": 0,
+          "pairedTicks": 75,
+          "minHeight": -0.000555,
+          "maxHeight": 0.406114,
+          "peakStepXZ": {
+            "tick": 632,
+            "seconds": 10.53333,
+            "phase": 0.78125,
+            "rootXYZ": [
+              -10.873418,
+              0,
+              -2.641185
+            ],
+            "sourceFrames24Hz": [
+              26.00001,
+              13.49999,
+              10.375
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              1,
+              0
+            ],
+            "distanceXZ": 0.09181,
+            "deltaXZ": [
+              -0.07573,
+              0.05191
+            ],
+            "alongTravel": -0.09171,
+            "alongFacing": -0.09171,
+            "realTravelThisTick": 0.07,
+            "vertex": 2775
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 796,
+            "toTick": 808,
+            "pathXZ": 0.18123,
+            "netXZ": 0.16776
+          }
+        }
+      },
+      "meanTravelSpeed": 4.2
+    },
+    "Run \u2192 Walk": {
+      "ticks": 20,
+      "travelXZ": 0.594,
+      "bothLifted": 0,
+      "bothNearFloor": 0,
+      "firstTick": 433,
+      "lastTick": 452,
+      "feet": {
+        "L": {
+          "nearFloor": 20,
+          "lifted": 0,
+          "belowBand": 0,
+          "pairedTicks": 20,
+          "minHeight": -0.006689,
+          "maxHeight": 0.002658,
+          "peakStepXZ": {
+            "tick": 433,
+            "seconds": 7.21667,
+            "phase": 0.017281,
+            "rootXYZ": [
+              -3.649935,
+              0,
+              -7.109319
+            ],
+            "sourceFrames24Hz": [
+              1.55301,
+              1.2765,
+              1.20738
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              0.259182,
+              0.740818,
+              0
+            ],
+            "distanceXZ": 0.04058,
+            "deltaXZ": [
+              -0.00763,
+              0.03985
+            ],
+            "alongTravel": -0.02746,
+            "alongFacing": -0.02745,
+            "realTravelThisTick": 0.0297,
+            "vertex": 5561
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 432,
+            "toTick": 452,
+            "pathXZ": 0.17447,
+            "netXZ": 0.17354
+          }
+        },
+        "R": {
+          "nearFloor": 0,
+          "lifted": 20,
+          "belowBand": 0,
+          "pairedTicks": 0,
+          "minHeight": 0.087281,
+          "maxHeight": 0.353179,
+          "peakStepXZ": null,
+          "maxContactWindowByPathXZ": null
+        }
+      },
+      "meanTravelSpeed": 1.782
+    },
+    "Walk \u2192 rest": {
+      "ticks": 20,
+      "travelXZ": 0.0,
+      "bothLifted": 0,
+      "bothNearFloor": 19,
+      "firstTick": 523,
+      "lastTick": 542,
+      "feet": {
+        "L": {
+          "nearFloor": 20,
+          "lifted": 0,
+          "belowBand": 0,
+          "pairedTicks": 20,
+          "minHeight": -0.011208,
+          "maxHeight": 0,
+          "peakStepXZ": {
+            "tick": 523,
+            "seconds": 8.71667,
+            "phase": 0.15625,
+            "rootXYZ": [
+              -1.401935,
+              0,
+              -8.499834
+            ],
+            "sourceFrames24Hz": [
+              5.99999,
+              3.50001,
+              2.875
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 0.659241,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.10077,
+            "deltaXZ": [
+              -0.08968,
+              0.04597
+            ],
+            "alongTravel": null,
+            "alongFacing": -0.10044,
+            "realTravelThisTick": 0.0,
+            "vertex": 5551
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 522,
+            "toTick": 539,
+            "pathXZ": 0.3143,
+            "netXZ": 0.31329
+          }
+        },
+        "R": {
+          "nearFloor": 19,
+          "lifted": 1,
+          "belowBand": 0,
+          "pairedTicks": 18,
+          "minHeight": -0.011816,
+          "maxHeight": 0.076704,
+          "peakStepXZ": {
+            "tick": 525,
+            "seconds": 8.75,
+            "phase": 0.15625,
+            "rootXYZ": [
+              -1.401935,
+              0,
+              -8.499834
+            ],
+            "sourceFrames24Hz": [
+              5.99999,
+              3.50001,
+              2.875
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 0.286505,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.10867,
+            "deltaXZ": [
+              0.09406,
+              -0.05441
+            ],
+            "alongTravel": null,
+            "alongFacing": 0.10862,
+            "realTravelThisTick": 0.0,
+            "vertex": 2775
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 524,
+            "toTick": 539,
+            "pathXZ": 0.31441,
+            "netXZ": 0.31437
+          }
+        }
+      },
+      "meanTravelSpeed": 0.0
+    },
+    "Steady Standing": {
+      "ticks": 82,
+      "travelXZ": 0.0,
+      "bothLifted": 0,
+      "bothNearFloor": 82,
+      "firstTick": 543,
+      "lastTick": 900,
+      "feet": {
+        "L": {
+          "nearFloor": 82,
+          "lifted": 0,
+          "belowBand": 0,
+          "pairedTicks": 82,
+          "minHeight": 0,
+          "maxHeight": 0,
+          "peakStepXZ": {
+            "tick": 543,
+            "seconds": 9.05,
+            "phase": 0.15625,
+            "rootXYZ": [
+              -1.401935,
+              0,
+              -8.499834
+            ],
+            "sourceFrames24Hz": [
+              5.99999,
+              3.50001,
+              2.875
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 0,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.0,
+            "deltaXZ": [
+              0.0,
+              0.0
+            ],
+            "alongTravel": null,
+            "alongFacing": 0.0,
+            "realTravelThisTick": 0.0,
+            "vertex": 5605
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 542,
+            "toTick": 543,
+            "pathXZ": 0.0,
+            "netXZ": 0.0
+          }
+        },
+        "R": {
+          "nearFloor": 82,
+          "lifted": 0,
+          "belowBand": 0,
+          "pairedTicks": 82,
+          "minHeight": 0,
+          "maxHeight": 0,
+          "peakStepXZ": {
+            "tick": 543,
+            "seconds": 9.05,
+            "phase": 0.15625,
+            "rootXYZ": [
+              -1.401935,
+              0,
+              -8.499834
+            ],
+            "sourceFrames24Hz": [
+              5.99999,
+              3.50001,
+              2.875
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 0,
+            "gaitWeightsWalkRunSprint": [
+              1,
+              0,
+              0
+            ],
+            "distanceXZ": 0.0,
+            "deltaXZ": [
+              0.0,
+              0.0
+            ],
+            "alongTravel": null,
+            "alongFacing": 0.0,
+            "realTravelThisTick": 0.0,
+            "vertex": 2743
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 542,
+            "toTick": 543,
+            "pathXZ": 0.0,
+            "netXZ": 0.0
+          }
+        }
+      },
+      "meanTravelSpeed": 0.0
+    },
+    "Rest \u2192 Run": {
+      "ticks": 20,
+      "travelXZ": 1.4,
+      "bothLifted": 7,
+      "bothNearFloor": 1,
+      "firstTick": 583,
+      "lastTick": 602,
+      "feet": {
+        "L": {
+          "nearFloor": 4,
+          "lifted": 15,
+          "belowBand": 1,
+          "pairedTicks": 2,
+          "minHeight": -0.052165,
+          "maxHeight": 0.297379,
+          "peakStepXZ": {
+            "tick": 601,
+            "seconds": 10.01667,
+            "phase": 0.00625,
+            "rootXYZ": [
+              -12.718899,
+              0,
+              -1.49965
+            ],
+            "sourceFrames24Hz": [
+              1.19999,
+              1.10001,
+              1.075
+            ],
+            "yawRad": -4.157493,
+            "movementWeight": 0.997562,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              1,
+              0
+            ],
+            "distanceXZ": 0.05961,
+            "deltaXZ": [
+              0.05081,
+              -0.03117
+            ],
+            "alongTravel": 0.05961,
+            "alongFacing": 0.05961,
+            "realTravelThisTick": 0.07,
+            "vertex": 5558
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 600,
+            "toTick": 602,
+            "pathXZ": 0.06042,
+            "netXZ": 0.06042
+          }
+        },
+        "R": {
+          "nearFloor": 10,
+          "lifted": 10,
+          "belowBand": 0,
+          "pairedTicks": 10,
+          "minHeight": -0.027736,
+          "maxHeight": 0.269812,
+          "peakStepXZ": {
+            "tick": 583,
+            "seconds": 9.71667,
+            "phase": 0.55625,
+            "rootXYZ": [
+              -13.790468,
+              0,
+              -0.836824
+            ],
+            "sourceFrames24Hz": [
+              18.80001,
+              9.89999,
+              7.675
+            ],
+            "yawRad": -2.452559,
+            "movementWeight": 0.271426,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              1,
+              0
+            ],
+            "distanceXZ": 0.67208,
+            "deltaXZ": [
+              0.39526,
+              -0.54356
+            ],
+            "alongTravel": 0.62209,
+            "alongFacing": 0.16825,
+            "realTravelThisTick": 0.07,
+            "vertex": 2767
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 582,
+            "toTick": 592,
+            "pathXZ": 2.35574,
+            "netXZ": 1.39912
+          }
+        }
+      },
+      "meanTravelSpeed": 4.2
+    },
+    "Run \u2192 Sprint": {
+      "ticks": 20,
+      "travelXZ": 2.826,
+      "bothLifted": 10,
+      "bothNearFloor": 0,
+      "firstTick": 673,
+      "lastTick": 692,
+      "feet": {
+        "L": {
+          "nearFloor": 10,
+          "lifted": 10,
+          "belowBand": 0,
+          "pairedTicks": 9,
+          "minHeight": -0.004042,
+          "maxHeight": 0.319119,
+          "peakStepXZ": {
+            "tick": 688,
+            "seconds": 11.46667,
+            "phase": 0.29096,
+            "rootXYZ": [
+              -6.569451,
+              0,
+              -5.303432
+            ],
+            "sourceFrames24Hz": [
+              10.31073,
+              5.65535,
+              4.49152
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              0.00823,
+              0.99177
+            ],
+            "distanceXZ": 0.17111,
+            "deltaXZ": [
+              -0.15472,
+              0.07308
+            ],
+            "alongTravel": -0.17003,
+            "alongFacing": -0.17003,
+            "realTravelThisTick": 0.1413,
+            "vertex": 5617
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 679,
+            "toTick": 688,
+            "pathXZ": 0.27314,
+            "netXZ": 0.14621
+          }
+        },
+        "R": {
+          "nearFloor": 0,
+          "lifted": 20,
+          "belowBand": 0,
+          "pairedTicks": 0,
+          "minHeight": 0.039251,
+          "maxHeight": 0.652698,
+          "peakStepXZ": null,
+          "maxContactWindowByPathXZ": null
+        }
+      },
+      "meanTravelSpeed": 8.478
+    },
+    "Steady Sprint": {
+      "ticks": 54,
+      "travelXZ": 7.6302,
+      "bothLifted": 16,
+      "bothNearFloor": 0,
+      "firstTick": 693,
+      "lastTick": 746,
+      "feet": {
+        "L": {
+          "nearFloor": 18,
+          "lifted": 36,
+          "belowBand": 0,
+          "pairedTicks": 16,
+          "minHeight": -0.003804,
+          "maxHeight": 0.664265,
+          "peakStepXZ": {
+            "tick": 718,
+            "seconds": 11.96667,
+            "phase": 0.290764,
+            "rootXYZ": [
+              -2.964385,
+              0,
+              -7.53337
+            ],
+            "sourceFrames24Hz": [
+              10.30446,
+              5.65223,
+              4.48917
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              1e-06,
+              0.999999
+            ],
+            "distanceXZ": 0.17195,
+            "deltaXZ": [
+              -0.1556,
+              0.07317
+            ],
+            "alongTravel": -0.17082,
+            "alongFacing": -0.17082,
+            "realTravelThisTick": 0.1413,
+            "vertex": 5617
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 709,
+            "toTick": 718,
+            "pathXZ": 0.25568,
+            "netXZ": 0.16366
+          }
+        },
+        "R": {
+          "nearFloor": 20,
+          "lifted": 34,
+          "belowBand": 0,
+          "pairedTicks": 18,
+          "minHeight": -0.003806,
+          "maxHeight": 0.664265,
+          "peakStepXZ": {
+            "tick": 733,
+            "seconds": 12.21667,
+            "phase": 0.790764,
+            "rootXYZ": [
+              -1.161852,
+              0,
+              -8.648339
+            ],
+            "sourceFrames24Hz": [
+              26.30445,
+              13.65222,
+              10.48917
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              0,
+              1
+            ],
+            "distanceXZ": 0.17195,
+            "deltaXZ": [
+              -0.13495,
+              0.10656
+            ],
+            "alongTravel": -0.17082,
+            "alongFacing": -0.17082,
+            "realTravelThisTick": 0.1413,
+            "vertex": 2775
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 724,
+            "toTick": 733,
+            "pathXZ": 0.25568,
+            "netXZ": 0.16366
+          }
+        }
+      },
+      "meanTravelSpeed": 8.478
+    },
+    "Sprint \u2192 Run": {
+      "ticks": 20,
+      "travelXZ": 1.4,
+      "bothLifted": 7,
+      "bothNearFloor": 0,
+      "firstTick": 747,
+      "lastTick": 766,
+      "feet": {
+        "L": {
+          "nearFloor": 2,
+          "lifted": 18,
+          "belowBand": 0,
+          "pairedTicks": 2,
+          "minHeight": -0.005866,
+          "maxHeight": 0.406761,
+          "peakStepXZ": {
+            "tick": 748,
+            "seconds": 12.46667,
+            "phase": 0.284844,
+            "rootXYZ": [
+              0.519406,
+              0,
+              -9.688292
+            ],
+            "sourceFrames24Hz": [
+              10.11503,
+              5.5575,
+              4.41813
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              0.451188,
+              0.548812
+            ],
+            "distanceXZ": 0.12666,
+            "deltaXZ": [
+              -0.11435,
+              0.05448
+            ],
+            "alongTravel": -0.12591,
+            "alongFacing": -0.12591,
+            "realTravelThisTick": 0.07,
+            "vertex": 5613
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 746,
+            "toTick": 748,
+            "pathXZ": 0.15868,
+            "netXZ": 0.15862
+          }
+        },
+        "R": {
+          "nearFloor": 11,
+          "lifted": 9,
+          "belowBand": 0,
+          "pairedTicks": 10,
+          "minHeight": -0.000177,
+          "maxHeight": 0.472274,
+          "peakStepXZ": {
+            "tick": 757,
+            "seconds": 12.61667,
+            "phase": 0.522038,
+            "rootXYZ": [
+              1.055191,
+              0,
+              -10.019706
+            ],
+            "sourceFrames24Hz": [
+              17.70522,
+              9.3526,
+              7.26446
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 1,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              0.963117,
+              0.036883
+            ],
+            "distanceXZ": 0.00618,
+            "deltaXZ": [
+              0.00514,
+              -0.00343
+            ],
+            "alongTravel": 0.00618,
+            "alongFacing": 0.00618,
+            "realTravelThisTick": 0.07,
+            "vertex": 2716
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 756,
+            "toTick": 766,
+            "pathXZ": 0.01361,
+            "netXZ": 0.00134
+          }
+        }
+      },
+      "meanTravelSpeed": 4.2
+    },
+    "Run \u2192 rest": {
+      "ticks": 20,
+      "travelXZ": 0.0,
+      "bothLifted": 0,
+      "bothNearFloor": 15,
+      "firstTick": 838,
+      "lastTick": 857,
+      "feet": {
+        "L": {
+          "nearFloor": 16,
+          "lifted": 1,
+          "belowBand": 3,
+          "pairedTicks": 14,
+          "minHeight": -0.04924,
+          "maxHeight": 0.052687,
+          "peakStepXZ": {
+            "tick": 844,
+            "seconds": 14.06667,
+            "phase": 0.522917,
+            "rootXYZ": [
+              5.817722,
+              0,
+              -12.965601
+            ],
+            "sourceFrames24Hz": [
+              17.73333,
+              9.36666,
+              7.27499
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 0.054114,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              1,
+              0
+            ],
+            "distanceXZ": 0.03625,
+            "deltaXZ": [
+              0.03329,
+              -0.01436
+            ],
+            "alongTravel": null,
+            "alongFacing": 0.03586,
+            "realTravelThisTick": 0.0,
+            "vertex": 5515
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 843,
+            "toTick": 854,
+            "pathXZ": 0.10883,
+            "netXZ": 0.10883
+          }
+        },
+        "R": {
+          "nearFloor": 19,
+          "lifted": 0,
+          "belowBand": 1,
+          "pairedTicks": 18,
+          "minHeight": -0.032566,
+          "maxHeight": 0,
+          "peakStepXZ": {
+            "tick": 838,
+            "seconds": 13.96667,
+            "phase": 0.522917,
+            "rootXYZ": [
+              5.817722,
+              0,
+              -12.965601
+            ],
+            "sourceFrames24Hz": [
+              17.73333,
+              9.36666,
+              7.27499
+            ],
+            "yawRad": -4.158436,
+            "movementWeight": 0.659241,
+            "gaitWeightsWalkRunSprint": [
+              0,
+              1,
+              0
+            ],
+            "distanceXZ": 0.19478,
+            "deltaXZ": [
+              -0.17567,
+              0.08414
+            ],
+            "alongTravel": null,
+            "alongFacing": -0.19366,
+            "realTravelThisTick": 0.0,
+            "vertex": 2586
+          },
+          "maxContactWindowByPathXZ": {
+            "fromTick": 837,
+            "toTick": 838,
+            "pathXZ": 0.19478,
+            "netXZ": 0.19478
+          }
+        }
+      },
+      "meanTravelSpeed": 0.0
+    }
+  },
+  "fishSwitches": [
+    {
+      "label": "Idle \u2192 Cast",
+      "tick": 936,
+      "rootJump": 0.0,
+      "yawBefore": -1.570796,
+      "yawAfter": -1.570796,
+      "boneJump": {
+        "hips": {
+          "world": 0.02163,
+          "rootLocal": 0.02163
+        },
+        "head": {
+          "world": 0.05379,
+          "rootLocal": 0.05379
+        },
+        "footL": {
+          "world": 0.28327,
+          "rootLocal": 0.28327
+        },
+        "handL": {
+          "world": 1.07957,
+          "rootLocal": 1.07957
+        },
+        "forearmL": {
+          "world": 0.37333,
+          "rootLocal": 0.37333
+        },
+        "digit2L": {
+          "world": 1.46444,
+          "rootLocal": 1.46444
+        },
+        "footR": {
+          "world": 0.2501,
+          "rootLocal": 0.2501
+        },
+        "handR": {
+          "world": 1.09155,
+          "rootLocal": 1.09155
+        },
+        "forearmR": {
+          "world": 0.43707,
+          "rootLocal": 0.43707
+        },
+        "digit2R": {
+          "world": 1.40022,
+          "rootLocal": 1.40022
+        }
+      },
+      "releasedAtTick": 1011,
+      "wallSimSecondsFromInput": 1.25,
+      "release": {
+        "clipTime": 1.25,
+        "sampledTime": 1.25,
+        "tip": [
+          -17.085801928212828,
+          4.875837701828548,
+          -0.016949329362941246
+        ]
+      }
+    },
+    {
+      "label": "Cancel \u2192 Idle",
+      "tick": 1032,
+      "rootJump": 0.0,
+      "yawBefore": -1.570796,
+      "yawAfter": -1.570796,
+      "boneJump": {
+        "hips": {
+          "world": 0.30519,
+          "rootLocal": 0.30519
+        },
+        "head": {
+          "world": 0.88774,
+          "rootLocal": 0.88774
+        },
+        "footL": {
+          "world": 0.28327,
+          "rootLocal": 0.28327
+        },
+        "handL": {
+          "world": 0.47876,
+          "rootLocal": 0.47876
+        },
+        "forearmL": {
+          "world": 0.45486,
+          "rootLocal": 0.45486
+        },
+        "digit2L": {
+          "world": 0.54065,
+          "rootLocal": 0.54065
+        },
+        "footR": {
+          "world": 0.2243,
+          "rootLocal": 0.2243
+        },
+        "handR": {
+          "world": 1.49959,
+          "rootLocal": 1.49959
+        },
+        "forearmR": {
+          "world": 1.20555,
+          "rootLocal": 1.20555
+        },
+        "digit2R": {
+          "world": 1.60458,
+          "rootLocal": 1.60458
+        }
+      }
+    },
+    {
+      "label": "Walk \u2192 Cast while D is held",
+      "tick": 1092,
+      "rootJump": 0.3564,
+      "yawBefore": -4.141001,
+      "yawAfter": -1.570796,
+      "boneJump": {
+        "hips": {
+          "world": 0.35269,
+          "rootLocal": 0.09983
+        },
+        "head": {
+          "world": 0.4741,
+          "rootLocal": 0.11449
+        },
+        "footL": {
+          "world": 0.92238,
+          "rootLocal": 0.76733
+        },
+        "handL": {
+          "world": 1.64986,
+          "rootLocal": 0.72817
+        },
+        "forearmL": {
+          "world": 1.15001,
+          "rootLocal": 0.20321
+        },
+        "digit2L": {
+          "world": 2.0282,
+          "rootLocal": 0.96059
+        },
+        "footR": {
+          "world": 0.57335,
+          "rootLocal": 0.53181
+        },
+        "handR": {
+          "world": 2.0683,
+          "rootLocal": 1.18442
+        },
+        "forearmR": {
+          "world": 1.39609,
+          "rootLocal": 0.5459
+        },
+        "digit2R": {
+          "world": 2.49544,
+          "rootLocal": 1.48157
+        }
+      },
+      "releasedAtTick": 1167,
+      "wallSimSecondsFromInput": 1.25,
+      "release": {
+        "clipTime": 1.25,
+        "sampledTime": 1.25,
+        "tip": [
+          -17.085801928212828,
+          4.875837701828548,
+          -0.016949329362941246
+        ]
+      }
+    },
+    {
+      "label": "Cancel \u2192 Idle",
+      "tick": 1188,
+      "rootJump": 0.0,
+      "yawBefore": -1.570796,
+      "yawAfter": -1.570796,
+      "boneJump": {
+        "hips": {
+          "world": 0.32048,
+          "rootLocal": 0.32048
+        },
+        "head": {
+          "world": 0.81867,
+          "rootLocal": 0.81867
+        },
+        "footL": {
+          "world": 0.76733,
+          "rootLocal": 0.76733
+        },
+        "handL": {
+          "world": 0.61109,
+          "rootLocal": 0.61109
+        },
+        "forearmL": {
+          "world": 0.48686,
+          "rootLocal": 0.48686
+        },
+        "digit2L": {
+          "world": 0.61821,
+          "rootLocal": 0.61821
+        },
+        "footR": {
+          "world": 0.444,
+          "rootLocal": 0.444
+        },
+        "handR": {
+          "world": 1.58961,
+          "rootLocal": 1.58961
+        },
+        "forearmR": {
+          "world": 1.29953,
+          "rootLocal": 1.29953
+        },
+        "digit2R": {
+          "world": 1.70579,
+          "rootLocal": 1.70579
+        }
+      }
+    }
+  ],
+  "proximityCrops": {
+    "boots": {
+      "file": "candidate-boots-crop-t0258.jpg",
+      "tick": 258,
+      "seconds": 4.3,
+      "phase": 0.35625,
+      "rootXYZ": [
+        -12.182944,
+        0,
+        -1.831169
+      ],
+      "sourceFrames24Hz": [
+        12.4,
+        6.7,
+        5.275
+      ],
+      "yawRad": -4.158436,
+      "movementWeight": 1,
+      "gaitWeightsWalkRunSprint": [
+        1,
+        0,
+        0
+      ],
+      "distance": null,
+      "soleScreenPx": 13.45362,
+      "px": [
+        1121,
+        578
+      ],
+      "method": "projected overlap near Walk f13",
+      "classification": "Steady Walk"
+    },
+    "handWaist": {
+      "file": "candidate-handWaist-crop-t0842.jpg",
+      "tick": 842,
+      "seconds": 14.03333,
+      "phase": 0.522917,
+      "rootXYZ": [
+        5.817722,
+        0,
+        -12.965601
+      ],
+      "sourceFrames24Hz": [
+        17.73333,
+        9.36666,
+        7.27499
+      ],
+      "yawRad": -4.158436,
+      "movementWeight": 0.124514,
+      "gaitWeightsWalkRunSprint": [
+        0,
+        1,
+        0
+      ],
+      "distance": 0.014321,
+      "px": [
+        763,
+        448
+      ],
+      "classification": "Run \u2192 rest"
+    },
+    "transitionSlip": {
+      "file": "candidate-transitionSlip-crop-t0582.jpg",
+      "tick": 582,
+      "seconds": 9.7,
+      "phase": 0.53125,
+      "rootXYZ": [
+        -13.85,
+        0,
+        -0.8
+      ],
+      "sourceFrames24Hz": [
+        17.99999,
+        9.50001,
+        7.375
+      ],
+      "yawRad": -1.570796,
+      "movementWeight": 0,
+      "gaitWeightsWalkRunSprint": [
+        1,
+        0,
+        0
+      ],
+      "peakStepTick": 583,
+      "side": "R",
+      "classification": "Rest \u2192 Run"
+    },
+    "steadySlip": {
+      "file": "candidate-steadySlip-crop-t0732.jpg",
+      "tick": 732,
+      "seconds": 12.2,
+      "phase": 0.757431,
+      "rootXYZ": [
+        -1.282021,
+        0,
+        -8.574008
+      ],
+      "sourceFrames24Hz": [
+        25.23779,
+        13.1189,
+        10.08916
+      ],
+      "yawRad": -4.158436,
+      "movementWeight": 1,
+      "gaitWeightsWalkRunSprint": [
+        0,
+        0,
+        1
+      ],
+      "peakStepTick": 733,
+      "side": "R",
+      "classification": "Steady Sprint"
+    }
+  },
+  "comparison": {
+    "mismatchCounts": {
+      "root": 0,
+      "yaw": 0,
+      "camera": 0,
+      "keys": 0,
+      "phase": 0,
+      "movingWeight": 0,
+      "weights": 0,
+      "desiredWeights": 0,
+      "clipTimes": 0,
+      "gaitHud": 0,
+      "speedHud": 0,
+      "fish": 0,
+      "release": 0
+    },
+    "commonTickAndSide": {
+      "Initial Idle": {
+        "commonPairs": 384,
+        "baselineOnly": 0,
+        "candidateOnly": 0,
+        "peakBaselineXZ": 0.0,
+        "peakCandidateXZ": 0.0
+      },
+      "Idle \u2192 Walk": {
+        "commonPairs": 18,
+        "baselineOnly": 5,
+        "candidateOnly": 1,
+        "peakBaselineXZ": 0.25058,
+        "peakCandidateXZ": 0.23445
+      },
+      "Steady Walk": {
+        "commonPairs": 209,
+        "baselineOnly": 0,
+        "candidateOnly": 0,
+        "peakBaselineXZ": 0.04629,
+        "peakCandidateXZ": 0.04629
+      },
+      "Walk \u2192 Run": {
+        "commonPairs": 12,
+        "baselineOnly": 0,
+        "candidateOnly": 0,
+        "peakBaselineXZ": 0.09024,
+        "peakCandidateXZ": 0.09024
+      },
+      "Steady Run": {
+        "commonPairs": 145,
+        "baselineOnly": 0,
+        "candidateOnly": 0,
+        "peakBaselineXZ": 0.09181,
+        "peakCandidateXZ": 0.09181
+      },
+      "Run \u2192 Walk": {
+        "commonPairs": 20,
+        "baselineOnly": 0,
+        "candidateOnly": 0,
+        "peakBaselineXZ": 0.04071,
+        "peakCandidateXZ": 0.04058
+      },
+      "Walk \u2192 rest": {
+        "commonPairs": 31,
+        "baselineOnly": 0,
+        "candidateOnly": 7,
+        "peakBaselineXZ": 0.1003,
+        "peakCandidateXZ": 0.04599
+      },
+      "Steady Standing": {
+        "commonPairs": 164,
+        "baselineOnly": 0,
+        "candidateOnly": 0,
+        "peakBaselineXZ": 0.0,
+        "peakCandidateXZ": 0.0
+      },
+      "Rest \u2192 Run": {
+        "commonPairs": 10,
+        "baselineOnly": 1,
+        "candidateOnly": 2,
+        "peakBaselineXZ": 0.63505,
+        "peakCandidateXZ": 0.67208
+      },
+      "Run \u2192 Sprint": {
+        "commonPairs": 8,
+        "baselineOnly": 0,
+        "candidateOnly": 1,
+        "peakBaselineXZ": 0.17111,
+        "peakCandidateXZ": 0.17111
+      },
+      "Steady Sprint": {
+        "commonPairs": 30,
+        "baselineOnly": 0,
+        "candidateOnly": 4,
+        "peakBaselineXZ": 0.17195,
+        "peakCandidateXZ": 0.17195
+      },
+      "Sprint \u2192 Run": {
+        "commonPairs": 12,
+        "baselineOnly": 0,
+        "candidateOnly": 0,
+        "peakBaselineXZ": 0.12666,
+        "peakCandidateXZ": 0.12666
+      },
+      "Run \u2192 rest": {
+        "commonPairs": 32,
+        "baselineOnly": 4,
+        "candidateOnly": 0,
+        "peakBaselineXZ": 0.0465,
+        "peakCandidateXZ": 0.19478
+      }
+    }
+  },
+  "keyframes": [
+    0,
+    192,
+    204,
+    324,
+    600,
+    690,
+    746,
+    758,
+    836,
+    848,
+    936,
+    938,
+    1012,
+    1092,
+    1094,
+    1168
+  ]
+}

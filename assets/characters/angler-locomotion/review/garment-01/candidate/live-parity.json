@@ -1,0 +1,140 @@
+{
+  "samples_sha256": "829d8fbde863837ad950ff501a26bff4d40de842192c41ecaedfa5bfeec8bdf6",
+  "modes": {
+    "control": {
+      "url": "/assets/characters/angler-locomotion/review/rough-01/candidate/angler-locomotion-rough.glb",
+      "glb_sha256": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b",
+      "rows_byte_identical": 1212,
+      "inputs_identical": true,
+      "browser": "Chrome/158.0.8127.36",
+      "same_tick_fishing_switch_taps_identical": true,
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ]
+    },
+    "A": {
+      "url": "/assets/characters/angler-locomotion/review/garment-01/candidate/trial-A.glb",
+      "glb_sha256": "13f29a2a2ba683276f133115e4c23b9d4dc66c03c61f856ac031376cbd119b26",
+      "rows_byte_identical": 1212,
+      "inputs_identical": true,
+      "browser": "Chrome/158.0.8127.36",
+      "same_tick_fishing_switch_taps_identical": true,
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ]
+    },
+    "A2": {
+      "url": "/assets/characters/angler-locomotion/review/garment-01/candidate/trial-A2.glb",
+      "glb_sha256": "ae8cbcc68994da3f979321f4acc25b1dbaafa548ff7c76f3bcc1defbcaea17ff",
+      "rows_byte_identical": 1212,
+      "inputs_identical": true,
+      "browser": "Chrome/158.0.8127.36",
+      "same_tick_fishing_switch_taps_identical": true,
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ]
+    },
+    "B": {
+      "url": "/assets/characters/angler-locomotion/review/garment-01/candidate/trial-B.glb",
+      "glb_sha256": "b2a9ebe64a8c0d2daf63ea7c12523ccff18115d608b80463f317cb30cc4e20f3",
+      "rows_byte_identical": 1212,
+      "inputs_identical": true,
+      "browser": "Chrome/158.0.8127.36",
+      "same_tick_fishing_switch_taps_identical": true,
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ]
+    },
+    "stage": {
+      "url": "/assets/characters/angler-locomotion/review/garment-01/candidate/angler-garment-01.glb",
+      "glb_sha256": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b",
+      "rows_byte_identical": 1212,
+      "inputs_identical": true,
+      "browser": "Chrome/158.0.8127.36",
+      "same_tick_fishing_switch_taps_identical": true,
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ]
+    }
+  },
+  "stage_control_identical_native_frame_ticks": [
+    0,
+    196,
+    258,
+    309,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    358,
+    359,
+    360,
+    436,
+    525,
+    550,
+    584,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    627,
+    628,
+    629,
+    648,
+    679,
+    715,
+    752,
+    842,
+    870,
+    936,
+    1033,
+    1092,
+    1189
+  ],
+  "game_fishing_and_accepted_hashes": {
+    "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+    "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+    "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+    "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+    "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+    "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+    "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+    "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4"
+  },
+  "releases": [
+    {
+      "clipTime": 1.25,
+      "sampledTime": 1.25,
+      "tip": [
+        -17.085801928212828,
+        4.875837701828548,
+        -0.016949329362941246
+      ],
+      "acted": 936,
+      "tick": 1011,
+      "elapsed": 1.25
+    },
+    {
+      "clipTime": 1.25,
+      "sampledTime": 1.25,
+      "tip": [
+        -17.085801928212828,
+        4.875837701828548,
+        -0.016949329362941246
+      ],
+      "acted": 1092,
+      "tick": 1167,
+      "elapsed": 1.25
+    }
+  ]
+}

@@ -1,0 +1,986 @@
+{
+  "candidate_glb_sha256": "b1dc92e7c517ab7912ff7b82d030b15e490790a9ea1e1722933dd98d7703bbf1",
+  "ticks": {
+    "0": {
+      "L": {
+        "crop": [
+          1071,
+          527,
+          1132,
+          575
+        ],
+        "counts_control_flex": {
+          "sock": [
+            686,
+            705
+          ],
+          "roll": [
+            441,
+            441
+          ],
+          "skin": [
+            582,
+            582
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            562,
+            630
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 82,
+          "collar>sock": 101
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          1080,
+          494,
+          1139,
+          535
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "314": {
+      "L": {
+        "crop": [
+          920,
+          501,
+          976,
+          541
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            5,
+            5
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          885,
+          525,
+          923,
+          576
+        ],
+        "counts_control_flex": {
+          "sock": [
+            384,
+            390
+          ],
+          "roll": [
+            403,
+            403
+          ],
+          "skin": [
+            158,
+            158
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            304,
+            315
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 56,
+          "collar>sock": 62
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "315": {
+      "L": {
+        "crop": [
+          915,
+          502,
+          972,
+          543
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            2,
+            2
+          ],
+          "skin": [
+            9,
+            9
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          877,
+          523,
+          920,
+          576
+        ],
+        "counts_control_flex": {
+          "sock": [
+            551,
+            401
+          ],
+          "roll": [
+            433,
+            433
+          ],
+          "skin": [
+            275,
+            275
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            321,
+            321
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 150
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "316": {
+      "L": {
+        "crop": [
+          909,
+          503,
+          967,
+          545
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            5,
+            5
+          ],
+          "skin": [
+            4,
+            4
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          871,
+          521,
+          918,
+          575
+        ],
+        "counts_control_flex": {
+          "sock": [
+            650,
+            424
+          ],
+          "roll": [
+            484,
+            484
+          ],
+          "skin": [
+            370,
+            370
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            340,
+            340
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 226
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "317": {
+      "L": {
+        "crop": [
+          903,
+          503,
+          960,
+          547
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          867,
+          520,
+          917,
+          573
+        ],
+        "counts_control_flex": {
+          "sock": [
+            671,
+            448
+          ],
+          "roll": [
+            496,
+            496
+          ],
+          "skin": [
+            433,
+            433
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            363,
+            363
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 223
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "318": {
+      "L": {
+        "crop": [
+          897,
+          500,
+          955,
+          545
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          875,
+          519,
+          923,
+          573
+        ],
+        "counts_control_flex": {
+          "sock": [
+            517,
+            298
+          ],
+          "roll": [
+            624,
+            624
+          ],
+          "skin": [
+            350,
+            350
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            222,
+            222
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 219
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "319": {
+      "L": {
+        "crop": [
+          892,
+          496,
+          949,
+          542
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          883,
+          516,
+          929,
+          571
+        ],
+        "counts_control_flex": {
+          "sock": [
+            261,
+            125
+          ],
+          "roll": [
+            789,
+            775
+          ],
+          "skin": [
+            254,
+            254
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            90,
+            90
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 138,
+          "collar>sock": 2,
+          "roll>collar": 14
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "320": {
+      "L": {
+        "crop": [
+          886,
+          493,
+          943,
+          539
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          891,
+          512,
+          931,
+          566
+        ],
+        "counts_control_flex": {
+          "sock": [
+            64,
+            74
+          ],
+          "roll": [
+            744,
+            705
+          ],
+          "skin": [
+            133,
+            133
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            47,
+            53
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 17,
+          "collar>sock": 27,
+          "roll>collar": 39
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "519": {
+      "L": {
+        "crop": [
+          739,
+          519,
+          794,
+          558
+        ],
+        "counts_control_flex": {
+          "sock": [
+            21,
+            44
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            35,
+            35
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            10,
+            13
+          ]
+        },
+        "ownership_changes_px": {
+          "collar>sock": 23
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          707,
+          530,
+          748,
+          581
+        ],
+        "counts_control_flex": {
+          "sock": [
+            258,
+            297
+          ],
+          "roll": [
+            499,
+            510
+          ],
+          "skin": [
+            200,
+            200
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            195,
+            241
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 51,
+          "collar>sock": 90,
+          "collar>roll": 11
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "606": {
+      "L": {
+        "crop": [
+          1137,
+          483,
+          1196,
+          527
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          1131,
+          510,
+          1184,
+          562
+        ],
+        "counts_control_flex": {
+          "sock": [
+            798,
+            551
+          ],
+          "roll": [
+            363,
+            363
+          ],
+          "skin": [
+            404,
+            404
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            460,
+            460
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 248,
+          "collar>sock": 1
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "607": {
+      "L": {
+        "crop": [
+          1137,
+          478,
+          1195,
+          523
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          1145,
+          509,
+          1197,
+          562
+        ],
+        "counts_control_flex": {
+          "sock": [
+            530,
+            251
+          ],
+          "roll": [
+            598,
+            581
+          ],
+          "skin": [
+            298,
+            298
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            208,
+            208
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 279,
+          "roll>collar": 17
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "608": {
+      "L": {
+        "crop": [
+          1137,
+          474,
+          1194,
+          520
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          1158,
+          504,
+          1208,
+          558
+        ],
+        "counts_control_flex": {
+          "sock": [
+            178,
+            54
+          ],
+          "roll": [
+            826,
+            724
+          ],
+          "skin": [
+            171,
+            171
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            49,
+            49
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 124,
+          "roll>collar": 103,
+          "upper>roll": 1
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "609": {
+      "L": {
+        "crop": [
+          1136,
+          470,
+          1193,
+          516
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          1170,
+          499,
+          1213,
+          551
+        ],
+        "counts_control_flex": {
+          "sock": [
+            18,
+            4
+          ],
+          "roll": [
+            653,
+            574
+          ],
+          "skin": [
+            41,
+            41
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            4,
+            4
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 14,
+          "roll>collar": 79
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "610": {
+      "L": {
+        "crop": [
+          1135,
+          466,
+          1192,
+          513
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          1177,
+          491,
+          1220,
+          546
+        ],
+        "counts_control_flex": {
+          "sock": [
+            3,
+            3
+          ],
+          "roll": [
+            393,
+            429
+          ],
+          "skin": [
+            7,
+            7
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            3,
+            3
+          ]
+        },
+        "ownership_changes_px": {
+          "collar>roll": 42,
+          "roll>collar": 6
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "628": {
+      "L": {
+        "crop": [
+          1000,
+          453,
+          1050,
+          504
+        ],
+        "counts_control_flex": {
+          "sock": [
+            0,
+            0
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {},
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          1057,
+          521,
+          1116,
+          575
+        ],
+        "counts_control_flex": {
+          "sock": [
+            293,
+            273
+          ],
+          "roll": [
+            510,
+            508
+          ],
+          "skin": [
+            176,
+            176
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            172,
+            222
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 100,
+          "roll>collar": 2,
+          "collar>sock": 80
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    },
+    "870": {
+      "L": {
+        "crop": [
+          692,
+          519,
+          748,
+          562
+        ],
+        "counts_control_flex": {
+          "sock": [
+            18,
+            1
+          ],
+          "roll": [
+            0,
+            0
+          ],
+          "skin": [
+            0,
+            0
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            0,
+            0
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 17
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      },
+      "R": {
+        "crop": [
+          696,
+          547,
+          754,
+          596
+        ],
+        "counts_control_flex": {
+          "sock": [
+            592,
+            639
+          ],
+          "roll": [
+            383,
+            383
+          ],
+          "skin": [
+            585,
+            585
+          ],
+          "sock_upper_band_bind_z_at_least_074": [
+            499,
+            564
+          ]
+        },
+        "ownership_changes_px": {
+          "sock>collar": 57,
+          "collar>sock": 104
+        },
+        "lost_sock_rays_to_enclosed_empty": []
+      }
+    }
+  }
+}

@@ -1,0 +1,1982 @@
+{
+  "315": {
+    "crop": [
+      877,
+      523,
+      920,
+      576
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 54,
+        "new_skin": 0,
+        "new_roll": 2,
+        "lost_outline": 17,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 88,
+        "new_skin": 2,
+        "new_roll": 3,
+        "lost_outline": 28,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 111,
+        "new_skin": 13,
+        "new_roll": 4,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 127,
+        "new_skin": 31,
+        "new_roll": 5,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 138,
+        "new_skin": 50,
+        "new_roll": 8,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 146,
+        "new_skin": 67,
+        "new_roll": 12,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 152,
+        "new_skin": 84,
+        "new_roll": 15,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 154,
+        "new_skin": 96,
+        "new_roll": 19,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 158,
+        "new_skin": 104,
+        "new_roll": 22,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 161,
+        "new_skin": 113,
+        "new_roll": 24,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 54,
+        "new_skin": 0,
+        "new_roll": 2,
+        "lost_outline": 17,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 88,
+        "new_skin": 2,
+        "new_roll": 3,
+        "lost_outline": 28,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 111,
+        "new_skin": 13,
+        "new_roll": 4,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 127,
+        "new_skin": 31,
+        "new_roll": 5,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 138,
+        "new_skin": 50,
+        "new_roll": 8,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 146,
+        "new_skin": 67,
+        "new_roll": 12,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 152,
+        "new_skin": 84,
+        "new_roll": 15,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 154,
+        "new_skin": 96,
+        "new_roll": 19,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 158,
+        "new_skin": 104,
+        "new_roll": 22,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 161,
+        "new_skin": 113,
+        "new_roll": 24,
+        "lost_outline": 29,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 28,
+        "new_skin": 0,
+        "new_roll": 2,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 45,
+        "new_skin": 0,
+        "new_roll": 3,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 60,
+        "new_skin": 0,
+        "new_roll": 4,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 77,
+        "new_skin": 0,
+        "new_roll": 5,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 84,
+        "new_skin": 0,
+        "new_roll": 6,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 96,
+        "new_skin": 0,
+        "new_roll": 7,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 104,
+        "new_skin": 0,
+        "new_roll": 8,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 115,
+        "new_skin": 0,
+        "new_roll": 10,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 120,
+        "new_skin": 0,
+        "new_roll": 12,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 127,
+        "new_skin": 1,
+        "new_roll": 14,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  },
+  "316": {
+    "crop": [
+      871,
+      521,
+      918,
+      575
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 24,
+        "new_skin": 0,
+        "new_roll": 3,
+        "lost_outline": 8,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 75,
+        "new_skin": 22,
+        "new_roll": 7,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 98,
+        "new_skin": 72,
+        "new_roll": 9,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 110,
+        "new_skin": 114,
+        "new_roll": 23,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 118,
+        "new_skin": 143,
+        "new_roll": 28,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 124,
+        "new_skin": 168,
+        "new_roll": 33,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 127,
+        "new_skin": 189,
+        "new_roll": 39,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 130,
+        "new_skin": 202,
+        "new_roll": 41,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 133,
+        "new_skin": 213,
+        "new_roll": 44,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 134,
+        "new_skin": 227,
+        "new_roll": 46,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 24,
+        "new_skin": 0,
+        "new_roll": 3,
+        "lost_outline": 8,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 75,
+        "new_skin": 22,
+        "new_roll": 7,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 98,
+        "new_skin": 72,
+        "new_roll": 9,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 110,
+        "new_skin": 114,
+        "new_roll": 23,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 118,
+        "new_skin": 143,
+        "new_roll": 28,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 124,
+        "new_skin": 168,
+        "new_roll": 33,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 127,
+        "new_skin": 189,
+        "new_roll": 39,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 130,
+        "new_skin": 202,
+        "new_roll": 41,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 133,
+        "new_skin": 213,
+        "new_roll": 44,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 134,
+        "new_skin": 227,
+        "new_roll": 46,
+        "lost_outline": 13,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 6,
+        "new_skin": 0,
+        "new_roll": 3,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 19,
+        "new_skin": 0,
+        "new_roll": 6,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 44,
+        "new_skin": 0,
+        "new_roll": 9,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 66,
+        "new_skin": 2,
+        "new_roll": 13,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 82,
+        "new_skin": 14,
+        "new_roll": 18,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 91,
+        "new_skin": 41,
+        "new_roll": 24,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 98,
+        "new_skin": 67,
+        "new_roll": 29,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 101,
+        "new_skin": 86,
+        "new_roll": 37,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 107,
+        "new_skin": 100,
+        "new_roll": 41,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 109,
+        "new_skin": 115,
+        "new_roll": 44,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  },
+  "317": {
+    "crop": [
+      867,
+      520,
+      917,
+      573
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 29,
+        "new_skin": 0,
+        "new_roll": 9,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 53,
+        "new_skin": 30,
+        "new_roll": 27,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 82,
+        "new_skin": 77,
+        "new_roll": 46,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 92,
+        "new_skin": 109,
+        "new_roll": 55,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 105,
+        "new_skin": 136,
+        "new_roll": 62,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 114,
+        "new_skin": 159,
+        "new_roll": 69,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 123,
+        "new_skin": 175,
+        "new_roll": 73,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 126,
+        "new_skin": 189,
+        "new_roll": 77,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 131,
+        "new_skin": 201,
+        "new_roll": 81,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 134,
+        "new_skin": 208,
+        "new_roll": 85,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 28,
+        "new_skin": 0,
+        "new_roll": 9,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 52,
+        "new_skin": 30,
+        "new_roll": 27,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 82,
+        "new_skin": 77,
+        "new_roll": 46,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 92,
+        "new_skin": 109,
+        "new_roll": 55,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 105,
+        "new_skin": 136,
+        "new_roll": 62,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 114,
+        "new_skin": 159,
+        "new_roll": 69,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 122,
+        "new_skin": 175,
+        "new_roll": 73,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 126,
+        "new_skin": 189,
+        "new_roll": 77,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 131,
+        "new_skin": 201,
+        "new_roll": 81,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 134,
+        "new_skin": 208,
+        "new_roll": 85,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 6,
+        "new_skin": 0,
+        "new_roll": 9,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 10,
+        "new_skin": 0,
+        "new_roll": 16,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 18,
+        "new_skin": 2,
+        "new_roll": 26,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 35,
+        "new_skin": 32,
+        "new_roll": 38,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 53,
+        "new_skin": 70,
+        "new_roll": 50,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 66,
+        "new_skin": 92,
+        "new_roll": 61,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 80,
+        "new_skin": 104,
+        "new_roll": 67,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 91,
+        "new_skin": 116,
+        "new_roll": 71,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 100,
+        "new_skin": 129,
+        "new_roll": 76,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 104,
+        "new_skin": 137,
+        "new_roll": 81,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  },
+  "318": {
+    "crop": [
+      875,
+      519,
+      923,
+      573
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 20,
+        "new_skin": 0,
+        "new_roll": 29,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 60,
+        "new_skin": 7,
+        "new_roll": 62,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 83,
+        "new_skin": 24,
+        "new_roll": 81,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 93,
+        "new_skin": 37,
+        "new_roll": 94,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 103,
+        "new_skin": 49,
+        "new_roll": 104,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 109,
+        "new_skin": 60,
+        "new_roll": 111,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 112,
+        "new_skin": 71,
+        "new_roll": 119,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 116,
+        "new_skin": 76,
+        "new_roll": 126,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 120,
+        "new_skin": 82,
+        "new_roll": 131,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 120,
+        "new_skin": 87,
+        "new_roll": 133,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 20,
+        "new_skin": 0,
+        "new_roll": 29,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 60,
+        "new_skin": 7,
+        "new_roll": 62,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 83,
+        "new_skin": 24,
+        "new_roll": 81,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 93,
+        "new_skin": 37,
+        "new_roll": 94,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 103,
+        "new_skin": 49,
+        "new_roll": 104,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 109,
+        "new_skin": 60,
+        "new_roll": 111,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 112,
+        "new_skin": 71,
+        "new_roll": 119,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 116,
+        "new_skin": 76,
+        "new_roll": 126,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 120,
+        "new_skin": 82,
+        "new_roll": 131,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 120,
+        "new_skin": 87,
+        "new_roll": 133,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 2,
+        "new_skin": 0,
+        "new_roll": 14,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 8,
+        "new_skin": 0,
+        "new_roll": 28,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 33,
+        "new_skin": 0,
+        "new_roll": 39,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 51,
+        "new_skin": 0,
+        "new_roll": 53,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 69,
+        "new_skin": 8,
+        "new_roll": 66,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 75,
+        "new_skin": 29,
+        "new_roll": 79,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 82,
+        "new_skin": 45,
+        "new_roll": 91,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 89,
+        "new_skin": 51,
+        "new_roll": 102,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 94,
+        "new_skin": 55,
+        "new_roll": 109,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 97,
+        "new_skin": 60,
+        "new_roll": 109,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  },
+  "605": {
+    "crop": [
+      1125,
+      510,
+      1178,
+      563
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 20,
+        "new_skin": 0,
+        "new_roll": 1,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 32,
+        "new_skin": 48,
+        "new_roll": 4,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 43,
+        "new_skin": 117,
+        "new_roll": 4,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 71,
+        "new_skin": 163,
+        "new_roll": 10,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 77,
+        "new_skin": 197,
+        "new_roll": 17,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 85,
+        "new_skin": 224,
+        "new_roll": 27,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 91,
+        "new_skin": 241,
+        "new_roll": 34,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 97,
+        "new_skin": 259,
+        "new_roll": 35,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 101,
+        "new_skin": 272,
+        "new_roll": 42,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 105,
+        "new_skin": 281,
+        "new_roll": 42,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 20,
+        "new_skin": 0,
+        "new_roll": 1,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 32,
+        "new_skin": 48,
+        "new_roll": 4,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 43,
+        "new_skin": 117,
+        "new_roll": 4,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 71,
+        "new_skin": 163,
+        "new_roll": 10,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 77,
+        "new_skin": 197,
+        "new_roll": 17,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 85,
+        "new_skin": 224,
+        "new_roll": 27,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 91,
+        "new_skin": 241,
+        "new_roll": 34,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 97,
+        "new_skin": 259,
+        "new_roll": 35,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 101,
+        "new_skin": 272,
+        "new_roll": 42,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 105,
+        "new_skin": 281,
+        "new_roll": 42,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 3,
+        "new_skin": 0,
+        "new_roll": 1,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 7,
+        "new_skin": 0,
+        "new_roll": 4,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 10,
+        "new_skin": 10,
+        "new_roll": 4,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 12,
+        "new_skin": 56,
+        "new_roll": 6,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 25,
+        "new_skin": 98,
+        "new_roll": 9,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 38,
+        "new_skin": 129,
+        "new_roll": 20,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 52,
+        "new_skin": 153,
+        "new_roll": 28,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 61,
+        "new_skin": 167,
+        "new_roll": 34,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 70,
+        "new_skin": 185,
+        "new_roll": 39,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 76,
+        "new_skin": 197,
+        "new_roll": 42,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  },
+  "606": {
+    "crop": [
+      1131,
+      510,
+      1184,
+      562
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 19,
+        "new_skin": 0,
+        "new_roll": 29,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 32,
+        "new_skin": 33,
+        "new_roll": 66,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 39,
+        "new_skin": 75,
+        "new_roll": 93,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 54,
+        "new_skin": 110,
+        "new_roll": 118,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 64,
+        "new_skin": 135,
+        "new_roll": 127,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 72,
+        "new_skin": 156,
+        "new_roll": 131,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 78,
+        "new_skin": 172,
+        "new_roll": 135,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 83,
+        "new_skin": 186,
+        "new_roll": 140,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 88,
+        "new_skin": 194,
+        "new_roll": 142,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 91,
+        "new_skin": 203,
+        "new_roll": 145,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 19,
+        "new_skin": 0,
+        "new_roll": 29,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 32,
+        "new_skin": 33,
+        "new_roll": 66,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 39,
+        "new_skin": 75,
+        "new_roll": 93,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 54,
+        "new_skin": 110,
+        "new_roll": 118,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 64,
+        "new_skin": 135,
+        "new_roll": 127,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 72,
+        "new_skin": 156,
+        "new_roll": 130,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 78,
+        "new_skin": 172,
+        "new_roll": 135,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 83,
+        "new_skin": 186,
+        "new_roll": 140,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 88,
+        "new_skin": 194,
+        "new_roll": 142,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 91,
+        "new_skin": 203,
+        "new_roll": 145,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 3,
+        "new_skin": 0,
+        "new_roll": 1,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 8,
+        "new_skin": 0,
+        "new_roll": 23,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 11,
+        "new_skin": 30,
+        "new_roll": 46,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 15,
+        "new_skin": 83,
+        "new_roll": 71,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 22,
+        "new_skin": 103,
+        "new_roll": 83,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 34,
+        "new_skin": 118,
+        "new_roll": 94,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 45,
+        "new_skin": 129,
+        "new_roll": 100,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 61,
+        "new_skin": 142,
+        "new_roll": 105,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 69,
+        "new_skin": 153,
+        "new_roll": 111,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 75,
+        "new_skin": 162,
+        "new_roll": 115,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  },
+  "607": {
+    "crop": [
+      1145,
+      509,
+      1197,
+      562
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 11,
+        "new_skin": 0,
+        "new_roll": 42,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 20,
+        "new_skin": 4,
+        "new_roll": 82,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 40,
+        "new_skin": 21,
+        "new_roll": 115,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 47,
+        "new_skin": 31,
+        "new_roll": 129,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 54,
+        "new_skin": 44,
+        "new_roll": 141,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 62,
+        "new_skin": 54,
+        "new_roll": 149,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 68,
+        "new_skin": 63,
+        "new_roll": 155,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 70,
+        "new_skin": 68,
+        "new_roll": 161,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 75,
+        "new_skin": 74,
+        "new_roll": 166,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 79,
+        "new_skin": 80,
+        "new_roll": 172,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 11,
+        "new_skin": 0,
+        "new_roll": 42,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 20,
+        "new_skin": 4,
+        "new_roll": 82,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 40,
+        "new_skin": 21,
+        "new_roll": 115,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 47,
+        "new_skin": 31,
+        "new_roll": 129,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 54,
+        "new_skin": 44,
+        "new_roll": 141,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 62,
+        "new_skin": 54,
+        "new_roll": 149,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 68,
+        "new_skin": 63,
+        "new_roll": 155,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 70,
+        "new_skin": 68,
+        "new_roll": 161,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 75,
+        "new_skin": 74,
+        "new_roll": 166,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 79,
+        "new_skin": 80,
+        "new_roll": 172,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 4,
+        "new_skin": 0,
+        "new_roll": 19,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 5,
+        "new_skin": 0,
+        "new_roll": 39,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 10,
+        "new_skin": 0,
+        "new_roll": 63,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 23,
+        "new_skin": 3,
+        "new_roll": 82,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 39,
+        "new_skin": 26,
+        "new_roll": 103,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 48,
+        "new_skin": 43,
+        "new_roll": 116,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 56,
+        "new_skin": 51,
+        "new_roll": 128,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 62,
+        "new_skin": 57,
+        "new_roll": 136,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 69,
+        "new_skin": 62,
+        "new_roll": 141,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 71,
+        "new_skin": 66,
+        "new_roll": 149,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  },
+  "608": {
+    "crop": [
+      1158,
+      504,
+      1208,
+      558
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 16,
+        "new_skin": 0,
+        "new_roll": 26,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 24,
+        "new_skin": 0,
+        "new_roll": 33,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 31,
+        "new_skin": 0,
+        "new_roll": 35,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 36,
+        "new_skin": 0,
+        "new_roll": 35,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 41,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 42,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 45,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 48,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 51,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 52,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 16,
+        "new_skin": 0,
+        "new_roll": 26,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 24,
+        "new_skin": 0,
+        "new_roll": 33,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 31,
+        "new_skin": 0,
+        "new_roll": 35,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 36,
+        "new_skin": 0,
+        "new_roll": 35,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 41,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 42,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 45,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 48,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 51,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 52,
+        "new_skin": 0,
+        "new_roll": 36,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 13,
+        "new_skin": 0,
+        "new_roll": 12,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 21,
+        "new_skin": 0,
+        "new_roll": 21,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 27,
+        "new_skin": 0,
+        "new_roll": 26,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 32,
+        "new_skin": 0,
+        "new_roll": 28,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 36,
+        "new_skin": 0,
+        "new_roll": 29,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 39,
+        "new_skin": 0,
+        "new_roll": 30,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 41,
+        "new_skin": 0,
+        "new_roll": 32,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 43,
+        "new_skin": 0,
+        "new_roll": 34,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 45,
+        "new_skin": 0,
+        "new_roll": 34,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 47,
+        "new_skin": 0,
+        "new_roll": 35,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  },
+  "628": {
+    "crop": [
+      1000,
+      453,
+      1050,
+      504
+    ],
+    "bounds": {
+      "full-10": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-20": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-30": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-40": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-50": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-60": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-70": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-80": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-90": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "full-100": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-10": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-20": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-30": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-40": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-50": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-60": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-70": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-80": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-90": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "outside-100": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-10": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-20": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-30": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-40": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-50": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-60": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-70": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-80": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-90": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      },
+      "rear-100": {
+        "sock_to_boot": 0,
+        "new_skin": 0,
+        "new_roll": 0,
+        "lost_outline": 0,
+        "gained_outline": 0
+      }
+    }
+  }
+}

@@ -2,9 +2,11 @@
 
 ## Overview
 
-Gunfishing uses a Blender → Python → GLB → Three.js pipeline for the Angler character. Files are organised by **production stage**, not by file type alone, so each asset version keeps its editable source, runtime export, textures, review evidence, and delivery files together. Standalone web demos live in the top-level `demos/` directory.
+Gunfishing uses a Blender → Python → GLB pipeline for 3D assets, with Three.js previews where useful. Files are organised by **production stage**, not by file type alone, so each asset version keeps its editable source, runtime export, textures, review evidence, and delivery files together. Standalone web demos live in the top-level `demos/` directory.
 
 The current accepted character is `angler-v4`. Locomotion is versioned separately as `angler-locomotion`. Earlier character iterations are preserved under `archive/` rather than mixed into the active asset directories.
+
+New assets use `assets/characters/<asset-id>/`, `assets/props/<asset-id>/`, or `assets/environment/<asset-id>/` as appropriate. Start with a README or brief for asset-specific requirements, and add only the stage directories needed. Keep [shared art direction](ART-STYLE.md) at the project root and per-asset art and technical notes with the asset.
 
 ## Design goals
 
@@ -30,8 +32,10 @@ gunfishing/
 ├── vite.config.js
 ├── demos/
 │   ├── README.md
-│   └── angler-v4/
-│       └── technique-demo.html
+│   ├── angler-v4/
+│   │   └── technique-demo.html
+│   └── angler-locomotion/
+│       └── movement-demo.html
 ├── tools/
 └── assets/
     └── characters/
@@ -160,24 +164,22 @@ python3 tools/write_asset_manifests.py
 ## Asset lifecycle
 
 ```text
-Reference
+Concept and references → user approval
     ↓
-Blender source
+Unstyled Blender blockout → user approval
     ↓
-UV layout and texture bake
+Rough motion or interaction, where relevant → user approval
     ↓
-Rig and animation
+Model, materials, and animation polish as needed
     ↓
-GLB export
+GLB export, matched final renders, and validation
     ↓
-Review renders and validation
-    ↓
-Accepted checkpoint
+Final candidate → user approval and coordinator signoff
     ↓
 Three.js demo / delivery
 ```
 
-A new iteration should move through these stages without overwriting the last accepted checkpoint.
+A new iteration should follow the applicable [human approval checkpoints](AGENTS.md#human-approval-checkpoints) without overwriting the last accepted version.
 
 ## Version control practice
 
@@ -231,4 +233,4 @@ npm run preview
 
 ## Current packaging note
 
-Deploy the full `dist/` directory. It contains the root redirect, demo HTML at its original URL path, and Vite-generated JavaScript and runtime assets, including the V4 GLB.
+Deploy the full `dist/` directory. It contains the demo launcher, each demo's HTML at its own URL path, and Vite-generated JavaScript and runtime assets.

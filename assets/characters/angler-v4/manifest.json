@@ -16,14 +16,19 @@
   },
   "files": [
     {
+      "path": "ART-NOTES.md",
+      "size": 7834,
+      "sha256": "265a948ec203bb647a2ccd7af6383bd821218bed191519e05ed7daf6583ce29e"
+    },
+    {
       "path": "README.md",
-      "size": 1926,
-      "sha256": "30fc072ddc7ea0deefc424e6aa928eee6205848c2bea9804ddf5e3cc1ad56995"
+      "size": 2045,
+      "sha256": "f77faf6af497bfb0868f660951413e817370242aaecfa38bb73a2379701a7a3b"
     },
     {
       "path": "checksums.sha256",
-      "size": 1484,
-      "sha256": "d478424e3d933ffe4acd4f26ab3b08aa926915f735941654eef2ca24936f2237"
+      "size": 1563,
+      "sha256": "09a398a06eb01df49a108e70bede6972863b1c3c9e000d5a85f31e823e70fb5c"
     },
     {
       "path": "delivery/angler-v4-delivery.zip",

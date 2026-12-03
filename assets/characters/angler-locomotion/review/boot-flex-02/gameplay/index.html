@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Boot Flex 02 · Trial B comparison</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0 auto; padding: 16px; max-width: 1480px; font: 16px system-ui,sans-serif; color: #ffecc9; background: #1a282f }
+  h1, h2, p { margin: 0 0 8px }
+  section { margin: 18px 0 30px }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px }
+  figure { margin: 0; min-width: 0 }
+  figcaption { margin: 0 0 4px }
+  video { display: block; width: 100%; aspect-ratio: 8/5; background: #101c22 }
+  .native video { max-width: min(100%, 1200px) }
+  .controls { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 8px 0 }
+  button { min-height: 40px; font: inherit }
+  input[type=range] { flex: 1 1 150px; min-width: 120px }
+  a { color: #9ee3f3 }
+  @media (max-width: 680px) { .pair { grid-template-columns: 1fr } }
+</style>
+<h1>Boot Flex 02 vs Trial B</h1>
+<section aria-labelledby="riverside">
+  <h2 id="riverside">Riverside · 1× actual game replay</h2>
+  <p>Original 20.2 s Trial B capture versus Boot Flex 02. Same inputs and follow camera.</p>
+  <div class="pair">
+    <figure><figcaption>Trial B · original control</figcaption><video id="rough" src="b.webm" preload="auto" muted playsinline></video></figure>
+    <figure><figcaption>Boot Flex 02 · candidate</figcaption><video id="flex" src="candidate.webm" preload="auto" muted playsinline></video></figure>
+  </div>
+  <div class="controls">
+    <button id="play" disabled>Play both</button>
+    <label for="seek">Seek both</label>
+    <input id="seek" type="range" min="0" max="20.2" step=".001" value="0" disabled>
+    <output id="time">0.00 / 20.20 s</output>
+  </div>
+  <div class="controls">
+    <button data-tick="316" disabled>Run t316</button><button data-tick="608" disabled>Run t608</button>
+    <button data-tick="676" disabled>Sprint entry</button><button data-tick="748" disabled>Recovery</button>
+    <button data-tick="1012" disabled>Idle Cast release</button><button data-tick="1168" disabled>Walk Cast release</button>
+  </div>
+  <p id="status" role="status">Loading videos…</p>
+  <p><a href="riverside-run.png">Matched Run and Walk opening crops</a> ·
+    <a href="riverside-sprint.png">Matched Sprint entry/recovery crops</a> ·
+    <a href="riverside-cast.png">Cast handoffs and exact releases</a></p>
+</section>
+<section class="native" aria-labelledby="sprint">
+  <h2 id="sprint">Native Sprint · 1× exact clip</h2>
+  <p>Trial B left, candidate right. Within each: fixed full body left, right/left heel details stacked on the right.</p>
+  <video src="sprint.webm" preload="metadata" muted playsinline aria-label="Matched native Sprint"></video>
+  <div class="controls">
+    <button class="native-play">Play Sprint</button>
+    <button data-native-frame="4">Sprint f4 R</button><button data-native-frame="10">Sprint f10 L</button>
+  </div>
+  <p><a href="native-sprint-filmstrip.jpg">Sprint heel filmstrip and half-frame neighbors</a></p>
+  <p><a href="sprint-f4-3q.png">f4 3Q</a> · <a href="sprint-f4-side.png">side</a> · <a href="sprint-f4-rear.png">rear</a> /
+    <a href="sprint-f10-3q.png">f10 3Q</a> · <a href="sprint-f10-side.png">side</a> · <a href="sprint-f10-rear.png">rear</a></p>
+</section>
+<section class="native" aria-labelledby="run">
+  <h2 id="run">Native Run · 1× exact clip</h2>
+  <video src="run.webm" preload="metadata" muted playsinline aria-label="Matched native Run"></video>
+  <div class="controls">
+    <button class="native-play">Play Run</button>
+    <button data-native-frame="3">Run f3 R</button><button data-native-frame="11">Run f11 L</button>
+  </div>
+  <p><a href="native-run-filmstrip.jpg">Run heel filmstrip</a> · <a href="run-f3-3q.png">f3 3Q</a> ·
+    <a href="run-f11-3q.png">f11 3Q</a> · <a href="validation.json">Capture validation</a></p>
+</section>
+<script src="riverside.js" type="module"></script>
+<script src="viewer.js" type="module"></script>

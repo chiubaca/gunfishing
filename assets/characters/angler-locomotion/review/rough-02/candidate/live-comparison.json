@@ -1,0 +1,2227 @@
+{
+  "baseline": {
+    "stage": "baseline",
+    "inputs_match_Rough01": {
+      "root": 0,
+      "yaw": 0,
+      "camera": 0,
+      "keys": 0,
+      "phase": 0,
+      "movingWeight": 0,
+      "weights": 0,
+      "desiredWeights": 0,
+      "clipTimes": 0,
+      "gaitHud": 0,
+      "speedHud": 0,
+      "fish": 0,
+      "release": 0
+    },
+    "sections": {
+      "Walk start": {
+        "peak_comparable_near_floor_step": [
+          0.250576,
+          193,
+          "R"
+        ],
+        "below_minus_003": []
+      },
+      "Walk \u2192 Run": {
+        "peak_comparable_near_floor_step": [
+          0.090236,
+          324,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run \u2192 Walk": {
+        "peak_comparable_near_floor_step": [
+          0.040715,
+          433,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Walk stop": {
+        "peak_comparable_near_floor_step": [
+          0.100298,
+          527,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            523,
+            "L",
+            -0.041975
+          ],
+          [
+            524,
+            "L",
+            -0.049204
+          ],
+          [
+            525,
+            "L",
+            -0.04163
+          ],
+          [
+            526,
+            "L",
+            -0.031375
+          ]
+        ]
+      },
+      "Run start": {
+        "peak_comparable_near_floor_step": [
+          0.63505,
+          583,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            585,
+            "R",
+            -0.030898
+          ]
+        ]
+      },
+      "Sprint entry": {
+        "peak_comparable_near_floor_step": [
+          0.171111,
+          688,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Sprint recovery": {
+        "peak_comparable_near_floor_step": [
+          0.126664,
+          748,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run stop": {
+        "peak_comparable_near_floor_step": [
+          0.046504,
+          838,
+          "R"
+        ],
+        "below_minus_003": []
+      }
+    },
+    "target_step": {
+      "193": {
+        "L": {
+          "xz": 0.204812,
+          "vertex": 5617,
+          "low_after": 0.001301,
+          "from": [
+            -13.812881,
+            1e-06,
+            -0.528624
+          ],
+          "to": [
+            -14.003035,
+            0.001301,
+            -0.604713
+          ]
+        },
+        "R": {
+          "xz": 0.250576,
+          "vertex": 2716,
+          "low_after": -0.000405,
+          "from": [
+            -14.06062,
+            0,
+            -0.947499
+          ],
+          "to": [
+            -13.83968,
+            -0.000402,
+            -1.065711
+          ]
+        }
+      },
+      "583": {
+        "L": null,
+        "R": {
+          "xz": 0.63505,
+          "vertex": 2713,
+          "low_after": -0.013142,
+          "from": [
+            -14.06062,
+            0,
+            -1.376499
+          ],
+          "to": [
+            -13.425837,
+            -0.013109,
+            -1.358084
+          ]
+        }
+      },
+      "838": {
+        "L": null,
+        "R": {
+          "xz": 0.046504,
+          "vertex": 2723,
+          "low_after": -0.011215,
+          "from": [
+            6.080994,
+            0.000733,
+            -12.904711
+          ],
+          "to": [
+            6.082842,
+            -0.002954,
+            -12.951178
+          ]
+        }
+      }
+    },
+    "switch": {
+      "936": {
+        "handL": {
+          "screen_px": 63.0655,
+          "world": 0.618035
+        },
+        "handR": {
+          "screen_px": 122.20201,
+          "world": 1.257718
+        },
+        "footL": {
+          "screen_px": 72.5992,
+          "world": 0.697095
+        },
+        "footR": {
+          "screen_px": 77.98565,
+          "world": 0.801453
+        },
+        "release": {
+          "tick": 1011,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1032": {
+        "handL": {
+          "screen_px": 53.73347,
+          "world": 0.698119
+        },
+        "handR": {
+          "screen_px": 164.62749,
+          "world": 1.672829
+        },
+        "footL": {
+          "screen_px": 72.59913,
+          "world": 0.697094
+        },
+        "footR": {
+          "screen_px": 66.97352,
+          "world": 0.683364
+        }
+      },
+      "1092": {
+        "handL": {
+          "screen_px": 135.21535,
+          "world": 1.654058
+        },
+        "handR": {
+          "screen_px": 196.95257,
+          "world": 1.983671
+        },
+        "footL": {
+          "screen_px": 83.01712,
+          "world": 0.924665
+        },
+        "footR": {
+          "screen_px": 44.13285,
+          "world": 0.57408
+        },
+        "release": {
+          "tick": 1167,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1188": {
+        "handL": {
+          "screen_px": 41.67767,
+          "world": 0.679244
+        },
+        "handR": {
+          "screen_px": 142.91477,
+          "world": 1.53561
+        },
+        "footL": {
+          "screen_px": 76.85233,
+          "world": 0.774994
+        },
+        "footR": {
+          "screen_px": 44.35658,
+          "world": 0.454264
+        }
+      }
+    },
+    "hashes": {
+      "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+      "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+      "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+      "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+      "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+      "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+      "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+      "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4"
+    }
+  },
+  "rough01": {
+    "stage": "rough01",
+    "inputs_match_Rough01": {
+      "root": 0,
+      "yaw": 0,
+      "camera": 0,
+      "keys": 0,
+      "phase": 0,
+      "movingWeight": 0,
+      "weights": 0,
+      "desiredWeights": 0,
+      "clipTimes": 0,
+      "gaitHud": 0,
+      "speedHud": 0,
+      "fish": 0,
+      "release": 0
+    },
+    "sections": {
+      "Walk start": {
+        "peak_comparable_near_floor_step": [
+          0.23445,
+          193,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            193,
+            "L",
+            -0.030026
+          ],
+          [
+            194,
+            "L",
+            -0.03983
+          ],
+          [
+            194,
+            "R",
+            -0.030329
+          ],
+          [
+            195,
+            "L",
+            -0.032219
+          ]
+        ]
+      },
+      "Walk \u2192 Run": {
+        "peak_comparable_near_floor_step": [
+          0.090236,
+          324,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run \u2192 Walk": {
+        "peak_comparable_near_floor_step": [
+          0.040577,
+          433,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Walk stop": {
+        "peak_comparable_near_floor_step": [
+          0.108666,
+          525,
+          "R"
+        ],
+        "below_minus_003": []
+      },
+      "Run start": {
+        "peak_comparable_near_floor_step": [
+          0.672077,
+          583,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            583,
+            "L",
+            -0.052165
+          ]
+        ]
+      },
+      "Sprint entry": {
+        "peak_comparable_near_floor_step": [
+          0.171111,
+          688,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Sprint recovery": {
+        "peak_comparable_near_floor_step": [
+          0.126664,
+          748,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run stop": {
+        "peak_comparable_near_floor_step": [
+          0.194783,
+          838,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            839,
+            "R",
+            -0.032566
+          ],
+          [
+            840,
+            "L",
+            -0.04924
+          ],
+          [
+            841,
+            "L",
+            -0.046115
+          ],
+          [
+            842,
+            "L",
+            -0.036411
+          ]
+        ]
+      }
+    },
+    "target_step": {
+      "193": {
+        "L": {
+          "xz": 0.205071,
+          "vertex": 5597,
+          "low_after": -0.030026,
+          "from": [
+            -14.137179,
+            0,
+            -0.621541
+          ],
+          "to": [
+            -14.018263,
+            0.004372,
+            -0.788613
+          ]
+        },
+        "R": {
+          "xz": 0.23445,
+          "vertex": 2751,
+          "low_after": -0.026221,
+          "from": [
+            -14.01796,
+            0,
+            -0.953035
+          ],
+          "to": [
+            -13.922701,
+            0.001162,
+            -1.16726
+          ]
+        }
+      },
+      "583": {
+        "L": {
+          "xz": 0.418869,
+          "vertex": 5511,
+          "low_after": -0.052165,
+          "from": [
+            -14.24086,
+            1e-06,
+            0.028904
+          ],
+          "to": [
+            -14.485828,
+            0.009574,
+            -0.310863
+          ]
+        },
+        "R": {
+          "xz": 0.672077,
+          "vertex": 2767,
+          "low_after": -0.023704,
+          "from": [
+            -14.462254,
+            0,
+            -1.041418
+          ],
+          "to": [
+            -14.066998,
+            0.000341,
+            -1.58498
+          ]
+        }
+      },
+      "838": {
+        "L": null,
+        "R": {
+          "xz": 0.194783,
+          "vertex": 2586,
+          "low_after": -0.029196,
+          "from": [
+            6.299327,
+            0.016322,
+            -12.438572
+          ],
+          "to": [
+            6.123653,
+            -0.011316,
+            -12.354434
+          ]
+        }
+      }
+    },
+    "switch": {
+      "936": {
+        "handL": {
+          "screen_px": 109.57589,
+          "world": 1.079566
+        },
+        "handR": {
+          "screen_px": 98.62242,
+          "world": 1.091549
+        },
+        "footL": {
+          "screen_px": 27.4641,
+          "world": 0.283271
+        },
+        "footR": {
+          "screen_px": 22.98836,
+          "world": 0.250096
+        },
+        "release": {
+          "tick": 1011,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1032": {
+        "handL": {
+          "screen_px": 40.88682,
+          "world": 0.478757
+        },
+        "handR": {
+          "screen_px": 139.57731,
+          "world": 1.499587
+        },
+        "footL": {
+          "screen_px": 27.46402,
+          "world": 0.28327
+        },
+        "footR": {
+          "screen_px": 21.32889,
+          "world": 0.224297
+        }
+      },
+      "1092": {
+        "handL": {
+          "screen_px": 130.33286,
+          "world": 1.649865
+        },
+        "handR": {
+          "screen_px": 203.67181,
+          "world": 2.068296
+        },
+        "footL": {
+          "screen_px": 82.48147,
+          "world": 0.922379
+        },
+        "footR": {
+          "screen_px": 43.5316,
+          "world": 0.573353
+        },
+        "release": {
+          "tick": 1167,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1188": {
+        "handL": {
+          "screen_px": 38.78895,
+          "world": 0.611095
+        },
+        "handR": {
+          "screen_px": 144.4744,
+          "world": 1.589609
+        },
+        "footL": {
+          "screen_px": 76.11991,
+          "world": 0.767326
+        },
+        "footR": {
+          "screen_px": 43.33764,
+          "world": 0.443998
+        }
+      }
+    },
+    "hashes": {
+      "/assets/characters/angler-locomotion/review/rough-01/candidate/angler-locomotion-rough.glb": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b",
+      "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+      "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+      "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+      "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+      "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+      "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+      "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+      "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4"
+    }
+  },
+  "angler-locomotion-rough-02": {
+    "stage": "angler-locomotion-rough-02",
+    "inputs_match_Rough01": {
+      "root": 0,
+      "yaw": 0,
+      "camera": 0,
+      "keys": 0,
+      "phase": 0,
+      "movingWeight": 0,
+      "weights": 0,
+      "desiredWeights": 0,
+      "clipTimes": 0,
+      "gaitHud": 0,
+      "speedHud": 0,
+      "fish": 0,
+      "release": 0
+    },
+    "sections": {
+      "Walk start": {
+        "peak_comparable_near_floor_step": [
+          0.23445,
+          193,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            193,
+            "L",
+            -0.030026
+          ],
+          [
+            194,
+            "L",
+            -0.03983
+          ],
+          [
+            194,
+            "R",
+            -0.030329
+          ],
+          [
+            195,
+            "L",
+            -0.032219
+          ]
+        ]
+      },
+      "Walk \u2192 Run": {
+        "peak_comparable_near_floor_step": [
+          0.090236,
+          324,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run \u2192 Walk": {
+        "peak_comparable_near_floor_step": [
+          0.040577,
+          433,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Walk stop": {
+        "peak_comparable_near_floor_step": [
+          0.108666,
+          525,
+          "R"
+        ],
+        "below_minus_003": []
+      },
+      "Run start": {
+        "peak_comparable_near_floor_step": [
+          0.672077,
+          583,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            583,
+            "L",
+            -0.052165
+          ]
+        ]
+      },
+      "Sprint entry": {
+        "peak_comparable_near_floor_step": [
+          0.171111,
+          688,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Sprint recovery": {
+        "peak_comparable_near_floor_step": [
+          0.126664,
+          748,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run stop": {
+        "peak_comparable_near_floor_step": [
+          0.194783,
+          838,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            839,
+            "R",
+            -0.032566
+          ],
+          [
+            840,
+            "L",
+            -0.04924
+          ],
+          [
+            841,
+            "L",
+            -0.046115
+          ],
+          [
+            842,
+            "L",
+            -0.036411
+          ]
+        ]
+      }
+    },
+    "target_step": {
+      "193": {
+        "L": {
+          "xz": 0.205071,
+          "vertex": 5597,
+          "low_after": -0.030026,
+          "from": [
+            -14.137179,
+            0,
+            -0.621541
+          ],
+          "to": [
+            -14.018263,
+            0.004372,
+            -0.788613
+          ]
+        },
+        "R": {
+          "xz": 0.23445,
+          "vertex": 2751,
+          "low_after": -0.026221,
+          "from": [
+            -14.01796,
+            0,
+            -0.953035
+          ],
+          "to": [
+            -13.922701,
+            0.001162,
+            -1.16726
+          ]
+        }
+      },
+      "583": {
+        "L": {
+          "xz": 0.418869,
+          "vertex": 5511,
+          "low_after": -0.052165,
+          "from": [
+            -14.24086,
+            1e-06,
+            0.028904
+          ],
+          "to": [
+            -14.485828,
+            0.009574,
+            -0.310863
+          ]
+        },
+        "R": {
+          "xz": 0.672077,
+          "vertex": 2767,
+          "low_after": -0.023704,
+          "from": [
+            -14.462254,
+            0,
+            -1.041418
+          ],
+          "to": [
+            -14.066998,
+            0.000341,
+            -1.58498
+          ]
+        }
+      },
+      "838": {
+        "L": null,
+        "R": {
+          "xz": 0.194783,
+          "vertex": 2586,
+          "low_after": -0.029196,
+          "from": [
+            6.299327,
+            0.016322,
+            -12.438572
+          ],
+          "to": [
+            6.123653,
+            -0.011316,
+            -12.354434
+          ]
+        }
+      }
+    },
+    "switch": {
+      "936": {
+        "handL": {
+          "screen_px": 109.57589,
+          "world": 1.079566
+        },
+        "handR": {
+          "screen_px": 98.62242,
+          "world": 1.091549
+        },
+        "footL": {
+          "screen_px": 27.4641,
+          "world": 0.283271
+        },
+        "footR": {
+          "screen_px": 22.98836,
+          "world": 0.250096
+        },
+        "release": {
+          "tick": 1011,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1032": {
+        "handL": {
+          "screen_px": 40.88682,
+          "world": 0.478757
+        },
+        "handR": {
+          "screen_px": 139.57731,
+          "world": 1.499587
+        },
+        "footL": {
+          "screen_px": 27.46402,
+          "world": 0.28327
+        },
+        "footR": {
+          "screen_px": 21.32889,
+          "world": 0.224297
+        }
+      },
+      "1092": {
+        "handL": {
+          "screen_px": 130.33286,
+          "world": 1.649865
+        },
+        "handR": {
+          "screen_px": 203.67181,
+          "world": 2.068296
+        },
+        "footL": {
+          "screen_px": 82.48147,
+          "world": 0.922379
+        },
+        "footR": {
+          "screen_px": 43.5316,
+          "world": 0.573353
+        },
+        "release": {
+          "tick": 1167,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1188": {
+        "handL": {
+          "screen_px": 38.78895,
+          "world": 0.611095
+        },
+        "handR": {
+          "screen_px": 144.4744,
+          "world": 1.589609
+        },
+        "footL": {
+          "screen_px": 76.11991,
+          "world": 0.767326
+        },
+        "footR": {
+          "screen_px": 43.33764,
+          "world": 0.443998
+        }
+      }
+    },
+    "hashes": {
+      "/assets/characters/angler-locomotion/review/rough-02/candidate/angler-locomotion-rough-02.glb": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b",
+      "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+      "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+      "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+      "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+      "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+      "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+      "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+      "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4"
+    }
+  },
+  "trial-idleA": {
+    "stage": "trial-idleA",
+    "inputs_match_Rough01": {
+      "root": 0,
+      "yaw": 0,
+      "camera": 0,
+      "keys": 0,
+      "phase": 0,
+      "movingWeight": 0,
+      "weights": 0,
+      "desiredWeights": 0,
+      "clipTimes": 0,
+      "gaitHud": 0,
+      "speedHud": 0,
+      "fish": 0,
+      "release": 0
+    },
+    "sections": {
+      "Walk start": {
+        "peak_comparable_near_floor_step": [
+          0.595634,
+          193,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            193,
+            "L",
+            -0.030026
+          ],
+          [
+            194,
+            "L",
+            -0.03983
+          ],
+          [
+            195,
+            "L",
+            -0.032219
+          ]
+        ]
+      },
+      "Walk \u2192 Run": {
+        "peak_comparable_near_floor_step": [
+          0.090236,
+          324,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run \u2192 Walk": {
+        "peak_comparable_near_floor_step": [
+          0.040577,
+          433,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Walk stop": {
+        "peak_comparable_near_floor_step": [
+          0.114039,
+          525,
+          "R"
+        ],
+        "below_minus_003": []
+      },
+      "Run start": {
+        "peak_comparable_near_floor_step": [
+          0.605781,
+          584,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            583,
+            "L",
+            -0.052165
+          ]
+        ]
+      },
+      "Sprint entry": {
+        "peak_comparable_near_floor_step": [
+          0.171111,
+          688,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Sprint recovery": {
+        "peak_comparable_near_floor_step": [
+          0.126664,
+          748,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run stop": {
+        "peak_comparable_near_floor_step": [
+          0.170483,
+          838,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            840,
+            "L",
+            -0.04924
+          ],
+          [
+            841,
+            "L",
+            -0.046115
+          ],
+          [
+            842,
+            "L",
+            -0.036411
+          ]
+        ]
+      }
+    },
+    "target_step": {
+      "193": {
+        "L": {
+          "xz": 0.205071,
+          "vertex": 5597,
+          "low_after": -0.030026,
+          "from": [
+            -14.137179,
+            0,
+            -0.621541
+          ],
+          "to": [
+            -14.018263,
+            0.004372,
+            -0.788613
+          ]
+        },
+        "R": {
+          "xz": 0.595634,
+          "vertex": 2677,
+          "low_after": -0.025427,
+          "from": [
+            -13.946412,
+            0,
+            -1.658466
+          ],
+          "to": [
+            -13.358382,
+            0.000329,
+            -1.563593
+          ]
+        }
+      },
+      "583": {
+        "L": {
+          "xz": 0.418869,
+          "vertex": 5511,
+          "low_after": -0.052165,
+          "from": [
+            -14.24086,
+            1e-06,
+            0.028904
+          ],
+          "to": [
+            -14.485828,
+            0.009574,
+            -0.310863
+          ]
+        },
+        "R": {
+          "xz": 0.587067,
+          "vertex": 2759,
+          "low_after": -0.0217,
+          "from": [
+            -14.376916,
+            0,
+            -1.102144
+          ],
+          "to": [
+            -13.980227,
+            -0.000692,
+            -1.534909
+          ]
+        }
+      },
+      "838": {
+        "L": null,
+        "R": {
+          "xz": 0.170483,
+          "vertex": 2590,
+          "low_after": -0.026677,
+          "from": [
+            6.068325,
+            0.016322,
+            -12.812022
+          ],
+          "to": [
+            5.914112,
+            -0.009451,
+            -12.739339
+          ]
+        }
+      }
+    },
+    "switch": {
+      "936": {
+        "handL": {
+          "screen_px": 82.22058,
+          "world": 0.85643
+        },
+        "handR": {
+          "screen_px": 98.62242,
+          "world": 1.091549
+        },
+        "footL": {
+          "screen_px": 27.4641,
+          "world": 0.283271
+        },
+        "footR": {
+          "screen_px": 24.10922,
+          "world": 0.247968
+        },
+        "release": {
+          "tick": 1011,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1032": {
+        "handL": {
+          "screen_px": 29.40013,
+          "world": 0.37766
+        },
+        "handR": {
+          "screen_px": 139.57731,
+          "world": 1.499587
+        },
+        "footL": {
+          "screen_px": 27.46402,
+          "world": 0.28327
+        },
+        "footR": {
+          "screen_px": 19.97034,
+          "world": 0.210264
+        }
+      },
+      "1092": {
+        "handL": {
+          "screen_px": 130.89799,
+          "world": 1.653895
+        },
+        "handR": {
+          "screen_px": 203.67181,
+          "world": 2.068296
+        },
+        "footL": {
+          "screen_px": 82.48147,
+          "world": 0.922379
+        },
+        "footR": {
+          "screen_px": 43.63744,
+          "world": 0.574492
+        },
+        "release": {
+          "tick": 1167,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1188": {
+        "handL": {
+          "screen_px": 39.60057,
+          "world": 0.614152
+        },
+        "handR": {
+          "screen_px": 144.4744,
+          "world": 1.589609
+        },
+        "footL": {
+          "screen_px": 76.11991,
+          "world": 0.767326
+        },
+        "footR": {
+          "screen_px": 43.3435,
+          "world": 0.443978
+        }
+      }
+    },
+    "hashes": {
+      "/assets/characters/angler-locomotion/review/rough-02/candidate/trial-idleA.glb": "873b7487cc4f4fc38b3f85b022a0edbbdbea2f02be8e4fb8823cf6b555217ecb",
+      "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+      "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+      "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+      "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+      "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+      "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+      "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+      "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4"
+    }
+  },
+  "trial-idleB": {
+    "stage": "trial-idleB",
+    "inputs_match_Rough01": {
+      "root": 0,
+      "yaw": 0,
+      "camera": 0,
+      "keys": 0,
+      "phase": 0,
+      "movingWeight": 0,
+      "weights": 0,
+      "desiredWeights": 0,
+      "clipTimes": 0,
+      "gaitHud": 0,
+      "speedHud": 0,
+      "fish": 0,
+      "release": 0
+    },
+    "sections": {
+      "Walk start": {
+        "peak_comparable_near_floor_step": [
+          0.595634,
+          193,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            193,
+            "L",
+            -0.030026
+          ],
+          [
+            194,
+            "L",
+            -0.03983
+          ],
+          [
+            195,
+            "L",
+            -0.032219
+          ]
+        ]
+      },
+      "Walk \u2192 Run": {
+        "peak_comparable_near_floor_step": [
+          0.090236,
+          324,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run \u2192 Walk": {
+        "peak_comparable_near_floor_step": [
+          0.040577,
+          433,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Walk stop": {
+        "peak_comparable_near_floor_step": [
+          0.114039,
+          525,
+          "R"
+        ],
+        "below_minus_003": []
+      },
+      "Run start": {
+        "peak_comparable_near_floor_step": [
+          0.605781,
+          584,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            583,
+            "L",
+            -0.052165
+          ]
+        ]
+      },
+      "Sprint entry": {
+        "peak_comparable_near_floor_step": [
+          0.171111,
+          688,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Sprint recovery": {
+        "peak_comparable_near_floor_step": [
+          0.126664,
+          748,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run stop": {
+        "peak_comparable_near_floor_step": [
+          0.170483,
+          838,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            840,
+            "L",
+            -0.04924
+          ],
+          [
+            841,
+            "L",
+            -0.046115
+          ],
+          [
+            842,
+            "L",
+            -0.036411
+          ]
+        ]
+      }
+    },
+    "target_step": {
+      "193": {
+        "L": {
+          "xz": 0.205071,
+          "vertex": 5597,
+          "low_after": -0.030026,
+          "from": [
+            -14.137179,
+            0,
+            -0.621541
+          ],
+          "to": [
+            -14.018263,
+            0.004372,
+            -0.788613
+          ]
+        },
+        "R": {
+          "xz": 0.595634,
+          "vertex": 2677,
+          "low_after": -0.025427,
+          "from": [
+            -13.946412,
+            0,
+            -1.658466
+          ],
+          "to": [
+            -13.358382,
+            0.000329,
+            -1.563593
+          ]
+        }
+      },
+      "583": {
+        "L": {
+          "xz": 0.418869,
+          "vertex": 5511,
+          "low_after": -0.052165,
+          "from": [
+            -14.24086,
+            1e-06,
+            0.028904
+          ],
+          "to": [
+            -14.485828,
+            0.009574,
+            -0.310863
+          ]
+        },
+        "R": {
+          "xz": 0.587067,
+          "vertex": 2759,
+          "low_after": -0.0217,
+          "from": [
+            -14.376916,
+            0,
+            -1.102144
+          ],
+          "to": [
+            -13.980227,
+            -0.000692,
+            -1.534909
+          ]
+        }
+      },
+      "838": {
+        "L": null,
+        "R": {
+          "xz": 0.170483,
+          "vertex": 2590,
+          "low_after": -0.026677,
+          "from": [
+            6.068325,
+            0.016322,
+            -12.812022
+          ],
+          "to": [
+            5.914112,
+            -0.009451,
+            -12.739339
+          ]
+        }
+      }
+    },
+    "switch": {
+      "936": {
+        "handL": {
+          "screen_px": 72.44539,
+          "world": 0.721751
+        },
+        "handR": {
+          "screen_px": 98.62242,
+          "world": 1.091549
+        },
+        "footL": {
+          "screen_px": 27.4641,
+          "world": 0.283271
+        },
+        "footR": {
+          "screen_px": 24.10922,
+          "world": 0.247968
+        },
+        "release": {
+          "tick": 1011,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1032": {
+        "handL": {
+          "screen_px": 38.6259,
+          "world": 0.549818
+        },
+        "handR": {
+          "screen_px": 139.57731,
+          "world": 1.499587
+        },
+        "footL": {
+          "screen_px": 27.46402,
+          "world": 0.28327
+        },
+        "footR": {
+          "screen_px": 19.97034,
+          "world": 0.210264
+        }
+      },
+      "1092": {
+        "handL": {
+          "screen_px": 131.21066,
+          "world": 1.654454
+        },
+        "handR": {
+          "screen_px": 203.67181,
+          "world": 2.068296
+        },
+        "footL": {
+          "screen_px": 82.48147,
+          "world": 0.922379
+        },
+        "footR": {
+          "screen_px": 43.63744,
+          "world": 0.574492
+        },
+        "release": {
+          "tick": 1167,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1188": {
+        "handL": {
+          "screen_px": 39.78407,
+          "world": 0.618174
+        },
+        "handR": {
+          "screen_px": 144.4744,
+          "world": 1.589609
+        },
+        "footL": {
+          "screen_px": 76.11991,
+          "world": 0.767326
+        },
+        "footR": {
+          "screen_px": 43.3435,
+          "world": 0.443978
+        }
+      }
+    },
+    "hashes": {
+      "/assets/characters/angler-locomotion/review/rough-02/candidate/trial-idleB.glb": "642620d3e7926677f36d7215a82f6ff7767f49fb7e5be88285136f70bd111f24",
+      "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+      "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+      "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+      "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+      "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+      "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+      "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+      "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4"
+    }
+  },
+  "trial-swingB": {
+    "stage": "trial-swingB",
+    "inputs_match_Rough01": {
+      "root": 0,
+      "yaw": 0,
+      "camera": 0,
+      "keys": 0,
+      "phase": 0,
+      "movingWeight": 0,
+      "weights": 0,
+      "desiredWeights": 0,
+      "clipTimes": 0,
+      "gaitHud": 0,
+      "speedHud": 0,
+      "fish": 0,
+      "release": 0
+    },
+    "sections": {
+      "Walk start": {
+        "peak_comparable_near_floor_step": [
+          0.23445,
+          193,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            193,
+            "L",
+            -0.030026
+          ],
+          [
+            194,
+            "L",
+            -0.03983
+          ],
+          [
+            194,
+            "R",
+            -0.030329
+          ],
+          [
+            195,
+            "L",
+            -0.032219
+          ]
+        ]
+      },
+      "Walk \u2192 Run": {
+        "peak_comparable_near_floor_step": [
+          0.090236,
+          324,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run \u2192 Walk": {
+        "peak_comparable_near_floor_step": [
+          0.040577,
+          433,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Walk stop": {
+        "peak_comparable_near_floor_step": [
+          0.108666,
+          525,
+          "R"
+        ],
+        "below_minus_003": []
+      },
+      "Run start": {
+        "peak_comparable_near_floor_step": [
+          0.672077,
+          583,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            583,
+            "L",
+            -0.052165
+          ],
+          [
+            584,
+            "L",
+            -0.087618
+          ],
+          [
+            585,
+            "L",
+            -0.145791
+          ],
+          [
+            586,
+            "L",
+            -0.090414
+          ],
+          [
+            587,
+            "L",
+            -0.0578
+          ]
+        ]
+      },
+      "Sprint entry": {
+        "peak_comparable_near_floor_step": [
+          0.171111,
+          688,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Sprint recovery": {
+        "peak_comparable_near_floor_step": [
+          0.126664,
+          748,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run stop": {
+        "peak_comparable_near_floor_step": [
+          0.194783,
+          838,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            839,
+            "R",
+            -0.032566
+          ],
+          [
+            840,
+            "L",
+            -0.04924
+          ],
+          [
+            841,
+            "L",
+            -0.046115
+          ],
+          [
+            842,
+            "L",
+            -0.036411
+          ]
+        ]
+      }
+    },
+    "target_step": {
+      "193": {
+        "L": {
+          "xz": 0.205071,
+          "vertex": 5597,
+          "low_after": -0.030026,
+          "from": [
+            -14.137179,
+            0,
+            -0.621541
+          ],
+          "to": [
+            -14.018263,
+            0.004372,
+            -0.788613
+          ]
+        },
+        "R": {
+          "xz": 0.23445,
+          "vertex": 2751,
+          "low_after": -0.026221,
+          "from": [
+            -14.01796,
+            0,
+            -0.953035
+          ],
+          "to": [
+            -13.922701,
+            0.001162,
+            -1.16726
+          ]
+        }
+      },
+      "583": {
+        "L": {
+          "xz": 0.418869,
+          "vertex": 5511,
+          "low_after": -0.052165,
+          "from": [
+            -14.24086,
+            1e-06,
+            0.028904
+          ],
+          "to": [
+            -14.485828,
+            0.009574,
+            -0.310863
+          ]
+        },
+        "R": {
+          "xz": 0.672077,
+          "vertex": 2767,
+          "low_after": -0.023704,
+          "from": [
+            -14.462254,
+            0,
+            -1.041418
+          ],
+          "to": [
+            -14.066998,
+            0.000341,
+            -1.58498
+          ]
+        }
+      },
+      "838": {
+        "L": null,
+        "R": {
+          "xz": 0.194783,
+          "vertex": 2586,
+          "low_after": -0.029196,
+          "from": [
+            6.299327,
+            0.016322,
+            -12.438572
+          ],
+          "to": [
+            6.123653,
+            -0.011316,
+            -12.354434
+          ]
+        }
+      }
+    },
+    "switch": {
+      "936": {
+        "handL": {
+          "screen_px": 109.57589,
+          "world": 1.079566
+        },
+        "handR": {
+          "screen_px": 98.62242,
+          "world": 1.091549
+        },
+        "footL": {
+          "screen_px": 27.4641,
+          "world": 0.283271
+        },
+        "footR": {
+          "screen_px": 22.98836,
+          "world": 0.250096
+        },
+        "release": {
+          "tick": 1011,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1032": {
+        "handL": {
+          "screen_px": 40.88682,
+          "world": 0.478757
+        },
+        "handR": {
+          "screen_px": 139.57731,
+          "world": 1.499587
+        },
+        "footL": {
+          "screen_px": 27.46402,
+          "world": 0.28327
+        },
+        "footR": {
+          "screen_px": 21.32889,
+          "world": 0.224297
+        }
+      },
+      "1092": {
+        "handL": {
+          "screen_px": 130.33286,
+          "world": 1.649865
+        },
+        "handR": {
+          "screen_px": 203.67181,
+          "world": 2.068296
+        },
+        "footL": {
+          "screen_px": 82.48147,
+          "world": 0.922379
+        },
+        "footR": {
+          "screen_px": 43.5316,
+          "world": 0.573353
+        },
+        "release": {
+          "tick": 1167,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1188": {
+        "handL": {
+          "screen_px": 38.78895,
+          "world": 0.611095
+        },
+        "handR": {
+          "screen_px": 144.4744,
+          "world": 1.589609
+        },
+        "footL": {
+          "screen_px": 76.11991,
+          "world": 0.767326
+        },
+        "footR": {
+          "screen_px": 43.33764,
+          "world": 0.443998
+        }
+      }
+    },
+    "hashes": {
+      "/assets/characters/angler-locomotion/review/rough-02/candidate/trial-swingB.glb": "53ad4e4c015ab4014603cb0ba2e88cbdca6f7e043d0140e1f64fccd48cc02b17",
+      "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+      "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+      "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+      "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+      "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+      "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+      "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+      "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4"
+    }
+  },
+  "trial-armB": {
+    "stage": "trial-armB",
+    "inputs_match_Rough01": {
+      "root": 0,
+      "yaw": 0,
+      "camera": 0,
+      "keys": 0,
+      "phase": 0,
+      "movingWeight": 0,
+      "weights": 0,
+      "desiredWeights": 0,
+      "clipTimes": 0,
+      "gaitHud": 0,
+      "speedHud": 0,
+      "fish": 0,
+      "release": 0
+    },
+    "sections": {
+      "Walk start": {
+        "peak_comparable_near_floor_step": [
+          0.23445,
+          193,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            193,
+            "L",
+            -0.030026
+          ],
+          [
+            194,
+            "L",
+            -0.03983
+          ],
+          [
+            194,
+            "R",
+            -0.030329
+          ],
+          [
+            195,
+            "L",
+            -0.032219
+          ]
+        ]
+      },
+      "Walk \u2192 Run": {
+        "peak_comparable_near_floor_step": [
+          0.090236,
+          324,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run \u2192 Walk": {
+        "peak_comparable_near_floor_step": [
+          0.040577,
+          433,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Walk stop": {
+        "peak_comparable_near_floor_step": [
+          0.108666,
+          525,
+          "R"
+        ],
+        "below_minus_003": []
+      },
+      "Run start": {
+        "peak_comparable_near_floor_step": [
+          0.672077,
+          583,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            583,
+            "L",
+            -0.052165
+          ]
+        ]
+      },
+      "Sprint entry": {
+        "peak_comparable_near_floor_step": [
+          0.171111,
+          688,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Sprint recovery": {
+        "peak_comparable_near_floor_step": [
+          0.126664,
+          748,
+          "L"
+        ],
+        "below_minus_003": []
+      },
+      "Run stop": {
+        "peak_comparable_near_floor_step": [
+          0.194783,
+          838,
+          "R"
+        ],
+        "below_minus_003": [
+          [
+            839,
+            "R",
+            -0.032566
+          ],
+          [
+            840,
+            "L",
+            -0.04924
+          ],
+          [
+            841,
+            "L",
+            -0.046115
+          ],
+          [
+            842,
+            "L",
+            -0.036411
+          ]
+        ]
+      }
+    },
+    "target_step": {
+      "193": {
+        "L": {
+          "xz": 0.205071,
+          "vertex": 5597,
+          "low_after": -0.030026,
+          "from": [
+            -14.137179,
+            0,
+            -0.621541
+          ],
+          "to": [
+            -14.018263,
+            0.004372,
+            -0.788613
+          ]
+        },
+        "R": {
+          "xz": 0.23445,
+          "vertex": 2751,
+          "low_after": -0.026221,
+          "from": [
+            -14.01796,
+            0,
+            -0.953035
+          ],
+          "to": [
+            -13.922701,
+            0.001162,
+            -1.16726
+          ]
+        }
+      },
+      "583": {
+        "L": {
+          "xz": 0.418869,
+          "vertex": 5511,
+          "low_after": -0.052165,
+          "from": [
+            -14.24086,
+            1e-06,
+            0.028904
+          ],
+          "to": [
+            -14.485828,
+            0.009574,
+            -0.310863
+          ]
+        },
+        "R": {
+          "xz": 0.672077,
+          "vertex": 2767,
+          "low_after": -0.023704,
+          "from": [
+            -14.462254,
+            0,
+            -1.041418
+          ],
+          "to": [
+            -14.066998,
+            0.000341,
+            -1.58498
+          ]
+        }
+      },
+      "838": {
+        "L": null,
+        "R": {
+          "xz": 0.194783,
+          "vertex": 2586,
+          "low_after": -0.029196,
+          "from": [
+            6.299327,
+            0.016322,
+            -12.438572
+          ],
+          "to": [
+            6.123653,
+            -0.011316,
+            -12.354434
+          ]
+        }
+      }
+    },
+    "switch": {
+      "936": {
+        "handL": {
+          "screen_px": 72.44539,
+          "world": 0.721751
+        },
+        "handR": {
+          "screen_px": 98.62242,
+          "world": 1.091549
+        },
+        "footL": {
+          "screen_px": 27.4641,
+          "world": 0.283271
+        },
+        "footR": {
+          "screen_px": 22.98836,
+          "world": 0.250096
+        },
+        "release": {
+          "tick": 1011,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1032": {
+        "handL": {
+          "screen_px": 38.6259,
+          "world": 0.549818
+        },
+        "handR": {
+          "screen_px": 139.57731,
+          "world": 1.499587
+        },
+        "footL": {
+          "screen_px": 27.46402,
+          "world": 0.28327
+        },
+        "footR": {
+          "screen_px": 21.32889,
+          "world": 0.224297
+        }
+      },
+      "1092": {
+        "handL": {
+          "screen_px": 131.21066,
+          "world": 1.654454
+        },
+        "handR": {
+          "screen_px": 203.67181,
+          "world": 2.068296
+        },
+        "footL": {
+          "screen_px": 82.48147,
+          "world": 0.922379
+        },
+        "footR": {
+          "screen_px": 43.5316,
+          "world": 0.573353
+        },
+        "release": {
+          "tick": 1167,
+          "elapsed": 1.25,
+          "clipTime": 1.25,
+          "sampledTime": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ]
+        }
+      },
+      "1188": {
+        "handL": {
+          "screen_px": 39.78407,
+          "world": 0.618174
+        },
+        "handR": {
+          "screen_px": 144.4744,
+          "world": 1.589609
+        },
+        "footL": {
+          "screen_px": 76.11991,
+          "world": 0.767326
+        },
+        "footR": {
+          "screen_px": 43.33764,
+          "world": 0.443998
+        }
+      }
+    },
+    "hashes": {
+      "/assets/characters/angler-locomotion/review/rough-02/candidate/trial-armB.glb": "c4dcdede59817d3426045692a070687d0f4fa42cdf799dec05076d2a9bed561a",
+      "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+      "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+      "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+      "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+      "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+      "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+      "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+      "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4"
+    }
+  }
+}

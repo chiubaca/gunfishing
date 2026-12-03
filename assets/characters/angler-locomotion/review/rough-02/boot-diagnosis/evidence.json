@@ -1,0 +1,390 @@
+{
+  "bind_control": {
+    "L": {
+      "skin/collar": {
+        "any_triangle_crossings": 36,
+        "outer_wall_crossings": 0
+      },
+      "skin/upper": {
+        "any_triangle_crossings": 0,
+        "outer_wall_crossings": 0
+      },
+      "sock/collar": {
+        "any_triangle_crossings": 38,
+        "outer_wall_crossings": 0
+      },
+      "sock/upper": {
+        "any_triangle_crossings": 0,
+        "outer_wall_crossings": 0
+      },
+      "roll/collar": {
+        "any_triangle_crossings": 0,
+        "outer_wall_crossings": 0
+      },
+      "roll/upper": {
+        "any_triangle_crossings": 0,
+        "outer_wall_crossings": 0
+      }
+    },
+    "R": {
+      "skin/collar": {
+        "any_triangle_crossings": 36,
+        "outer_wall_crossings": 0
+      },
+      "skin/upper": {
+        "any_triangle_crossings": 0,
+        "outer_wall_crossings": 0
+      },
+      "sock/collar": {
+        "any_triangle_crossings": 38,
+        "outer_wall_crossings": 0
+      },
+      "sock/upper": {
+        "any_triangle_crossings": 0,
+        "outer_wall_crossings": 0
+      },
+      "roll/collar": {
+        "any_triangle_crossings": 0,
+        "outer_wall_crossings": 0
+      },
+      "roll/upper": {
+        "any_triangle_crossings": 0,
+        "outer_wall_crossings": 0
+      }
+    }
+  },
+  "t0316-r-sock-upper": {
+    "comparison": {
+      "baseline": {
+        "pose": {
+          "tick": 316,
+          "keys": [
+            "KeyD",
+            "ShiftLeft"
+          ],
+          "clipTimes": [
+            0.14171,
+            0.070855,
+            0.053141
+          ],
+          "movingWeight": 1,
+          "weights": [
+            0.301194,
+            0.698806,
+            0
+          ],
+          "rest": {
+            "clip": "Walk",
+            "time": 0.708333,
+            "duration": 1.3333333730697632
+          }
+        },
+        "side": "R",
+        "sole_z": {
+          "L": -0.010285605277817533,
+          "R": 0.2715983631620004
+        },
+        "shin_relative_foot_deg": 61.32410578461646,
+        "witness": {
+          "part": "sock",
+          "part_name": "Sock \u2022 short cream rib",
+          "boot": "upper",
+          "side": "R",
+          "depth_below_cap": null,
+          "outside_by": 0.08992273500544218,
+          "boot_xyz": [
+            -0.6975377202033997,
+            -0.02331935241818428,
+            0.46282681822776794
+          ],
+          "pos": [
+            -0.6708626282582463,
+            0.46680593178782614,
+            0.9995478845242466
+          ],
+          "area_share": 0.0021445246050340507,
+          "wall_hit": [
+            -0.6218370199203491,
+            0.02521420270204544,
+            0.46282681822776794
+          ],
+          "tri": 56,
+          "pixels": 11.261004533955292,
+          "px": [
+            878.3147359631741,
+            556.6032890050906
+          ],
+          "boot_behind": 0.07472610473632812
+        },
+        "wall_crossing_count_for_witness_part": 34,
+        "witness_triangle_hits_wall": true,
+        "exterior_probe_samples": 361
+      },
+      "candidate": {
+        "pose": {
+          "tick": 316,
+          "keys": [
+            "KeyD",
+            "ShiftLeft"
+          ],
+          "clipTimes": [
+            0.14171,
+            0.070855,
+            0.053141
+          ],
+          "movingWeight": 1,
+          "weights": [
+            0.301194,
+            0.698806,
+            0
+          ],
+          "rest": {
+            "clip": "Idle",
+            "time": 2.266667,
+            "duration": 3
+          }
+        },
+        "side": "R",
+        "sole_z": {
+          "L": -0.007920291601818494,
+          "R": 0.2715983631620004
+        },
+        "shin_relative_foot_deg": 61.32410578461646,
+        "witness": {
+          "part": "sock",
+          "part_name": "Sock \u2022 short cream rib",
+          "boot": "upper",
+          "side": "R",
+          "depth_below_cap": null,
+          "outside_by": 0.08992273500544218,
+          "boot_xyz": [
+            -0.6975377202033997,
+            -0.02331935241818428,
+            0.46282681822776794
+          ],
+          "pos": [
+            -0.6708626282582463,
+            0.46680593178782614,
+            0.9995478845242466
+          ],
+          "area_share": 0.0021445246050340507,
+          "wall_hit": [
+            -0.6218370199203491,
+            0.02521420270204544,
+            0.46282681822776794
+          ],
+          "tri": 56,
+          "pixels": 11.261004533955292,
+          "px": [
+            878.3147359631741,
+            556.6032890050906
+          ],
+          "boot_behind": 0.07472610473632812
+        },
+        "wall_crossing_count_for_witness_part": 34,
+        "witness_triangle_hits_wall": true,
+        "exterior_probe_samples": 361
+      }
+    },
+    "knee_sensitivity": [
+      {
+        "pole_deg": 0,
+        "knee_shift": 0.0,
+        "sole_max_shift": 0,
+        "confirmed_patch_proxy": 37.65221809232542,
+        "visible_patch_proxy": 248.62307917492583,
+        "max_wall_excess": 0.4453996329677824,
+        "walls_crossed": 34
+      },
+      {
+        "pole_deg": -12,
+        "knee_shift": 0.11706234176568753,
+        "sole_max_shift": 0,
+        "confirmed_patch_proxy": 22.130756110358078,
+        "visible_patch_proxy": 201.97355055341075,
+        "max_wall_excess": 0.39026173930354446,
+        "walls_crossed": 40
+      },
+      {
+        "pole_deg": 12,
+        "knee_shift": 0.11706224990122104,
+        "sole_max_shift": 0,
+        "confirmed_patch_proxy": 12.544685798330526,
+        "visible_patch_proxy": 241.13133997273832,
+        "max_wall_excess": 0.43924137856979184,
+        "walls_crossed": 28
+      }
+    ],
+    "max_ab_vertex_delta": {
+      "Sock \u2022 short cream rib": 0.0,
+      "Boot upper \u2022 panelled last .R": 0.0
+    }
+  },
+  "t0608-r-roll-collar": {
+    "comparison": {
+      "baseline": {
+        "pose": {
+          "tick": 608,
+          "keys": [
+            "ShiftLeft",
+            "KeyD"
+          ],
+          "clipTimes": [
+            0.241667,
+            0.120833,
+            0.090625
+          ],
+          "movingWeight": 0.999734,
+          "weights": [
+            0,
+            1,
+            0
+          ],
+          "rest": {
+            "clip": "Walk",
+            "time": 0.708333,
+            "duration": 1.3333333730697632
+          }
+        },
+        "side": "R",
+        "sole_z": {
+          "L": -0.002107687601379901,
+          "R": 0.3683159213358258
+        },
+        "shin_relative_foot_deg": 65.43959528787262,
+        "witness": {
+          "part": "roll",
+          "part_name": "Turned cream cuff",
+          "boot": "collar",
+          "side": "R",
+          "depth_below_cap": 0.03579682111740112,
+          "outside_by": 0.023863944156919115,
+          "boot_xyz": [
+            -0.7135106921195984,
+            -0.04342145472764969,
+            0.5177629590034485
+          ],
+          "pos": [
+            -0.713561182571987,
+            0.09854910985228127,
+            1.1141150134594517
+          ],
+          "area_share": 0.001921206225468464,
+          "wall_hit": [
+            -0.6931532621383667,
+            -0.030968979001045227,
+            0.5177629590034485
+          ],
+          "tri": 63,
+          "pixels": 16.498540070164267,
+          "px": [
+            1176.227597649916,
+            538.8237015667995
+          ],
+          "boot_behind": 0.037100791931152344
+        },
+        "wall_crossing_count_for_witness_part": 23,
+        "witness_triangle_hits_wall": true,
+        "exterior_probe_samples": 644
+      },
+      "candidate": {
+        "pose": {
+          "tick": 608,
+          "keys": [
+            "ShiftLeft",
+            "KeyD"
+          ],
+          "clipTimes": [
+            0.241667,
+            0.120833,
+            0.090625
+          ],
+          "movingWeight": 0.999734,
+          "weights": [
+            0,
+            1,
+            0
+          ],
+          "rest": {
+            "clip": "Idle",
+            "time": 1.133333,
+            "duration": 3
+          }
+        },
+        "side": "R",
+        "sole_z": {
+          "L": -9.533407190487342e-05,
+          "R": 0.3683562851572973
+        },
+        "shin_relative_foot_deg": 65.4438573259147,
+        "witness": {
+          "part": "roll",
+          "part_name": "Turned cream cuff",
+          "boot": "collar",
+          "side": "R",
+          "depth_below_cap": 0.035909056663513184,
+          "outside_by": 0.023869247146056594,
+          "boot_xyz": [
+            -0.7135013937950134,
+            -0.043448761105537415,
+            0.5177311897277832
+          ],
+          "pos": [
+            -0.7135520842120002,
+            0.09860747751786539,
+            1.114117242384983
+          ],
+          "area_share": 0.001921206225170745,
+          "wall_hit": [
+            -0.6931405067443848,
+            -0.030991792678833008,
+            0.5177311897277832
+          ],
+          "tri": 63,
+          "pixels": 16.499026745997615,
+          "px": [
+            1176.2214362327932,
+            538.8233509376821
+          ],
+          "boot_behind": 0.037105560302734375
+        },
+        "wall_crossing_count_for_witness_part": 23,
+        "witness_triangle_hits_wall": true,
+        "exterior_probe_samples": 644
+      }
+    },
+    "knee_sensitivity": [
+      {
+        "pole_deg": 0,
+        "knee_shift": 0.0,
+        "sole_max_shift": 0,
+        "confirmed_patch_proxy": 16.499026745997615,
+        "visible_patch_proxy": 69.34890659993985,
+        "max_wall_excess": 0.3378109253768401,
+        "walls_crossed": 23
+      },
+      {
+        "pole_deg": -12,
+        "knee_shift": 0.1275357569653829,
+        "sole_max_shift": 0,
+        "confirmed_patch_proxy": 20.37657395647663,
+        "visible_patch_proxy": 83.84586419841776,
+        "max_wall_excess": 0.3850932627050102,
+        "walls_crossed": 26
+      },
+      {
+        "pole_deg": 12,
+        "knee_shift": 0.12753571774104328,
+        "sole_max_shift": 0,
+        "confirmed_patch_proxy": 0,
+        "visible_patch_proxy": 75.62242897386099,
+        "max_wall_excess": 0.28171870664821586,
+        "walls_crossed": 21
+      }
+    ],
+    "max_ab_vertex_delta": {
+      "Turned cream cuff": 7.970973813164918e-05,
+      "Boot Cuff .R": 7.860764568921304e-05
+    }
+  }
+}

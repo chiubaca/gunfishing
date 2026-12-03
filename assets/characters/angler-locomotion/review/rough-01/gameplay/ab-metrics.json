@@ -1,0 +1,396 @@
+{
+  "candidateIdle": {
+    "clip": "Idle",
+    "time": 0,
+    "duration": 3
+  },
+  "mismatchCounts": {
+    "root": 0,
+    "yaw": 0,
+    "camera": 0,
+    "keys": 0,
+    "phase": 0,
+    "movingWeight": 0,
+    "weights": 0,
+    "desiredWeights": 0,
+    "clipTimes": 0,
+    "gaitHud": 0,
+    "speedHud": 0,
+    "fish": 0,
+    "release": 0
+  },
+  "protected": {
+    "Walk": {
+      "L": {
+        "eligiblePairedTicks": 57,
+        "commonNearFloorPairs": 57,
+        "baseline": {
+          "lowYMin": -0.001466,
+          "lowYMax": 1e-06,
+          "floorWithin003": 61,
+          "floorSamples": 61,
+          "maxXZ": 0.000764,
+          "meanXZ": 0.000217
+        },
+        "candidate": {
+          "lowYMin": -0.001466,
+          "lowYMax": 1e-06,
+          "floorWithin003": 61,
+          "floorSamples": 61,
+          "maxXZ": 0.000764,
+          "meanXZ": 0.000217
+        }
+      },
+      "R": {
+        "eligiblePairedTicks": 86,
+        "commonNearFloorPairs": 86,
+        "baseline": {
+          "lowYMin": -0.002608,
+          "lowYMax": 0,
+          "floorWithin003": 89,
+          "floorSamples": 89,
+          "maxXZ": 0.000669,
+          "meanXZ": 0.00022
+        },
+        "candidate": {
+          "lowYMin": -0.002608,
+          "lowYMax": 0,
+          "floorWithin003": 89,
+          "floorSamples": 89,
+          "maxXZ": 0.000669,
+          "meanXZ": 0.00022
+        }
+      }
+    },
+    "Run": {
+      "L": {
+        "eligiblePairedTicks": 37,
+        "commonNearFloorPairs": 37,
+        "baseline": {
+          "lowYMin": -0.006693,
+          "lowYMax": -0.000579,
+          "floorWithin003": 17,
+          "floorSamples": 42,
+          "maxXZ": 0.004656,
+          "meanXZ": 0.00161
+        },
+        "candidate": {
+          "lowYMin": -0.000106,
+          "lowYMax": 0,
+          "floorWithin003": 42,
+          "floorSamples": 42,
+          "maxXZ": 0.000376,
+          "meanXZ": 3.9e-05
+        }
+      },
+      "R": {
+        "eligiblePairedTicks": 45,
+        "commonNearFloorPairs": 45,
+        "baseline": {
+          "lowYMin": -0.006693,
+          "lowYMax": -0.000579,
+          "floorWithin003": 20,
+          "floorSamples": 50,
+          "maxXZ": 0.004656,
+          "meanXZ": 0.001578
+        },
+        "candidate": {
+          "lowYMin": -0.000105,
+          "lowYMax": 0,
+          "floorWithin003": 50,
+          "floorSamples": 50,
+          "maxXZ": 0.000376,
+          "meanXZ": 4.4e-05
+        }
+      }
+    },
+    "Sprint": {
+      "L": {
+        "eligiblePairedTicks": 11,
+        "commonNearFloorPairs": 9,
+        "baseline": {
+          "lowYMin": -0.016618,
+          "lowYMax": 0.021823,
+          "floorWithin003": 2,
+          "floorSamples": 13,
+          "maxXZ": 0.007633,
+          "meanXZ": 0.003058
+        },
+        "candidate": {
+          "lowYMin": -0.000282,
+          "lowYMax": -8.6e-05,
+          "floorWithin003": 13,
+          "floorSamples": 13,
+          "maxXZ": 0.000106,
+          "meanXZ": 5.4e-05
+        }
+      },
+      "R": {
+        "eligiblePairedTicks": 6,
+        "commonNearFloorPairs": 5,
+        "baseline": {
+          "lowYMin": -0.016617,
+          "lowYMax": 0.021824,
+          "floorWithin003": 1,
+          "floorSamples": 7,
+          "maxXZ": 0.007632,
+          "meanXZ": 0.002789
+        },
+        "candidate": {
+          "lowYMin": -0.000282,
+          "lowYMax": -8.6e-05,
+          "floorWithin003": 7,
+          "floorSamples": 7,
+          "maxXZ": 0.000105,
+          "meanXZ": 5.7e-05
+        }
+      }
+    }
+  },
+  "switches": [
+    {
+      "tick": 936,
+      "label": "Idle \u2192 Cast",
+      "rootJump": 0.0,
+      "joints": {
+        "handL": {
+          "baseline": {
+            "world": 0.61804,
+            "rootLocal": 0.61804,
+            "screenPx": 63.07
+          },
+          "candidate": {
+            "world": 1.07957,
+            "rootLocal": 1.07957,
+            "screenPx": 109.58
+          }
+        },
+        "handR": {
+          "baseline": {
+            "world": 1.25772,
+            "rootLocal": 1.25772,
+            "screenPx": 122.2
+          },
+          "candidate": {
+            "world": 1.09155,
+            "rootLocal": 1.09155,
+            "screenPx": 98.62
+          }
+        },
+        "footL": {
+          "baseline": {
+            "world": 0.69709,
+            "rootLocal": 0.69709,
+            "screenPx": 72.6
+          },
+          "candidate": {
+            "world": 0.28327,
+            "rootLocal": 0.28327,
+            "screenPx": 27.46
+          }
+        },
+        "footR": {
+          "baseline": {
+            "world": 0.80145,
+            "rootLocal": 0.80145,
+            "screenPx": 77.99
+          },
+          "candidate": {
+            "world": 0.2501,
+            "rootLocal": 0.2501,
+            "screenPx": 22.99
+          }
+        }
+      },
+      "yawDeltaDegrees": 0.0,
+      "release": {
+        "clipTime": 1.25,
+        "sampledTime": 1.25,
+        "tip": [
+          -17.085801928212828,
+          4.875837701828548,
+          -0.016949329362941246
+        ]
+      },
+      "releaseTick": 1011
+    },
+    {
+      "tick": 1032,
+      "label": "Cancel \u2192 Idle",
+      "rootJump": 0.0,
+      "joints": {
+        "handL": {
+          "baseline": {
+            "world": 0.69812,
+            "rootLocal": 0.69812,
+            "screenPx": 53.73
+          },
+          "candidate": {
+            "world": 0.47876,
+            "rootLocal": 0.47876,
+            "screenPx": 40.89
+          }
+        },
+        "handR": {
+          "baseline": {
+            "world": 1.67283,
+            "rootLocal": 1.67283,
+            "screenPx": 164.63
+          },
+          "candidate": {
+            "world": 1.49959,
+            "rootLocal": 1.49959,
+            "screenPx": 139.58
+          }
+        },
+        "footL": {
+          "baseline": {
+            "world": 0.69709,
+            "rootLocal": 0.69709,
+            "screenPx": 72.6
+          },
+          "candidate": {
+            "world": 0.28327,
+            "rootLocal": 0.28327,
+            "screenPx": 27.46
+          }
+        },
+        "footR": {
+          "baseline": {
+            "world": 0.68336,
+            "rootLocal": 0.68336,
+            "screenPx": 66.97
+          },
+          "candidate": {
+            "world": 0.2243,
+            "rootLocal": 0.2243,
+            "screenPx": 21.33
+          }
+        }
+      },
+      "yawDeltaDegrees": 0.0
+    },
+    {
+      "tick": 1092,
+      "label": "Walk \u2192 Cast while D is held",
+      "rootJump": 0.3564,
+      "joints": {
+        "handL": {
+          "baseline": {
+            "world": 1.65406,
+            "rootLocal": 0.69346,
+            "screenPx": 135.22
+          },
+          "candidate": {
+            "world": 1.64986,
+            "rootLocal": 0.72817,
+            "screenPx": 130.33
+          }
+        },
+        "handR": {
+          "baseline": {
+            "world": 1.98367,
+            "rootLocal": 1.20136,
+            "screenPx": 196.95
+          },
+          "candidate": {
+            "world": 2.0683,
+            "rootLocal": 1.18442,
+            "screenPx": 203.67
+          }
+        },
+        "footL": {
+          "baseline": {
+            "world": 0.92466,
+            "rootLocal": 0.77499,
+            "screenPx": 83.02
+          },
+          "candidate": {
+            "world": 0.92238,
+            "rootLocal": 0.76733,
+            "screenPx": 82.48
+          }
+        },
+        "footR": {
+          "baseline": {
+            "world": 0.57408,
+            "rootLocal": 0.54359,
+            "screenPx": 44.13
+          },
+          "candidate": {
+            "world": 0.57335,
+            "rootLocal": 0.53181,
+            "screenPx": 43.53
+          }
+        }
+      },
+      "yawDeltaDegrees": 147.2619,
+      "release": {
+        "clipTime": 1.25,
+        "sampledTime": 1.25,
+        "tip": [
+          -17.085801928212828,
+          4.875837701828548,
+          -0.016949329362941246
+        ]
+      },
+      "releaseTick": 1167
+    },
+    {
+      "tick": 1188,
+      "label": "Cancel \u2192 Idle",
+      "rootJump": 0.0,
+      "joints": {
+        "handL": {
+          "baseline": {
+            "world": 0.67924,
+            "rootLocal": 0.67924,
+            "screenPx": 41.68
+          },
+          "candidate": {
+            "world": 0.61109,
+            "rootLocal": 0.61109,
+            "screenPx": 38.79
+          }
+        },
+        "handR": {
+          "baseline": {
+            "world": 1.53561,
+            "rootLocal": 1.53561,
+            "screenPx": 142.91
+          },
+          "candidate": {
+            "world": 1.58961,
+            "rootLocal": 1.58961,
+            "screenPx": 144.47
+          }
+        },
+        "footL": {
+          "baseline": {
+            "world": 0.77499,
+            "rootLocal": 0.77499,
+            "screenPx": 76.85
+          },
+          "candidate": {
+            "world": 0.76733,
+            "rootLocal": 0.76733,
+            "screenPx": 76.12
+          }
+        },
+        "footR": {
+          "baseline": {
+            "world": 0.45426,
+            "rootLocal": 0.45426,
+            "screenPx": 44.36
+          },
+          "candidate": {
+            "world": 0.444,
+            "rootLocal": 0.444,
+            "screenPx": 43.34
+          }
+        }
+      },
+      "yawDeltaDegrees": 0.0
+    }
+  ]
+}

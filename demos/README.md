@@ -22,7 +22,9 @@ Start at the casting mark. Press **F** or tap **Cast** to send the float into th
 
 Tilt the touch joystick gently to walk and farther to blend into a run. On keyboard, move with WASD or the arrow keys and hold Shift to run. While moving, tap **Sprint** or press **Space** for a short burst, then wait for the cooldown. Press **R** or tap **Reset** to return to the start.
 
-When exploring, the demo plays the in-place clips from `angler-locomotion.glb` and moves the character separately. The nominal travel speeds are 1.782 (Walk), 4.2 (Run), and 8.478 (Sprint) scene units per second, based on supporting-boot travel. The locomotion export has no idle clip, so the demo uses a stationary fallback pose. Fishing switches to the approved `angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb` and plants the Angler at the mark. Neither export is modified.
+When exploring, the demo plays the in-place clips from the approved `angler-locomotion/export/boot-flex-02/angler-boot-flex-02.glb` and moves the character separately. The nominal travel speeds are 1.782 (Walk), 4.2 (Run), and 8.478 (Sprint) scene units per second, based on supporting-boot travel. At rest the demo still holds Walk frame 18; it does not use the authored Idle clip. Fishing still switches to the approved `angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb` and plants the Angler at the mark. Neither export is modified.
+
+Historical Riverside replays pin the pre-promotion source as well as their GLBs. Use the [isolated replay launcher](../assets/characters/angler-locomotion/review/boot-flex-02/demo-integration/archived-replay.sh) from the repo root, passing the historical command (for example, `bash <path-to-launcher> node demos/angler-locomotion/review/rough-01/replay.mjs baseline` or the same command with `candidate`). It runs the frozen hooks against the verified old source in a scratch copy; any new output stays there, not in the accepted evidence directories.
 
 ## Add a demo
 

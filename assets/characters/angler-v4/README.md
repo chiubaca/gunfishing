@@ -2,6 +2,8 @@
 
 [Matched concept and model views](review/comparison.jpg) · [Orthographic turnaround](review/turnaround.png) · [Detachable equipment](review/loadout.png) · [Review notes](review/review.md)
 
+See [Angler art and technique notes](ART-NOTES.md) for this asset's palette, proportions, and implementation details.
+
 [Editable T-pose source](source/angler-v4.blend): the character faces −Y, with Z up and its origin between the soles. The packed colour atlas, Eevee materials, character rig and equipment rig are included. The [standalone atlas PNG](textures/angler-v4-atlas.png) is an exact copy of the packed image. For a clean silhouette, the `08 • Detachable equipment` collection is initially hidden; enable it to inspect the net and rod.
 
 The interactive [technique demo](../../../demos/angler-v4/technique-demo.html) is served by Vite from the repo root (`npm run dev`). On phones it opens with the character full-screen and a **Controls** button for the toggle panel.

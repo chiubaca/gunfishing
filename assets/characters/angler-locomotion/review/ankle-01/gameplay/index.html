@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Ankle 01 · Riverside comparison</title>
+<style>
+  * { box-sizing: border-box }
+  body { font: 16px/1.45 system-ui,sans-serif; color: #f8efd9; background: #17252e; margin: 0 }
+  main { max-width: 1500px; padding: 16px clamp(12px, 2vw, 28px); margin: auto }
+  h1 { font-size: 1.5rem; margin: 0 }
+  p { margin: 4px 0 12px }
+  .players { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px }
+  figure { margin: 0 }
+  figcaption { font-weight: 650; padding: 4px 0 }
+  video { display: block; width: 100%; aspect-ratio: 8 / 5; background: #0d171c }
+  .row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 10px 0 }
+  #seek { flex: 1 1 140px; accent-color: #fff0c6 }
+  output { min-width: 12ch; font-variant-numeric: tabular-nums }
+  button { font: inherit; color: inherit; background: #27414a; border: 1px solid #63858b; padding: 6px 10px; border-radius: 5px; min-height: 38px }
+  button:disabled { opacity: .5 }
+  button:not(:disabled) { cursor: pointer }
+  a { color: #aee3e0 }
+  :focus-visible { outline: 2px solid #fff0c6; outline-offset: 3px }
+  @media (max-width: 670px) { .players { grid-template-columns: 1fr } }
+</style>
+<script src="viewer.js" defer></script>
+<main>
+  <h1>Ankle 01 · Riverside comparison</h1>
+  <p>Same keyboard replay and follow camera. Both players run at 1×. Original movies, 20.2 s each.</p>
+  <div class="players">
+    <figure><figcaption>Rough 01 · locked control</figcaption>
+      <video id="rough" src="rough.webm" muted playsinline preload="auto" aria-label="Rough 01 capture"></video>
+    </figure>
+    <figure><figcaption>Ankle 01 · candidate</figcaption>
+      <video id="ankle" src="ankle.webm" muted playsinline preload="auto" aria-label="Ankle 01 capture"></video>
+    </figure>
+  </div>
+  <div class="row" aria-label="Shared playback controls">
+    <button id="play" disabled>Play both</button>
+    <input id="seek" aria-label="Seek both (seconds)" type="range" min="0" max="20.2" step="any" value="0" disabled>
+    <output id="time">0.00 / 20.20 s</output>
+    <span id="status" role="status">Loading both videos…</span>
+  </div>
+  <div class="row" aria-label="Transition bookmarks">
+    <button data-time="5.1" disabled>5.1 s · Walk → Run</button>
+    <button data-time="8.5" disabled>8.5 s · Walk stop / gap</button>
+    <button data-time="10" disabled>10.0 s · Run flexion</button>
+  </div>
+  <div class="row" aria-label="Witness frame bookmarks">
+    <button data-tick="316" disabled>t316</button>
+    <button data-tick="318" disabled>t318</button>
+    <button data-tick="606" disabled>t606</button>
+    <button data-tick="608" disabled>t608</button>
+    <button data-tick="628" disabled>t628</button>
+  </div>
+  <p>Bookmarks pause both players. Movies show even 60 Hz ticks at 30 fps.
+    <a href="gap-survey.png" target="_blank" rel="noopener">Exact t519 gap (odd tick)</a> is in the still sheet, not the movies.</p>
+  <p>Matched sheets:
+    <a href="walk-run-witnesses.jpg" target="_blank" rel="noopener">t316/318</a> ·
+    <a href="gap-t0316.png" target="_blank" rel="noopener">t316 opening</a> ·
+    <a href="run-witnesses.jpg" target="_blank" rel="noopener">t606/608</a> ·
+    <a href="opposite-swing.jpg" target="_blank" rel="noopener">t628 opposite swing</a> ·
+    <a href="idle-coverage.jpg" target="_blank" rel="noopener">Idle</a>
+  </p>
+</main>
+</html>

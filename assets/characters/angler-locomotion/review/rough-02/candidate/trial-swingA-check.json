@@ -1,0 +1,1289 @@
+{
+  "hash": "fa97c1765ffadf35810797759387901cd2eef4bbfe5a15b152b96a1166df71b9",
+  "swing": {
+    "315:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -0.007634648655593934,
+        -0.007634648655593934
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 2,
+          "sock/upper": 0,
+          "sock/collar": 13,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 2,
+          "sock/upper": 0,
+          "sock/collar": 13,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "315:R": {
+      "strict_area": [
+        40.69424457946851,
+        0
+      ],
+      "sole_z": [
+        0.19922618577380347,
+        0.14299456860428983
+      ],
+      "sole_change": 0.2912950760555031,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 58,
+          "sock/upper": 26,
+          "sock/collar": 33,
+          "roll/upper": 0,
+          "roll/collar": 36
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 30,
+          "sock/upper": 0,
+          "sock/collar": 35,
+          "roll/upper": 0,
+          "roll/collar": 20
+        }
+      ],
+      "witnesses": [
+        [
+          {
+            "part": "sock",
+            "part_name": "Sock \u2022 short cream rib",
+            "boot": "collar",
+            "side": "R",
+            "depth_below_cap": 0.03328990936279297,
+            "outside_by": 0.005766135617350954,
+            "boot_xyz": [
+              -0.693217396736145,
+              -0.06519388407468796,
+              0.5176406502723694
+            ],
+            "pos": [
+              -0.6516421225626652,
+              0.4074952944071098,
+              0.9335737300255837
+            ],
+            "area_share": 0.0021445260695247513,
+            "wall_hit": [
+              -0.6885858178138733,
+              -0.06175924837589264,
+              0.5176406502723694
+            ],
+            "tri": 56,
+            "pixels": 13.686441521263692,
+            "px": [
+              888.3265088979123,
+              561.171921515809
+            ],
+            "boot_behind": 0.007256507873535156
+          }
+        ],
+        []
+      ]
+    },
+    "316:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -0.007920291601818494,
+        -0.007920291601818494
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 8,
+          "sock/upper": 0,
+          "sock/collar": 17,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 8,
+          "sock/upper": 0,
+          "sock/collar": 17,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "316:R": {
+      "strict_area": [
+        37.65221809232542,
+        0
+      ],
+      "sole_z": [
+        0.2715983631620004,
+        0.21909624477322176
+      ],
+      "sole_change": 0.33846262674667754,
+      "crossings": [
+        {
+          "skin/upper": 14,
+          "skin/collar": 64,
+          "sock/upper": 34,
+          "sock/collar": 31,
+          "roll/upper": 0,
+          "roll/collar": 44
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 35,
+          "sock/upper": 0,
+          "sock/collar": 35,
+          "roll/upper": 0,
+          "roll/collar": 34
+        }
+      ],
+      "witnesses": [
+        [
+          {
+            "part": "sock",
+            "part_name": "Sock \u2022 short cream rib",
+            "boot": "upper",
+            "side": "R",
+            "depth_below_cap": null,
+            "outside_by": 0.08992273500544218,
+            "boot_xyz": [
+              -0.6975377202033997,
+              -0.02331935241818428,
+              0.46282681822776794
+            ],
+            "pos": [
+              -0.6708626282582463,
+              0.46680593178782614,
+              0.9995478845242466
+            ],
+            "area_share": 0.0021445246050340507,
+            "wall_hit": [
+              -0.6218370199203491,
+              0.02521420270204544,
+              0.46282681822776794
+            ],
+            "tri": 56,
+            "pixels": 11.261004533955292,
+            "px": [
+              878.3147359631741,
+              556.6032890050906
+            ],
+            "boot_behind": 0.07472610473632812
+          }
+        ],
+        []
+      ]
+    },
+    "317:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -0.003906716901010029,
+        -0.003906716901010029
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 14,
+          "sock/upper": 0,
+          "sock/collar": 19,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 14,
+          "sock/upper": 0,
+          "sock/collar": 19,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "317:R": {
+      "strict_area": [
+        36.24319506967641,
+        0
+      ],
+      "sole_z": [
+        0.32796459198672984,
+        0.275238384910929
+      ],
+      "sole_change": 0.37101419075916386,
+      "crossings": [
+        {
+          "skin/upper": 24,
+          "skin/collar": 55,
+          "sock/upper": 34,
+          "sock/collar": 31,
+          "roll/upper": 24,
+          "roll/collar": 31
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 47,
+          "sock/upper": 0,
+          "sock/collar": 39,
+          "roll/upper": 0,
+          "roll/collar": 38
+        }
+      ],
+      "witnesses": [
+        [
+          {
+            "part": "sock",
+            "part_name": "Sock \u2022 short cream rib",
+            "boot": "upper",
+            "side": "R",
+            "depth_below_cap": null,
+            "outside_by": 0.07071163153608945,
+            "boot_xyz": [
+              -0.7005179524421692,
+              -0.021557193249464035,
+              0.42933186888694763
+            ],
+            "pos": [
+              -0.6857595364706193,
+              0.4526833031572042,
+              1.0361166815652667
+            ],
+            "area_share": 0.002144523488752011,
+            "wall_hit": [
+              -0.6406164169311523,
+              0.01601855456829071,
+              0.42933186888694763
+            ],
+            "tri": 56,
+            "pixels": 8.724175475643623,
+            "px": [
+              874.804293789708,
+              554.2383141749609
+            ],
+            "boot_behind": 0.05218696594238281
+          }
+        ],
+        []
+      ]
+    },
+    "318:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -0.00730892005317442,
+        -0.00730892005317442
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 14,
+          "sock/upper": 0,
+          "sock/collar": 19,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 14,
+          "sock/upper": 0,
+          "sock/collar": 19,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "318:R": {
+      "strict_area": [
+        63.017769328169834,
+        0
+      ],
+      "sole_z": [
+        0.3270059956350983,
+        0.27425761446360586
+      ],
+      "sole_change": 0.40918825059866987,
+      "crossings": [
+        {
+          "skin/upper": 24,
+          "skin/collar": 51,
+          "sock/upper": 38,
+          "sock/collar": 28,
+          "roll/upper": 36,
+          "roll/collar": 30
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 51,
+          "sock/upper": 0,
+          "sock/collar": 35,
+          "roll/upper": 0,
+          "roll/collar": 48
+        }
+      ],
+      "witnesses": [
+        [
+          {
+            "part": "roll",
+            "part_name": "Turned cream cuff",
+            "boot": "collar",
+            "side": "R",
+            "depth_below_cap": 0.06421273946762085,
+            "outside_by": 0.061557268396221165,
+            "boot_xyz": [
+              -0.7448602318763733,
+              -0.055658239871263504,
+              0.510086715221405
+            ],
+            "pos": [
+              -0.74789491945702,
+              0.25834790432671906,
+              1.060881243059166
+            ],
+            "area_share": 0.0019212070404966697,
+            "wall_hit": [
+              -0.6918348073959351,
+              -0.024391621351242065,
+              0.510086715221405
+            ],
+            "tri": 62,
+            "pixels": 14.50511986393699,
+            "px": [
+              889.9659094044517,
+              554.9668695728009
+            ],
+            "boot_behind": 0.0960855484008789
+          }
+        ],
+        []
+      ]
+    },
+    "607:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -5.073184889745064e-05,
+        -5.073184889745064e-05
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 14,
+          "sock/upper": 0,
+          "sock/collar": 19,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 14,
+          "sock/upper": 0,
+          "sock/collar": 19,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "607:R": {
+      "strict_area": [
+        41.099027184986234,
+        0
+      ],
+      "sole_z": [
+        0.35781211436455557,
+        0.32157700051675797
+      ],
+      "sole_change": 0.4901763825836366,
+      "crossings": [
+        {
+          "skin/upper": 28,
+          "skin/collar": 43,
+          "sock/upper": 40,
+          "sock/collar": 29,
+          "roll/upper": 46,
+          "roll/collar": 25
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 46,
+          "sock/upper": 0,
+          "sock/collar": 36,
+          "roll/upper": 0,
+          "roll/collar": 42
+        }
+      ],
+      "witnesses": [
+        [
+          {
+            "part": "sock",
+            "part_name": "Sock \u2022 short cream rib",
+            "boot": "upper",
+            "side": "R",
+            "depth_below_cap": null,
+            "outside_by": 0.07074213007239388,
+            "boot_xyz": [
+              -0.6972968578338623,
+              -0.027622006833553314,
+              0.4359879791736603
+            ],
+            "pos": [
+              -0.7148100709625128,
+              0.30593395605675605,
+              1.0644997110818895
+            ],
+            "area_share": 0.0021445237928185428,
+            "wall_hit": [
+              -0.6382036805152893,
+              0.011268198490142822,
+              0.4359879791736603
+            ],
+            "tri": 56,
+            "pixels": 11.357020972523483,
+            "px": [
+              1155.9090888864828,
+              544.619006017529
+            ],
+            "boot_behind": 0.07261276245117188
+          }
+        ],
+        []
+      ]
+    },
+    "608:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -9.533407190487342e-05,
+        -9.533407190487342e-05
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 11,
+          "sock/upper": 0,
+          "sock/collar": 18,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 11,
+          "sock/upper": 0,
+          "sock/collar": 18,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "608:R": {
+      "strict_area": [
+        50.01318250295439,
+        0
+      ],
+      "sole_z": [
+        0.3683562851572973,
+        0.31161736327743883
+      ],
+      "sole_change": 0.4936475302925429,
+      "crossings": [
+        {
+          "skin/upper": 28,
+          "skin/collar": 35,
+          "sock/upper": 45,
+          "sock/collar": 29,
+          "roll/upper": 54,
+          "roll/collar": 23
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 43,
+          "sock/upper": 0,
+          "sock/collar": 31,
+          "roll/upper": 0,
+          "roll/collar": 36
+        }
+      ],
+      "witnesses": [
+        [
+          {
+            "part": "roll",
+            "part_name": "Turned cream cuff",
+            "boot": "collar",
+            "side": "R",
+            "depth_below_cap": 0.035909056663513184,
+            "outside_by": 0.023869247146056594,
+            "boot_xyz": [
+              -0.7135013937950134,
+              -0.043448761105537415,
+              0.5177311897277832
+            ],
+            "pos": [
+              -0.7135520842120002,
+              0.09860747751786539,
+              1.114117242384983
+            ],
+            "area_share": 0.001921206225170745,
+            "wall_hit": [
+              -0.6931405067443848,
+              -0.030991792678833008,
+              0.5177311897277832
+            ],
+            "tri": 63,
+            "pixels": 16.499026745997615,
+            "px": [
+              1176.2214362327932,
+              538.8233509376821
+            ],
+            "boot_behind": 0.037105560302734375
+          }
+        ],
+        []
+      ]
+    },
+    "609:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -0.0001138251130909651,
+        -0.0001138251130909651
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 4,
+          "sock/upper": 0,
+          "sock/collar": 11,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 4,
+          "sock/upper": 0,
+          "sock/collar": 11,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "609:R": {
+      "strict_area": [
+        0.5397566209829502,
+        0
+      ],
+      "sole_z": [
+        0.34012909706485167,
+        0.2620866670827622
+      ],
+      "sole_change": 0.4744231263051383,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 35,
+          "sock/upper": 28,
+          "sock/collar": 30,
+          "roll/upper": 32,
+          "roll/collar": 25
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 10,
+          "sock/upper": 0,
+          "sock/collar": 17,
+          "roll/upper": 0,
+          "roll/collar": 44
+        }
+      ],
+      "witnesses": [
+        [
+          {
+            "part": "sock",
+            "part_name": "Sock \u2022 short cream rib",
+            "boot": "upper",
+            "side": "R",
+            "depth_below_cap": null,
+            "outside_by": 0.004379363008632564,
+            "boot_xyz": [
+              -0.6215323805809021,
+              -0.08270914107561111,
+              0.45559853315353394
+            ],
+            "pos": [
+              -0.6183118136788482,
+              -0.008226887910003623,
+              1.0048608346803318
+            ],
+            "area_share": 0.00026595774839661474,
+            "wall_hit": [
+              -0.6187571883201599,
+              -0.07932133972644806,
+              0.45559853315353394
+            ],
+            "tri": 79,
+            "pixels": 0.5397566209829502,
+            "px": [
+              1178.6822606656046,
+              542.0102385176267
+            ],
+            "boot_behind": 0.010243415832519531
+          }
+        ],
+        []
+      ]
+    },
+    "610:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -0.00010967580870430149,
+        -0.00010967580870430149
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 0,
+          "sock/upper": 0,
+          "sock/collar": 4,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 0,
+          "sock/upper": 0,
+          "sock/collar": 4,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "610:R": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        0.3239319011426173,
+        0.24266777207338142
+      ],
+      "sole_change": 0.2602315327948057,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 52,
+          "sock/upper": 0,
+          "sock/collar": 33,
+          "roll/upper": 20,
+          "roll/collar": 41
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 17,
+          "sock/upper": 0,
+          "sock/collar": 19,
+          "roll/upper": 0,
+          "roll/collar": 48
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "627:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        0.3580967811426369,
+        0.32199271307975574
+      ],
+      "sole_change": 0.49035018652993767,
+      "crossings": [
+        {
+          "skin/upper": 29,
+          "skin/collar": 42,
+          "sock/upper": 41,
+          "sock/collar": 27,
+          "roll/upper": 44,
+          "roll/collar": 26
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 47,
+          "sock/upper": 0,
+          "sock/collar": 36,
+          "roll/upper": 0,
+          "roll/collar": 48
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "627:R": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -1.5427071814455573e-08,
+        -1.5427071814455573e-08
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 13,
+          "sock/upper": 0,
+          "sock/collar": 18,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 13,
+          "sock/upper": 0,
+          "sock/collar": 18,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "628:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        0.368546870966824,
+        0.311903062363975
+      ],
+      "sole_change": 0.4937756214955577,
+      "crossings": [
+        {
+          "skin/upper": 29,
+          "skin/collar": 33,
+          "sock/upper": 45,
+          "sock/collar": 28,
+          "roll/upper": 52,
+          "roll/collar": 21
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 49,
+          "sock/upper": 0,
+          "sock/collar": 33,
+          "roll/upper": 0,
+          "roll/collar": 36
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "628:R": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -5.1992073930945404e-05,
+        -5.1992073930945404e-05
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 8,
+          "sock/upper": 0,
+          "sock/collar": 18,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 8,
+          "sock/upper": 0,
+          "sock/collar": 18,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "629:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        0.3402696654796789,
+        0.2622808209532206
+      ],
+      "sole_change": 0.47451601475268973,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 34,
+          "sock/upper": 29,
+          "sock/collar": 33,
+          "roll/upper": 32,
+          "roll/collar": 26
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 11,
+          "sock/upper": 0,
+          "sock/collar": 20,
+          "roll/upper": 0,
+          "roll/collar": 47
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "629:R": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -7.846941216582692e-05,
+        -7.846941216582692e-05
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 4,
+          "sock/upper": 0,
+          "sock/collar": 11,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 4,
+          "sock/upper": 0,
+          "sock/collar": 11,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "648:L": {
+      "strict_area": [
+        0,
+        0
+      ],
+      "sole_z": [
+        -5.206770074227263e-05,
+        -5.206770074227263e-05
+      ],
+      "sole_change": 0.0,
+      "crossings": [
+        {
+          "skin/upper": 0,
+          "skin/collar": 11,
+          "sock/upper": 0,
+          "sock/collar": 18,
+          "roll/upper": 0,
+          "roll/collar": 0
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 11,
+          "sock/upper": 0,
+          "sock/collar": 18,
+          "roll/upper": 0,
+          "roll/collar": 0
+        }
+      ],
+      "witnesses": [
+        [],
+        []
+      ]
+    },
+    "648:R": {
+      "strict_area": [
+        78.31556708567925,
+        0
+      ],
+      "sole_z": [
+        0.3685456832595672,
+        0.311903153713617
+      ],
+      "sole_change": 0.49377531469779895,
+      "crossings": [
+        {
+          "skin/upper": 28,
+          "skin/collar": 35,
+          "sock/upper": 45,
+          "sock/collar": 29,
+          "roll/upper": 54,
+          "roll/collar": 23
+        },
+        {
+          "skin/upper": 0,
+          "skin/collar": 43,
+          "sock/upper": 0,
+          "sock/collar": 31,
+          "roll/upper": 0,
+          "roll/collar": 36
+        }
+      ],
+      "witnesses": [
+        [
+          {
+            "part": "sock",
+            "part_name": "Sock \u2022 short cream rib",
+            "boot": "upper",
+            "side": "R",
+            "depth_below_cap": null,
+            "outside_by": 0.09297933322314361,
+            "boot_xyz": [
+              -0.6862887144088745,
+              -0.03941986337304115,
+              0.47682851552963257
+            ],
+            "pos": [
+              -0.6862849033691946,
+              0.12886029413703612,
+              1.0866350035411347
+            ],
+            "area_share": 0.0021445251921799195,
+            "wall_hit": [
+              -0.6113298535346985,
+              0.015592172741889954,
+              0.47682851552963257
+            ],
+            "tri": 56,
+            "pixels": 14.24306571367788,
+            "px": [
+              845.888195240508,
+              552.0697697540423
+            ],
+            "boot_behind": 0.07240772247314453
+          }
+        ],
+        []
+      ]
+    }
+  },
+  "support": {
+    "Walk": {
+      "max_sole_point_delta": 8.081153243118588e-07,
+      "at": [
+        475,
+        "L"
+      ],
+      "low_before": 0.02985695154049356,
+      "low_after": 0.029856689000975378
+    },
+    "Walk to Run": {
+      "max_sole_point_delta": 0,
+      "at": null,
+      "low_before": null,
+      "low_after": null
+    },
+    "Run": {
+      "max_sole_point_delta": 0,
+      "at": null,
+      "low_before": null,
+      "low_after": null
+    },
+    "Run to Walk": {
+      "max_sole_point_delta": 0,
+      "at": null,
+      "low_before": null,
+      "low_after": null
+    },
+    "Sprint entry": {
+      "max_sole_point_delta": 0,
+      "at": null,
+      "low_before": null,
+      "low_after": null
+    },
+    "Sprint": {
+      "max_sole_point_delta": 0,
+      "at": null,
+      "low_before": null,
+      "low_after": null
+    },
+    "Sprint recovery": {
+      "max_sole_point_delta": 0,
+      "at": null,
+      "low_before": null,
+      "low_after": null
+    }
+  },
+  "new_near_floor_swing": [
+    [
+      313,
+      "R",
+      "Walk to Run",
+      0.04385144539807734,
+      0.028296735809844487
+    ]
+  ],
+  "patch_increases": [],
+  "accepted": {
+    "recorded_pose_proxy": {
+      "583": {
+        "L": {
+          "step": null,
+          "index": null,
+          "end_low": 0.0447189858892969,
+          "same_rough01_index_step": 0.5098574977173481,
+          "same_rough01_index_endpoints_y": [
+            0.060553250837352246,
+            0.12914667321369871
+          ]
+        },
+        "R": {
+          "step": 0.6350502764362136,
+          "index": 143,
+          "end_low": -0.013141740613977174,
+          "same_rough01_index_step": 1.1450074740367087,
+          "same_rough01_index_endpoints_y": [
+            0.2036772424559487,
+            0.16038826716490354
+          ]
+        }
+      },
+      "838": {
+        "L": {
+          "step": null,
+          "index": null,
+          "end_low": 0.13992719412316618,
+          "same_rough01_index_step": null,
+          "same_rough01_index_endpoints_y": null
+        },
+        "R": {
+          "step": 0.046502894395994324,
+          "index": 146,
+          "end_low": -0.011214719811502974,
+          "same_rough01_index_step": 0.04791409718446903,
+          "same_rough01_index_endpoints_y": [
+            0.0102156459707438,
+            0.004987999320380868
+          ]
+        }
+      }
+    }
+  },
+  "rough01": {
+    "recorded_pose_proxy": {
+      "583": {
+        "L": {
+          "step": 0.4188691448200286,
+          "index": 132,
+          "end_low": -0.05216481253880982,
+          "same_rough01_index_step": 0.4188691448200286,
+          "same_rough01_index_endpoints_y": [
+            6.99138173028413e-07,
+            0.009574007700073016
+          ]
+        },
+        "R": {
+          "step": 0.6720773931768714,
+          "index": 157,
+          "end_low": -0.023704415277867062,
+          "same_rough01_index_step": 0.6720773931768714,
+          "same_rough01_index_endpoints_y": [
+            -2.910040636091779e-07,
+            0.0003415370681436568
+          ]
+        }
+      },
+      "838": {
+        "L": {
+          "step": null,
+          "index": null,
+          "end_low": 0.05268720270177513,
+          "same_rough01_index_step": null,
+          "same_rough01_index_endpoints_y": null
+        },
+        "R": {
+          "step": 0.194783186190393,
+          "index": 111,
+          "end_low": -0.029196364964442216,
+          "same_rough01_index_step": 0.194783186190393,
+          "same_rough01_index_endpoints_y": [
+            0.016322191123405876,
+            -0.011315649176536751
+          ]
+        }
+      }
+    }
+  },
+  "trial": {
+    "recorded_pose_proxy": {
+      "583": {
+        "L": {
+          "step": 0.270641943236288,
+          "index": 154,
+          "end_low": -0.0876319693855471,
+          "same_rough01_index_step": 0.37602847596356465,
+          "same_rough01_index_endpoints_y": [
+            6.99138173028413e-07,
+            -0.03695314627876298
+          ]
+        },
+        "R": {
+          "step": 0.6720773931768714,
+          "index": 157,
+          "end_low": -0.023704415277867062,
+          "same_rough01_index_step": 0.6720773931768714,
+          "same_rough01_index_endpoints_y": [
+            -2.910040636091779e-07,
+            0.0003415370681436568
+          ]
+        }
+      },
+      "838": {
+        "L": {
+          "step": null,
+          "index": null,
+          "end_low": 0.05268719756495338,
+          "same_rough01_index_step": null,
+          "same_rough01_index_endpoints_y": null
+        },
+        "R": {
+          "step": 0.194783186190393,
+          "index": 111,
+          "end_low": -0.029196364964442216,
+          "same_rough01_index_step": 0.194783186190393,
+          "same_rough01_index_endpoints_y": [
+            0.016322191123405876,
+            -0.011315649176536751
+          ]
+        }
+      }
+    }
+  },
+  "changed_tick_aggregates": {
+    "Walk to Run": [
+      275.62042701606487,
+      0.0,
+      6,
+      0
+    ],
+    "Run": [
+      1688.9815357259174,
+      17.6930834524917,
+      43,
+      1
+    ],
+    "Run to Walk": [
+      57.68816525851549,
+      34.19686306924569,
+      9,
+      7
+    ],
+    "Run start": [
+      0.0,
+      0.0,
+      0,
+      0
+    ],
+    "Sprint entry": [
+      16.46452030774502,
+      3.378871524323806,
+      2,
+      1
+    ],
+    "Sprint": [
+      0.0,
+      0.0,
+      0,
+      0
+    ],
+    "Sprint recovery": [
+      0.0,
+      0.0,
+      0,
+      0
+    ]
+  }
+}

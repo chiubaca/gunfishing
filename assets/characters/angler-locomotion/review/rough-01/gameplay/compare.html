@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riverside Field Trial · Rough 01 comparison</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: dark; font: 1rem/1.5 system-ui, sans-serif; background: #182925; color: #f5ebd6; }
+  a { color: #f3cc80; }
+  body { max-width: 112rem; margin: auto; padding: clamp(.75rem, 2vw, 2rem); }
+  h1, h2, p { margin: 0 0 .55rem; }
+  h1 { font-size: clamp(1.35rem, 3vw, 2rem); }
+  h2 { font-size: 1rem; }
+  button { font: inherit; padding: .3rem .65rem; cursor: pointer; }
+  button:disabled { cursor: default; }
+  button:focus-visible, input:focus-visible { outline: 2px solid #f3cc80; outline-offset: 3px; }
+  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1rem; }
+  section { min-width: 0; }
+  .heading, .controls, .segments { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .75rem; }
+  .heading { justify-content: space-between; margin-bottom: .4rem; }
+  .heading h2 { margin: 0; }
+  .frame { position: relative; aspect-ratio: 8 / 5; background: #0a1210; }
+  video { display: block; width: 100%; height: 100%; object-fit: contain; }
+  video[hidden] { display: none; }
+  video:fullscreen { background: black; }
+  #placeholder { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 1rem; margin: 0; }
+  #placeholder[hidden] { display: none; }
+  label { flex: 1 1 14rem; display: flex; gap: .55rem; align-items: center; }
+  input { flex: 1; min-width: 0; }
+  output { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  nav { margin-top: .9rem; }
+  @media (max-width: 48rem) { .pair { grid-template-columns: 1fr; } }
+</style>
+<body>
+  <main>
+    <h1>Riverside Field Trial — Rough 01</h1>
+    <p>Matched keyboard replay · 1× · 1440 × 900 per recording</p>
+    <p><a href="ab-sheet.jpg">Matched gameplay stills</a> · <a href="ab-cast-sheet.jpg">Cast switch details</a></p>
+    <div class="pair">
+      <section aria-labelledby="baseline-title">
+        <div class="heading">
+          <h2 id="baseline-title">Baseline · held Walk f18</h2>
+          <button type="button" data-fullscreen="baseline" disabled>Fullscreen baseline</button>
+        </div>
+        <div class="frame">
+          <video id="baseline" aria-labelledby="baseline-title" src="baseline.webm" preload="auto" muted playsinline></video>
+        </div>
+      </section>
+      <section aria-labelledby="candidate-title">
+        <div class="heading">
+          <h2 id="candidate-title">Candidate · authored Idle</h2>
+          <button type="button" data-fullscreen="candidate" disabled>Fullscreen candidate</button>
+        </div>
+        <div class="frame">
+          <video id="candidate" aria-labelledby="candidate-title" preload="none" muted playsinline hidden></video>
+          <p id="placeholder">Candidate not loaded. Wait for the stable-candidate notice.</p>
+        </div>
+        <button type="button" id="load" style="margin-top:.45rem">Load candidate after stable notice</button>
+      </section>
+    </div>
+    <div class="controls" aria-label="Shared playback">
+      <button type="button" id="play" disabled>Play</button>
+      <label>Seek <input id="seek" type="range" min="0" max="20.2" step="any" value="0" disabled></label>
+      <output id="time" for="seek">0.000 / 20.200 s</output>
+    </div>
+    <p id="status" role="status">Loading baseline…</p>
+    <nav aria-labelledby="jumps-title">
+      <h2 id="jumps-title">Jump to input or event</h2>
+      <div class="segments">
+        <button type="button" data-tick="0" disabled>0.000 · Idle</button>
+        <button type="button" data-tick="192" disabled>3.200 · Start Walk</button>
+        <button type="button" data-tick="312" disabled>5.200 · Walk → Run</button>
+        <button type="button" data-tick="432" disabled>7.200 · Run → Walk</button>
+        <button type="button" data-tick="522" disabled>8.700 · Walk → rest</button>
+        <button type="button" data-tick="582" disabled>9.700 · Start Run</button>
+        <button type="button" data-tick="672" disabled>11.200 · Run → Sprint</button>
+        <button type="button" data-tick="747" disabled>12.450 · Sprint recovery</button>
+        <button type="button" data-tick="837" disabled>13.950 · Run → rest</button>
+        <button type="button" data-tick="936" disabled>15.600 · Idle → Cast</button>
+        <button type="button" data-tick="1011" disabled>16.850 · Release</button>
+        <button type="button" data-tick="1092" disabled>18.200 · Walk → Cast</button>
+        <button type="button" data-tick="1167" disabled>19.450 · Release</button>
+      </div>
+    </nav>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const baseline = $('baseline'), candidate = $('candidate');
+    const play = $('play'), seek = $('seek'), status = $('status'), load = $('load');
+    const placeholder = $('placeholder');
+    const fullscreen = Object.fromEntries([...document.querySelectorAll('[data-fullscreen]')]
+      .map((button) => [button.dataset.fullscreen, button]));
+    const jumps = [...document.querySelectorAll('[data-tick]')];
+    let candidateReady = false, requestedPlay = false, raf = 0, generation = 0;
+    const active = () => candidateReady ? [baseline, candidate] : [baseline];
+    const announce = (message) => { status.textContent = message; };
+    const readout = () => {
+      seek.value = baseline.currentTime;
+      $('time').value = `${baseline.currentTime.toFixed(3)} / ${Number(seek.max).toFixed(3)} s`;
+    };
+    function halt() {
+      generation++;
+      requestedPlay = false;
+      cancelAnimationFrame(raf);
+      active().forEach((video) => video.pause());
+      play.textContent = 'Play';
+    }
+    function follow() {
+      readout();
+      // Both decoders run at 1×. Correct drift only when it exceeds two source frames.
+      if (candidateReady && !baseline.seeking && !candidate.seeking &&
+          Math.abs(candidate.currentTime - baseline.currentTime) > 2 / 30) {
+        candidate.currentTime = baseline.currentTime;
+      }
+      if (requestedPlay) raf = requestAnimationFrame(follow);
+    }
+    function go(time) {
+      active().forEach((video) => {
+        video.currentTime = Math.max(0, Math.min(time, video.duration));
+      });
+      readout();
+    }
+    async function start() {
+      if (baseline.ended) go(0);
+      if (candidateReady) candidate.currentTime = baseline.currentTime;
+      requestedPlay = true;
+      const attempt = ++generation;
+      play.textContent = 'Pause';
+      try {
+        await Promise.all(active().map((video) => video.play()));
+        if (attempt === generation) raf = requestAnimationFrame(follow);
+      } catch {
+        if (attempt !== generation) return;
+        halt();
+        announce('Playback could not start. Try Play again.');
+      }
+    }
+    play.addEventListener('click', () => requestedPlay ? halt() : start());
+    document.addEventListener('keydown', (event) => {
+      if (event.code !== 'Space' || document.fullscreenElement?.tagName !== 'VIDEO') return;
+      event.preventDefault();
+      if (!event.repeat) play.click();
+    });
+    seek.addEventListener('input', () => go(Number(seek.value)));
+    jumps.forEach((button) => button.addEventListener('click', () => go(Number(button.dataset.tick) / 60)));
+    baseline.addEventListener('loadedmetadata', () => {
+      seek.max = baseline.duration;
+      [play, seek, ...jumps].forEach((control) => { control.disabled = false; });
+      fullscreen.baseline.disabled = !(baseline.requestFullscreen || baseline.webkitEnterFullscreen);
+      readout();
+      announce('Baseline ready. Candidate stays offline until you load it.');
+    });
+    baseline.addEventListener('error', () => {
+      halt();
+      [play, seek, ...jumps, fullscreen.baseline].forEach((control) => { control.disabled = true; });
+      announce('Cannot open baseline.webm. Keep it beside this HTML file.');
+    });
+    baseline.addEventListener('seeked', readout);
+    baseline.addEventListener('ended', () => { halt(); readout(); });
+    load.addEventListener('click', () => {
+      halt();
+      load.disabled = true;
+      placeholder.textContent = 'Loading candidate…';
+      candidate.src = 'candidate.webm'; // Never assigned on page load.
+      candidate.load();
+    });
+    function candidateUnavailable(message) {
+      candidateReady = false;
+      candidate.pause();
+      candidate.hidden = true;
+      placeholder.hidden = false;
+      placeholder.textContent = message;
+      load.hidden = false;
+      load.disabled = false;
+      fullscreen.candidate.disabled = true;
+      announce(message);
+    }
+    candidate.addEventListener('loadedmetadata', () => {
+      if (!Number.isFinite(baseline.duration) || Math.abs(candidate.duration - baseline.duration) > 1 / 30) {
+        candidateUnavailable('Candidate duration does not match the baseline. Check the evidence files.');
+        return;
+      }
+      halt();
+      candidate.currentTime = baseline.currentTime;
+      candidateReady = true;
+      candidate.hidden = false;
+      placeholder.hidden = true;
+      load.hidden = true;
+      fullscreen.candidate.disabled = !(candidate.requestFullscreen || candidate.webkitEnterFullscreen);
+      announce('Both recordings loaded. Play and seek apply to both at 1×.');
+    });
+    candidate.addEventListener('error', () => {
+      candidateUnavailable('Cannot open candidate.webm. Wait for stable evidence, then retry with the file beside this HTML.');
+    });
+    for (const video of [baseline, candidate]) {
+      video.addEventListener('ratechange', () => { if (video.playbackRate !== 1) video.playbackRate = 1; });
+      fullscreen[video.id].addEventListener('click', async () => {
+        try {
+          if (video.requestFullscreen) await video.requestFullscreen();
+          else video.webkitEnterFullscreen();
+        } catch {
+          announce('Fullscreen is not available in this browser.');
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "sample_rows_equal": 1212,
+  "sample_rows_sha256": "829d8fbde863837ad950ff501a26bff4d40de842192c41ecaedfa5bfeec8bdf6",
+  "candidate_glb_sha256": "b1dc92e7c517ab7912ff7b82d030b15e490790a9ea1e1722933dd98d7703bbf1",
+  "same_root_yaw_camera_gait_contact_and_fishing_rows": true,
+  "same_inputs_and_switches": true,
+  "release": {
+    "1011": {
+      "clipTime": 1.25,
+      "sampledTime": 1.25,
+      "tip": [
+        -17.085801928212828,
+        4.875837701828548,
+        -0.016949329362941246
+      ]
+    },
+    "1167": {
+      "clipTime": 1.25,
+      "sampledTime": 1.25,
+      "tip": [
+        -17.085801928212828,
+        4.875837701828548,
+        -0.016949329362941246
+      ]
+    }
+  },
+  "cast_pixels_jpeg_sha256": {
+    "938": "595100bc39f45c35036f37c1f85e9208aa00a6c44980efbc3b10489ba851acb8",
+    "1011": "8a6a3ccc4aff3983854b34639e9ef653dd89ccf01d6848fd27c4103b26ad015e",
+    "1094": "57077d27c729ff95b14a0d771a8a8627f536bf53d2a14c2eb95607b8deeb75cb",
+    "1167": "d51dd51fd1bec095d240aedfbff8c7a2a9e130da6980dd1ad328e2c7a5833a77"
+  },
+  "browser": "Chrome/158.0.8127.36",
+  "messages": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected."
+  ]
+}

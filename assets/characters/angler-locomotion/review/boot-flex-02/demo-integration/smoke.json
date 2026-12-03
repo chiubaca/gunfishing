@@ -1,0 +1,261 @@
+{
+  "url": "http://100.123.70.76:5189/demos/angler-locomotion/movement-demo.html",
+  "browser": "Chrome/158.0.8127.36",
+  "runs": {
+    "desktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "deviceScaleFactor": 1
+      },
+      "messages": [],
+      "assets": [
+        {
+          "id": "boot-flex-02",
+          "url": "http://100.123.70.76:5189/assets/angler-boot-flex-02-CJ639ngD.glb",
+          "status": 200,
+          "sha256": "94d57a73c5e597dee32ab22df976cfecfbc8fc2e743a51e2f412dae5e13a2447"
+        },
+        {
+          "id": "minnow-fishing",
+          "url": "http://100.123.70.76:5189/assets/angler-minnow-fishing-CtoD-O_k.glb",
+          "status": 200,
+          "sha256": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27"
+        }
+      ],
+      "states": [
+        {
+          "label": "ready",
+          "gait": "Standing",
+          "speed": "0.00",
+          "fishing": "ready",
+          "status": "At the casting mark",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "keyboard Walk",
+          "gait": "Walk",
+          "speed": "1.78",
+          "fishing": "ready",
+          "status": "At the casting mark",
+          "sprint": "ready",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "keyboard Run",
+          "gait": "Run",
+          "speed": "4.20",
+          "fishing": "ready",
+          "status": "At the casting mark",
+          "sprint": "ready",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "keyboard Sprint",
+          "gait": "Sprint",
+          "speed": "8.48",
+          "fishing": "away",
+          "status": "Find the landing",
+          "sprint": "active",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "Sprint expiration and Run recovery",
+          "gait": "Run",
+          "speed": "4.20",
+          "fishing": "away",
+          "status": "Find the landing",
+          "sprint": "cooldown",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "stop",
+          "gait": "Standing",
+          "speed": "0.00",
+          "fishing": "away",
+          "status": "Find the landing",
+          "sprint": "cooldown",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "keyboard Reset",
+          "gait": "Standing",
+          "speed": "0.00",
+          "fishing": "ready",
+          "status": "At the casting mark",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "standing → Cast",
+          "gait": "Planted",
+          "speed": "0.00",
+          "fishing": "cast",
+          "status": "Casting",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "standing → float flight",
+          "gait": "Planted",
+          "speed": "0.00",
+          "fishing": "flight",
+          "status": "Casting",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "standing → Cancel",
+          "gait": "Standing",
+          "speed": "0.00",
+          "fishing": "ready",
+          "status": "Cast cancelled",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "sideways Walk in casting zone",
+          "gait": "Walk",
+          "speed": "1.78",
+          "fishing": "ready",
+          "status": "Cast cancelled",
+          "sprint": "ready",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "sideways Walk → Cast",
+          "gait": "Planted",
+          "speed": "0.00",
+          "fishing": "cast",
+          "status": "Casting",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "sideways Walk → float flight",
+          "gait": "Planted",
+          "speed": "0.00",
+          "fishing": "flight",
+          "status": "Casting",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "sideways Walk → Cancel",
+          "gait": "Standing",
+          "speed": "0.00",
+          "fishing": "ready",
+          "status": "Cast cancelled",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        }
+      ],
+      "releases": [
+        {
+          "clipTime": 1.25,
+          "authored": 1.25,
+          "sampled": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ],
+          "wallSecondsFromKeydown": 4.0695
+        },
+        {
+          "clipTime": 1.25,
+          "authored": 1.25,
+          "sampled": 1.25,
+          "tip": [
+            -17.085801928212828,
+            4.875837701828548,
+            -0.016949329362941246
+          ],
+          "wallSecondsFromKeydown": 2.2844000000022353
+        }
+      ]
+    },
+    "phone": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "deviceScaleFactor": 1,
+        "isMobile": true,
+        "hasTouch": true
+      },
+      "messages": [],
+      "assets": [
+        {
+          "id": "boot-flex-02",
+          "url": "http://100.123.70.76:5189/assets/angler-boot-flex-02-CJ639ngD.glb",
+          "status": 200,
+          "sha256": "94d57a73c5e597dee32ab22df976cfecfbc8fc2e743a51e2f412dae5e13a2447"
+        },
+        {
+          "id": "minnow-fishing",
+          "url": "http://100.123.70.76:5189/assets/angler-minnow-fishing-CtoD-O_k.glb",
+          "status": 200,
+          "sha256": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27"
+        }
+      ],
+      "states": [
+        {
+          "label": "ready",
+          "gait": "Standing",
+          "speed": "0.00",
+          "fishing": "ready",
+          "status": "At the casting mark",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "touch joystick partial tilt",
+          "gait": "Walk",
+          "speed": "1.76",
+          "fishing": "ready",
+          "status": "At the casting mark",
+          "sprint": "ready",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "touch joystick full tilt",
+          "gait": "Run",
+          "speed": "4.20",
+          "fishing": "ready",
+          "status": "At the casting mark",
+          "sprint": "ready",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "touch Reset",
+          "gait": "Standing",
+          "speed": "0.00",
+          "fishing": "ready",
+          "status": "At the casting mark",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "touch Cast",
+          "gait": "Standing",
+          "speed": "0.00",
+          "fishing": "cast",
+          "status": "Casting",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        },
+        {
+          "label": "touch Cancel",
+          "gait": "Planted",
+          "speed": "0.00",
+          "fishing": "ready",
+          "status": "Cast cancelled",
+          "sprint": "standing",
+          "score": "0 / 3 fish"
+        }
+      ]
+    }
+  },
+  "result": "pass"
+}

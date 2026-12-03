@@ -1,0 +1,361 @@
+{
+  "sha256": "873b7487cc4f4fc38b3f85b022a0edbbdbea2f02be8e4fb8823cf6b555217ecb",
+  "clips": {
+    "Run": {
+      "endpoint": 2.862438748252316e-07,
+      "tracks": []
+    },
+    "Sprint": {
+      "endpoint": 4.76837158203125e-07,
+      "tracks": []
+    },
+    "Walk": {
+      "endpoint": 3.521237204040517e-07,
+      "tracks": []
+    },
+    "Idle": {
+      "endpoint": 0.0,
+      "tracks": [
+        [
+          "upper_arm.L",
+          "rotation"
+        ],
+        [
+          "forearm.L",
+          "rotation"
+        ],
+        [
+          "hand.L",
+          "rotation"
+        ],
+        [
+          "thigh.R",
+          "rotation"
+        ],
+        [
+          "shin.R",
+          "rotation"
+        ],
+        [
+          "foot.R",
+          "rotation"
+        ]
+      ]
+    }
+  },
+  "sole": {
+    "Idle": {
+      "R": {
+        "min": -6.085036829972523e-07,
+        "max": -2.861203185489103e-08,
+        "point_motion": 5.441745045108817e-07
+      },
+      "L": {
+        "min": 3.848058227617912e-08,
+        "max": 3.848058227617912e-08,
+        "point_motion": 0.0
+      }
+    }
+  },
+  "hand": {
+    "Idle": {}
+  },
+  "projected_cast_pose_proxy": {
+    "rough01": {
+      "handL": {
+        "min": 108.74062830849272,
+        "max": 110.0248276302984,
+        "at_t936_phase": 109.57574277165355
+      },
+      "handR": {
+        "min": 97.94347280221322,
+        "max": 98.98747576299343,
+        "at_t936_phase": 98.6222972646662
+      },
+      "footL": {
+        "min": 27.464127956232048,
+        "max": 27.464127956232048,
+        "at_t936_phase": 27.464127956232048
+      },
+      "footR": {
+        "min": 22.988444745886504,
+        "max": 22.988444745886504,
+        "at_t936_phase": 22.988444745886504
+      }
+    },
+    "candidate": {
+      "handL": {
+        "min": 81.73184670013067,
+        "max": 82.49141908295205,
+        "at_t936_phase": 82.22045279204255
+      },
+      "handR": {
+        "min": 97.94347280221322,
+        "max": 98.98747576299343,
+        "at_t936_phase": 98.6222972646662
+      },
+      "footL": {
+        "min": 27.464127956232048,
+        "max": 27.464127956232048,
+        "at_t936_phase": 27.464127956232048
+      },
+      "footR": {
+        "min": 24.109335264599558,
+        "max": 24.109335264599558,
+        "at_t936_phase": 24.109335264599558
+      }
+    }
+  },
+  "input_blend_arm": {
+    "tested_input_ticks": 118,
+    "contacts_Rough01_vs_Rough02": {
+      "193": [
+        {
+          "L case": {
+            "crossing_pairs": 36,
+            "inside_depth": 0.08071009069681168,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "194": [
+        {
+          "L case": {
+            "crossing_pairs": 28,
+            "inside_depth": 0.019285688176751137,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "524": [
+        {},
+        {
+          "L case": {
+            "crossing_pairs": 8,
+            "inside_depth": 0.0,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        }
+      ],
+      "525": [
+        {},
+        {
+          "L case": {
+            "crossing_pairs": 22,
+            "inside_depth": 0.021813828498125076,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        }
+      ],
+      "526": [
+        {},
+        {
+          "L case": {
+            "crossing_pairs": 14,
+            "inside_depth": 0.008484401740133762,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        }
+      ],
+      "841": [
+        {
+          "L case": {
+            "crossing_pairs": 30,
+            "inside_depth": 0.03556811437010765,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "842": [
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.0537683367729187,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "843": [
+        {
+          "L case": {
+            "crossing_pairs": 32,
+            "inside_depth": 0.04103924334049225,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "844": [
+        {
+          "L case": {
+            "crossing_pairs": 22,
+            "inside_depth": 0.016496213153004646,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "845": [
+        {
+          "L case": {
+            "crossing_pairs": 14,
+            "inside_depth": 0.007162951398640871,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1081": [
+        {
+          "L case": {
+            "crossing_pairs": 36,
+            "inside_depth": 0.0806899443268776,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1082": [
+        {
+          "L case": {
+            "crossing_pairs": 28,
+            "inside_depth": 0.019204314798116684,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1189": [
+        {
+          "L case": {
+            "crossing_pairs": 4,
+            "inside_depth": 0.0,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1190": [
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.05301068723201752,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1191": [
+        {
+          "L case": {
+            "crossing_pairs": 38,
+            "inside_depth": 0.0667807012796402,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1192": [
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.050154153257608414,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1193": [
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.023038238286972046,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1194": [
+        {
+          "L case": {
+            "crossing_pairs": 18,
+            "inside_depth": 0.011727916076779366,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ],
+      "1195": [
+        {
+          "L case": {
+            "crossing_pairs": 8,
+            "inside_depth": 0.0015795762883499265,
+            "parts": [
+              "Glove \u2022 squared gauntlet.001",
+              "Tackle case \u2022 overlapping flap"
+            ]
+          }
+        },
+        {}
+      ]
+    }
+  }
+}

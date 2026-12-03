@@ -1,0 +1,18 @@
+{
+  "mode": "stage",
+  "retained": "control",
+  "locked": {
+    ".blend": "d8b68782c43014a8b7ff5b6e6676303b5613b5b450fdc87fa49c43cda4cf4421",
+    ".glb": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b"
+  },
+  "sha": {
+    ".blend": "d8b68782c43014a8b7ff5b6e6676303b5613b5b450fdc87fa49c43cda4cf4421",
+    ".glb": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b"
+  },
+  "changed": {},
+  "export_diff": {
+    "changed_bytes": 0,
+    "accessor_rows": {},
+    "json_chunk_identical": true
+  }
+}

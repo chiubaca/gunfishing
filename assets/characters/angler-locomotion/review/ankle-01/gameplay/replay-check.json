@@ -1,0 +1,151 @@
+{
+  "moviesSha256": [
+    "6fecf64e785a8012cce1cda978049209c8d46b54f61ee2912329b7e6978c5c1f",
+    "4e6d2214eaaea58fbfc64ecaea19fd29bd9f6e1177a48cd4df3d87ced26dfd38"
+  ],
+  "sourceHashes": {
+    "/assets/characters/angler-locomotion/export/angler-locomotion.glb": "b67b996f6a18d73d8883829774390d72976a87bda9c596535cc468ce8d0874d4",
+    "/assets/characters/angler-minnow-fishing/export/runtime-v2/angler-minnow-fishing.glb": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+    "/demos/angler-locomotion/movement-demo.html": "3c9fae026391bc0a8ca57f5f6ee7b57b987414c1ec1db93c75db813e47470271",
+    "/demos/angler-locomotion/movement.css": "2de1482ee44e8936b39b32b3bcd9afc8db35f2aa9c325e55159cafb714a7e5ee",
+    "/demos/angler-locomotion/movement.js": "f13d686592dffd2bfb917115b30c4ff9800916282fd1d8a07f9de0f70f1590a9",
+    "/demos/angler-locomotion/fishing.js": "f82ce89423cbb2bb109ad2a9bddaf645517d422b7b41209a0a9d0e623c3d3479",
+    "/demos/angler-locomotion/fishing-effects.js": "dfaf87be174c4e7291c9b78b9cc13cfe2957eb2fa150fdb0e78f50df43da8ed3",
+    "/demos/angler-locomotion/river-field.js": "fceb90be6d3b763a781f795ff397e7060a514c60d1619bf40703475fb12e9dd4",
+    "/assets/characters/angler-locomotion/review/rough-01/candidate/angler-locomotion-rough.glb": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b",
+    "/assets/characters/angler-locomotion/review/ankle-01/candidate/angler-ankle-01.glb": "b05f62be6e6bc3774f65ff02f7ad712065f75c7e0e7a0c7e98258a5d11ac0b23"
+  },
+  "identicalRows": 1212,
+  "inputs": [
+    [
+      192,
+      "+d",
+      "Idle → Walk (side-on course)"
+    ],
+    [
+      312,
+      "+Shift",
+      "Walk → Run"
+    ],
+    [
+      432,
+      "-Shift",
+      "Run → Walk"
+    ],
+    [
+      522,
+      "-d",
+      "Walk → rest"
+    ],
+    [
+      570,
+      "+r -r",
+      "Reset at landing before burst course (avoid field edge)"
+    ],
+    [
+      582,
+      "+Shift +d",
+      "Rest → Run"
+    ],
+    [
+      672,
+      "+Space -Space",
+      "Run → Sprint; timed expiry at 747"
+    ],
+    [
+      837,
+      "-d -Shift",
+      "Recovered Run → rest"
+    ],
+    [
+      900,
+      "+r -r",
+      "Reset at landing"
+    ],
+    [
+      936,
+      "+f -f",
+      "Idle → Cast"
+    ],
+    [
+      1032,
+      "+Escape -Escape",
+      "Cancel → Idle"
+    ],
+    [
+      1050,
+      "+r -r",
+      "Reset at landing"
+    ],
+    [
+      1080,
+      "+d",
+      "Short sideways Walk at landing"
+    ],
+    [
+      1092,
+      "+f -f",
+      "Walk → Cast while D is held"
+    ],
+    [
+      1098,
+      "-d",
+      "Release D while planted"
+    ],
+    [
+      1188,
+      "+Escape -Escape",
+      "Cancel → Idle"
+    ]
+  ],
+  "identicalSwitches": [
+    936,
+    1032,
+    1092,
+    1188
+  ],
+  "releases": [
+    {
+      "tick": 1011,
+      "elapsed": 1.25,
+      "clipTime": 1.25,
+      "sampledTime": 1.25,
+      "tip": [
+        -17.085801928212828,
+        4.875837701828548,
+        -0.016949329362941246
+      ]
+    },
+    {
+      "tick": 1167,
+      "elapsed": 1.25,
+      "clipTime": 1.25,
+      "sampledTime": 1.25,
+      "tip": [
+        -17.085801928212828,
+        4.875837701828548,
+        -0.016949329362941246
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "asset": "/assets/characters/angler-locomotion/review/rough-01/candidate/angler-locomotion-rough.glb",
+      "browser": "Chrome/158.0.8127.36",
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ],
+      "rowsSha256": "829d8fbde863837ad950ff501a26bff4d40de842192c41ecaedfa5bfeec8bdf6"
+    },
+    {
+      "asset": "/assets/characters/angler-locomotion/review/ankle-01/candidate/angler-ankle-01.glb",
+      "browser": "Chrome/158.0.8127.36",
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ],
+      "rowsSha256": "829d8fbde863837ad950ff501a26bff4d40de842192c41ecaedfa5bfeec8bdf6"
+    }
+  ]
+}

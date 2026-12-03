@@ -1,0 +1,128 @@
+{
+  "url": "http://100.123.70.76:5187/boot-flex-01/",
+  "browser": "Chrome/158.0.8127.36",
+  "labels": [
+    "Rough 01 · locked control",
+    "Boot Flex 01 · Trial B (not promoted)"
+  ],
+  "metadata": [
+    [
+      1440,
+      900,
+      20.199999,
+      1
+    ],
+    [
+      1440,
+      900,
+      20.199999,
+      1
+    ]
+  ],
+  "media": [
+    {
+      "name": "rough.webm",
+      "bytes": 13670103,
+      "sha256": "6fecf64e785a8012cce1cda978049209c8d46b54f61ee2912329b7e6978c5c1f",
+      "range": "bytes 500-799/13670103"
+    },
+    {
+      "name": "flex-b.webm",
+      "bytes": 13622646,
+      "sha256": "2d61c1c735749c39b3854f1006edaa6e5a174330a4dcc6bda923f884f0518da6",
+      "range": "bytes 500-799/13622646"
+    }
+  ],
+  "sheets": [
+    "gameplay-full-body.jpg",
+    "walk-run-witnesses.jpg",
+    "run-and-opening-witnesses.jpg",
+    "native-rom.jpg"
+  ],
+  "bookmarks": {
+    "10": [
+      10,
+      10
+    ],
+    "5.1": [
+      5.1,
+      5.1
+    ],
+    "8.5": [
+      8.5,
+      8.5
+    ],
+    "t316": [
+      5.267,
+      5.267
+    ],
+    "t318": [
+      5.3,
+      5.3
+    ],
+    "t606": [
+      10.1,
+      10.1
+    ],
+    "t608": [
+      10.133,
+      10.133
+    ],
+    "t628": [
+      10.467,
+      10.467
+    ],
+    "t686": [
+      11.433,
+      11.433
+    ],
+    "t732": [
+      12.2,
+      12.2
+    ]
+  },
+  "playback": {
+    "count": [
+      588,
+      605
+    ],
+    "maxFrameDelta": 0.06700000000000017,
+    "maxClockDelta": 0.00030000000000285354,
+    "correctiveSeeks": 0,
+    "rates": [
+      1
+    ],
+    "qualityStart": [
+      [
+        689,
+        0
+      ],
+      [
+        689,
+        0
+      ]
+    ],
+    "qualityEnd": [
+      [
+        1291,
+        0
+      ],
+      [
+        1291,
+        0
+      ]
+    ],
+    "wallSeconds": 20.243
+  },
+  "messages": [],
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ]
+  ]
+}

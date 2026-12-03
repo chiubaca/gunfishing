@@ -1,0 +1,472 @@
+{
+  "mode": "A",
+  "locked": {
+    ".blend": "d8b68782c43014a8b7ff5b6e6676303b5613b5b450fdc87fa49c43cda4cf4421",
+    ".glb": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b"
+  },
+  "sha": {
+    ".blend": "48ca0a88f60de062723368e3fef43514596758d4346b3fada72f5d3892493ac5",
+    ".glb": "13f29a2a2ba683276f133115e4c23b9d4dc66c03c61f856ac031376cbd119b26"
+  },
+  "changed": {
+    "Sock \u2022 short cream rib": [
+      {
+        "vertex": 32,
+        "glb_rows": [
+          528,
+          529,
+          530
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 33,
+        "glb_rows": [
+          531,
+          532,
+          533
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 34,
+        "glb_rows": [
+          534,
+          535,
+          536
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 35,
+        "glb_rows": [
+          537,
+          538,
+          539
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 36,
+        "glb_rows": [
+          540,
+          541,
+          542
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 37,
+        "glb_rows": [
+          543,
+          544,
+          545
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 38,
+        "glb_rows": [
+          546,
+          547,
+          548
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 39,
+        "glb_rows": [
+          549,
+          550,
+          551
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 40,
+        "glb_rows": [
+          552,
+          553,
+          554
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 41,
+        "glb_rows": [
+          555,
+          556,
+          557
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 42,
+        "glb_rows": [
+          558,
+          559,
+          560
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 43,
+        "glb_rows": [
+          561,
+          562,
+          563
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 44,
+        "glb_rows": [
+          564,
+          565,
+          566
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 45,
+        "glb_rows": [
+          567,
+          568,
+          569
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 46,
+        "glb_rows": [
+          570,
+          571,
+          572
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      },
+      {
+        "vertex": 47,
+        "glb_rows": [
+          573,
+          574,
+          575
+        ],
+        "before": {
+          "shin.R": 1.0
+        },
+        "after": {
+          "foot.R": 1.0
+        }
+      }
+    ],
+    "Sock \u2022 short cream rib.001": [
+      {
+        "vertex": 32,
+        "glb_rows": [
+          3370,
+          3371,
+          3372
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 33,
+        "glb_rows": [
+          3373,
+          3374,
+          3375
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 34,
+        "glb_rows": [
+          3376,
+          3377,
+          3378
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 35,
+        "glb_rows": [
+          3379,
+          3380,
+          3381
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 36,
+        "glb_rows": [
+          3382,
+          3383,
+          3384
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 37,
+        "glb_rows": [
+          3385,
+          3386,
+          3387
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 38,
+        "glb_rows": [
+          3388,
+          3389,
+          3390
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 39,
+        "glb_rows": [
+          3391,
+          3392,
+          3393
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 40,
+        "glb_rows": [
+          3394,
+          3395,
+          3396
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 41,
+        "glb_rows": [
+          3397,
+          3398,
+          3399
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 42,
+        "glb_rows": [
+          3400,
+          3401,
+          3402
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 43,
+        "glb_rows": [
+          3403,
+          3404,
+          3405
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 44,
+        "glb_rows": [
+          3406,
+          3407,
+          3408
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 45,
+        "glb_rows": [
+          3409,
+          3410,
+          3411
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 46,
+        "glb_rows": [
+          3412,
+          3413,
+          3414
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      },
+      {
+        "vertex": 47,
+        "glb_rows": [
+          3415,
+          3416,
+          3417
+        ],
+        "before": {
+          "shin.L": 1.0
+        },
+        "after": {
+          "foot.L": 1.0
+        }
+      }
+    ]
+  },
+  "export_diff": {
+    "changed_bytes": 96,
+    "accessor_rows": {
+      "38": 96
+    },
+    "json_chunk_identical": true
+  }
+}

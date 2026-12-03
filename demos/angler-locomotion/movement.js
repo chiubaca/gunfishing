@@ -23,7 +23,7 @@ const deadzone = .27;
 const walkTilt = .5; // Half of usable stick travel reaches the full Walk speed.
 const sprintDuration = 1250;
 const sprintCooldown = 3000;
-const glbUrl = new URL('../../assets/characters/angler-locomotion/export/angler-locomotion.glb', import.meta.url);
+const glbUrl = new URL('../../assets/characters/angler-locomotion/export/boot-flex-02/angler-boot-flex-02.glb', import.meta.url);
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0xbad6c8);
 scene.fog = new THREE.Fog(0xbad6c8, 26, 91);
@@ -425,7 +425,7 @@ async function start() {
     return action;
   };
   cycles = clips.map(sample);
-  // A separate sampler of the same Walk tracks holds one pose; no authored idle clip.
+  // Keep the existing Walk support pose instead of switching to authored Idle.
   rest = sample(clips[0].clone());
   fishing = createFishing({ scene, root: motionRoot, locomotion: model, clearInput });
   reset();

@@ -1,0 +1,108 @@
+{
+  "rows_byte_identical": 1212,
+  "sample_sha256": "829d8fbde863837ad950ff501a26bff4d40de842192c41ecaedfa5bfeec8bdf6",
+  "inputs_and_same_tick_handoff_dicts_identical": true,
+  "unchanged_game_and_fishing_digests": true,
+  "native_frame_ticks": [
+    0,
+    196,
+    258,
+    309,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    358,
+    359,
+    360,
+    436,
+    440,
+    465,
+    483,
+    519,
+    525,
+    529,
+    550,
+    584,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    626,
+    627,
+    628,
+    629,
+    630,
+    648,
+    675,
+    679,
+    715,
+    733,
+    752,
+    842,
+    870,
+    936,
+    938,
+    1011,
+    1033,
+    1092,
+    1094,
+    1167,
+    1189
+  ],
+  "byte_identical_native_stills": [
+    938,
+    1011,
+    1094,
+    1167
+  ],
+  "releases": [
+    {
+      "clipTime": 1.25,
+      "sampledTime": 1.25,
+      "tip": [
+        -17.085801928212828,
+        4.875837701828548,
+        -0.016949329362941246
+      ],
+      "tick": 1011,
+      "elapsed": 1.25
+    },
+    {
+      "clipTime": 1.25,
+      "sampledTime": 1.25,
+      "tip": [
+        -17.085801928212828,
+        4.875837701828548,
+        -0.016949329362941246
+      ],
+      "tick": 1167,
+      "elapsed": 1.25
+    }
+  ],
+  "modes": {
+    "control": {
+      "glb_sha256": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b",
+      "browser": "Chrome/158.0.8127.36",
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ]
+    },
+    "ankle": {
+      "glb_sha256": "b05f62be6e6bc3774f65ff02f7ad712065f75c7e0e7a0c7e98258a5d11ac0b23",
+      "browser": "Chrome/158.0.8127.36",
+      "messages": [
+        "debug: [vite] connecting...",
+        "debug: [vite] connected."
+      ]
+    }
+  },
+  "candidate_movie_sha256": "4e6d2214eaaea58fbfc64ecaea19fd29bd9f6e1177a48cd4df3d87ced26dfd38"
+}

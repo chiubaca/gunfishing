@@ -1,0 +1,325 @@
+{
+  "sha256": "9485979dc7ff4356b282561756d71e045f4bf55fa4a78fa3861788c9980c083b",
+  "clips": {
+    "Run": {
+      "endpoint": 2.862438748252316e-07,
+      "tracks": []
+    },
+    "Sprint": {
+      "endpoint": 4.76837158203125e-07,
+      "tracks": []
+    },
+    "Walk": {
+      "endpoint": 3.521237204040517e-07,
+      "tracks": []
+    },
+    "Idle": {
+      "endpoint": 0.0,
+      "tracks": []
+    }
+  },
+  "sole": {
+    "Idle": {
+      "R": {
+        "min": -3.7016653209320793e-07,
+        "max": -3.7016653209320793e-07,
+        "point_motion": 0.0
+      },
+      "L": {
+        "min": 3.848058227617912e-08,
+        "max": 3.848058227617912e-08,
+        "point_motion": 0.0
+      }
+    }
+  },
+  "hand": {
+    "Idle": {}
+  },
+  "source_idle": {
+    "max_shift": {
+      "L": 0,
+      "R": 3.1390406636810967e-07
+    },
+    "max_abs_z": {
+      "L": 2.1327286958694458e-07,
+      "R": 2.789311110973358e-07
+    },
+    "sole_key_parity": 1.4841780452018204e-06,
+    "left_arm_key_parity": 1.4187439316682235e-06
+  },
+  "projected_cast_pose_proxy": {
+    "rough01": {
+      "handL": {
+        "min": 108.74062830849272,
+        "max": 110.0248276302984,
+        "at_t936_phase": 109.57574277165355
+      },
+      "handR": {
+        "min": 97.94347280221322,
+        "max": 98.98747576299343,
+        "at_t936_phase": 98.6222972646662
+      },
+      "footL": {
+        "min": 27.464127956232048,
+        "max": 27.464127956232048,
+        "at_t936_phase": 27.464127956232048
+      },
+      "footR": {
+        "min": 22.988444745886504,
+        "max": 22.988444745886504,
+        "at_t936_phase": 22.988444745886504
+      }
+    },
+    "candidate": {
+      "handL": {
+        "min": 108.74062830849272,
+        "max": 110.0248276302984,
+        "at_t936_phase": 109.57574277165355
+      },
+      "handR": {
+        "min": 97.94347280221322,
+        "max": 98.98747576299343,
+        "at_t936_phase": 98.6222972646662
+      },
+      "footL": {
+        "min": 27.464127956232048,
+        "max": 27.464127956232048,
+        "at_t936_phase": 27.464127956232048
+      },
+      "footR": {
+        "min": 22.988444745886504,
+        "max": 22.988444745886504,
+        "at_t936_phase": 22.988444745886504
+      }
+    }
+  },
+  "input_blend_arm": {
+    "tested_input_ticks": 118,
+    "contacts_Rough01_vs_Rough02": {
+      "193": [
+        {
+          "L case": {
+            "crossing_pairs": 36,
+            "inside_depth": 0.08071009069681168
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 36,
+            "inside_depth": 0.08071009069681168
+          }
+        }
+      ],
+      "194": [
+        {
+          "L case": {
+            "crossing_pairs": 28,
+            "inside_depth": 0.019285688176751137
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 28,
+            "inside_depth": 0.019285688176751137
+          }
+        }
+      ],
+      "841": [
+        {
+          "L case": {
+            "crossing_pairs": 30,
+            "inside_depth": 0.03556811437010765
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 30,
+            "inside_depth": 0.03556811437010765
+          }
+        }
+      ],
+      "842": [
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.0537683367729187
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.0537683367729187
+          }
+        }
+      ],
+      "843": [
+        {
+          "L case": {
+            "crossing_pairs": 32,
+            "inside_depth": 0.04103924334049225
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 32,
+            "inside_depth": 0.04103924334049225
+          }
+        }
+      ],
+      "844": [
+        {
+          "L case": {
+            "crossing_pairs": 22,
+            "inside_depth": 0.016496213153004646
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 22,
+            "inside_depth": 0.016496213153004646
+          }
+        }
+      ],
+      "845": [
+        {
+          "L case": {
+            "crossing_pairs": 14,
+            "inside_depth": 0.007162951398640871
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 14,
+            "inside_depth": 0.007162951398640871
+          }
+        }
+      ],
+      "1081": [
+        {
+          "L case": {
+            "crossing_pairs": 36,
+            "inside_depth": 0.0806899443268776
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 36,
+            "inside_depth": 0.0806899443268776
+          }
+        }
+      ],
+      "1082": [
+        {
+          "L case": {
+            "crossing_pairs": 28,
+            "inside_depth": 0.019204314798116684
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 28,
+            "inside_depth": 0.019204314798116684
+          }
+        }
+      ],
+      "1189": [
+        {
+          "L case": {
+            "crossing_pairs": 4,
+            "inside_depth": 0.0
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 4,
+            "inside_depth": 0.0
+          }
+        }
+      ],
+      "1190": [
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.05301068723201752
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.05301068723201752
+          }
+        }
+      ],
+      "1191": [
+        {
+          "L case": {
+            "crossing_pairs": 38,
+            "inside_depth": 0.0667807012796402
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 38,
+            "inside_depth": 0.0667807012796402
+          }
+        }
+      ],
+      "1192": [
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.050154153257608414
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.050154153257608414
+          }
+        }
+      ],
+      "1193": [
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.023038238286972046
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 34,
+            "inside_depth": 0.023038238286972046
+          }
+        }
+      ],
+      "1194": [
+        {
+          "L case": {
+            "crossing_pairs": 18,
+            "inside_depth": 0.011727916076779366
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 18,
+            "inside_depth": 0.011727916076779366
+          }
+        }
+      ],
+      "1195": [
+        {
+          "L case": {
+            "crossing_pairs": 8,
+            "inside_depth": 0.0015795762883499265
+          }
+        },
+        {
+          "L case": {
+            "crossing_pairs": 8,
+            "inside_depth": 0.0015795762883499265
+          }
+        }
+      ]
+    }
+  }
+}
