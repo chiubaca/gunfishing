@@ -1,0 +1,2716 @@
+{
+  "control_sha256": "2bf0fcafaae0390251b6a4f1bc91ae0a3040828d8056264bb35b3c3ff0a609cb",
+  "primary_shape_sha256": "f6106f229b2b62884759ced7338d6f63ab4771358f3f5625ab3bf29648263719",
+  "candidate_sha256": "d1da64b8f0bb0f93417d45975c98352fa366e431ddc2e6ce15bc631ccb543687",
+  "script_sha256": "2650fb27c9b4ea2c77fcd281dfbf96eaa750bb14f9f526e59f12196144d7c200",
+  "blender": "4.5.16 LTS",
+  "rebuilt_sole_mesh_snapshot_sha256": "63f5c1c4bba2ba8e8e92b4d885dc97099372a16d462e8ddb12ca3eded816e654",
+  "scope": "Only the two outsole underside surfaces changed; rejected collars hidden in both. Primary Shape uppers and the approved tapered caps. No ankle edits.",
+  "channels": {
+    "R": {
+      "protected_faces": 231,
+      "original_underside_faces": 33,
+      "original_vertices_retained": 264,
+      "replacement_underside_triangles": 220,
+      "channels": [
+        {
+          "opening_area_BU2": 0.02019523872955098,
+          "floor_area_BU2": 0.010364132955648309,
+          "floor_triangles": 6,
+          "bevel_triangles": 16
+        },
+        {
+          "opening_area_BU2": 0.021075872934922968,
+          "floor_area_BU2": 0.011418503457490292,
+          "floor_triangles": 6,
+          "bevel_triangles": 16
+        },
+        {
+          "opening_area_BU2": 0.038680900867469004,
+          "floor_area_BU2": 0.0281088481184259,
+          "floor_triangles": 10,
+          "bevel_triangles": 30
+        },
+        {
+          "opening_area_BU2": 0.01753213117656527,
+          "floor_area_BU2": 0.009939340080741488,
+          "floor_triangles": 6,
+          "bevel_triangles": 16
+        }
+      ]
+    },
+    "L": {
+      "protected_faces": 231,
+      "original_underside_faces": 33,
+      "original_vertices_retained": 264,
+      "replacement_underside_triangles": 220,
+      "channels": [
+        {
+          "opening_area_BU2": 0.02019523872955098,
+          "floor_area_BU2": 0.010364132955648309,
+          "floor_triangles": 6,
+          "bevel_triangles": 16
+        },
+        {
+          "opening_area_BU2": 0.021075872934922968,
+          "floor_area_BU2": 0.011418503457490292,
+          "floor_triangles": 6,
+          "bevel_triangles": 16
+        },
+        {
+          "opening_area_BU2": 0.038680900867469004,
+          "floor_area_BU2": 0.0281088481184259,
+          "floor_triangles": 10,
+          "bevel_triangles": 30
+        },
+        {
+          "opening_area_BU2": 0.01753213117656527,
+          "floor_area_BU2": 0.009939340080741488,
+          "floor_triangles": 6,
+          "bevel_triangles": 16
+        }
+      ]
+    }
+  },
+  "views": {
+    "floor-up": [
+      [
+        0,
+        -0.06,
+        0
+      ],
+      [
+        0,
+        0,
+        -7
+      ],
+      [
+        680,
+        510
+      ],
+      2.04
+    ],
+    "true-side": [
+      [
+        0.525,
+        -0.056,
+        0.35
+      ],
+      [
+        7,
+        0,
+        0
+      ],
+      [
+        680,
+        375
+      ],
+      1.42
+    ]
+  },
+  "per_side": {
+    "R": {
+      "footprint_XY_max_boundary_delta_BU": 0.0,
+      "true_side_YZ_max_boundary_delta_BU": 1.5270306333650674e-08,
+      "upper_seat_max_delta_BU": 0.0,
+      "maximum_contact_minZ_delta_BU": {
+        "sole": [
+          0.0,
+          "Walk f9.75"
+        ],
+        "forefoot": [
+          0.0,
+          "Walk f9.75"
+        ],
+        "heel": [
+          0.0,
+          "Walk f9.75"
+        ]
+      },
+      "maximum_contact_tangent_bounds_delta_BU": {
+        "sole": [
+          0.0,
+          "Walk f9.75"
+        ],
+        "forefoot": [
+          0.0,
+          "Walk f9.75"
+        ],
+        "heel": [
+          0.0,
+          "Walk f9.75"
+        ]
+      },
+      "bind_support_area_change_BU2": -0.05880323903540674,
+      "bind_support_area_change_percent": -14.972158678947878,
+      "profile": {
+        "perimeter_rise_above_bind_minZ_BU": {
+          "toe_tip": [
+            0.024076777044683695,
+            0.024076777044683695
+          ],
+          "waist_peak": [
+            0.047652988228946924,
+            0.047652988228946924
+          ],
+          "heel_tip": [
+            0.0051955352537333965,
+            0.0051955352537333965
+          ]
+        },
+        "underside_ray_witnesses": [
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              -0.52,
+              -0.525
+            ],
+            "before_after_Z_BU": [
+              0.003999948501586914,
+              0.003999948501586914
+            ],
+            "cut_depth_BU": 0.0
+          },
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              -0.55,
+              -0.354
+            ],
+            "before_after_Z_BU": [
+              0.003999829292297363,
+              0.003999948501586914
+            ],
+            "cut_depth_BU": 1.1920928955078125e-07
+          },
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              -0.52,
+              -0.15
+            ],
+            "before_after_Z_BU": [
+              0.003999948501586914,
+              0.004000067710876465
+            ],
+            "cut_depth_BU": 1.1920928955078125e-07
+          },
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              -0.47,
+              0.258
+            ],
+            "before_after_Z_BU": [
+              0.006332516670227051,
+              0.0063326358795166016
+            ],
+            "cut_depth_BU": 1.1920928955078125e-07
+          },
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              -0.47,
+              0.436
+            ],
+            "before_after_Z_BU": [
+              0.003999829292297363,
+              0.003999948501586914
+            ],
+            "cut_depth_BU": 1.1920928955078125e-07
+          },
+          {
+            "kind": "channel",
+            "world_XY_BU": [
+              -0.55,
+              -0.439
+            ],
+            "before_after_Z_BU": [
+              0.004000067710876465,
+              0.025999903678894043
+            ],
+            "cut_depth_BU": 0.021999835968017578
+          },
+          {
+            "kind": "channel",
+            "world_XY_BU": [
+              -0.54,
+              -0.264
+            ],
+            "before_after_Z_BU": [
+              0.004000067710876465,
+              0.026999950408935547
+            ],
+            "cut_depth_BU": 0.022999882698059082
+          },
+          {
+            "kind": "channel",
+            "world_XY_BU": [
+              -0.48,
+              0.063
+            ],
+            "before_after_Z_BU": [
+              0.04442024230957031,
+              0.0694202184677124
+            ],
+            "cut_depth_BU": 0.02499997615814209
+          },
+          {
+            "kind": "channel",
+            "world_XY_BU": [
+              -0.47,
+              0.369
+            ],
+            "before_after_Z_BU": [
+              0.003999948501586914,
+              0.026000022888183594
+            ],
+            "cut_depth_BU": 0.02200007438659668
+          }
+        ]
+      },
+      "control": {
+        "topology": {
+          "vertices": 264,
+          "triangles": 524,
+          "connected_components": 1,
+          "closed_oriented_manifold": true,
+          "weights": "100% foot.R",
+          "signed_volume_BU3": 0.08758898542191702,
+          "self_crossing_non_neighbor_pairs": 0,
+          "smallest_triangle_area_BU2": 4.321229731710703e-05
+        },
+        "visible_boot_triangles": {
+          "sole": 524,
+          "upper": 1024,
+          "cap": 336,
+          "total": 1884
+        },
+        "numerical_plan_footprint_BU2": 0.5967779843736642,
+        "upper_seat_depth_range_BU": [
+          0.023999914526939392,
+          0.02413134276866913
+        ],
+        "bind": {
+          "sole": {
+            "minZ_BU": 0.003999990876764059,
+            "tangent_vertex_count": 38,
+            "tangent_XYZ_min_BU": [
+              -0.8709638118743896,
+              -0.5876559019088745,
+              0.003999990876764059
+            ],
+            "tangent_XYZ_max_BU": [
+              -0.21994708478450775,
+              0.48866403102874756,
+              0.004000007174909115
+            ],
+            "planar_support_projected_area_BU2": 0.39275057322287854
+          },
+          "forefoot": {
+            "minZ_BU": 0.003999990876764059,
+            "tangent_vertex_count": 22,
+            "tangent_XYZ_min_BU": [
+              -0.8709638118743896,
+              -0.5876559019088745,
+              0.003999990876764059
+            ],
+            "tangent_XYZ_max_BU": [
+              -0.2286590039730072,
+              -0.06499994546175003,
+              0.003999998793005943
+            ],
+            "planar_support_projected_area_BU2": 0.30432115507179003
+          },
+          "heel": {
+            "minZ_BU": 0.004000003915280104,
+            "tangent_vertex_count": 16,
+            "tangent_XYZ_min_BU": [
+              -0.7231367230415344,
+              0.2770000100135803,
+              0.004000003915280104
+            ],
+            "tangent_XYZ_max_BU": [
+              -0.21994708478450775,
+              0.48866403102874756,
+              0.004000007174909115
+            ],
+            "planar_support_projected_area_BU2": 0.08842941815108851
+          }
+        }
+      },
+      "candidate": {
+        "topology": {
+          "vertices": 342,
+          "triangles": 680,
+          "connected_components": 1,
+          "closed_oriented_manifold": true,
+          "weights": "100% foot.R",
+          "signed_volume_BU3": 0.08575124532019149,
+          "self_crossing_non_neighbor_pairs": 0,
+          "smallest_triangle_area_BU2": 8.492918938355085e-06
+        },
+        "visible_boot_triangles": {
+          "sole": 680,
+          "upper": 1024,
+          "cap": 336,
+          "total": 2040
+        },
+        "numerical_plan_footprint_BU2": 0.5967779843736642,
+        "upper_seat_depth_range_BU": [
+          0.023999914526939392,
+          0.02413134276866913
+        ],
+        "bind": {
+          "sole": {
+            "minZ_BU": 0.003999990876764059,
+            "tangent_vertex_count": 62,
+            "tangent_XYZ_min_BU": [
+              -0.8709638118743896,
+              -0.5876559019088745,
+              0.003999990876764059
+            ],
+            "tangent_XYZ_max_BU": [
+              -0.21994708478450775,
+              0.48866403102874756,
+              0.004000007174909115
+            ],
+            "planar_support_projected_area_BU2": 0.3339473341874718
+          },
+          "forefoot": {
+            "minZ_BU": 0.003999990876764059,
+            "tangent_vertex_count": 38,
+            "tangent_XYZ_min_BU": [
+              -0.8709638118743896,
+              -0.5876559019088745,
+              0.003999990876764059
+            ],
+            "tangent_XYZ_max_BU": [
+              -0.2286590039730072,
+              -0.06499994546175003,
+              0.003999998793005943
+            ],
+            "planar_support_projected_area_BU2": 0.26305004552071776
+          },
+          "heel": {
+            "minZ_BU": 0.004000003915280104,
+            "tangent_vertex_count": 24,
+            "tangent_XYZ_min_BU": [
+              -0.7231367230415344,
+              0.2770000100135803,
+              0.004000003915280104
+            ],
+            "tangent_XYZ_max_BU": [
+              -0.21994708478450775,
+              0.48866403102874756,
+              0.004000007174909115
+            ],
+            "planar_support_projected_area_BU2": 0.07089728866675404
+          }
+        }
+      }
+    },
+    "L": {
+      "footprint_XY_max_boundary_delta_BU": 0.0,
+      "true_side_YZ_max_boundary_delta_BU": 1.5270306333650674e-08,
+      "upper_seat_max_delta_BU": 0.0,
+      "maximum_contact_minZ_delta_BU": {
+        "sole": [
+          0.0,
+          "Walk f9.75"
+        ],
+        "forefoot": [
+          0.0,
+          "Walk f9.75"
+        ],
+        "heel": [
+          0.0,
+          "Walk f9.75"
+        ]
+      },
+      "maximum_contact_tangent_bounds_delta_BU": {
+        "sole": [
+          0.0,
+          "Walk f9.75"
+        ],
+        "forefoot": [
+          0.0,
+          "Walk f9.75"
+        ],
+        "heel": [
+          0.0,
+          "Walk f9.75"
+        ]
+      },
+      "bind_support_area_change_BU2": -0.05880323903540674,
+      "bind_support_area_change_percent": -14.972158678947878,
+      "profile": {
+        "perimeter_rise_above_bind_minZ_BU": {
+          "toe_tip": [
+            0.024076777044683695,
+            0.024076777044683695
+          ],
+          "waist_peak": [
+            0.047652988228946924,
+            0.047652988228946924
+          ],
+          "heel_tip": [
+            0.0051955352537333965,
+            0.0051955352537333965
+          ]
+        },
+        "underside_ray_witnesses": [
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              0.52,
+              -0.525
+            ],
+            "before_after_Z_BU": [
+              0.004000067710876465,
+              0.003999948501586914
+            ],
+            "cut_depth_BU": -1.1920928955078125e-07
+          },
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              0.55,
+              -0.354
+            ],
+            "before_after_Z_BU": [
+              0.003999948501586914,
+              0.003999829292297363
+            ],
+            "cut_depth_BU": -1.1920928955078125e-07
+          },
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              0.52,
+              -0.15
+            ],
+            "before_after_Z_BU": [
+              0.003999829292297363,
+              0.003999948501586914
+            ],
+            "cut_depth_BU": 1.1920928955078125e-07
+          },
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              0.47,
+              0.258
+            ],
+            "before_after_Z_BU": [
+              0.006332516670227051,
+              0.0063326358795166016
+            ],
+            "cut_depth_BU": 1.1920928955078125e-07
+          },
+          {
+            "kind": "pad",
+            "world_XY_BU": [
+              0.47,
+              0.436
+            ],
+            "before_after_Z_BU": [
+              0.003999829292297363,
+              0.003999829292297363
+            ],
+            "cut_depth_BU": 0.0
+          },
+          {
+            "kind": "channel",
+            "world_XY_BU": [
+              0.55,
+              -0.439
+            ],
+            "before_after_Z_BU": [
+              0.004000067710876465,
+              0.026000022888183594
+            ],
+            "cut_depth_BU": 0.02199995517730713
+          },
+          {
+            "kind": "channel",
+            "world_XY_BU": [
+              0.54,
+              -0.264
+            ],
+            "before_after_Z_BU": [
+              0.003999948501586914,
+              0.026999950408935547
+            ],
+            "cut_depth_BU": 0.023000001907348633
+          },
+          {
+            "kind": "channel",
+            "world_XY_BU": [
+              0.48,
+              0.063
+            ],
+            "before_after_Z_BU": [
+              0.04442024230957031,
+              0.0694202184677124
+            ],
+            "cut_depth_BU": 0.02499997615814209
+          },
+          {
+            "kind": "channel",
+            "world_XY_BU": [
+              0.47,
+              0.369
+            ],
+            "before_after_Z_BU": [
+              0.003999948501586914,
+              0.026000022888183594
+            ],
+            "cut_depth_BU": 0.02200007438659668
+          }
+        ]
+      },
+      "control": {
+        "topology": {
+          "vertices": 264,
+          "triangles": 524,
+          "connected_components": 1,
+          "closed_oriented_manifold": true,
+          "weights": "100% foot.L",
+          "signed_volume_BU3": 0.08758898542191704,
+          "self_crossing_non_neighbor_pairs": 0,
+          "smallest_triangle_area_BU2": 4.321229731710703e-05
+        },
+        "visible_boot_triangles": {
+          "sole": 524,
+          "upper": 1024,
+          "cap": 336,
+          "total": 1884
+        },
+        "numerical_plan_footprint_BU2": 0.5967779843736642,
+        "upper_seat_depth_range_BU": [
+          0.023999914526939392,
+          0.02413134276866913
+        ],
+        "bind": {
+          "sole": {
+            "minZ_BU": 0.003999990876764059,
+            "tangent_vertex_count": 38,
+            "tangent_XYZ_min_BU": [
+              0.21994708478450775,
+              -0.5876559019088745,
+              0.003999990876764059
+            ],
+            "tangent_XYZ_max_BU": [
+              0.8709638118743896,
+              0.48866403102874756,
+              0.004000007174909115
+            ],
+            "planar_support_projected_area_BU2": 0.39275057322287854
+          },
+          "forefoot": {
+            "minZ_BU": 0.003999990876764059,
+            "tangent_vertex_count": 22,
+            "tangent_XYZ_min_BU": [
+              0.2286590039730072,
+              -0.5876559019088745,
+              0.003999990876764059
+            ],
+            "tangent_XYZ_max_BU": [
+              0.8709638118743896,
+              -0.06499994546175003,
+              0.003999998793005943
+            ],
+            "planar_support_projected_area_BU2": 0.30432115507179003
+          },
+          "heel": {
+            "minZ_BU": 0.004000003915280104,
+            "tangent_vertex_count": 16,
+            "tangent_XYZ_min_BU": [
+              0.21994708478450775,
+              0.2770000100135803,
+              0.004000003915280104
+            ],
+            "tangent_XYZ_max_BU": [
+              0.7231367230415344,
+              0.48866403102874756,
+              0.004000007174909115
+            ],
+            "planar_support_projected_area_BU2": 0.08842941815108851
+          }
+        }
+      },
+      "candidate": {
+        "topology": {
+          "vertices": 342,
+          "triangles": 680,
+          "connected_components": 1,
+          "closed_oriented_manifold": true,
+          "weights": "100% foot.L",
+          "signed_volume_BU3": 0.08575124532019149,
+          "self_crossing_non_neighbor_pairs": 0,
+          "smallest_triangle_area_BU2": 8.492918938355085e-06
+        },
+        "visible_boot_triangles": {
+          "sole": 680,
+          "upper": 1024,
+          "cap": 336,
+          "total": 2040
+        },
+        "numerical_plan_footprint_BU2": 0.5967779843736642,
+        "upper_seat_depth_range_BU": [
+          0.023999914526939392,
+          0.02413134276866913
+        ],
+        "bind": {
+          "sole": {
+            "minZ_BU": 0.003999990876764059,
+            "tangent_vertex_count": 62,
+            "tangent_XYZ_min_BU": [
+              0.21994708478450775,
+              -0.5876559019088745,
+              0.003999990876764059
+            ],
+            "tangent_XYZ_max_BU": [
+              0.8709638118743896,
+              0.48866403102874756,
+              0.004000007174909115
+            ],
+            "planar_support_projected_area_BU2": 0.3339473341874718
+          },
+          "forefoot": {
+            "minZ_BU": 0.003999990876764059,
+            "tangent_vertex_count": 38,
+            "tangent_XYZ_min_BU": [
+              0.2286590039730072,
+              -0.5876559019088745,
+              0.003999990876764059
+            ],
+            "tangent_XYZ_max_BU": [
+              0.8709638118743896,
+              -0.06499994546175003,
+              0.003999998793005943
+            ],
+            "planar_support_projected_area_BU2": 0.26305004552071776
+          },
+          "heel": {
+            "minZ_BU": 0.004000003915280104,
+            "tangent_vertex_count": 24,
+            "tangent_XYZ_min_BU": [
+              0.21994708478450775,
+              0.2770000100135803,
+              0.004000003915280104
+            ],
+            "tangent_XYZ_max_BU": [
+              0.7231367230415344,
+              0.48866403102874756,
+              0.004000007174909115
+            ],
+            "planar_support_projected_area_BU2": 0.07089728866675404
+          }
+        }
+      }
+    }
+  },
+  "native_sample_schedule": "Both feet, Walk f1\u201333, Run f1\u201317, Sprint f1\u201313; step .25 frame (24 fps). Plus bind.",
+  "native_pose_count": 243,
+  "bearing_method": "Regional minimum in the local sole sections Y <= -.065 (forefoot) and Y >= .277 (heel), with 2e-6 BU tolerance; reported coordinates are world. Area is world XY projection of triangles with all 3 vertices within 2e-6 BU of the tested regional minZ, not pressure or forced floor contact.",
+  "protected_checks": [
+    "exact source hashes",
+    "saved snapshot of protected objects/meshes, armatures, actions, materials, atlas, sockets and scene",
+    "original wall/chamfer/deck faces and all sole vertices retained",
+    "rebuild matches reopened sole mesh snapshots"
+  ],
+  "marked_native_samples": [
+    {
+      "clip": "Walk",
+      "frame": 2,
+      "attention": "L heel / R forefoot",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": -5.364418029785156e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.6586347818374634,
+                -0.09888195991516113,
+                -5.364418029785156e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.2713075578212738,
+                -0.09888195991516113,
+                -2.8312206268310547e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -5.364418029785156e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.6586347818374634,
+                -0.09888195991516113,
+                -5.364418029785156e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.2713075578212738,
+                -0.09888195991516113,
+                -2.8312206268310547e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.3472343981266022,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.5931358337402344,
+                0.6929886937141418,
+                0.3472343981266022
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.08994448184967041,
+                0.6929887533187866,
+                0.34723472595214844
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -5.364418029785156e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.6586347818374634,
+                -0.09888195991516113,
+                -5.364418029785156e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.2713075578212738,
+                -0.09888195991516113,
+                -2.8312206268310547e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -5.364418029785156e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.6586347818374634,
+                -0.09888195991516113,
+                -5.364418029785156e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.2713075578212738,
+                -0.09888195991516113,
+                -2.8312206268310547e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.3472343981266022,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.5931358337402344,
+                0.6929886937141418,
+                0.3472343981266022
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.08994448184967041,
+                0.6929887533187866,
+                0.34723472595214844
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": -3.2782554626464844e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2471381276845932,
+                -0.07462003827095032,
+                -3.2782554626464844e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                0.4352526068687439,
+                -0.07461991906166077,
+                -1.7881393432617188e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.10764952003955841,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.14584846794605255,
+                -0.617717981338501,
+                0.10764952003955841
+              ],
+              "tangent_XYZ_max_BU": [
+                0.6394711136817932,
+                -0.6177177429199219,
+                0.10764992982149124
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": -3.2782554626464844e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2471381276845932,
+                -0.07462003827095032,
+                -3.2782554626464844e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                0.4352526068687439,
+                -0.07461991906166077,
+                -1.7881393432617188e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -3.2782554626464844e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2471381276845932,
+                -0.07462003827095032,
+                -3.2782554626464844e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                0.4352526068687439,
+                -0.07461991906166077,
+                -1.7881393432617188e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.10764952003955841,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.14584846794605255,
+                -0.617717981338501,
+                0.10764952003955841
+              ],
+              "tangent_XYZ_max_BU": [
+                0.6394711136817932,
+                -0.6177177429199219,
+                0.10764992982149124
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": -3.2782554626464844e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2471381276845932,
+                -0.07462003827095032,
+                -3.2782554626464844e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                0.4352526068687439,
+                -0.07461991906166077,
+                -1.7881393432617188e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Walk",
+      "frame": 18,
+      "attention": "R heel / L forefoot",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": -2.1606683731079102e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.4352529048919678,
+                -0.2106201946735382,
+                -2.1606683731079102e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.2471383810043335,
+                -0.2106201946735382,
+                -4.470348358154297e-08
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.10764966905117035,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.6394710540771484,
+                -0.7537180185317993,
+                0.10764966905117035
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.14584854245185852,
+                -0.7537179589271545,
+                0.10765012353658676
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": -2.1606683731079102e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.4352529048919678,
+                -0.2106201946735382,
+                -2.1606683731079102e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.2471383810043335,
+                -0.2106201946735382,
+                -4.470348358154297e-08
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -2.1606683731079102e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.4352529048919678,
+                -0.2106201946735382,
+                -2.1606683731079102e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.2471383810043335,
+                -0.2106201946735382,
+                -4.470348358154297e-08
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.10764966905117035,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.6394710540771484,
+                -0.7537180185317993,
+                0.10764966905117035
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.14584854245185852,
+                -0.7537179589271545,
+                0.10765012353658676
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": -2.1606683731079102e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.4352529048919678,
+                -0.2106201946735382,
+                -2.1606683731079102e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.2471383810043335,
+                -0.2106201946735382,
+                -4.470348358154297e-08
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": -2.9802322387695312e-08,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2713075876235962,
+                0.037118494510650635,
+                -2.9802322387695312e-08
+              ],
+              "tangent_XYZ_max_BU": [
+                0.6586349010467529,
+                0.037118494510650635,
+                1.4901161193847656e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -2.9802322387695312e-08,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2713075876235962,
+                0.037118494510650635,
+                -2.9802322387695312e-08
+              ],
+              "tangent_XYZ_max_BU": [
+                0.6586349010467529,
+                0.037118494510650635,
+                1.4901161193847656e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.3472348749637604,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.08994448184967041,
+                0.8289893865585327,
+                0.3472348749637604
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5931358933448792,
+                0.8289893865585327,
+                0.3472351133823395
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -2.9802322387695312e-08,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2713075876235962,
+                0.037118494510650635,
+                -2.9802322387695312e-08
+              ],
+              "tangent_XYZ_max_BU": [
+                0.6586349010467529,
+                0.037118494510650635,
+                1.4901161193847656e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -2.9802322387695312e-08,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2713075876235962,
+                0.037118494510650635,
+                -2.9802322387695312e-08
+              ],
+              "tangent_XYZ_max_BU": [
+                0.6586349010467529,
+                0.037118494510650635,
+                1.4901161193847656e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.3472348749637604,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.08994448184967041,
+                0.8289893865585327,
+                0.3472348749637604
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5931358933448792,
+                0.8289893865585327,
+                0.3472351133823395
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Run",
+      "frame": 3,
+      "attention": "R",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.4036450982093811,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.5620005130767822,
+                0.450194776058197,
+                0.4036450982093811
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.5620005130767822,
+                0.450194776058197,
+                0.4036450982093811
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.4036450982093811,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.5620005130767822,
+                0.450194776058197,
+                0.4036450982093811
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.5620005130767822,
+                0.450194776058197,
+                0.4036450982093811
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.1095201969146729,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7131357192993164,
+                0.9928014278411865,
+                1.1095201969146729
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994551479816437,
+                0.9928017854690552,
+                1.1095209121704102
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.4036450982093811,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.5620005130767822,
+                0.450194776058197,
+                0.4036450982093811
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.5620005130767822,
+                0.450194776058197,
+                0.4036450982093811
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.4036450982093811,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.5620005130767822,
+                0.450194776058197,
+                0.4036450982093811
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.5620005130767822,
+                0.450194776058197,
+                0.4036450982093811
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.1095201969146729,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7131357192993164,
+                0.9928014278411865,
+                1.1095201969146729
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994551479816437,
+                0.9928017854690552,
+                1.1095209121704102
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": -1.280568540096283e-06,
+              "tangent_vertex_count": 38,
+              "tangent_XYZ_min_BU": [
+                0.20994338393211365,
+                -0.9289594292640686,
+                -1.280568540096283e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.8609630465507507,
+                0.14736083149909973,
+                -3.534369170665741e-07
+              ],
+              "planar_support_projected_area_BU2": 0.3927521824181339
+            },
+            "forefoot": {
+              "minZ_BU": -1.1641532182693481e-06,
+              "tangent_vertex_count": 22,
+              "tangent_XYZ_min_BU": [
+                0.21865569055080414,
+                -0.9289594292640686,
+                -1.1641532182693481e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.8609630465507507,
+                -0.4063030779361725,
+                -3.534369170665741e-07
+              ],
+              "planar_support_projected_area_BU2": 0.30432242057190084
+            },
+            "heel": {
+              "minZ_BU": -1.280568540096283e-06,
+              "tangent_vertex_count": 16,
+              "tangent_XYZ_min_BU": [
+                0.20994338393211365,
+                -0.06430339813232422,
+                -1.280568540096283e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131349444389343,
+                0.14736083149909973,
+                -6.603077054023743e-07
+              ],
+              "planar_support_projected_area_BU2": 0.08842976184623308
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -1.280568540096283e-06,
+              "tangent_vertex_count": 62,
+              "tangent_XYZ_min_BU": [
+                0.20994338393211365,
+                -0.9289594292640686,
+                -1.280568540096283e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.8609630465507507,
+                0.14736083149909973,
+                -3.534369170665741e-07
+              ],
+              "planar_support_projected_area_BU2": 0.33394869329599186
+            },
+            "forefoot": {
+              "minZ_BU": -1.1641532182693481e-06,
+              "tangent_vertex_count": 38,
+              "tangent_XYZ_min_BU": [
+                0.21865569055080414,
+                -0.9289594292640686,
+                -1.1641532182693481e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.8609630465507507,
+                -0.4063030779361725,
+                -3.534369170665741e-07
+              ],
+              "planar_support_projected_area_BU2": 0.2630511393296828
+            },
+            "heel": {
+              "minZ_BU": -1.280568540096283e-06,
+              "tangent_vertex_count": 24,
+              "tangent_XYZ_min_BU": [
+                0.20994338393211365,
+                -0.06430339813232422,
+                -1.280568540096283e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131349444389343,
+                0.14736083149909973,
+                -6.603077054023743e-07
+              ],
+              "planar_support_projected_area_BU2": 0.07089755396630903
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Run",
+      "frame": 4,
+      "attention": "R",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.3799974322319031,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.778633713722229,
+                -0.02736043930053711,
+                0.3799974322319031
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.39130693674087524,
+                -0.02735990285873413,
+                0.37999823689460754
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.3799974322319031,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.778633713722229,
+                -0.02736043930053711,
+                0.3799974322319031
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.39130693674087524,
+                -0.02735990285873413,
+                0.37999823689460754
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.9299871921539307,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.713135302066803,
+                0.6398296356201172,
+                0.9299871921539307
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994454622268677,
+                0.6398302316665649,
+                0.9299882650375366
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.3799974322319031,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.778633713722229,
+                -0.02736043930053711,
+                0.3799974322319031
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.39130693674087524,
+                -0.02735990285873413,
+                0.37999823689460754
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.3799974322319031,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.778633713722229,
+                -0.02736043930053711,
+                0.3799974322319031
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.39130693674087524,
+                -0.02735990285873413,
+                0.37999823689460754
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.9299871921539307,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.713135302066803,
+                0.6398296356201172,
+                0.9299871921539307
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994454622268677,
+                0.6398302316665649,
+                0.9299882650375366
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": -1.043081283569336e-06,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.3913053572177887,
+                -0.7539124488830566,
+                -1.043081283569336e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786327600479126,
+                -0.7539121508598328,
+                -6.258487701416016e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -1.043081283569336e-06,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.3913053572177887,
+                -0.7539124488830566,
+                -1.043081283569336e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786327600479126,
+                -0.7539121508598328,
+                -6.258487701416016e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.20917806029319763,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2099435031414032,
+                0.08505973219871521,
+                0.20917806029319763
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131350636482239,
+                0.08506011962890625,
+                0.2091786116361618
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -1.043081283569336e-06,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.3913053572177887,
+                -0.7539124488830566,
+                -1.043081283569336e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786327600479126,
+                -0.7539121508598328,
+                -6.258487701416016e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -1.043081283569336e-06,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.3913053572177887,
+                -0.7539124488830566,
+                -1.043081283569336e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786327600479126,
+                -0.7539121508598328,
+                -6.258487701416016e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.20917806029319763,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2099435031414032,
+                0.08505973219871521,
+                0.20917806029319763
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131350636482239,
+                0.08506011962890625,
+                0.2091786116361618
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Run",
+      "frame": 11,
+      "attention": "L",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": -9.802170097827911e-07,
+              "tangent_vertex_count": 38,
+              "tangent_XYZ_min_BU": [
+                -0.8609633445739746,
+                -0.9289597272872925,
+                -9.802170097827911e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994359254837036,
+                0.14736032485961914,
+                1.234002411365509e-07
+              ],
+              "planar_support_projected_area_BU2": 0.3927521054169194
+            },
+            "forefoot": {
+              "minZ_BU": -7.688067853450775e-07,
+              "tangent_vertex_count": 22,
+              "tangent_XYZ_min_BU": [
+                -0.8609633445739746,
+                -0.9289597272872925,
+                -7.688067853450775e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.21865595877170563,
+                -0.4063034653663635,
+                1.234002411365509e-07
+              ],
+              "planar_support_projected_area_BU2": 0.30432235063257407
+            },
+            "heel": {
+              "minZ_BU": -9.802170097827911e-07,
+              "tangent_vertex_count": 16,
+              "tangent_XYZ_min_BU": [
+                -0.7131351828575134,
+                -0.0643039345741272,
+                -9.802170097827911e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994359254837036,
+                0.14736032485961914,
+                -3.3620744943618774e-07
+              ],
+              "planar_support_projected_area_BU2": 0.08842975478434534
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -9.802170097827911e-07,
+              "tangent_vertex_count": 62,
+              "tangent_XYZ_min_BU": [
+                -0.8609633445739746,
+                -0.9289597272872925,
+                -9.802170097827911e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994359254837036,
+                0.14736032485961914,
+                1.234002411365509e-07
+              ],
+              "planar_support_projected_area_BU2": 0.3339486269129761
+            },
+            "forefoot": {
+              "minZ_BU": -7.688067853450775e-07,
+              "tangent_vertex_count": 38,
+              "tangent_XYZ_min_BU": [
+                -0.8609633445739746,
+                -0.9289597272872925,
+                -7.688067853450775e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.21865595877170563,
+                -0.4063034653663635,
+                1.234002411365509e-07
+              ],
+              "planar_support_projected_area_BU2": 0.26305107533504524
+            },
+            "heel": {
+              "minZ_BU": -9.802170097827911e-07,
+              "tangent_vertex_count": 24,
+              "tangent_XYZ_min_BU": [
+                -0.7131351828575134,
+                -0.0643039345741272,
+                -9.802170097827911e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994359254837036,
+                0.14736032485961914,
+                -3.3620744943618774e-07
+              ],
+              "planar_support_projected_area_BU2": 0.07089755157793087
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.40364497900009155,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.5619999170303345,
+                0.4501950144767761,
+                0.40364497900009155
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5619999170303345,
+                0.4501950144767761,
+                0.40364497900009155
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.40364497900009155,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.5619999170303345,
+                0.4501950144767761,
+                0.40364497900009155
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5619999170303345,
+                0.4501950144767761,
+                0.40364497900009155
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.1095203161239624,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.20994499325752258,
+                0.9928016662597656,
+                1.1095203161239624
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131352424621582,
+                0.992802083492279,
+                1.1095210313796997
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.40364497900009155,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.5619999170303345,
+                0.4501950144767761,
+                0.40364497900009155
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5619999170303345,
+                0.4501950144767761,
+                0.40364497900009155
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.40364497900009155,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.5619999170303345,
+                0.4501950144767761,
+                0.40364497900009155
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5619999170303345,
+                0.4501950144767761,
+                0.40364497900009155
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.1095203161239624,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.20994499325752258,
+                0.9928016662597656,
+                1.1095203161239624
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131352424621582,
+                0.992802083492279,
+                1.1095210313796997
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Run",
+      "frame": 12,
+      "attention": "L",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": -8.344650268554688e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7786327600479126,
+                -0.7539128065109253,
+                -8.344650268554688e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.3913053572177887,
+                -0.7539125680923462,
+                -3.8743019104003906e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -8.344650268554688e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7786327600479126,
+                -0.7539128065109253,
+                -8.344650268554688e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.3913053572177887,
+                -0.7539125680923462,
+                -3.8743019104003906e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.20917826890945435,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7131350636482239,
+                0.08505915105342865,
+                0.20917826890945435
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994354784488678,
+                0.08505944907665253,
+                0.2091788351535797
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -8.344650268554688e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7786327600479126,
+                -0.7539128065109253,
+                -8.344650268554688e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.3913053572177887,
+                -0.7539125680923462,
+                -3.8743019104003906e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -8.344650268554688e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7786327600479126,
+                -0.7539128065109253,
+                -8.344650268554688e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.3913053572177887,
+                -0.7539125680923462,
+                -3.8743019104003906e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.20917826890945435,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7131350636482239,
+                0.08505915105342865,
+                0.20917826890945435
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994354784488678,
+                0.08505944907665253,
+                0.2091788351535797
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.3799973726272583,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.39130687713623047,
+                -0.027360081672668457,
+                0.3799973726272583
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786335945129395,
+                -0.027359604835510254,
+                0.37999826669692993
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.3799973726272583,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.39130687713623047,
+                -0.027360081672668457,
+                0.3799973726272583
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786335945129395,
+                -0.027359604835510254,
+                0.37999826669692993
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.9299871325492859,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2099444419145584,
+                0.6398301124572754,
+                0.9299871325492859
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131352424621582,
+                0.6398307085037231,
+                0.9299883246421814
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.3799973726272583,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.39130687713623047,
+                -0.027360081672668457,
+                0.3799973726272583
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786335945129395,
+                -0.027359604835510254,
+                0.37999826669692993
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.3799973726272583,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.39130687713623047,
+                -0.027360081672668457,
+                0.3799973726272583
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786335945129395,
+                -0.027359604835510254,
+                0.37999826669692993
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.9299871325492859,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.2099444419145584,
+                0.6398301124572754,
+                0.9299871325492859
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131352424621582,
+                0.6398307085037231,
+                0.9299883246421814
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Sprint",
+      "frame": 4,
+      "attention": "R",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.6484929323196411,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.5619990229606628,
+                -0.6231188774108887,
+                0.6484929323196411
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.5619990229606628,
+                -0.6231188774108887,
+                0.6484929323196411
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.6484929323196411,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.5619990229606628,
+                -0.6231188774108887,
+                0.6484929323196411
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.5619990229606628,
+                -0.6231188774108887,
+                0.6484929323196411
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.271980881690979,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7131354808807373,
+                0.012447118759155273,
+                1.271980881690979
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994405448436737,
+                0.01244807243347168,
+                1.2719820737838745
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.6484929323196411,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.5619990229606628,
+                -0.6231188774108887,
+                0.6484929323196411
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.5619990229606628,
+                -0.6231188774108887,
+                0.6484929323196411
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.6484929323196411,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.5619990229606628,
+                -0.6231188774108887,
+                0.6484929323196411
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.5619990229606628,
+                -0.6231188774108887,
+                0.6484929323196411
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.271980881690979,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7131354808807373,
+                0.012447118759155273,
+                1.271980881690979
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994405448436737,
+                0.01244807243347168,
+                1.2719820737838745
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": -1.3709068298339844e-06,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.39130526781082153,
+                -0.37597188353538513,
+                -1.3709068298339844e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786325812339783,
+                -0.37597155570983887,
+                -9.5367431640625e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -1.3709068298339844e-06,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.39130526781082153,
+                -0.37597188353538513,
+                -1.3709068298339844e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786325812339783,
+                -0.37597155570983887,
+                -9.5367431640625e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.4709243178367615,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.20994362235069275,
+                0.3491898775100708,
+                0.4709243178367615
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131350636482239,
+                0.34919029474258423,
+                0.47092485427856445
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -1.3709068298339844e-06,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.39130526781082153,
+                -0.37597188353538513,
+                -1.3709068298339844e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786325812339783,
+                -0.37597155570983887,
+                -9.5367431640625e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -1.3709068298339844e-06,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.39130526781082153,
+                -0.37597188353538513,
+                -1.3709068298339844e-06
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7786325812339783,
+                -0.37597155570983887,
+                -9.5367431640625e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.4709243178367615,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.20994362235069275,
+                0.3491898775100708,
+                0.4709243178367615
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131350636482239,
+                0.34919029474258423,
+                0.47092485427856445
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Sprint",
+      "frame": 4.25,
+      "attention": "R",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.5769641399383545,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7174096703529358,
+                -0.7380157113075256,
+                0.5769641399383545
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7174096703529358,
+                -0.7380157113075256,
+                0.5769641399383545
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.5769641399383545,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7174096703529358,
+                -0.7380157113075256,
+                0.5769641399383545
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7174096703529358,
+                -0.7380157113075256,
+                0.5769641399383545
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.142090082168579,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7207151055335999,
+                -0.08033573627471924,
+                1.142090082168579
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7207151055335999,
+                -0.08033573627471924,
+                1.142090082168579
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.5769641399383545,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7174096703529358,
+                -0.7380157113075256,
+                0.5769641399383545
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7174096703529358,
+                -0.7380157113075256,
+                0.5769641399383545
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.5769641399383545,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7174096703529358,
+                -0.7380157113075256,
+                0.5769641399383545
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7174096703529358,
+                -0.7380157113075256,
+                0.5769641399383545
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.142090082168579,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7207151055335999,
+                -0.08033573627471924,
+                1.142090082168579
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7207151055335999,
+                -0.08033573627471924,
+                1.142090082168579
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.023474067449569702,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7733197212219238,
+                -0.28356003761291504,
+                0.023474067449569702
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7733197212219238,
+                -0.28356003761291504,
+                0.023474067449569702
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.023474067449569702,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7733197212219238,
+                -0.28356003761291504,
+                0.023474067449569702
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7733197212219238,
+                -0.28356003761291504,
+                0.023474067449569702
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.5157619118690491,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7197494506835938,
+                0.4282710552215576,
+                0.5157619118690491
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7197494506835938,
+                0.4282710552215576,
+                0.5157619118690491
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.023474067449569702,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7733197212219238,
+                -0.28356003761291504,
+                0.023474067449569702
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7733197212219238,
+                -0.28356003761291504,
+                0.023474067449569702
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.023474067449569702,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7733197212219238,
+                -0.28356003761291504,
+                0.023474067449569702
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7733197212219238,
+                -0.28356003761291504,
+                0.023474067449569702
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.5157619118690491,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7197494506835938,
+                0.4282710552215576,
+                0.5157619118690491
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7197494506835938,
+                0.4282710552215576,
+                0.5157619118690491
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Sprint",
+      "frame": 10,
+      "attention": "L",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": -8.940696716308594e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7786325812339783,
+                -0.37597209215164185,
+                -8.940696716308594e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.3913052976131439,
+                -0.3759717643260956,
+                -4.76837158203125e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -8.940696716308594e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7786325812339783,
+                -0.37597209215164185,
+                -8.940696716308594e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.3913052976131439,
+                -0.3759717643260956,
+                -4.76837158203125e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.4709246754646301,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7131350636482239,
+                0.34918949007987976,
+                0.4709246754646301
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994366705417633,
+                0.3491898775100708,
+                0.4709252417087555
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": -8.940696716308594e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7786325812339783,
+                -0.37597209215164185,
+                -8.940696716308594e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.3913052976131439,
+                -0.3759717643260956,
+                -4.76837158203125e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": -8.940696716308594e-07,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7786325812339783,
+                -0.37597209215164185,
+                -8.940696716308594e-07
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.3913052976131439,
+                -0.3759717643260956,
+                -4.76837158203125e-07
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.4709246754646301,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                -0.7131350636482239,
+                0.34918949007987976,
+                0.4709246754646301
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.20994366705417633,
+                0.3491898775100708,
+                0.4709252417087555
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.6484926342964172,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.5619993805885315,
+                -0.6231188774108887,
+                0.6484926342964172
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5619993805885315,
+                -0.6231188774108887,
+                0.6484926342964172
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.6484926342964172,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.5619993805885315,
+                -0.6231188774108887,
+                0.6484926342964172
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5619993805885315,
+                -0.6231188774108887,
+                0.6484926342964172
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.2719804048538208,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.20994430780410767,
+                0.012447148561477661,
+                1.2719804048538208
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131357192993164,
+                0.01244819164276123,
+                1.2719817161560059
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.6484926342964172,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.5619993805885315,
+                -0.6231188774108887,
+                0.6484926342964172
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5619993805885315,
+                -0.6231188774108887,
+                0.6484926342964172
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.6484926342964172,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.5619993805885315,
+                -0.6231188774108887,
+                0.6484926342964172
+              ],
+              "tangent_XYZ_max_BU": [
+                0.5619993805885315,
+                -0.6231188774108887,
+                0.6484926342964172
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.2719804048538208,
+              "tangent_vertex_count": 2,
+              "tangent_XYZ_min_BU": [
+                0.20994430780410767,
+                0.012447148561477661,
+                1.2719804048538208
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7131357192993164,
+                0.01244819164276123,
+                1.2719817161560059
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "clip": "Sprint",
+      "frame": 10.25,
+      "attention": "L",
+      "by_side": {
+        "R": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.022268980741500854,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7691819071769714,
+                -0.2843959927558899,
+                0.022268980741500854
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7691819071769714,
+                -0.2843959927558899,
+                0.022268980741500854
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.022268980741500854,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7691819071769714,
+                -0.2843959927558899,
+                0.022268980741500854
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7691819071769714,
+                -0.2843959927558899,
+                0.022268980741500854
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.5148142576217651,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7188972234725952,
+                0.42749670147895813,
+                0.5148142576217651
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7188972234725952,
+                0.42749670147895813,
+                0.5148142576217651
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.022268980741500854,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7691819071769714,
+                -0.2843959927558899,
+                0.022268980741500854
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7691819071769714,
+                -0.2843959927558899,
+                0.022268980741500854
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.022268980741500854,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7691819071769714,
+                -0.2843959927558899,
+                0.022268980741500854
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7691819071769714,
+                -0.2843959927558899,
+                0.022268980741500854
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 0.5148142576217651,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                -0.7188972234725952,
+                0.42749670147895813,
+                0.5148142576217651
+              ],
+              "tangent_XYZ_max_BU": [
+                -0.7188972234725952,
+                0.42749670147895813,
+                0.5148142576217651
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        },
+        "L": {
+          "control": {
+            "sole": {
+              "minZ_BU": 0.5769261121749878,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7174444198608398,
+                -0.7380090951919556,
+                0.5769261121749878
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7174444198608398,
+                -0.7380090951919556,
+                0.5769261121749878
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.5769261121749878,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7174444198608398,
+                -0.7380090951919556,
+                0.5769261121749878
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7174444198608398,
+                -0.7380090951919556,
+                0.5769261121749878
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.1420526504516602,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7207716703414917,
+                -0.0803290605545044,
+                1.1420526504516602
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7207716703414917,
+                -0.0803290605545044,
+                1.1420526504516602
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          },
+          "candidate": {
+            "sole": {
+              "minZ_BU": 0.5769261121749878,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7174444198608398,
+                -0.7380090951919556,
+                0.5769261121749878
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7174444198608398,
+                -0.7380090951919556,
+                0.5769261121749878
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "forefoot": {
+              "minZ_BU": 0.5769261121749878,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7174444198608398,
+                -0.7380090951919556,
+                0.5769261121749878
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7174444198608398,
+                -0.7380090951919556,
+                0.5769261121749878
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            },
+            "heel": {
+              "minZ_BU": 1.1420526504516602,
+              "tangent_vertex_count": 1,
+              "tangent_XYZ_min_BU": [
+                0.7207716703414917,
+                -0.0803290605545044,
+                1.1420526504516602
+              ],
+              "tangent_XYZ_max_BU": [
+                0.7207716703414917,
+                -0.0803290605545044,
+                1.1420526504516602
+              ],
+              "planar_support_projected_area_BU2": 0.0
+            }
+          }
+        }
+      }
+    }
+  ]
+}
