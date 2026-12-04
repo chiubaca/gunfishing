@@ -1,0 +1,3007 @@
+{
+  "control_sha256": "f6106f229b2b62884759ced7338d6f63ab4771358f3f5625ab3bf29648263719",
+  "candidate_sha256": "c22cfcec3f1ed3953b034d25428b270b21f00e3b8204a7fe2a7bdbd213b22b17",
+  "script_sha256": "d9ce9b8b6288a4cefd24db1eb315f029aa2846bcf5dce60ddcbfa32144505a92",
+  "blender": "4.5.16 LTS",
+  "saved_verified": true,
+  "rebuild_matches_saved": true,
+  "addition_mesh_snapshot_sha256": "7e30e13958ea9ba8b9139b3f71082fbdf015c3443d232db76000d082c98f9ab3",
+  "protected_snapshots": [
+    "all original scene objects and mesh data (including both uppers, soles and hidden trim)",
+    "armatures/rest and NLA/action state",
+    "action channels and keys",
+    "materials and packed atlas",
+    "sockets",
+    "checked scene settings/current frame"
+  ],
+  "protected_evaluated": "pose bone matrices and all upper/sole world vertices equal; bind + eight native poses",
+  "excluded_source_accessories": [
+    "Back net | complete",
+    "Rod and reel | skinned"
+  ],
+  "sampling_notes": "BVH triangle pairs and nearest signed point witnesses, not collision volumes, visible areas or playback. Source rod/net contact is recorded but excluded from locomotion fit (same visibility as the matched clay review).",
+  "pose_samples_at_24_fps": [
+    "Bind",
+    "Run f3 (R)",
+    "Run f4 (R)",
+    "Run f11 (L)",
+    "Run f12 (L)",
+    "Sprint f4 (R)",
+    "Sprint f4.25 (R)",
+    "Sprint f10 (L)",
+    "Sprint f10.25 (L)"
+  ],
+  "triangle_counts_per_boot": {
+    "R": {
+      "base_visible": 1548,
+      "added": 976,
+      "candidate_visible": 2524
+    },
+    "L": {
+      "base_visible": 1548,
+      "added": 976,
+      "candidate_visible": 2524
+    }
+  },
+  "added_triangles_by_part": {
+    "R": {
+      "Boot collar \u2022 structured padding .R": 640,
+      "Boot cap \u2022 forefoot reinforcement .R": 336
+    },
+    "L": {
+      "Boot collar \u2022 structured padding .L": 640,
+      "Boot cap \u2022 forefoot reinforcement .L": 336
+    }
+  },
+  "control": {
+    "Bind": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.003999990876764059
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.003999990876764059
+      }
+    },
+    "Run f3 (R)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 109,
+          "Leg \u2022 knee flex rings": 10,
+          "Turned cream cuff": 24,
+          "Denim \u2022 joined seat and inseam": 92,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 105,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.4036450982093811
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -1.280568540096283e-06
+      }
+    },
+    "Run f4 (R)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 62,
+          "Denim \u2022 joined seat and inseam": 122,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 112,
+        "bare_boot_other_visible_contacts": {
+          "Utility sheath \u2022 pouch": {
+            "upper": 22,
+            "sole": 0
+          }
+        },
+        "sole_min_Z_BU": 0.3799974322319031
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 26,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 6
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -1.043081283569336e-06
+      }
+    },
+    "Run f11 (L)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -9.802170097827911e-07
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 92,
+          "Sock \u2022 short cream rib.001": 112,
+          "Leg \u2022 knee flex rings.001": 10,
+          "Turned cream cuff.001": 24
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 105,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.40364497900009155
+      }
+    },
+    "Run f12 (L)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 4,
+          "Denim \u2022 joined seat and inseam": 26,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -8.344650268554688e-07
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 122,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 62
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 112,
+        "bare_boot_other_visible_contacts": {
+          "Back net | complete": {
+            "upper": 0,
+            "sole": 12
+          },
+          "Tackle case \u2022 bevelled leather": {
+            "upper": 36,
+            "sole": 0
+          }
+        },
+        "sole_min_Z_BU": 0.3799973726272583
+      }
+    },
+    "Sprint f4 (R)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 30,
+          "Denim \u2022 joined seat and inseam": 253,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 50,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 33,
+        "bare_boot_other_visible_contacts": {
+          "Utility belt": {
+            "upper": 77,
+            "sole": 0
+          },
+          "Belt \u2022 leather keeper": {
+            "upper": 30,
+            "sole": 0
+          },
+          "Pouch \u2022 suspension loop": {
+            "upper": 68,
+            "sole": 0
+          },
+          "Utility sheath \u2022 pouch": {
+            "upper": 117,
+            "sole": 56
+          },
+          "Utility sheath \u2022 lid": {
+            "upper": 89,
+            "sole": 0
+          },
+          "Utility sheath \u2022 lower fold": {
+            "upper": 14,
+            "sole": 16
+          },
+          "Utility sheath \u2022 folded belt hanger": {
+            "upper": 36,
+            "sole": 0
+          },
+          "Utility sheath \u2022 hanger keeper": {
+            "upper": 16,
+            "sole": 0
+          },
+          "Belt \u2022 hanging linen towel": {
+            "upper": 112,
+            "sole": 31
+          }
+        },
+        "sole_min_Z_BU": 0.6484929323196411
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 64,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 28
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -1.3709068298339844e-06
+      }
+    },
+    "Sprint f4.25 (R)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 30,
+          "Denim \u2022 joined seat and inseam": 136,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 26,
+        "bare_boot_other_visible_contacts": {
+          "Utility belt": {
+            "upper": 16,
+            "sole": 0
+          },
+          "Belt \u2022 leather keeper": {
+            "upper": 4,
+            "sole": 0
+          },
+          "Pouch \u2022 suspension loop": {
+            "upper": 23,
+            "sole": 0
+          },
+          "Utility sheath \u2022 pouch": {
+            "upper": 149,
+            "sole": 42
+          },
+          "Utility sheath \u2022 lid": {
+            "upper": 117,
+            "sole": 0
+          },
+          "Utility sheath \u2022 lower fold": {
+            "upper": 12,
+            "sole": 12
+          },
+          "Utility sheath \u2022 flap undercut": {
+            "upper": 22,
+            "sole": 0
+          },
+          "Utility sheath \u2022 latch tongue": {
+            "upper": 4,
+            "sole": 0
+          },
+          "Belt \u2022 hanging linen towel": {
+            "upper": 105,
+            "sole": 16
+          }
+        },
+        "sole_min_Z_BU": 0.5769641399383545
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 64,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 30
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.023474067449569702
+      }
+    },
+    "Sprint f10 (L)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 28,
+          "Denim \u2022 joined seat and inseam": 64,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -8.940696716308594e-07
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 255,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 28
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 46,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 33,
+        "bare_boot_other_visible_contacts": {
+          "Utility belt": {
+            "upper": 81,
+            "sole": 0
+          },
+          "Belt \u2022 leather keeper.001": {
+            "upper": 30,
+            "sole": 0
+          },
+          "Pouch \u2022 suspension loop.001": {
+            "upper": 68,
+            "sole": 0
+          },
+          "Tackle case \u2022 bevelled leather": {
+            "upper": 209,
+            "sole": 64
+          },
+          "Tackle case \u2022 overlapping flap": {
+            "upper": 159,
+            "sole": 0
+          }
+        },
+        "sole_min_Z_BU": 0.6484926342964172
+      }
+    },
+    "Sprint f10.25 (L)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 30,
+          "Denim \u2022 joined seat and inseam": 64,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.022268980741500854
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 140,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 28
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 26,
+        "bare_boot_other_visible_contacts": {
+          "Utility belt": {
+            "upper": 14,
+            "sole": 0
+          },
+          "Belt \u2022 leather keeper.001": {
+            "upper": 4,
+            "sole": 0
+          },
+          "Pouch \u2022 suspension loop.001": {
+            "upper": 23,
+            "sole": 0
+          },
+          "Tackle case \u2022 bevelled leather": {
+            "upper": 206,
+            "sole": 49
+          },
+          "Tackle case \u2022 overlapping flap": {
+            "upper": 120,
+            "sole": 0
+          },
+          "Tackle case \u2022 brass catch": {
+            "upper": 8,
+            "sole": 0
+          }
+        },
+        "sole_min_Z_BU": 0.5769261121749878
+      }
+    }
+  },
+  "candidate": {
+    "Bind": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.003999990876764059,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 256,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "bind_bounds": {
+              "min": [
+                -0.6562994122505188,
+                -0.13288787007331848,
+                0.6210758090019226
+              ],
+              "max": [
+                -0.1978415846824646,
+                0.4209829866886139,
+                0.708962619304657
+              ],
+              "size": [
+                0.4584578275680542,
+                0.5538708567619324,
+                0.08788681030273438
+              ]
+            },
+            "bind_topology": {
+              "vertices": 320,
+              "faces_by_corner_count": {
+                "4": 320
+              },
+              "triangles": 640,
+              "components": 1,
+              "watertight_contiguous": true,
+              "signed_volume_BU3": 0.004423648675253577,
+              "self_crossing_non_neighbor_pairs": 0,
+              "minimum_triangle_area_BU2": 0.00010109215355920981,
+              "maximum_weight_sum_error": 0.0,
+              "weight_pattern_count": 1,
+              "fully_weighted_vertex_counts": {
+                "shin.R": 320
+              },
+              "weight_patterns": [
+                {
+                  "weights": {
+                    "shin.R": 1.0
+                  },
+                  "vertices": 320
+                }
+              ]
+            },
+            "bind_seating": {
+              "0": {
+                "size_BU": [
+                  0.35639843344688416,
+                  0.45065516233444214,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  -0.016771416645497084,
+                  -0.007489110576557323
+                ]
+              },
+              "1": {
+                "size_BU": [
+                  0.43658098578453064,
+                  0.5320367738604546,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.015269084139617917,
+                  0.03006989147979766
+                ]
+              },
+              "2": {
+                "size_BU": [
+                  0.4544801861047745,
+                  0.5499010384082794,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.02450429378586705,
+                  0.03533190960297361
+                ]
+              },
+              "3": {
+                "size_BU": [
+                  0.4584578275680542,
+                  0.5538708567619324,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.027066507740528323,
+                  0.029299882880877703
+                ]
+              },
+              "4": {
+                "size_BU": [
+                  0.4505026042461395,
+                  0.5459311902523041,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.00787364863572293,
+                  0.031137136509642005
+                ]
+              },
+              "5": {
+                "size_BU": [
+                  0.43459218740463257,
+                  0.5300518646836281,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.013109421792364628,
+                  0.026921798242256045
+                ]
+              },
+              "6": {
+                "size_BU": [
+                  0.4071194976568222,
+                  0.5022630244493484,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.0113734524929896,
+                  0.015863758093473734
+                ]
+              },
+              "7": {
+                "size_BU": [
+                  0.3856605440378189,
+                  0.48042891174554825,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.010470773870338235,
+                  0.010905175271318512
+                ]
+              },
+              "8": {
+                "size_BU": [
+                  0.3778573274612427,
+                  0.47248924523591995,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  -0.0016467167073130895,
+                  -0.0011816090263749857
+                ]
+              },
+              "9": {
+                "size_BU": [
+                  0.37005409598350525,
+                  0.46454957872629166,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  -0.016768423200119287,
+                  -0.006346497691993136
+                ]
+              }
+            },
+            "bind_opening": {
+              "inner_lip_width_length_BU": [
+                0.3856605440378189,
+                0.48042891174554825
+              ],
+              "lip_wall_radial_width_BU": [
+                0.03299995269258764,
+                0.033000027537208605
+              ],
+              "minimum_ring_vertex_clearances_BU": {
+                "sock": 0.0138667868450284,
+                "leg": 0.03688690811395645
+              }
+            }
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 118,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "bind_bounds": {
+              "min": [
+                -0.8634072542190552,
+                -0.6064575910568237,
+                0.12133856862783432
+              ],
+              "max": [
+                -0.2582957446575165,
+                -0.41459524631500244,
+                0.3585185110569
+              ],
+              "size": [
+                0.6051115095615387,
+                0.1918623447418213,
+                0.2371799424290657
+              ]
+            },
+            "bind_topology": {
+              "vertices": 170,
+              "faces_by_corner_count": {
+                "3": 102,
+                "4": 117
+              },
+              "triangles": 336,
+              "components": 1,
+              "watertight_contiguous": true,
+              "signed_volume_BU3": 0.003648678357438307,
+              "self_crossing_non_neighbor_pairs": 0,
+              "minimum_triangle_area_BU2": 9.905385868309645e-08,
+              "maximum_weight_sum_error": 2.7008354663848877e-08,
+              "weight_pattern_count": 17,
+              "fully_weighted_vertex_counts": {
+                "foot.R": 138
+              },
+              "weight_patterns": null
+            },
+            "bind_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240945270634256,
+                -0.023495519068092108
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.007358746370300651,
+                0.022566809493582696
+              ],
+              "backing_to_upper_BU": [
+                -0.007908133557066321,
+                -0.005825526894568611
+              ]
+            },
+            "max_bound_shin_weight": 0.014454403892159462
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.003999990876764059,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 256,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {
+              "Back net | complete": 18
+            },
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "bind_bounds": {
+              "min": [
+                0.1978415846824646,
+                -0.13288787007331848,
+                0.6210758090019226
+              ],
+              "max": [
+                0.6562994122505188,
+                0.4209829866886139,
+                0.708962619304657
+              ],
+              "size": [
+                0.4584578275680542,
+                0.5538708567619324,
+                0.08788681030273438
+              ]
+            },
+            "bind_topology": {
+              "vertices": 320,
+              "faces_by_corner_count": {
+                "4": 320
+              },
+              "triangles": 640,
+              "components": 1,
+              "watertight_contiguous": true,
+              "signed_volume_BU3": 0.0044236486752535845,
+              "self_crossing_non_neighbor_pairs": 0,
+              "minimum_triangle_area_BU2": 0.00010109215355920981,
+              "maximum_weight_sum_error": 0.0,
+              "weight_pattern_count": 1,
+              "fully_weighted_vertex_counts": {
+                "shin.L": 320
+              },
+              "weight_patterns": [
+                {
+                  "weights": {
+                    "shin.L": 1.0
+                  },
+                  "vertices": 320
+                }
+              ]
+            },
+            "bind_seating": {
+              "0": {
+                "size_BU": [
+                  0.35639843344688416,
+                  0.45065516233444214,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  -0.016771416761912405,
+                  -0.007489110576784697
+                ]
+              },
+              "1": {
+                "size_BU": [
+                  0.43658098578453064,
+                  0.5320367738604546,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.015269084139617917,
+                  0.03006989147979766
+                ]
+              },
+              "2": {
+                "size_BU": [
+                  0.4544801861047745,
+                  0.5499010384082794,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.02450429378586705,
+                  0.03533190960297361
+                ]
+              },
+              "3": {
+                "size_BU": [
+                  0.4584578275680542,
+                  0.5538708567619324,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.024675978522282094,
+                  0.029299882327904925
+                ]
+              },
+              "4": {
+                "size_BU": [
+                  0.4505026042461395,
+                  0.5459311902523041,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.008052951307035983,
+                  0.031137136509642005
+                ]
+              },
+              "5": {
+                "size_BU": [
+                  0.43459218740463257,
+                  0.5300518646836281,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.01310971215571044,
+                  0.026921798125840724
+                ]
+              },
+              "6": {
+                "size_BU": [
+                  0.4071194976568222,
+                  0.5022630244493484,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.01104629726614803,
+                  0.015834074903978035
+                ]
+              },
+              "7": {
+                "size_BU": [
+                  0.3856605440378189,
+                  0.48042891174554825,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  0.010470773899669439,
+                  0.010905175377502019
+                ]
+              },
+              "8": {
+                "size_BU": [
+                  0.3778573274612427,
+                  0.47248924523591995,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  -0.00164671671097949,
+                  -0.0011816091837459908
+                ]
+              },
+              "9": {
+                "size_BU": [
+                  0.37005409598350525,
+                  0.46454957872629166,
+                  0.00988680124282837
+                ],
+                "upper_signed_distance_BU": [
+                  -0.016768422268796712,
+                  -0.006346497691993136
+                ]
+              }
+            },
+            "bind_opening": {
+              "inner_lip_width_length_BU": [
+                0.3856605440378189,
+                0.48042891174554825
+              ],
+              "lip_wall_radial_width_BU": [
+                0.03299995269258764,
+                0.033000027537208605
+              ],
+              "minimum_ring_vertex_clearances_BU": {
+                "sock": 0.013866771012544632,
+                "leg": 0.036932602524757385
+              }
+            }
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 112,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "bind_bounds": {
+              "min": [
+                0.2582957446575165,
+                -0.6064575910568237,
+                0.12133856862783432
+              ],
+              "max": [
+                0.8634072542190552,
+                -0.41459524631500244,
+                0.3585185110569
+              ],
+              "size": [
+                0.6051115095615387,
+                0.1918623447418213,
+                0.2371799424290657
+              ]
+            },
+            "bind_topology": {
+              "vertices": 170,
+              "faces_by_corner_count": {
+                "3": 102,
+                "4": 117
+              },
+              "triangles": 336,
+              "components": 1,
+              "watertight_contiguous": true,
+              "signed_volume_BU3": 0.003647364095777961,
+              "self_crossing_non_neighbor_pairs": 0,
+              "minimum_triangle_area_BU2": 9.905385868309645e-08,
+              "maximum_weight_sum_error": 2.7008354663848877e-08,
+              "weight_pattern_count": 17,
+              "fully_weighted_vertex_counts": {
+                "foot.L": 138
+              },
+              "weight_patterns": null
+            },
+            "bind_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240941974625457,
+                -0.023495519068092108
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.007358746370300651,
+                0.022566781495697796
+              ],
+              "backing_to_upper_BU": [
+                -0.007908133557066321,
+                -0.005825526894568611
+              ]
+            },
+            "max_bound_shin_weight": 0.014454403892159462
+          }
+        }
+      }
+    },
+    "Run f3 (R)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 109,
+          "Leg \u2022 knee flex rings": 10,
+          "Turned cream cuff": 24,
+          "Denim \u2022 joined seat and inseam": 92,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 105,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.4036450982093811,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 34,
+              "Denim \u2022 joined seat and inseam": 56,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {
+              "Turned cream cuff": {
+                "triangle_pairs": 34,
+                "garment_triangles_crossed": 9,
+                "garment_triangles_also_crossed_by_bare_boot": 5
+              },
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 56,
+                "garment_triangles_crossed": 10,
+                "garment_triangles_also_crossed_by_bare_boot": 8
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 330,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 126,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.03024093620480587,
+                -0.023495582514442503
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.006678636560536688,
+                0.0225643232697621
+              ],
+              "backing_to_upper_BU": [
+                -0.00835802539222641,
+                -0.005825542564707575
+              ]
+            }
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -1.280568540096283e-06,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 256,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 116,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240972286264878,
+                -0.023495571222215534
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.006784413527384459,
+                0.02256430359557271
+              ],
+              "backing_to_upper_BU": [
+                -0.008416702861723024,
+                -0.005825559532695479
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Run f4 (R)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 62,
+          "Denim \u2022 joined seat and inseam": 122,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 112,
+        "bare_boot_other_visible_contacts": {
+          "Utility sheath \u2022 pouch": {
+            "upper": 22,
+            "sole": 0
+          }
+        },
+        "sole_min_Z_BU": 0.3799974322319031,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 52,
+              "Denim \u2022 joined seat and inseam": 62,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {
+              "Turned cream cuff": {
+                "triangle_pairs": 52,
+                "garment_triangles_crossed": 12,
+                "garment_triangles_also_crossed_by_bare_boot": 9
+              },
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 62,
+                "garment_triangles_crossed": 11,
+                "garment_triangles_also_crossed_by_bare_boot": 9
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 388,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {
+              "Utility sheath \u2022 pouch": 44
+            },
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 126,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.03024099487817138,
+                -0.023495565867051482
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.005921015868807444,
+                0.02256428520195186
+              ],
+              "backing_to_upper_BU": [
+                -0.00866043447786069,
+                -0.005825533815368544
+              ]
+            }
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 26,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 6
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -1.043081283569336e-06,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 52,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 22
+            },
+            "contacts_on_garments": {
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 52,
+                "garment_triangles_crossed": 10,
+                "garment_triangles_also_crossed_by_bare_boot": 4
+              },
+              "Turned cream cuff.001": {
+                "triangle_pairs": 22,
+                "garment_triangles_crossed": 10,
+                "garment_triangles_also_crossed_by_bare_boot": 3
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 256,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 116,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240951920859516,
+                -0.023495635512517765
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.0069732358715555165,
+                0.022564235841855407
+              ],
+              "backing_to_upper_BU": [
+                -0.00833904163846455,
+                -0.005825531579830567
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Run f11 (L)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -9.802170097827911e-07,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 256,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 124,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.03024095917506491,
+                -0.023495597764897062
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.006784796705687768,
+                0.02256427495740354
+              ],
+              "backing_to_upper_BU": [
+                -0.008416704481533088,
+                -0.00582555700316334
+              ]
+            }
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 92,
+          "Sock \u2022 short cream rib.001": 112,
+          "Leg \u2022 knee flex rings.001": 10,
+          "Turned cream cuff.001": 24
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 105,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.40364497900009155,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 56,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 34
+            },
+            "contacts_on_garments": {
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 56,
+                "garment_triangles_crossed": 10,
+                "garment_triangles_also_crossed_by_bare_boot": 8
+              },
+              "Turned cream cuff.001": {
+                "triangle_pairs": 34,
+                "garment_triangles_crossed": 9,
+                "garment_triangles_also_crossed_by_bare_boot": 5
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 330,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 121,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.03024100512266159,
+                -0.023495547473430634
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.006678743358406791,
+                0.02256425897940062
+              ],
+              "backing_to_upper_BU": [
+                -0.008357997228813474,
+                -0.005825518626807025
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Run f12 (L)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 4,
+          "Denim \u2022 joined seat and inseam": 26,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -8.344650268554688e-07,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 22,
+              "Denim \u2022 joined seat and inseam": 52,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {
+              "Turned cream cuff": {
+                "triangle_pairs": 22,
+                "garment_triangles_crossed": 10,
+                "garment_triangles_also_crossed_by_bare_boot": 2
+              },
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 52,
+                "garment_triangles_crossed": 10,
+                "garment_triangles_also_crossed_by_bare_boot": 4
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 256,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 116,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240930034838673,
+                -0.0234955822234042
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.006973319519602228,
+                0.02232134249061346
+              ],
+              "backing_to_upper_BU": [
+                -0.008338989982803469,
+                -0.005825533724419074
+              ]
+            }
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 122,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 62
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 112,
+        "bare_boot_other_visible_contacts": {
+          "Back net | complete": {
+            "upper": 0,
+            "sole": 12
+          },
+          "Tackle case \u2022 bevelled leather": {
+            "upper": 36,
+            "sole": 0
+          }
+        },
+        "sole_min_Z_BU": 0.3799973726272583,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 62,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 56
+            },
+            "contacts_on_garments": {
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 62,
+                "garment_triangles_crossed": 11,
+                "garment_triangles_also_crossed_by_bare_boot": 9
+              },
+              "Turned cream cuff.001": {
+                "triangle_pairs": 56,
+                "garment_triangles_crossed": 13,
+                "garment_triangles_also_crossed_by_bare_boot": 10
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 388,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {
+              "Tackle case \u2022 bevelled leather": 46
+            },
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 124,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030241013504631133,
+                -0.02349548740312457
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.005921089567891613,
+                0.02256421628408134
+              ],
+              "backing_to_upper_BU": [
+                -0.008660400936605583,
+                -0.005825483391163289
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Sprint f4 (R)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 30,
+          "Denim \u2022 joined seat and inseam": 253,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 50,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 33,
+        "bare_boot_other_visible_contacts": {
+          "Utility belt": {
+            "upper": 77,
+            "sole": 0
+          },
+          "Belt \u2022 leather keeper": {
+            "upper": 30,
+            "sole": 0
+          },
+          "Pouch \u2022 suspension loop": {
+            "upper": 68,
+            "sole": 0
+          },
+          "Utility sheath \u2022 pouch": {
+            "upper": 117,
+            "sole": 56
+          },
+          "Utility sheath \u2022 lid": {
+            "upper": 89,
+            "sole": 0
+          },
+          "Utility sheath \u2022 lower fold": {
+            "upper": 14,
+            "sole": 16
+          },
+          "Utility sheath \u2022 folded belt hanger": {
+            "upper": 36,
+            "sole": 0
+          },
+          "Utility sheath \u2022 hanger keeper": {
+            "upper": 16,
+            "sole": 0
+          },
+          "Belt \u2022 hanging linen towel": {
+            "upper": 112,
+            "sole": 31
+          }
+        },
+        "sole_min_Z_BU": 0.6484929323196411,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 48,
+              "Denim \u2022 joined seat and inseam": 118,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {
+              "Turned cream cuff": {
+                "triangle_pairs": 48,
+                "garment_triangles_crossed": 12,
+                "garment_triangles_also_crossed_by_bare_boot": 6
+              },
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 118,
+                "garment_triangles_crossed": 20,
+                "garment_triangles_also_crossed_by_bare_boot": 13
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 256,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {
+              "Utility belt": 52,
+              "Belt \u2022 leather keeper": 8,
+              "Pouch \u2022 suspension loop": 25,
+              "Utility sheath \u2022 folded belt hanger": 25
+            },
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 130,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030241054482758045,
+                -0.02349572372622788
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.007358720653428463,
+                0.023440166791260708
+              ],
+              "backing_to_upper_BU": [
+                -0.007951892097480595,
+                -0.005825455289595993
+              ]
+            }
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 64,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 28
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -1.3709068298339844e-06,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 66,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 32
+            },
+            "contacts_on_garments": {
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 66,
+                "garment_triangles_crossed": 14,
+                "garment_triangles_also_crossed_by_bare_boot": 9
+              },
+              "Turned cream cuff.001": {
+                "triangle_pairs": 32,
+                "garment_triangles_crossed": 5,
+                "garment_triangles_also_crossed_by_bare_boot": 5
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 256,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 122,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.03024099301546812,
+                -0.0234955376945436
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.007078816972352797,
+                0.02225589903537184
+              ],
+              "backing_to_upper_BU": [
+                -0.008293405962831457,
+                -0.00582555057007994
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Sprint f4.25 (R)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 30,
+          "Denim \u2022 joined seat and inseam": 136,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 26,
+        "bare_boot_other_visible_contacts": {
+          "Utility belt": {
+            "upper": 16,
+            "sole": 0
+          },
+          "Belt \u2022 leather keeper": {
+            "upper": 4,
+            "sole": 0
+          },
+          "Pouch \u2022 suspension loop": {
+            "upper": 23,
+            "sole": 0
+          },
+          "Utility sheath \u2022 pouch": {
+            "upper": 149,
+            "sole": 42
+          },
+          "Utility sheath \u2022 lid": {
+            "upper": 117,
+            "sole": 0
+          },
+          "Utility sheath \u2022 lower fold": {
+            "upper": 12,
+            "sole": 12
+          },
+          "Utility sheath \u2022 flap undercut": {
+            "upper": 22,
+            "sole": 0
+          },
+          "Utility sheath \u2022 latch tongue": {
+            "upper": 4,
+            "sole": 0
+          },
+          "Belt \u2022 hanging linen towel": {
+            "upper": 105,
+            "sole": 16
+          }
+        },
+        "sole_min_Z_BU": 0.5769641399383545,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 42,
+              "Denim \u2022 joined seat and inseam": 108,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {
+              "Turned cream cuff": {
+                "triangle_pairs": 42,
+                "garment_triangles_crossed": 11,
+                "garment_triangles_also_crossed_by_bare_boot": 6
+              },
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 108,
+                "garment_triangles_crossed": 19,
+                "garment_triangles_also_crossed_by_bare_boot": 9
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 256,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {
+              "Utility belt": 34,
+              "Belt \u2022 leather keeper": 25,
+              "Pouch \u2022 suspension loop": 48,
+              "Utility sheath \u2022 pouch": 40,
+              "Utility sheath \u2022 lid": 56
+            },
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 127,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240892573701217,
+                -0.02349562244489789
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.007358722446952015,
+                0.023384283551422413
+              ],
+              "backing_to_upper_BU": [
+                -0.007947124089696445,
+                -0.005825553975228104
+              ]
+            }
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 64,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 30
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.023474067449569702,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 66,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 34
+            },
+            "contacts_on_garments": {
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 66,
+                "garment_triangles_crossed": 14,
+                "garment_triangles_also_crossed_by_bare_boot": 9
+              },
+              "Turned cream cuff.001": {
+                "triangle_pairs": 34,
+                "garment_triangles_crossed": 6,
+                "garment_triangles_also_crossed_by_bare_boot": 6
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 256,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 123,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.03024097818020266,
+                -0.02349559881258756
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.006941479798115324,
+                0.022185939946211874
+              ],
+              "backing_to_upper_BU": [
+                -0.008357902512216242,
+                -0.00582549457794812
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Sprint f10 (L)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 28,
+          "Denim \u2022 joined seat and inseam": 64,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": -8.940696716308594e-07,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 32,
+              "Denim \u2022 joined seat and inseam": 66,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {
+              "Turned cream cuff": {
+                "triangle_pairs": 32,
+                "garment_triangles_crossed": 5,
+                "garment_triangles_also_crossed_by_bare_boot": 5
+              },
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 66,
+                "garment_triangles_crossed": 14,
+                "garment_triangles_also_crossed_by_bare_boot": 9
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 256,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 125,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240984633600216,
+                -0.02349564793985337
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.007078821054165019,
+                0.02225592010654509
+              ],
+              "backing_to_upper_BU": [
+                -0.00829346798491315,
+                -0.005825512376759434
+              ]
+            }
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 255,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 28
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 46,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 33,
+        "bare_boot_other_visible_contacts": {
+          "Utility belt": {
+            "upper": 81,
+            "sole": 0
+          },
+          "Belt \u2022 leather keeper.001": {
+            "upper": 30,
+            "sole": 0
+          },
+          "Pouch \u2022 suspension loop.001": {
+            "upper": 68,
+            "sole": 0
+          },
+          "Tackle case \u2022 bevelled leather": {
+            "upper": 209,
+            "sole": 64
+          },
+          "Tackle case \u2022 overlapping flap": {
+            "upper": 159,
+            "sole": 0
+          }
+        },
+        "sole_min_Z_BU": 0.6484926342964172,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 122,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 48
+            },
+            "contacts_on_garments": {
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 122,
+                "garment_triangles_crossed": 22,
+                "garment_triangles_also_crossed_by_bare_boot": 14
+              },
+              "Turned cream cuff.001": {
+                "triangle_pairs": 48,
+                "garment_triangles_crossed": 12,
+                "garment_triangles_also_crossed_by_bare_boot": 5
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 256,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {
+              "Utility belt": 52,
+              "Belt \u2022 leather keeper.001": 8,
+              "Pouch \u2022 suspension loop.001": 25
+            },
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 122,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.03024096693843603,
+                -0.02349565178155899
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.007358724045843701,
+                0.023440146913344506
+              ],
+              "backing_to_upper_BU": [
+                -0.00795189278142061,
+                -0.005825497557452763
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Sprint f10.25 (L)": {
+      "R": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 65,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 30,
+          "Denim \u2022 joined seat and inseam": 64,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 0,
+        "bare_boot_other_visible_contacts": {},
+        "sole_min_Z_BU": 0.022268980741500854,
+        "additions": {
+          "Boot collar \u2022 structured padding .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 32,
+              "Denim \u2022 joined seat and inseam": 66,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {
+              "Turned cream cuff": {
+                "triangle_pairs": 32,
+                "garment_triangles_crossed": 5,
+                "garment_triangles_also_crossed_by_bare_boot": 5
+              },
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 66,
+                "garment_triangles_crossed": 14,
+                "garment_triangles_also_crossed_by_bare_boot": 9
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 256,
+              "Sole \u2022 moulded arch notch .R": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .R": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .R": 130,
+              "Sole \u2022 moulded arch notch .R": 96
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .L": 0,
+              "Sole \u2022 moulded arch notch .L": 0,
+              "Boot collar \u2022 structured padding .L": 0,
+              "Boot cap \u2022 forefoot reinforcement .L": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 172,
+              "buried_shell_samples": 42,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240947924330186,
+                -0.0234956000931561
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.006941454288607929,
+                0.022185348498169333
+              ],
+              "backing_to_upper_BU": [
+                -0.008358009028597735,
+                -0.005825533691677265
+              ]
+            }
+          }
+        }
+      },
+      "L": {
+        "upper_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 140,
+          "Sock \u2022 short cream rib.001": 68,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 28
+        },
+        "sole_garment_contacts": {
+          "Sock \u2022 short cream rib": 0,
+          "Leg \u2022 knee flex rings": 0,
+          "Turned cream cuff": 0,
+          "Denim \u2022 joined seat and inseam": 0,
+          "Sock \u2022 short cream rib.001": 0,
+          "Leg \u2022 knee flex rings.001": 0,
+          "Turned cream cuff.001": 0
+        },
+        "upper_self_crossing_non_neighbor_pairs": 26,
+        "bare_boot_other_visible_contacts": {
+          "Utility belt": {
+            "upper": 14,
+            "sole": 0
+          },
+          "Belt \u2022 leather keeper.001": {
+            "upper": 4,
+            "sole": 0
+          },
+          "Pouch \u2022 suspension loop.001": {
+            "upper": 23,
+            "sole": 0
+          },
+          "Tackle case \u2022 bevelled leather": {
+            "upper": 206,
+            "sole": 49
+          },
+          "Tackle case \u2022 overlapping flap": {
+            "upper": 120,
+            "sole": 0
+          },
+          "Tackle case \u2022 brass catch": {
+            "upper": 8,
+            "sole": 0
+          }
+        },
+        "sole_min_Z_BU": 0.5769261121749878,
+        "additions": {
+          "Boot collar \u2022 structured padding .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 116,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 42
+            },
+            "contacts_on_garments": {
+              "Denim \u2022 joined seat and inseam": {
+                "triangle_pairs": 116,
+                "garment_triangles_crossed": 21,
+                "garment_triangles_also_crossed_by_bare_boot": 11
+              },
+              "Turned cream cuff.001": {
+                "triangle_pairs": 42,
+                "garment_triangles_crossed": 11,
+                "garment_triangles_also_crossed_by_bare_boot": 5
+              }
+            },
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 256,
+              "Sole \u2022 moulded arch notch .L": 0
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {
+              "Utility belt": 34,
+              "Belt \u2022 leather keeper.001": 25,
+              "Pouch \u2022 suspension loop.001": 48,
+              "Tackle case \u2022 bevelled leather": 62,
+              "Tackle case \u2022 overlapping flap": 64
+            },
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0
+          },
+          "Boot cap \u2022 forefoot reinforcement .L": {
+            "contacts_with_garments": {
+              "Sock \u2022 short cream rib": 0,
+              "Leg \u2022 knee flex rings": 0,
+              "Turned cream cuff": 0,
+              "Denim \u2022 joined seat and inseam": 0,
+              "Sock \u2022 short cream rib.001": 0,
+              "Leg \u2022 knee flex rings.001": 0,
+              "Turned cream cuff.001": 0
+            },
+            "contacts_on_garments": {},
+            "upper_sole_contacts": {
+              "Boot upper \u2022 panelled last .L": 125,
+              "Sole \u2022 moulded arch notch .L": 100
+            },
+            "opposite_boot_contacts": {
+              "Boot upper \u2022 panelled last .R": 0,
+              "Sole \u2022 moulded arch notch .R": 0,
+              "Boot collar \u2022 structured padding .R": 0,
+              "Boot cap \u2022 forefoot reinforcement .R": 0
+            },
+            "other_visible_contacts": {},
+            "same_boot_other_addition": 0,
+            "self_crossing_non_neighbor_pairs": 0,
+            "posed_seating": {
+              "exposed_samples": 171,
+              "buried_shell_samples": 43,
+              "bottom_shell_rim_to_sole_BU": [
+                -0.030240934031851907,
+                -0.023495728382840753
+              ],
+              "exposed_shell_to_upper_BU": [
+                0.007358650153037161,
+                0.023384275657008402
+              ],
+              "backing_to_upper_BU": [
+                -0.007947096397401765,
+                -0.005825621166877681
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
