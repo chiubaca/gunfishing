@@ -1,0 +1,54 @@
+{
+  "result": "pass",
+  "scope": "Tailscale Chrome ready/load check of captured build; timed replay is separate",
+  "browser": {
+    "version": "Chrome/158.0.8127.36",
+    "angle": "gl",
+    "origin": "http://100.123.70.76:18173"
+  },
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "deviceScaleFactor": 1
+  },
+  "gate": "7eaac9442edb4a304aaec92b56ac7619f2712b99cacec11995aa87608f532203",
+  "pageUrl": "http://100.123.70.76:18173/demos/angler-locomotion/movement-demo.html",
+  "assets": [
+    {
+      "url": "http://100.123.70.76:18173/__colour/d2df2c21becfc1d5201cfb9d75df2817d933e301202f8842e9fd0db3c8a42d46.glb",
+      "sha256": "d2df2c21becfc1d5201cfb9d75df2817d933e301202f8842e9fd0db3c8a42d46",
+      "bytes": 3983212,
+      "status": 200
+    },
+    {
+      "url": "http://100.123.70.76:18173/assets/angler-minnow-fishing-CtoD-O_k.glb",
+      "sha256": "66c306154fd2de27c2de41351e31d4ac0c2a1e7c2b8fdd1eeff01b8a941ceb27",
+      "bytes": 18675208,
+      "status": 200
+    }
+  ],
+  "livePaletteHex": {
+    "Leather upper": "805237",
+    "Rubber sole": "bd854b",
+    "Ochre toe cap": "dda055",
+    "Navy instep": "3c4b65",
+    "Dark leather strap": "5f3b2a",
+    "Brass buckle": "d9a65e"
+  },
+  "graphics": {
+    "renderer": "ANGLE (AMD, AMD Radeon Vega 8 Graphics (radeonsi raven ACO), OpenGL ES 3.2)",
+    "canvas": [
+      1440,
+      900
+    ],
+    "view": [
+      1440,
+      900,
+      1
+    ],
+    "outputColorSpace": "srgb",
+    "toneMapping": 0
+  },
+  "console": [],
+  "errors": []
+}

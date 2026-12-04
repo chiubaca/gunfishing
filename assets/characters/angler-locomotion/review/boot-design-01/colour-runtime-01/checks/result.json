@@ -1,0 +1,416 @@
+{
+  "colourOnlyReplay": "pass",
+  "scope": "Diagnostic colour-only replay eligible; no fit approval, runtime appearance or production signoff.",
+  "blender": "4.5.16 LTS",
+  "hashes": {
+    "coloured": "d2df2c21becfc1d5201cfb9d75df2817d933e301202f8842e9fd0db3c8a42d46",
+    "fitted": "9f423eabc348bcf8ee67c657c87edfb5920296bc03fda901e8409f88de79926c",
+    "approved": "4a9c7930c81204f4e2f324bce8fb5a17e600ec821ef01b557ee3b90e8eb72b4d",
+    "manifest": "525d1bb020c42c591650c95d10bdfdfe9c890cb361b5efbe76826a1d61bbdd26",
+    "previous_result": "d03147ea08cc89dc877a6fae33cea3c2772f913e4e5c99716493bdc48fbe4e9c",
+    "previous_witnesses": "dbc6bee30ea049af7330e9d06aa932f01d833f3e92932166f2e78941c648ca8a"
+  },
+  "bin_shared_bytes": 3861916,
+  "bin_new_index_bytes": 12288,
+  "glTF_palette_linear_RGBA_max_delta": 0.0,
+  "linear_RGBA_limit": 1e-07,
+  "raw_weight_sum_limit": 2e-07,
+  "inventory": {
+    "boot_source_objects": {
+      "Boot upper • panelled last .R": {
+        "Leather upper": {
+          "faces": 463,
+          "triangles": 926
+        },
+        "Navy instep": {
+          "faces": 49,
+          "triangles": 98
+        }
+      },
+      "Sole • moulded arch notch .R": {
+        "Rubber sole": {
+          "faces": 451,
+          "triangles": 680
+        }
+      },
+      "Boot cap • forefoot reinforcement .R": {
+        "Ochre toe cap": {
+          "faces": 219,
+          "triangles": 336
+        }
+      },
+      "Boot fit 01 • instep strap .R": {
+        "Dark leather strap": {
+          "faces": 292,
+          "triangles": 584
+        }
+      },
+      "Boot fit 01 • square buckle .R": {
+        "Brass buckle": {
+          "faces": 48,
+          "triangles": 96
+        }
+      },
+      "Boot upper • panelled last .L": {
+        "Leather upper": {
+          "faces": 463,
+          "triangles": 926
+        },
+        "Navy instep": {
+          "faces": 49,
+          "triangles": 98
+        }
+      },
+      "Sole • moulded arch notch .L": {
+        "Rubber sole": {
+          "faces": 451,
+          "triangles": 680
+        }
+      },
+      "Boot cap • forefoot reinforcement .L": {
+        "Ochre toe cap": {
+          "faces": 219,
+          "triangles": 336
+        }
+      },
+      "Boot fit 01 • instep strap .L": {
+        "Dark leather strap": {
+          "faces": 292,
+          "triangles": 584
+        }
+      },
+      "Boot fit 01 • square buckle .L": {
+        "Brass buckle": {
+          "faces": 48,
+          "triangles": 96
+        }
+      }
+    },
+    "boot_triangles_matched": 5440,
+    "triangles_by_glTF_material": {
+      "0": 15135,
+      "1": 1852,
+      "2": 1360,
+      "3": 672,
+      "6": 196,
+      "4": 1168,
+      "5": 192
+    },
+    "skinned_primitives": 16,
+    "mesh_nodes": 12,
+    "raw_weight_sum_max_error": 2.9802322387695312e-08,
+    "source_linear_RGBA_max_delta": 2.4765500650225647e-08,
+    "glTF_raw_position_bounds_XYZ": [
+      [
+        -1.899999976158142,
+        1.899999976158142
+      ],
+      [
+        0.004000000189989805,
+        4.440000057220459
+      ],
+      [
+        -1.1485649347305298,
+        0.6639999747276306
+      ]
+    ],
+    "atlas_protected_nonboot_triangles": 15135,
+    "hidden_source_trim_omitted": 12
+  },
+  "protected": {
+    "original_accessors": 465,
+    "original_bufferViews": 466,
+    "skin_joint_count": 31,
+    "clips": {
+      "Run": {
+        "channels": 93,
+        "interpolation": {
+          "STEP": 62,
+          "LINEAR": 31
+        },
+        "seconds": 0.6666666865348816
+      },
+      "Sprint": {
+        "channels": 93,
+        "interpolation": {
+          "STEP": 63,
+          "LINEAR": 30
+        },
+        "seconds": 0.5
+      },
+      "Walk": {
+        "channels": 93,
+        "interpolation": {
+          "STEP": 61,
+          "LINEAR": 32
+        },
+        "seconds": 1.3333333730697632
+      },
+      "Idle": {
+        "channels": 93,
+        "interpolation": {
+          "STEP": 80,
+          "LINEAR": 13
+        },
+        "seconds": 3.0
+      }
+    },
+    "morphs_and_defaults": [
+      [
+        [
+          "Reel effort",
+          "Victory grin"
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "atlas_png_sha256": "558860e3ac2e8f165333771c803a709e45015e303e44a1008c48cf6b7e578031",
+    "atlas_png_bytes": 1993153
+  },
+  "reused_prior_stress": {
+    "method": "Reuse prior fitted strict/BVH witnesses after exact index, attribute, scene, skin and animation parity. No new measurement of geometry/contact.",
+    "stressed_quarter_frames": [
+      [
+        "R",
+        2.75
+      ],
+      [
+        "R",
+        3.0
+      ],
+      [
+        "R",
+        3.25
+      ],
+      [
+        "R",
+        3.5
+      ],
+      [
+        "R",
+        3.75
+      ],
+      [
+        "R",
+        4.0
+      ],
+      [
+        "R",
+        4.25
+      ],
+      [
+        "L",
+        10.75
+      ],
+      [
+        "L",
+        11.0
+      ],
+      [
+        "L",
+        11.25
+      ],
+      [
+        "L",
+        11.5
+      ],
+      [
+        "L",
+        11.75
+      ],
+      [
+        "L",
+        12.0
+      ],
+      [
+        "L",
+        12.25
+      ]
+    ],
+    "full_Run_export_frames": [
+      1,
+      17,
+      0.25
+    ],
+    "full_Run_samples_per_side": 65,
+    "manifest_cross_reference_landmarks": 40,
+    "manifest_cross_reference_max_export_position_error_BU": 3.1413375827187013e-08,
+    "prior_limits": {
+      "key_native_delta_BU": 1e-05,
+      "source_normalized_weight_delta_and_raw_sum_error": 2e-07,
+      "witness_delta_BU": 1e-05,
+      "BVH_epsilon_BU": 0,
+      "strict_segment_barycentric_and_segment_epsilon": 1e-08,
+      "strict_segment_determinant_cutoff": 1e-13,
+      "inside_summed_atan2_abs_threshold_rad": 3.141592653589793,
+      "native_fps": 24,
+      "sample_step_frame": 0.25
+    },
+    "prior_native_parity": {
+      "sampled_whole_keys_max_BU": 7.2825034467012e-06,
+      "sampled_subframes_max_BU": 0.09074377177225722,
+      "export_witness_max_error_BU": 3.3902665053077545e-08,
+      "native_witness_max_error_BU": 0.0,
+      "whole_keys": "pass",
+      "fractional_native_parity": "failed / not a diagnostic-capture gate"
+    },
+    "marks": {
+      "f4R": {
+        "Run_seconds": 0.125,
+        "Run_cycle_fraction": 0.1875,
+        "export_pairs": {
+          "upper vs cuff": [
+            62,
+            62
+          ],
+          "sole vs cuff": [
+            0,
+            0
+          ],
+          "cap vs cuff": [
+            0,
+            0
+          ],
+          "strap vs cuff": [
+            54,
+            54
+          ],
+          "buckle vs cuff": [
+            46,
+            46
+          ],
+          "strap vs buckle": [
+            0,
+            0
+          ]
+        },
+        "export_seating": {
+          "BVH_and_strict_pairs": [
+            0,
+            0
+          ],
+          "inside_vertices_strap_in_buckle": 0,
+          "inside_vertices_buckle_in_strap": 0,
+          "min_vertex_to_opposite_surface_BU": 0.01884460635483265
+        },
+        "deformation_ratios": {
+          "strap": {
+            "edge_ratio": [
+              0.5237347932002844,
+              1.3474771845310927
+            ],
+            "area_ratio": [
+              0.33095045863835215,
+              1.3240918407454696
+            ]
+          },
+          "buckle": {
+            "edge_ratio": [
+              0.9999967375042904,
+              1.0000032028986592
+            ],
+            "area_ratio": [
+              0.9999967165250844,
+              1.0000025477600252
+            ]
+          }
+        }
+      },
+      "f12L": {
+        "Run_seconds": 0.4583333333333333,
+        "Run_cycle_fraction": 0.6875,
+        "export_pairs": {
+          "upper vs cuff": [
+            62,
+            62
+          ],
+          "sole vs cuff": [
+            0,
+            0
+          ],
+          "cap vs cuff": [
+            0,
+            0
+          ],
+          "strap vs cuff": [
+            54,
+            54
+          ],
+          "buckle vs cuff": [
+            54,
+            54
+          ],
+          "strap vs buckle": [
+            0,
+            0
+          ]
+        },
+        "export_seating": {
+          "BVH_and_strict_pairs": [
+            0,
+            0
+          ],
+          "inside_vertices_strap_in_buckle": 0,
+          "inside_vertices_buckle_in_strap": 0,
+          "min_vertex_to_opposite_surface_BU": 0.018844645470380783
+        },
+        "deformation_ratios": {
+          "strap": {
+            "edge_ratio": [
+              0.5237348500754546,
+              1.3474789681268442
+            ],
+            "area_ratio": [
+              0.33095091001874116,
+              1.3240936132401724
+            ]
+          },
+          "buckle": {
+            "edge_ratio": [
+              0.9999967394049342,
+              1.0000034404568727
+            ],
+            "area_ratio": [
+              0.9999970192475834,
+              1.000003142580202
+            ]
+          }
+        }
+      }
+    },
+    "bind_strap_buckle_strict_pairs_per_side": [
+      102,
+      102
+    ],
+    "full_Run_strap_buckle_crossing_samples_by_side": {
+      "R": 16,
+      "L": 17
+    }
+  },
+  "load": {
+    "operator": "FINISHED",
+    "visible_skinned_meshes": 12,
+    "hidden_importer_helpers": [
+      "Icosphere"
+    ],
+    "actions": [
+      "Idle",
+      "Run",
+      "Sprint",
+      "Walk"
+    ],
+    "atlas_px": [
+      4096,
+      4096
+    ],
+    "atlas_first_decoded_RGBA": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  }
+}

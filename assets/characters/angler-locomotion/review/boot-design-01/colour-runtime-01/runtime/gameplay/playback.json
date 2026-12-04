@@ -1,0 +1,40 @@
+{
+  "browser": "Chrome/158.0.8127.36",
+  "media": {
+    "coloured": {
+      "file": "coloured.webm",
+      "url": "http://100.123.70.76:18173/gameplay/coloured.webm",
+      "sha256": "0bfe05099acc94a2865ae2ebcf453219e20fa339081372eea3d5f67399285514",
+      "wallMs": 5105,
+      "duration": 5.099999,
+      "position": 5.099999,
+      "rate": 1,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "ended": true,
+      "presentedFrames": 149,
+      "droppedFrames": 0,
+      "errors": []
+    },
+    "fitted": {
+      "file": "fitted.webm",
+      "url": "http://100.123.70.76:18173/gameplay/fitted.webm",
+      "sha256": "c889a0e122f67f4bce2b7958807b592fe751325708b20a1b336f265dfc2e614b",
+      "wallMs": 5105,
+      "duration": 5.099999,
+      "position": 5.099999,
+      "rate": 1,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "ended": true,
+      "presentedFrames": 149,
+      "droppedFrames": 0,
+      "errors": []
+    }
+  },
+  "result": "pass"
+}

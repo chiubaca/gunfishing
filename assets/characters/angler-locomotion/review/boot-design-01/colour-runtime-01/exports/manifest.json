@@ -1,0 +1,2513 @@
+{
+  "inputs": {
+    "assets/characters/angler-locomotion/review/boot-design-01/colour-preview-01/angler-boot-colour-preview-01.blend": "4a9c7930c81204f4e2f324bce8fb5a17e600ec821ef01b557ee3b90e8eb72b4d",
+    "assets/characters/angler-locomotion/review/boot-design-01/colour-preview-01/validation.json": "399e0aa410f950dba9c000e9749416ae055adf1a0254f147d988379825055d6f",
+    "assets/characters/angler-locomotion/review/boot-design-01/fastening-playback-01/exports/fitted.glb": "9f423eabc348bcf8ee67c657c87edfb5920296bc03fda901e8409f88de79926c",
+    "assets/characters/angler-locomotion/review/boot-design-01/fastening-playback-01/exports/export.py": "cf81b7b1b75e4e1c560d1998ba9308e57d0789ff7642a59e2b22ad98414d0fbd",
+    "assets/characters/angler-locomotion/review/boot-design-01/fastening-playback-01/exports/manifest.json": "e981318109290bb9f7aa853967ea19d8951da9675f3e3a7a0234b4dc38b79496",
+    "assets/characters/angler-locomotion/review/boot-design-01/fastening-playback-01/exports/run-witnesses.json": "dbc6bee30ea049af7330e9d06aa932f01d833f3e92932166f2e78941c648ca8a"
+  },
+  "output": {
+    "path": "assets/characters/angler-locomotion/review/boot-design-01/colour-runtime-01/exports/coloured.glb",
+    "sha256": "d2df2c21becfc1d5201cfb9d75df2817d933e301202f8842e9fd0db3c8a42d46"
+  },
+  "recipe_sha256": "deb45446d33055c6b3ef1b06886749da3fc8b52a0a438cbb6eb5d1d46b488966",
+  "blender": "4.5.16 LTS",
+  "stock_material_source": {
+    "path": "demos/angler-locomotion/movement.js",
+    "sha256": "bd7b9ec08fef0ab7d7e75c6b0013a2f5723fcfb65fae8f42447cb658eed39dfe"
+  },
+  "palette": {
+    "upper": {
+      "material": "Boot colour preview 01 • Leather upper",
+      "index": 1,
+      "sRGB": "#805237",
+      "linear_RGBA": [
+        0.21586050011389926,
+        0.08437621154414882,
+        0.0382043715953465,
+        1.0
+      ]
+    },
+    "instep": {
+      "material": "Boot colour preview 01 • Navy instep",
+      "index": 6,
+      "sRGB": "#3C4B65",
+      "linear_RGBA": [
+        0.04518620438567554,
+        0.07036009569659588,
+        0.1301364766903643,
+        1.0
+      ]
+    },
+    "strap": {
+      "material": "Boot colour preview 01 • Dark leather strap",
+      "index": 4,
+      "sRGB": "#5F3B2A",
+      "linear_RGBA": [
+        0.11443537382697373,
+        0.043735029256973465,
+        0.02315336617811041,
+        1.0
+      ]
+    },
+    "cap": {
+      "material": "Boot colour preview 01 • Ochre toe cap",
+      "index": 3,
+      "sRGB": "#DDA055",
+      "linear_RGBA": [
+        0.7230551289219693,
+        0.35153259950043936,
+        0.09084171118340768,
+        1.0
+      ]
+    },
+    "sole": {
+      "material": "Boot colour preview 01 • Rubber sole",
+      "index": 2,
+      "sRGB": "#BD854B",
+      "linear_RGBA": [
+        0.5088813208549338,
+        0.23455058216100522,
+        0.07036009569659588,
+        1.0
+      ]
+    },
+    "buckle": {
+      "material": "Boot colour preview 01 • Brass buckle",
+      "index": 5,
+      "sRGB": "#D9A65E",
+      "linear_RGBA": [
+        0.6938717612919899,
+        0.38132601143253014,
+        0.1119324278369056,
+        1.0
+      ]
+    }
+  },
+  "approved_boot_coverage_by_source_object": {
+    "Boot cap • forefoot reinforcement .L": {
+      "faces": {
+        "cap": 219
+      },
+      "triangles": {
+        "cap": 336
+      },
+      "polygon_roles_sha256": "40d436d45b332145551ed2fe71ccc903966945cb4cb0728823c44fb9ed397af6"
+    },
+    "Boot cap • forefoot reinforcement .R": {
+      "faces": {
+        "cap": 219
+      },
+      "triangles": {
+        "cap": 336
+      },
+      "polygon_roles_sha256": "40d436d45b332145551ed2fe71ccc903966945cb4cb0728823c44fb9ed397af6"
+    },
+    "Boot fit 01 • instep strap .L": {
+      "faces": {
+        "strap": 292
+      },
+      "triangles": {
+        "strap": 584
+      },
+      "polygon_roles_sha256": "b9663661eecd444100c4c283f3e986f5fba51e53b67a327f1dd22012bb0c14dd"
+    },
+    "Boot fit 01 • instep strap .R": {
+      "faces": {
+        "strap": 292
+      },
+      "triangles": {
+        "strap": 584
+      },
+      "polygon_roles_sha256": "b9663661eecd444100c4c283f3e986f5fba51e53b67a327f1dd22012bb0c14dd"
+    },
+    "Boot fit 01 • square buckle .L": {
+      "faces": {
+        "buckle": 48
+      },
+      "triangles": {
+        "buckle": 96
+      },
+      "polygon_roles_sha256": "91af3ddaf5ba844a6364251f0d334e5e482afb1062217cd0bd0d6c7738cca406"
+    },
+    "Boot fit 01 • square buckle .R": {
+      "faces": {
+        "buckle": 48
+      },
+      "triangles": {
+        "buckle": 96
+      },
+      "polygon_roles_sha256": "91af3ddaf5ba844a6364251f0d334e5e482afb1062217cd0bd0d6c7738cca406"
+    },
+    "Boot upper • panelled last .L": {
+      "faces": {
+        "instep": 49,
+        "upper": 463
+      },
+      "triangles": {
+        "instep": 98,
+        "upper": 926
+      },
+      "polygon_roles_sha256": "f7992fb7ebe47a750312343f76adc2cb963b38289571d9bb412bb0767059a35a"
+    },
+    "Boot upper • panelled last .R": {
+      "faces": {
+        "instep": 49,
+        "upper": 463
+      },
+      "triangles": {
+        "instep": 98,
+        "upper": 926
+      },
+      "polygon_roles_sha256": "f7992fb7ebe47a750312343f76adc2cb963b38289571d9bb412bb0767059a35a"
+    },
+    "Sole • moulded arch notch .L": {
+      "faces": {
+        "sole": 451
+      },
+      "triangles": {
+        "sole": 680
+      },
+      "polygon_roles_sha256": "45952755e8856b49f5ee9b16682635535803819a657d0965f6fd34c37953679e"
+    },
+    "Sole • moulded arch notch .R": {
+      "faces": {
+        "sole": 451
+      },
+      "triangles": {
+        "sole": 680
+      },
+      "polygon_roles_sha256": "45952755e8856b49f5ee9b16682635535803819a657d0965f6fd34c37953679e"
+    }
+  },
+  "export_triangles_by_mesh_node_and_material": {
+    "Arms and gloves": {
+      "Character • illustrated colour": 2360
+    },
+    "Cap": {
+      "Character • illustrated colour": 1810
+    },
+    "Expression • relaxed smile": {
+      "Character • illustrated colour": 46
+    },
+    "Head & expression": {
+      "Character • illustrated colour": 2824
+    },
+    "Hooded vest and linen": {
+      "Character • illustrated colour": 2440
+    },
+    "Legs and trail boots": {
+      "Character • illustrated colour": 624,
+      "Boot colour preview 01 • Leather upper": 1852,
+      "Boot colour preview 01 • Rubber sole": 1360,
+      "Boot colour preview 01 • Ochre toe cap": 672,
+      "Boot colour preview 01 • Navy instep": 196
+    },
+    "Sculpted locks": {
+      "Character • illustrated colour": 2420
+    },
+    "Shorts and utility belt": {
+      "Character • illustrated colour": 2611
+    },
+    "Boot fit 01 • instep strap .R": {
+      "Boot colour preview 01 • Dark leather strap": 584
+    },
+    "Boot fit 01 • instep strap .L": {
+      "Boot colour preview 01 • Dark leather strap": 584
+    },
+    "Boot fit 01 • square buckle .R": {
+      "Boot colour preview 01 • Brass buckle": 96
+    },
+    "Boot fit 01 • square buckle .L": {
+      "Boot colour preview 01 • Brass buckle": 96
+    }
+  },
+  "split": {
+    "mesh": 5,
+    "original": 1,
+    "appended": 4
+  },
+  "buffer_payload": {
+    "exact_prefix_bytes": 3861916,
+    "appended_index_bytes": 12288
+  },
+  "exact_original_payload_includes": [
+    "positions",
+    "normals",
+    "UVs",
+    "joint indices",
+    "weights",
+    "morph deltas",
+    "inverse binds",
+    "animation samples",
+    "atlas image"
+  ],
+  "preserved": {
+    "node_names_order": [
+      "head",
+      "neck",
+      "digit1.R",
+      "digit2.R",
+      "digit3.R",
+      "digit4.R",
+      "thumb.R",
+      "hand.R",
+      "forearm.R",
+      "upper_arm.R",
+      "clavicle.R",
+      "digit1.L",
+      "digit2.L",
+      "digit3.L",
+      "digit4.L",
+      "thumb.L",
+      "hand.L",
+      "forearm.L",
+      "upper_arm.L",
+      "clavicle.L",
+      "chest",
+      "spine",
+      "foot.R",
+      "shin.R",
+      "thigh.R",
+      "foot.L",
+      "shin.L",
+      "thigh.L",
+      "belt_cloth",
+      "hips",
+      "root",
+      "Arms and gloves",
+      "Cap",
+      "Expression • relaxed smile",
+      "Head & expression",
+      "Hooded vest and linen",
+      "Legs and trail boots",
+      "Sculpted locks",
+      "Shorts and utility belt",
+      "Angler | skeleton",
+      "Boot fit 01 • instep strap .R",
+      "Boot fit 01 • instep strap .L",
+      "Boot fit 01 • square buckle .R",
+      "Boot fit 01 • square buckle .L"
+    ],
+    "joint_order": [
+      "root",
+      "hips",
+      "spine",
+      "chest",
+      "neck",
+      "head",
+      "clavicle.R",
+      "upper_arm.R",
+      "forearm.R",
+      "hand.R",
+      "digit1.R",
+      "digit2.R",
+      "digit3.R",
+      "digit4.R",
+      "thumb.R",
+      "clavicle.L",
+      "upper_arm.L",
+      "forearm.L",
+      "hand.L",
+      "digit1.L",
+      "digit2.L",
+      "digit3.L",
+      "digit4.L",
+      "thumb.L",
+      "thigh.R",
+      "shin.R",
+      "foot.R",
+      "thigh.L",
+      "shin.L",
+      "foot.L",
+      "belt_cloth"
+    ],
+    "clips": {
+      "Run": {
+        "seconds_float32_max": 0.6666666865348816,
+        "channels": 93
+      },
+      "Sprint": {
+        "seconds_float32_max": 0.5,
+        "channels": 93
+      },
+      "Walk": {
+        "seconds_float32_max": 1.3333333730697632,
+        "channels": 93
+      },
+      "Idle": {
+        "seconds_float32_max": 3.0,
+        "channels": 93
+      }
+    },
+    "expression_target_names": [
+      "Reel effort",
+      "Victory grin"
+    ],
+    "expression_defaults": [
+      0,
+      0
+    ],
+    "hidden_trim_omitted": [
+      "Boot Cuff .R",
+      "Boot collar • structured padding .R",
+      "Boot blockout • faceted toe cap .R",
+      "Boot blockout • instep strap .R",
+      "Boot blockout • square buckle .R",
+      "Boot blockout • heel loop .R",
+      "Boot Cuff .L",
+      "Boot collar • structured padding .L",
+      "Boot blockout • faceted toe cap .L",
+      "Boot blockout • instep strap .L",
+      "Boot blockout • square buckle .L",
+      "Boot blockout • heel loop .L"
+    ]
+  },
+  "all_boot_triangles_matched_to_approved_slots_and_original_index_triplets": true,
+  "three_headless": {
+    "revision": "164",
+    "colours": {
+      "Boot colour preview 01 • Leather upper": "#805237",
+      "Boot colour preview 01 • Rubber sole": "#BD854B",
+      "Boot colour preview 01 • Ochre toe cap": "#DDA055",
+      "Boot colour preview 01 • Navy instep": "#3C4B65",
+      "Boot colour preview 01 • Dark leather strap": "#5F3B2A",
+      "Boot colour preview 01 • Brass buckle": "#D9A65E"
+    },
+    "exact_posed_world_vertex_pairs": 470554,
+    "skinned_primitives_control_candidate": [
+      15,
+      16
+    ],
+    "exact_skin_matrices": true,
+    "bound_bone_tracks_per_file": 372
+  },
+  "run": {
+    "fps": 24,
+    "coordinates": "Blender world XYZ, Z-up, -Y forward",
+    "positional_tolerance_against_past_fitted_landmarks_BU": 1e-12,
+    "samples": [
+      {
+        "side": "R",
+        "frame": 2.75,
+        "time_s": 0.07291666666666667,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.03865071882184528
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.03897136620449139
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.04046360608153358
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .R",
+            "node": 40,
+            "mesh": 8,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.036137540269761376
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .R",
+            "node": 42,
+            "mesh": 10,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.030386434489252698
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.03525865876506944
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 36,
+            "exported_pairs": 40,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                406
+              ],
+              [
+                0,
+                664
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 28,
+            "exported_pairs": 28,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                745
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "R",
+        "frame": 3.0,
+        "time_s": 0.08333333333333333,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 5.939737229190586e-06
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 6.082215598476774e-06
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 6.735467479977046e-06
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .R",
+            "node": 40,
+            "mesh": 8,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 4.678094347344302e-06
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .R",
+            "node": 42,
+            "mesh": 10,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 3.997121170974144e-06
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 3.1066391851001017e-06
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 24,
+            "exported_pairs": 24,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                408
+              ],
+              [
+                0,
+                664
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 32,
+            "exported_pairs": 32,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                704
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "R",
+        "frame": 3.25,
+        "time_s": 0.09375,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.07446878954115523
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.07410355755461055
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.07792694801032733
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .R",
+            "node": 40,
+            "mesh": 8,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.0693298045103536
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .R",
+            "node": 42,
+            "mesh": 10,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.06248186809456716
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.08421903611117994
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 26,
+            "exported_pairs": 26,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                406
+              ],
+              [
+                0,
+                782
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 34,
+            "exported_pairs": 32,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                704
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "R",
+        "frame": 3.5,
+        "time_s": 0.10416666666666667,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.08114526897679428
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.07415384087027738
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.07756692419115543
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .R",
+            "node": 40,
+            "mesh": 8,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.07228506205027119
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .R",
+            "node": 42,
+            "mesh": 10,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.06681091478930355
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.09073947576249633
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 54,
+            "exported_pairs": 30,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                406
+              ],
+              [
+                0,
+                774
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 32,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 52,
+            "exported_pairs": 42,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                746
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "R",
+        "frame": 3.75,
+        "time_s": 0.11458333333333333,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.04801725799699745
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.04222786121662121
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.042518730986656414
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .R",
+            "node": 40,
+            "mesh": 8,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.044146047251500606
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .R",
+            "node": 42,
+            "mesh": 10,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.04117973916500625
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.050831305896032644
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 76,
+            "exported_pairs": 32,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                406
+              ],
+              [
+                0,
+                782
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 70,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 70,
+            "exported_pairs": 44,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                804
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "R",
+        "frame": 4.0,
+        "time_s": 0.125,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 4.787800629687731e-06,
+            "landmarks": {
+              "toe": {
+                "source_vertex": 32,
+                "export_vertex_row": 32,
+                "incident_primitives": [
+                  4
+                ],
+                "exported_XYZ_BU": [
+                  -0.5638786875355947,
+                  -0.13639092372925438,
+                  0.5053378853840247
+                ]
+              },
+              "crown": {
+                "source_vertex": 306,
+                "export_vertex_row": 306,
+                "incident_primitives": [
+                  1
+                ],
+                "exported_XYZ_BU": [
+                  -0.5677259270393982,
+                  -0.038789353846569286,
+                  1.3787262627751151
+                ]
+              },
+              "x_min": {
+                "source_vertex": 38,
+                "export_vertex_row": 38,
+                "incident_primitives": [
+                  4
+                ],
+                "exported_XYZ_BU": [
+                  -0.8430034461241595,
+                  0.020722645828291142,
+                  0.6203121704190878
+                ]
+              },
+              "x_max": {
+                "source_vertex": 280,
+                "export_vertex_row": 280,
+                "incident_primitives": [
+                  1
+                ],
+                "exported_XYZ_BU": [
+                  -0.36187050341653204,
+                  -0.08615404294802348,
+                  1.1954272298526571
+                ]
+              }
+            }
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 4.836620314235018e-06,
+            "landmarks": {
+              "toe": {
+                "source_vertex": 1,
+                "export_vertex_row": 1,
+                "incident_primitives": [
+                  3
+                ],
+                "exported_XYZ_BU": [
+                  -0.5631319703922975,
+                  -0.1478903920408346,
+                  0.4966573782377667
+                ]
+              },
+              "crown": {
+                "source_vertex": 71,
+                "export_vertex_row": 71,
+                "incident_primitives": [
+                  3
+                ],
+                "exported_XYZ_BU": [
+                  -0.545680244181728,
+                  -0.13912781964158175,
+                  0.7192262510299162
+                ]
+              },
+              "x_min": {
+                "source_vertex": 10,
+                "export_vertex_row": 10,
+                "incident_primitives": [
+                  3
+                ],
+                "exported_XYZ_BU": [
+                  -0.8430768227201081,
+                  -0.0383337538962073,
+                  0.5760589304093912
+                ]
+              },
+              "x_max": {
+                "source_vertex": 21,
+                "export_vertex_row": 21,
+                "incident_primitives": [
+                  3
+                ],
+                "exported_XYZ_BU": [
+                  -0.2570299938198321,
+                  0.00029572458653542855,
+                  0.6050181956639484
+                ]
+              }
+            }
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 5.311528425780223e-06,
+            "landmarks": {
+              "toe": {
+                "source_vertex": 1,
+                "export_vertex_row": 2,
+                "incident_primitives": [
+                  2
+                ],
+                "exported_XYZ_BU": [
+                  -0.5620025397517463,
+                  -0.07885909401617336,
+                  0.3916255871069345
+                ]
+              },
+              "heel": {
+                "source_vertex": 261,
+                "export_vertex_row": 484,
+                "incident_primitives": [
+                  2
+                ],
+                "exported_XYZ_BU": [
+                  -0.41099683315115176,
+                  0.7987430024937954,
+                  1.0862260659987835
+                ]
+              },
+              "bind_underside": {
+                "source_vertex": 28,
+                "export_vertex_row": 49,
+                "incident_primitives": [
+                  2
+                ],
+                "exported_XYZ_BU": [
+                  -0.39130989000596916,
+                  -0.027360269626376943,
+                  0.38000170296865776
+                ]
+              }
+            }
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .R",
+            "node": 40,
+            "mesh": 8,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 3.7979800357207573e-06,
+            "landmarks": {
+              "front_edge": {
+                "source_vertex": 49,
+                "export_vertex_row": 49,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.42925004916859594,
+                  -0.07999432485602065,
+                  0.7800976657685492
+                ]
+              },
+              "rear_edge": {
+                "source_vertex": 293,
+                "export_vertex_row": 293,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.752139248637495,
+                  0.1787532297431953,
+                  0.869584988122463
+                ]
+              },
+              "instep_crown": {
+                "source_vertex": 75,
+                "export_vertex_row": 75,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.4758968123109417,
+                  0.06641774550424577,
+                  0.9381626646579473
+                ]
+              }
+            }
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .R",
+            "node": 42,
+            "mesh": 10,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 3.0528332802297706e-06,
+            "landmarks": {
+              "front_rim": {
+                "source_vertex": 9,
+                "export_vertex_row": 36,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.41773842035874026,
+                  -0.10147637233864809,
+                  0.8289827716776065
+                ]
+              },
+              "rear_rim": {
+                "source_vertex": 13,
+                "export_vertex_row": 52,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.5686591395216098,
+                  -0.03123043552003335,
+                  0.9882586352654394
+                ]
+              },
+              "crown": {
+                "source_vertex": 21,
+                "export_vertex_row": 84,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.5629962672775144,
+                  -0.05017514689559138,
+                  0.9935541923759895
+                ]
+              }
+            }
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 3.1967317864164303e-06,
+            "landmarks": {
+              "toe_ward": {
+                "source_vertex": 0,
+                "export_vertex_row": 1232,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.35007443099819735,
+                  -0.5350244458462681,
+                  1.3947019791453965
+                ]
+              },
+              "heel_ward": {
+                "source_vertex": 30,
+                "export_vertex_row": 1332,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.5793698571260303,
+                  0.11075967295859823,
+                  0.9814082813898886
+                ]
+              },
+              "lower_hem": {
+                "source_vertex": 65,
+                "export_vertex_row": 1467,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  -0.3254966631132026,
+                  -0.36385728689273633,
+                  0.9121867580204792
+                ]
+              }
+            }
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 62,
+            "exported_pairs": 62,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                159
+              ],
+              [
+                0,
+                706
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 54,
+            "exported_pairs": 54,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                204
+              ],
+              [
+                0,
+                666
+              ]
+            ]
+          },
+          "buckle vs cuff": {
+            "native_pairs": 46,
+            "exported_pairs": 46,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                704
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "R",
+        "frame": 4.25,
+        "time_s": 0.13541666666666666,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.04926743081225589
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.04829662594653899
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .R",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.04996743560140954
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .R",
+            "node": 40,
+            "mesh": 8,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.04510646033655481
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .R",
+            "node": 42,
+            "mesh": 10,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.04235239368188483
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.051116535547658666
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 56,
+            "exported_pairs": 40,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                404
+              ],
+              [
+                0,
+                782
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 44,
+            "exported_pairs": 30,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                800
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "L",
+        "frame": 10.75,
+        "time_s": 0.40625,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.03653960737118545
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.0368030915677139
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.03825250905265626
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .L",
+            "node": 41,
+            "mesh": 9,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.03452123990826961
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .L",
+            "node": 43,
+            "mesh": 11,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.028956968428487224
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff.001",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.034584548126674296
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 36,
+            "exported_pairs": 40,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                1333
+              ],
+              [
+                0,
+                830
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 24,
+            "exported_pairs": 28,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                910
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "L",
+        "frame": 11.0,
+        "time_s": 0.4166666666666667,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 6.444416799274758e-06
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 6.5732920042518335e-06
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 7.282503446836875e-06
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .L",
+            "node": 41,
+            "mesh": 9,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 4.965219044466552e-06
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .L",
+            "node": 43,
+            "mesh": 11,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 4.300410647492461e-06
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff.001",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 3.136553903108657e-06
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 24,
+            "exported_pairs": 24,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                1335
+              ],
+              [
+                0,
+                831
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 34,
+            "exported_pairs": 34,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                870
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "L",
+        "frame": 11.25,
+        "time_s": 0.4270833333333333,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.07448366862246171
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.0741028002210257
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.07792489522982686
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .L",
+            "node": 41,
+            "mesh": 9,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.06933466984618059
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .L",
+            "node": 43,
+            "mesh": 11,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.062480099497458676
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff.001",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.08422284721004664
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 26,
+            "exported_pairs": 26,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                1332
+              ],
+              [
+                0,
+                933
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 36,
+            "exported_pairs": 32,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                870
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "L",
+        "frame": 11.5,
+        "time_s": 0.4375,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.08115353886692464
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.07415613534537345
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.07757135562788997
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .L",
+            "node": 41,
+            "mesh": 9,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.07228649623696311
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .L",
+            "node": 43,
+            "mesh": 11,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.0668110910739142
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff.001",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.09074377177225731
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 56,
+            "exported_pairs": 32,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                1332
+              ],
+              [
+                0,
+                831
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 30,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 52,
+            "exported_pairs": 42,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                909
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "L",
+        "frame": 11.75,
+        "time_s": 0.4479166666666667,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.04801999941684273
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.04222771780353869
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.042518568790274214
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .L",
+            "node": 41,
+            "mesh": 9,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.04414649988643603
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .L",
+            "node": 43,
+            "mesh": 11,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.041179648033532704
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff.001",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.05083401628007388
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 70,
+            "exported_pairs": 32,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                1332
+              ],
+              [
+                0,
+                830
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 70,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 70,
+            "exported_pairs": 42,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                956
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "L",
+        "frame": 12.0,
+        "time_s": 0.4583333333333333,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 4.646940700825675e-06,
+            "landmarks": {
+              "toe": {
+                "source_vertex": 32,
+                "export_vertex_row": 546,
+                "incident_primitives": [
+                  4
+                ],
+                "exported_XYZ_BU": [
+                  0.5638787197567019,
+                  -0.13639066299489272,
+                  0.505337491615629
+                ]
+              },
+              "crown": {
+                "source_vertex": 306,
+                "export_vertex_row": 820,
+                "incident_primitives": [
+                  1
+                ],
+                "exported_XYZ_BU": [
+                  0.5677260111974526,
+                  -0.038789271645428225,
+                  1.3787260693626846
+                ]
+              },
+              "x_min": {
+                "source_vertex": 280,
+                "export_vertex_row": 794,
+                "incident_primitives": [
+                  1
+                ],
+                "exported_XYZ_BU": [
+                  0.36187057116732957,
+                  -0.08615399361261933,
+                  1.195427049378784
+                ]
+              },
+              "x_max": {
+                "source_vertex": 38,
+                "export_vertex_row": 552,
+                "incident_primitives": [
+                  4
+                ],
+                "exported_XYZ_BU": [
+                  0.8430035000171641,
+                  0.02072286929691075,
+                  0.6203117803947408
+                ]
+              }
+            }
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 4.727567477981686e-06,
+            "landmarks": {
+              "toe": {
+                "source_vertex": 3,
+                "export_vertex_row": 173,
+                "incident_primitives": [
+                  3
+                ],
+                "exported_XYZ_BU": [
+                  0.5631320024089359,
+                  -0.14789013252484356,
+                  0.49665698075632847
+                ]
+              },
+              "crown": {
+                "source_vertex": 74,
+                "export_vertex_row": 244,
+                "incident_primitives": [
+                  3
+                ],
+                "exported_XYZ_BU": [
+                  0.5456802621957096,
+                  -0.13912763104617717,
+                  0.7192258825226572
+                ]
+              },
+              "x_min": {
+                "source_vertex": 25,
+                "export_vertex_row": 195,
+                "incident_primitives": [
+                  3
+                ],
+                "exported_XYZ_BU": [
+                  0.257030006689911,
+                  0.00029606577880991747,
+                  0.6050179002659322
+                ]
+              },
+              "x_max": {
+                "source_vertex": 11,
+                "export_vertex_row": 181,
+                "incident_primitives": [
+                  3
+                ],
+                "exported_XYZ_BU": [
+                  0.8430768758187227,
+                  -0.038333537599112844,
+                  0.5760585206788971
+                ]
+              }
+            }
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 5.191114317249294e-06,
+            "landmarks": {
+              "toe": {
+                "source_vertex": 1,
+                "export_vertex_row": 738,
+                "incident_primitives": [
+                  2
+                ],
+                "exported_XYZ_BU": [
+                  0.5620025803539084,
+                  -0.07885877169864036,
+                  0.39162519409378904
+                ]
+              },
+              "heel": {
+                "source_vertex": 261,
+                "export_vertex_row": 1222,
+                "incident_primitives": [
+                  2
+                ],
+                "exported_XYZ_BU": [
+                  0.41099687331050183,
+                  0.7987434493491226,
+                  1.0862259962008736
+                ]
+              },
+              "bind_underside": {
+                "source_vertex": 28,
+                "export_vertex_row": 787,
+                "incident_primitives": [
+                  2
+                ],
+                "exported_XYZ_BU": [
+                  0.39130992191212555,
+                  -0.02735988869017575,
+                  0.38000135067184804
+                ]
+              }
+            }
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .L",
+            "node": 41,
+            "mesh": 9,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 3.675727528797859e-06,
+            "landmarks": {
+              "front_edge": {
+                "source_vertex": 49,
+                "export_vertex_row": 49,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.42925005596639654,
+                  -0.07999411346941004,
+                  0.7800973362746428
+                ]
+              },
+              "rear_edge": {
+                "source_vertex": 293,
+                "export_vertex_row": 293,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.7521392918994341,
+                  0.1787534457543222,
+                  0.8695846821745828
+                ]
+              },
+              "instep_crown": {
+                "source_vertex": 75,
+                "export_vertex_row": 75,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.47589679808054564,
+                  0.06641797013472499,
+                  0.9381623330106448
+                ]
+              }
+            }
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .L",
+            "node": 43,
+            "mesh": 11,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 2.8977203044412925e-06,
+            "landmarks": {
+              "front_rim": {
+                "source_vertex": 9,
+                "export_vertex_row": 36,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.4177384282223244,
+                  -0.10147619921542111,
+                  0.8289824734223463
+                ]
+              },
+              "rear_rim": {
+                "source_vertex": 13,
+                "export_vertex_row": 52,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.568659153572285,
+                  -0.031230272305524276,
+                  0.988258310548298
+                ]
+              },
+              "crown": {
+                "source_vertex": 21,
+                "export_vertex_row": 84,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.5629962797168585,
+                  -0.05017499155498495,
+                  0.9935538646526798
+                ]
+              }
+            }
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff.001",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 3.024165352780164e-06,
+            "landmarks": {
+              "toe_ward": {
+                "source_vertex": 0,
+                "export_vertex_row": 1512,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.35007447036439926,
+                  -0.5350245364166899,
+                  1.3947018504955118
+                ]
+              },
+              "heel_ward": {
+                "source_vertex": 30,
+                "export_vertex_row": 1612,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.5793698946486712,
+                  0.11075979243312672,
+                  0.981408149042592
+                ]
+              },
+              "lower_hem": {
+                "source_vertex": 75,
+                "export_vertex_row": 1777,
+                "incident_primitives": [
+                  0
+                ],
+                "exported_XYZ_BU": [
+                  0.3254967588285446,
+                  -0.36385730988724124,
+                  0.9121865770816754
+                ]
+              }
+            }
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 62,
+            "exported_pairs": 62,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                1086
+              ],
+              [
+                0,
+                867
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 54,
+            "exported_pairs": 54,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                204
+              ],
+              [
+                0,
+                869
+              ]
+            ]
+          },
+          "buckle vs cuff": {
+            "native_pairs": 54,
+            "exported_pairs": 54,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                870
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      },
+      {
+        "side": "L",
+        "frame": 12.25,
+        "time_s": 0.46875,
+        "parts": {
+          "upper": {
+            "source_object": "Boot upper • panelled last .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              1,
+              4
+            ],
+            "triangles": 1024,
+            "native_to_export_max_delta_BU": 0.04927192634743828
+          },
+          "cap": {
+            "source_object": "Boot cap • forefoot reinforcement .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              3
+            ],
+            "triangles": 336,
+            "native_to_export_max_delta_BU": 0.04829381399587437
+          },
+          "sole": {
+            "source_object": "Sole • moulded arch notch .L",
+            "node": 36,
+            "mesh": 5,
+            "candidate_primitives": [
+              2
+            ],
+            "triangles": 680,
+            "native_to_export_max_delta_BU": 0.04996424790969471
+          },
+          "strap": {
+            "source_object": "Boot fit 01 • instep strap .L",
+            "node": 41,
+            "mesh": 9,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 584,
+            "native_to_export_max_delta_BU": 0.04510398166955768
+          },
+          "buckle": {
+            "source_object": "Boot fit 01 • square buckle .L",
+            "node": 43,
+            "mesh": 11,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 96,
+            "native_to_export_max_delta_BU": 0.04235161178771543
+          },
+          "cuff": {
+            "source_object": "Turned cream cuff.001",
+            "node": 38,
+            "mesh": 7,
+            "candidate_primitives": [
+              0
+            ],
+            "triangles": 156,
+            "native_to_export_max_delta_BU": 0.05111770531511439
+          }
+        },
+        "surface_BVH": {
+          "upper vs cuff": {
+            "native_pairs": 60,
+            "exported_pairs": 42,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                1,
+                1330
+              ],
+              [
+                0,
+                830
+              ]
+            ]
+          },
+          "cap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "sole vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "strap vs cuff": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          },
+          "buckle vs cuff": {
+            "native_pairs": 48,
+            "exported_pairs": 28,
+            "first_candidate_export_primitives_and_triangles": [
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                949
+              ]
+            ]
+          },
+          "strap vs buckle": {
+            "native_pairs": 0,
+            "exported_pairs": 0
+          }
+        }
+      }
+    ]
+  }
+}
