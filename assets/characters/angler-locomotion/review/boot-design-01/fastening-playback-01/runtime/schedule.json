@@ -1,0 +1,10 @@
+{
+  "durationMs": 5100,
+  "keys": [
+    {"ms": 500, "method": "down", "key": "d", "code": "KeyD"},
+    {"ms": 1500, "method": "down", "key": "Shift", "code": "ShiftLeft"},
+    {"ms": 3000, "method": "press", "key": "Space", "code": "Space"},
+    {"ms": 4100, "method": "up", "key": "d", "code": "KeyD"},
+    {"ms": 4100, "method": "up", "key": "Shift", "code": "ShiftLeft"}
+  ]
+}

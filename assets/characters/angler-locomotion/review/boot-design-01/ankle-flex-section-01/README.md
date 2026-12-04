@@ -1,0 +1,56 @@
+# Angler boots — Ankle Flex Section 01
+
+**Reject this construction as a candidate; keep the locked bare upper with the approved tapered caps.** The supported flex section genuinely removes the marked lower-wall/facing crossing and greatly reduces Run self-intersection. It does not preserve posed ankle support: it trades the smooth lower wall for a narrowed, corrugated strip, leaves crossings in other faces, exposes sock/cuff/denim samples, and worsens the marked Sprint crossing. Keep this evidence as a diagnostic, not an approved repair. Stop after the one authorized test.
+
+[Brief](../ankle-flex-section-01-brief.md) · [Prior weight-only diagnostic and control localization](../ankle-weights-01/README.md) · [Matched stress sheet](stress-run.png) · [Gameplay-scale still](gameplay-scale.png) · [Cameras](cameras.json) · [Measurements](measurements.json) · [Delta](delta.json) · [Checksums](SHA256SUMS)
+
+## Control and edit boundary
+
+- [Collar + Cap 02 source](../collar-cap-02/angler-boot-collar-cap-02.blend), SHA-256 `2bf0fcafaae0390251b6a4f1bc91ae0a3040828d8056264bb35b3c3ff0a609cb`. Bare Primary Shape 01 upper/sole and approved caps; rejected collars, later trim/band and prior weight delta excluded. The saved baseline comparison matched the prior crossing-length evidence within `2e-6 BU` wherever a crossing existed and agreed on no-cross samples.
+- Exact in-memory mirrored delta SHA-256 `052e250357b4e30c695dbd43afb87a5b01443c7c04f67b0ab9f089407704fb9a`. Each upper goes from 514 to 839 vertices and 512 to 1,329 polygons: 166 existing weight edits, 325 weighted edge midpoints, and 167 original parents replaced by 984 children. The profile changes early carry on the outer wall, the ankle blend, and a short facing/lining return; it is not just subdivision. Retained weights are exact; normalized sums were required within `1e-7`, with sealed, consistently wound bind mesh, unchanged original bind coordinates, UV layer names/swatch and parent material slots. Cap seat, rigid lip and buried sole underside are protected. Resulting mesh recipe hashes: R `832db8b102d63e60c371c171af6bc74c58f7fe60723362a87f6c6f729d4b62c7`, L `a3fa8ff24e358f8a8d158aca24ed986ea0fe0b8437a59555e48c351e9edc719b`.
+- Blender 4.5.16 LTS, 24 fps; bind and both boots at 65 Run frames (f1–17 inclusive, Δ0.25), 22 Walk frames (f1, 5, 9, 11.25, 12.75, 13, 13.25, 14.5, 16.75, 17, 17.25, 17.5, 17.75, 18, 18.25, 21, 25, 27.5, 28.75, 29, 29.25, 33), 23 Sprint frames (f1, 1.5, 2.25, 3, 3.5, 3.75, 4, 4.25, 4.5, 5, 5.25, 7, 7.5, 8.25, 9, 9.5, 9.75, 10, 10.25, 10.5, 11, 11.25, 13). Total 111 poses / 222 pose-side samples. Only Run is sampled at quarter frames across the full cycle.
+
+## Exact crossing witness versus remaining geometry
+
+At **Run f3 R / f11 L**, original polygons **74 and 363** have exact crossing lengths `0.06627756 / 0.06627716 BU`. Both parents are tracked through six child faces each: **no crossing between any children of 74 and 363** in the trial. Across the sample set, all eight prior exact-pair hits disappear (Run f2.75/3/3.25 R and f10.75/11/11.25 L, Sprint f2.25 R and f8.25 L); none appear elsewhere. At f3 R the *whole* lower-wall × facing patch also clears (`0.156072 BU` total line length, `0.044106 BU` maximum sampled negative-normal witness before). This is not a claim that either parent is isolated from all other faces or that the opening region is clean.
+
+The remaining `0.143433 BU` at f3 R is facing × lining (`0.0846305`), lining × lining (`0.0346153`) and lower wall × lower wall (`0.0241873 BU`). The facing × lining patch was absent in the baseline at this pose; its sampled normal-depth witnesses are facing parent **362** (`0.026989 BU`) and lining parent **477** (`0.019175 BU`), not a recorded exact face-pair between them. f11 L mirrors this; f3.25/f11.25 still see parent 362 and lining parent 478, with sampled depths about `.027091/.018805 BU`. At f4/f12 only a short lower-wall self-fold remains. This distinguishes real improvement from merely moving the exact 74/363 intersection and from clearing all defects.
+
+| Run marks (R / L; table uses R values, exact L values in JSON) | Crossing curve sum (BU) | Pose-local crossing diameter (BU) | 0.005 BU cells | Anchored section rows 1–8 (BU³) | Min. stretch vs bind |
+|---|---:|---:|---:|---:|---:|
+| f2.75 / f10.75 | .94655 → .12933 | .44762 → .20244 | 269 → 38 | .14037 → .12665 | 5.97% → 3.55% |
+| f3 / f11 | .95741 → .14343 | .45828 → .20641 | 270 → 43 | .14034 → .12636 | 9.21% → 5.52% |
+| f3.25 / f11.25 | .93879 → .13019 | .44956 → .20082 | 266 → 40 | .14023 → .12661 | 5.76% → 4.61% |
+| f3.5 / f11.5 | .89720 → .12199 | .43853 → .20838 | 258 → 36 | .14006 → .12753 | 12.00% → 4.07% |
+| f3.75 / f11.75 | .88387 → .01082 | .44330 → .16408 | 253 → 5 | .14014 → .12920 | 8.70% → 3.27% |
+| f4 / f12 | .82446 → .00383 | .39811 → .00383 | 227 → 1 | .14093 → .13150 | 12.44% → 6.45% |
+| f4.25 / f12.25 | .24355 → 0 | .19399 → 0 | 63 → 0 | .14239 → .13445 | 6.99% → 7.28% |
+
+### Full-cycle and nearby regression
+
+- **Run:** 26 → 16 of 130 samples cross; no previously clean sampled boot starts self-crossing, and none increases total crossing length. Maximum curve length falls `1.101480 BU` (f2.25 R) → `0.143433 BU` (f11 L; f3 R effectively tied). Maximum crossing diameter falls `.458277` (f3 R) → `.215528 BU` (f2.5 R). The longest remaining curves are at the original f3 R/f11 L stress marks; the newly implicated facing/lining patch and local compression still matter.
+- **Shape fails:** the anchored signed section volume is lower at every Run sample. At f3 R it is `.140339 → .126365 BU³` (**−9.96%** vs control; rest `.149871 BU³`); whole-upper signed volume `.147374 → .134681 BU³` (**−8.61%**). Row 3 area magnitude `.36747 → .32857 BU²` and row 4 `.24309 → .21494 BU²`. The 5th-percentile sample area ratio improves at f3 R (`.37816 → .46172`) and f4 R (`.25198 → .46019`), but minimum stretch worsens at both marks and at f3.5/f11.5; f3.5 moves the worst compressed sample from parent 139 to 137. Even with zero crossing at f5 R/f13 L, min. stretch falls `33.62% → 7.92%` (to parent 104), so counting intersections alone misses a displaced compression problem. In the close-ups, f3/f11 and f3.25/f11.25 show a pronounced pleated hollow toward the toe below the rim; f4/f12 still have a scalloped crease along the lower wall. Bind outline matches with slight surface shading change. The f4 gameplay-scale still does not show a compelling improvement; it is not a playback or a stress sweep.
+- **Walk:** all prior crossings clear (f21/f25 L; `.108007/.191121 BU → 0`, 2 → 0 of 44), but section loss reaches **5.05%** at f21 L, and f29.25 L minimum stretch falls `52.39% → 27.75%`.
+- **Sprint:** 15 → 12 of 46 cross, with no newly affected sample; maximum sampled curve falls `1.112827 → .289828 BU`. However f4 R and f10 L worsen `.272455 → .289828 BU` (about **+6.38%**), diameter `.207502 → .212475 BU`, cells 76 → 78; at f4 R the lower-wall × flex depth witness grows `.016976 → .021374 BU`. f4.25 R/f10.25 L also worsen `.237497 → .241341 BU`, while f3.75 R/f9.75 L are unchanged in crossing length. Section volume ranges from **−8.79%** vs control (f7.5 L) to **+5.81%** (f4 R); the f10.25 L front-view silhouette gains `.02734 BU²` net. Reduced aggregate crossing does not clear the stress poses.
+
+### Coverage fails; sampled protection passes
+
+- **Coverage:** newly visible sock at Run f3 R (3 outer + 1 front ray sample), f3.5 R/f11.5 L (4 sock + 1 cuff outer per boot, `.00078125 BU²` of projected sample area), and 7 new outer cuff samples each at f3.75 R/f11.75 L (`.00109375 BU²` per side). Sprint f3 R/f9 L show 26/27 new outer denim samples (`.0040625/.00421875 BU²`). Walk includes 1 new sock sample f5 R and 2 opposite-boot sock samples in f9 R's outer camera. Many prior visible samples are also covered again; a net improvement does not erase local exposure. No newly exposed bare-leg sample in the three test projections. View-ray lead (e.g. `.268697 BU` for the f3.75 R cuff) is **not** normal penetration depth.
+- **Bind/protected:** symmetric sampled bind surface max `2.515606e-7 BU` both sides vs `<2e-6 BU` limit; no bind crossings or changed silhouette grid samples. Saved verify compares rig/actions and protected state, bone matrices, posed protected visible meshes and retained upper vertices exactly, and ties bone/fixed visible mesh hashes to the prior evidence for all 111 poses. Cap and sole mesh positions stay point-identical, including sole trajectory/minZ at all samples, with bind minZ `.00399999088 BU` both sides and Walk f18 `−2.1606684e-7 R / −2.9802322e-8 L BU`. Garment clearance samples at the rigid rim are unchanged.
+- **Cap/junction:** same cap/upper and cap/sole pair counts and same cap/upper and upper/sole original-parent contact sets at all 222 pose-side samples. The cap's bottom shell-to-sole signed witnesses are identical (script tolerance `1e-7 BU`); backing remains buried, with its least-negative witness `−.00582545 BU`. Exposed shell stays positive throughout; tightest `.000272012 BU` at Run f4 R, unchanged; maximum loss in a pose's minimum was `.000004050 BU` at Run f4.75 L. No detected cap breakthrough or unseating. These are sampled cap/sole/upper checks, not continuous surface-clearance bounds or guarantees of all garment-contact pairs.
+
+### Measurement limits and evidence recovery
+
+Crossings use non-neighbor noncoplanar triangle intersection segments aggregated by original face parent and patch. Curve length and extent are not penetration depth. Normal depth is crossing-conditioned, within `.045 BU`, and not evaluated for same-patch folds. Section volume is a signed shape witness, not physical enclosed volume when self-crossing. Rest-relative area and principal stretch use a fixed material grid over 123 edited-wall parents per boot; they do not test face flips. Clothing uses depth-tested projection grids of pitch `.0125 BU`, not exhaustive visibility. No continuous swept test, playback, styled/runtime materials review, new GLB, export/hash lock, runtime subframe parity or demo check was assigned or performed. Native comparisons cannot clear any of those checks.
+
+The existing verify log ends `Blender quit` with both immutable JSON outputs present; this recovery re-read the stored measurements and checked source/recipe hashes, **did not invoke `verify` again**, and generated only review evidence. From repo root:
+
+```sh
+B=assets/characters/angler-locomotion/review/boot-design-01/ankle-flex-section-01
+P=$(mktemp -d /tmp/opencode/ankle-flex-recovery.XXXXXX)
+blender -b -t 6 --python-exit-code 1 --python "$B/diagnostic.py" -- render "$P"
+python3 "$B/diagnostic.py" sheets "$P"
+(cd "$B" && sha256sum -c SHA256SUMS)
+```
+
+Recovery used `/tmp/opencode/ankle-flex-recovery.iuXQbx`. Both entry points exited 0; 20 scratch PNGs; Pillow verified both sheets (992×3767 and 1032×529). Matched close-ups are Bind R and Run f3/3.25/3.5/4 R, f11/11.25/11.5/12 L; f3.25/f11.25 are the worst other nearby quarter frames by remaining curve length. Clay gameplay context is Run f4, fixed 41°. No Blender WARNING/ERROR lines in the render log. Optional ImageMagick `identify` was unavailable (127); Pillow supplied the image check instead. No source or export writes.

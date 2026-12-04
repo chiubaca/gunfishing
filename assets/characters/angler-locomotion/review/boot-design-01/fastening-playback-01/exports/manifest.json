@@ -1,0 +1,343 @@
+{
+  "inputs": {
+    "bare": {
+      "path": "assets/characters/angler-locomotion/review/boot-design-01/five-pad-tread-01/angler-boot-five-pad-tread-01.blend",
+      "sha256": "d1da64b8f0bb0f93417d45975c98352fa366e431ddc2e6ce15bc631ccb543687"
+    },
+    "fitted": {
+      "path": "assets/characters/angler-locomotion/review/boot-design-01/fastening-fit-01/angler-boot-fastening-fit-01.blend",
+      "sha256": "fb0d9f9ba4b51d6e3d4b106b3191f91a23aa4d818bbcc8b173a6e2ffe807f649"
+    },
+    "shipped": {
+      "path": "assets/characters/angler-locomotion/export/boot-flex-02/angler-boot-flex-02.glb",
+      "sha256": "94d57a73c5e597dee32ab22df976cfecfbc8fc2e743a51e2f412dae5e13a2447"
+    }
+  },
+  "outputs": {
+    "bare": {
+      "path": "assets/characters/angler-locomotion/review/boot-design-01/fastening-playback-01/exports/bare.glb",
+      "sha256": "b3d2c1a9b58366862d07f600ae13b1612ac330a14656546c616d21ebdedd0dfd"
+    },
+    "fitted": {
+      "path": "assets/characters/angler-locomotion/review/boot-design-01/fastening-playback-01/exports/fitted.glb",
+      "sha256": "9f423eabc348bcf8ee67c657c87edfb5920296bc03fda901e8409f88de79926c"
+    }
+  },
+  "blender": "4.5.16 LTS",
+  "recipe_sha256": "cf81b7b1b75e4e1c560d1998ba9308e57d0789ff7642a59e2b22ad98414d0fbd",
+  "runtime_pose_reader": {
+    "path": "assets/characters/angler-locomotion/review/rough-02/boot-diagnosis/replay-pose.mjs",
+    "sha256": "d190b7e07811d111c04b017242bed990113885c3fdcd5ffc09a4c7759ddb105d"
+  },
+  "clips": {
+    "Run": {
+      "seconds_float32_max": 0.6666666865348816,
+      "channels": 93
+    },
+    "Sprint": {
+      "seconds_float32_max": 0.5,
+      "channels": 93
+    },
+    "Walk": {
+      "seconds_float32_max": 1.3333333730697632,
+      "channels": 93
+    },
+    "Idle": {
+      "seconds_float32_max": 3.0,
+      "channels": 93
+    }
+  },
+  "joint_order": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "digit1.R",
+    "digit2.R",
+    "digit3.R",
+    "digit4.R",
+    "thumb.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "digit1.L",
+    "digit2.L",
+    "digit3.L",
+    "digit4.L",
+    "thumb.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "belt_cloth"
+  ],
+  "triangles_by_mesh_node_and_material": {
+    "Arms and gloves": {
+      "Character • illustrated colour": 2360
+    },
+    "Cap": {
+      "Character • illustrated colour": 1810
+    },
+    "Expression • relaxed smile": {
+      "Character • illustrated colour": 46
+    },
+    "Head & expression": {
+      "Character • illustrated colour": 2824
+    },
+    "Hooded vest and linen": {
+      "Character • illustrated colour": 2440
+    },
+    "Legs and trail boots": {
+      "Character • illustrated colour": 624,
+      "Playback • upper": 2048,
+      "Playback • sole and pads": 1360,
+      "Playback • tapered cap": 672
+    },
+    "Sculpted locks": {
+      "Character • illustrated colour": 2420
+    },
+    "Shorts and utility belt": {
+      "Character • illustrated colour": 2611
+    },
+    "Boot fit 01 • instep strap .R": {
+      "Playback • leather witness": 584
+    },
+    "Boot fit 01 • instep strap .L": {
+      "Playback • leather witness": 584
+    },
+    "Boot fit 01 • square buckle .R": {
+      "Playback • hoop witness": 96
+    },
+    "Boot fit 01 • square buckle .L": {
+      "Playback • hoop witness": 96
+    }
+  },
+  "mesh_node_names": {
+    "bare": [
+      "Arms and gloves",
+      "Cap",
+      "Expression • relaxed smile",
+      "Head & expression",
+      "Hooded vest and linen",
+      "Legs and trail boots",
+      "Sculpted locks",
+      "Shorts and utility belt"
+    ],
+    "fitted": [
+      "Arms and gloves",
+      "Cap",
+      "Expression • relaxed smile",
+      "Head & expression",
+      "Hooded vest and linen",
+      "Legs and trail boots",
+      "Sculpted locks",
+      "Shorts and utility belt",
+      "Boot fit 01 • instep strap .R",
+      "Boot fit 01 • instep strap .L",
+      "Boot fit 01 • square buckle .R",
+      "Boot fit 01 • square buckle .L"
+    ]
+  },
+  "full_node_names_in_order": [
+    "head",
+    "neck",
+    "digit1.R",
+    "digit2.R",
+    "digit3.R",
+    "digit4.R",
+    "thumb.R",
+    "hand.R",
+    "forearm.R",
+    "upper_arm.R",
+    "clavicle.R",
+    "digit1.L",
+    "digit2.L",
+    "digit3.L",
+    "digit4.L",
+    "thumb.L",
+    "hand.L",
+    "forearm.L",
+    "upper_arm.L",
+    "clavicle.L",
+    "chest",
+    "spine",
+    "foot.R",
+    "shin.R",
+    "thigh.R",
+    "foot.L",
+    "shin.L",
+    "thigh.L",
+    "belt_cloth",
+    "hips",
+    "root",
+    "Arms and gloves",
+    "Cap",
+    "Expression • relaxed smile",
+    "Head & expression",
+    "Hooded vest and linen",
+    "Legs and trail boots",
+    "Sculpted locks",
+    "Shorts and utility belt",
+    "Angler | skeleton",
+    "Boot fit 01 • instep strap .R",
+    "Boot fit 01 • instep strap .L",
+    "Boot fit 01 • square buckle .R",
+    "Boot fit 01 • square buckle .L"
+  ],
+  "hidden_source_omitted": [
+    "Boot Cuff .R",
+    "Boot collar • structured padding .R",
+    "Boot blockout • faceted toe cap .R",
+    "Boot blockout • instep strap .R",
+    "Boot blockout • square buckle .R",
+    "Boot blockout • heel loop .R",
+    "Boot Cuff .L",
+    "Boot collar • structured padding .L",
+    "Boot blockout • faceted toe cap .L",
+    "Boot blockout • instep strap .L",
+    "Boot blockout • square buckle .L",
+    "Boot blockout • heel loop .L"
+  ],
+  "neutral_srgb": {
+    "Playback • upper": "#757575",
+    "Playback • tapered cap": "#858585",
+    "Playback • sole and pads": "#474747",
+    "Playback • leather witness": "#4f4f4f",
+    "Playback • hoop witness": "#c5c5c5"
+  },
+  "protected_source_visible_mesh_sha256": {
+    "Arm • bending loops": "c61984881af694026ae2aaf64d555e0793eb502bbae080c70c0fd18ee53334a0",
+    "Arm • bending loops.001": "adb0876d0d6fc55ef134804ea75c7be0a9281a28c1891eb22359b3c3eeec3378",
+    "Belt • hanging linen towel": "7cc295ddf27639c5d86a7160df4c123d2a40fa32cf9f9ca73a8a983538c6d083",
+    "Belt • leather keeper": "189529c21d7f97d93855892538a7da314cb6e1cdf4e4ac5c274da5387e741a4d",
+    "Belt • leather keeper.001": "2beb0a91fca664496e2b1f973029b9165fd55f46d458686da0e2a36ec02d6637",
+    "Belt • rear keeper": "f9816d8974f8f422c7f0e575b019ab17821052c70acd1c4ac0f90fca91a8634c",
+    "Belt • rear keeper.001": "74f765557a31e8107374754b105cef984a37c7c10c31d68b40e255d914b75f94",
+    "Boot cap • forefoot reinforcement .L": "72f99534f05b49d1e4655a9e5e98920ecec0173d47f60df421b36f3317d79d06",
+    "Boot cap • forefoot reinforcement .R": "a648c9ffab48d8d6403982dd5d3278986fbf5dfc2c81e52980ad1f77205832e9",
+    "Boot upper • panelled last .L": "a90d0affc64ef63c56de5e7c91d26d5379063cd26dcb697e4c7fb2fd716c636e",
+    "Boot upper • panelled last .R": "fadd444c0f649810b91bad46864898448859b65785fe7877074332238020bf5a",
+    "Buckle • brass rim": "c899a072f6a0ae3424888bf8d81cb480d9a4fee8335f0c92dc59eff7c58645a6",
+    "Buckle • pin": "acbdd4eaf81583ddd96da101ec6929d5c3ee269ba2e1e52cf78dc42233717982",
+    "Cap • antique brass slide": "cab9cc93828350d57d10a404d971d62d7ee02afb552a49b4d548d5144a3657ae",
+    "Crown • covered button": "b480fed238b99461fde6c6d4a0e6c9acfee50d8b4f1c4f5a1ceffbb9201bb148",
+    "Crown • tilted six panels": "c6654fbdb3f2cd32e773728f2105f8309631b010616da9ef58eb16e3890d3ebb",
+    "Denim • joined seat and inseam": "8926dac507b3555d4fcb79bac581e387cd8ebd26c0f20044727a23fc57034444",
+    "Digit 0 • glove sleeve": "e32a3b0c3d79d1dbb41770c219bcaccceaf0b1041f16093cbdfc7eda6d6682b2",
+    "Digit 0 • glove sleeve.001": "b5ae54758e927006fa2afee888440fe9af65cff411373b24525824b7a1b02f52",
+    "Digit 0 • tip": "5b2a89be7288afbc3d56532a078d85e86191a6807aa82061c1bb6a5b64d5a2d9",
+    "Digit 0 • tip.001": "141721f2866bfa0ac7e58ef98b4afe8ee10b49d32cf9de2630c42fc3ab78bff1",
+    "Digit 1 • glove sleeve": "575655101e7c1ce635146c0f5087ad48756e0ac70d42ea9a783deffd8b20d0e0",
+    "Digit 1 • glove sleeve.001": "e9e1106ad670ac36effb5b7f305ac53479366ece937e4899cf394a310d0ac482",
+    "Digit 1 • tip": "5d0ce791c779a8c87895a8e45ee4334b597012e7ec6d23cf093741c906bedf07",
+    "Digit 1 • tip.001": "0c969e96e0878b66e57f342d87c37e6213b7ce266241e019f622e94839b811cb",
+    "Digit 2 • glove sleeve": "79bb3d7ca01ca873860097d04eb4cd1027bcb376fdb427797505e0cfa19dc147",
+    "Digit 2 • glove sleeve.001": "862cca7a6e0718eab9156dd7785854e5c1e359fe2f0633c452ec4eef71fff8a8",
+    "Digit 2 • tip": "1bec51e7612651a81eb422ac865a52e342eac358e16d58a59f2d41ea55421dbb",
+    "Digit 2 • tip.001": "84659f0117c2a66b5bbde6492f4f6e53cd51de3c23540d549cfee816aade56fb",
+    "Digit 3 • glove sleeve": "fefdfb6be3575fb0273d89da8d402c95fe2a404f54890b1ef597e152a794995c",
+    "Digit 3 • glove sleeve.001": "acb87c65720aefd3a028e20df8ec06d92ffe199d95da4debee5ba35118f80c16",
+    "Digit 3 • tip": "35addbba57bd643fd0ca4ee9d061bcf9dd0f8907e9f8b5edc1c0bffd9f626da9",
+    "Digit 3 • tip.001": "47bc6962298a2adf053f2e0dee4944f258ecf6f76fa21500fce9c1b3b6fef48d",
+    "Ear shell -1": "7cf350eb7995c5081f7eebaa71590c25eb444ef1bc8f47edbcbb4ee427a5dea7",
+    "Ear shell 1": "f04dadbd2bf855a820280220137662900a9d7f78587eec41807ff85fcdc135b8",
+    "Ear • inner fold": "69bd1aff33b3ce181988ad0bd34469211aff60abebb95b63884be6ec670483af",
+    "Ear • inner fold.001": "aaa638892ab8e314a390bc29b11285c4d1efa5f73d030b9da0ea26a0b55747fe",
+    "Expression • relaxed smile": "cd153c2fb4f7276f1376a92625aeb3cc605ee50f3bfde7bd682c2ec0366962ff",
+    "Eye • forward cornea L": "f33f2d51612a650a53872e8bf5f3573a8913ea99cbb3a779d747c87616db4638",
+    "Eye • forward cornea R": "c72761490dd17b20708f5eb03abec7cdde85fd8bcf166fabae528ba13627d759",
+    "Face • cheek and jaw loops": "8743d57109c36b125bcd2ae177165e1ba42802f3614c41e3b29fe5691ec20dfb",
+    "Fingerless palm": "7490f730116696b051884c2adc515496b6557be2910d915e29ee158cc5655bff",
+    "Fingerless palm.001": "c80d6e55f081b495251327c449d6d4cabd5781302576a442fe40ba90cfb3e08b",
+    "Forelock emerging through opening": "f203d4fe0bc493af7972022a41bd33241f4c4675ed45ab06b8a4340b3fcbeead",
+    "Fringe • central swept lock": "9f350537415da11918faeca5b1e71e9510c2aac23bb7961a2818e93527cc70f3",
+    "Fringe • narrow return": "91bac336832ce925177ecdd580309225ac5b7037c222cad796c0759109450eeb",
+    "Fringe • swept cowlick": "d1e4a021f4e5cc1625223a12bef7552bee35dcfb0788feb4bdb2081e1a9e8239",
+    "Glove • squared gauntlet": "0f95025b16a62721069121d2bea7fa90d18b5201f6fdfa13f4a62f7ce4ab0dad",
+    "Glove • squared gauntlet.001": "d53dde811f6d013141b0ca32c58e881888dd8e11c6f41f7e638b88ba5dcbc181",
+    "Hair • occipital mass": "f9439fe7826e932dfef6c87a0eeb8b72f52c22bbefb8cf3659bc1777012f8c18",
+    "Hood • draped back": "483379eb5503f94095697ae5bce117cf1c284c3c47bcbe21c78b853db3098a2d",
+    "Hood • overlapping back cowl": "04883ab213ddf5d66f13ddf03624b5eb0aa58deb1e97736afd0592bd3a25b9c2",
+    "Hood • rolled throat -1": "c8cd414892437abbfcb4e689cd19b4209ae02f67ea26911eb7b8a91495560d8c",
+    "Hood • rolled throat 1": "0721598fdd08102e5df26dc80946a59f61e43eda0f8eb4b53fa46ba1f5028b05",
+    "Leg • knee flex rings": "73a414e1071b84ae28bbb56bf6e7c17eb562c98f0aeb7f9ec4ea325444982521",
+    "Leg • knee flex rings.001": "a0876db0b1f0ede50556f569d04ea59e743d6598c44b368eb2809afabec973e4",
+    "Nape point": "4f0f2133e04d657d81c332f301f8c254a8e8984d03c89f85d772b68def5896e3",
+    "Nape point.001": "8495cc1d21bd5abd9fc0106a9598d547c9862e719008e9064d6837316526ba86",
+    "Nape point.002": "00366ed7abfb6d17bd8a920bfd61ce1b4b50afb7aa9bfc8a3550d74e6081336e",
+    "Nape point.003": "364ba520aac87106cbc27c05e189c96d375276e6bffa5d9b1ed0338809e0eef7",
+    "Nape point.004": "ca30648342140fd39e33dd82e645d5f5bf74f6b27c933930c1c05ba64f9df4f7",
+    "Nape point.005": "8ee1c0b8816261dbdd730f8a4b35c12488a04b1428dee25771130edf4b56c25d",
+    "Nape • centre point": "1101339e97bfe2ccf859a65390dd0a3de41d605ea10e187bb8f464d9d5936979",
+    "Nape • overlapping vane": "42c3d514e46777a82587b52f46b94991be6bf6ba2cd9af84f520ca37068b118b",
+    "Nape • overlapping vane.001": "cd7e5a74bcd3e92cec020bc1376612344151605d358eafcdab52cdbe52c10299",
+    "Nape • overlapping vane.002": "0dd6f9388a5ba5fb69bb8b0a37ea199c6577c2a25f4663b1965f8ce1da33ff95",
+    "Nape • overlapping vane.003": "f640c5a3ab53ce163a68eb82d8bc2f2defaf74affa9cb25631248e41ae40c2e2",
+    "Nape • overlapping vane.004": "fc39b6a170c7e03cb7b64f8c838426612f68284e6ef64eb0c9a023dab7c7e41a",
+    "Nape • overlapping vane.005": "fb58eef6f8f26ee19501ff5c2a4cc411887a489d7d585099fd71022070c74717",
+    "Neck": "d98b13f6e609f1120656fd2a357422bdb88018ccbe8002fcaaa86eadc311f92e",
+    "Pouch • suspension loop": "445e5429fe5b5ffcf472a55d195d7ad0a6f04834ba4069758102ff8252c08ecd",
+    "Pouch • suspension loop.001": "4ce624ca1effded0bc68034833815fc0fc5cb7f003dc11a8b4d28ad99acb42f4",
+    "Rear visor • cambered bill": "08c865c9c4e58f8c21daa52753733150eec8b75570d2f71346394a8cb7d8192c",
+    "Shirt • collar binding": "afc39ed7453153ee3f4b50a9e6bf665f640cec97aab93c3ec635449c3efddc05",
+    "Shirt • collar binding.001": "8568c3d929f580351cfc2746762b478d43e56388605ab9e126c91b558fac1747",
+    "Shirt • zip pull": "031c155f6bf94d7e88d46afa9c70addf003454eccbeae1897204e97627b80657",
+    "Sleeve • folded cotton": "52f08209dea2922205cfcdfebc44f01f5650ba0fc722e7279f6edc51fcef2ba1",
+    "Sleeve • folded cotton.001": "6c2713b65e26297aac56bf489b64de07c731e08bcd190398ad12a000d9c23adc",
+    "Snapback • curved adjustment strap": "f6d4c1ddc66ed164bac420f237dea44f9c316802ee49f3fa028ce7dccee10418",
+    "Sock • short cream rib": "398154f3b31d1db95f0528cc56891b273182eed7f8eb842f21408bb63e6c0106",
+    "Sock • short cream rib.001": "c6c401ff229de6167450fbf77ec4979a4c551bbd1b3f9eef00e5a6d540873fda",
+    "Sole • moulded arch notch .L": "af821cb63269a554d37aca732c090ab096a03a14932ce7d1ef556222d104fb28",
+    "Sole • moulded arch notch .R": "215c913bc982b386fd025a063238e2bc6130acfb62744f5aa23dd0c62ed63b21",
+    "Tackle case • bevelled leather": "6716adbb0dcb46d06ba3d0edf8d65105c530ba10b509c5b1062dc16d50b1a3f7",
+    "Tackle case • brass catch": "0812d5918ce93676021a6966898dd5005b32cabb6b84d6d11b23770d0d6c10e1",
+    "Tackle case • lagoon fish": "b6864755aac1f550f322da22c92636e58503d181d5588606be0ba64912326653",
+    "Tackle case • overlapping flap": "529089c6325d6c84d5e14f7fc7df2652f7156c7f6d82b6fa61e7c978dc2c72df",
+    "Tackle case • patch eye": "9c81630b91a77841b75b747efe34e824e562fe8e9187256f7c0b9d297b7a151d",
+    "Temple • layered sweep III": "270716b2d831c8bf65ac009a240c2c34582989957e92b4d0abaf459b2fa7e29c",
+    "Temple • layered sweep III.001": "430300c9704748dc62ea1f9de8d4fbaa44f391b831a864ca40ee0ee71b43a050",
+    "Temple • outward swept leaf": "5d247b1d9c5390dd16bdd20563c1d319ebffbe0b32f7a710f13c50f45f0e9465",
+    "Temple • outward swept leaf.001": "5400a36149c5f241be53373de798f53e80392a2cbb5d6d0d4f9cffd71c1f45fd",
+    "Temple • tapered cheek lock": "46684ddcee84d65ff95980ff1a2a719d7a948c7775f52f88873baa175777893a",
+    "Temple • tapered cheek lock.001": "47e05040018b43c3eb289be2251550559f77c06070f8b52f17e90ead0e23b290",
+    "Thumb • exposed tip": "95629d49bd6478d93a27c55594e56f3c687ab383c48a24e6b44876569128a5a5",
+    "Thumb • exposed tip.001": "7923ff6136aae1c4a6045860766c47fad6f1b4706cf97cfe35a4d830d0374b6b",
+    "Turned cream cuff": "8f88abe98dd89a9573ae95aaf4bcb88e105f853470d6bea09599f605a0e31857",
+    "Turned cream cuff.001": "8219e375abe4384d55469d96c6995f4721cd40efdc88dca47eb7657e608ea4ee",
+    "Undershirt • fitted linen": "0595beae24cb206dbeab1fa66c95b01649a5fc4c967049a1c6a45494561860b4",
+    "Utility belt": "f96373544edc1cfd1466e153baf24e0634ea92e4aac49846a9f928288cd1f591",
+    "Utility sheath • buckle": "d1fa0eec7a49b10c3cbb5a66df572cd19687d87da82f9526b03664db910d7f05",
+    "Utility sheath • flap undercut": "51ce3c0d177457534d7b82a816e0b9b56568efc5dd19c87ad3f64cf32d0cbc79",
+    "Utility sheath • folded belt hanger": "8099c6802f34b29bad5a13492d9dee8e7771710c71d93e24d9280848e0eba228",
+    "Utility sheath • folded gusset": "60a1cfb7b8e784f562b960e44c7c77f19b0132eddccac4271d757868a2c46677",
+    "Utility sheath • hanger keeper": "9a2a903f65b723ea3683f6da1dc121bdb32be6d2d0af07f5290d91f55d85a4d4",
+    "Utility sheath • latch tongue": "36354cef10b153578cc4fd922c3c0c5bf52c87eed5a694d6888b049d2952d817",
+    "Utility sheath • lid": "eb3bd9762c438bf2eab4232c83e523f174f275cd767bd66a3e2664c03f3b0844",
+    "Utility sheath • lower fold": "2af2deaa803b6a480df51fa18faf29c415b76c41a0b56528dcae5469daa21731",
+    "Utility sheath • pouch": "6ea9cb4832f7066dff5f073179a6a76d76e75deecdb087e257c32d2f768ef7aa",
+    "Utility sheath • turned lower seam": "814e7b4a95b71a62250903534134fcb915693d3f6b318d81623b2df8aa435658",
+    "Vest • bound inside edge": "bdda095ab5201c14ae43dc5409f25b97c77adf2253b51215ccd7d2ba10c6a927",
+    "Vest • bound inside edge.001": "32292ff1613d4534a9ef63cc58544e58a394dab5c206a987c0a56e4c78f43c0d",
+    "Vest • brass fry": "db0dc127696c9f65299d7e57889ba4dab740126067f105e3129cdfc8301a0b10",
+    "Vest • brass fry • eye": "a2e496b65277939355895b43014d0495acfd6c8d53b054b5011025babf95bd6e",
+    "Vest • left leaf": "601ff2c188dd2b818addd5c6d27dba64f1ea5acddc03ddc901d12d0c5f790f9c",
+    "Vest • right leaf": "39f6bcc931213efe1dd11be58fa1f075b3fb1c0bf94878650b738404e5d533a5",
+    "Vest • slanted welt": "84714990cd58dba80722cc1c3beb68c075d357d0967041b2d6b1e640aa8ae846",
+    "Vest • slanted welt.001": "dee67acece4697a120857e26f58960fdbf5c6a5a5703495074ae41d1003ef13e",
+    "Welt • topstitch": "54ea9e1995565d85c120b4641b12cbaeae01c3e39df60658ac2b340a69a886c4",
+    "Welt • topstitch.001": "cd14cc85c7a5988f87083aeab84b3300ca242dccfbedeea8a87d3dd4d86f96b6"
+  },
+  "protected_binary_payload_bytes_identical": 3803212,
+  "protected_rest_skin_and_clips_match_shipped": true,
+  "protected_geometry_and_material_payload_exact_across_pair": true,
+  "marked_Three_skin_matrices_exact_across_pair_and_shipped": true
+}

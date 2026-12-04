@@ -1,0 +1,38 @@
+{
+  "browser": "Chrome/158.0.8127.36",
+  "media": {
+    "bare": {
+      "file": "bare.webm",
+      "sha256": "4f79ee32cfc4c9014f157968035961fd055d3e2fa8e604ed170173d9b878fe4f",
+      "wallMs": 5102,
+      "duration": 5.099999,
+      "position": 5.099999,
+      "rate": 1,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "ended": true,
+      "presentedFrames": 149,
+      "droppedFrames": 0,
+      "errors": []
+    },
+    "fitted": {
+      "file": "fitted.webm",
+      "sha256": "c889a0e122f67f4bce2b7958807b592fe751325708b20a1b336f265dfc2e614b",
+      "wallMs": 5104.5999999940395,
+      "duration": 5.099999,
+      "position": 5.099999,
+      "rate": 1,
+      "dimensions": [
+        1440,
+        900
+      ],
+      "ended": true,
+      "presentedFrames": 149,
+      "droppedFrames": 0,
+      "errors": []
+    }
+  },
+  "result": "pass"
+}
