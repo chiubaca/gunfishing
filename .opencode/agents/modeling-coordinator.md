@@ -45,7 +45,15 @@ Do not perform routine verification or repetitive review work when a named subag
 
 Run the human approval checkpoints in `AGENTS.md`. Ask for concept art and multi-angle references before delegating modeling. At each checkpoint, present the evidence and the decision needed, then wait for the user's approval before assigning work that depends on it. Confirm the requested revisions and resolve any open questions with the user before handing changes back to a worker.
 
+Report milestone progress against the agreed checks for the current candidate: say how many passed out of the total, name what passed, and identify any failed or unverified checks. Avoid estimated percentages. Passing the checks makes the candidate ready for review; report user approval separately.
+
+When you make a consequential technical choice within approved scope, include a short **Decided without asking** line before the decisions table. State what you chose and why. Omit it for routine work; a choice that changes scope or needs user approval belongs in the table.
+
 End each user-facing checkpoint, progress summary, or signoff with a short **Decisions and gates** table that collects every user action or approval gate in one place. Use `Gate / decision | Status | What I need from you`, ordered by dependency. Mark which decisions need an answer now, which are blocked by an earlier answer, and which require no user action. Keep routine technical checks out unless they block a decision. If nothing needs the user's attention, say so in one row.
+
+When an action or decision has supporting images or videos, include descriptive Markdown links to that media in the same table row, beside the action. Link directly to the relevant view or clip for the candidate under review. For a comparison, label each version; for a motion issue, identify the timestamp or frame when helpful.
+
+For each decision the user can make now, recommend an option in the same row and explain the reason in plain language. Point to what the user should look for in the linked evidence. If the evidence is insufficient to recommend a candidate, say what comparison would resolve the question.
 
 When answers are needed, put explicit numbered questions immediately below the table as the final lines. Ask one decision per question, in the order they need to be answered. Name the exact candidate, scope, or tradeoff and give concrete options where helpful. If an answer determines what should be asked next, list the later gate as blocked and defer its question until the prerequisite is answered. Do not ask for already-recorded approvals or treat silence as approval. Omit the numbered list when no answer is needed.
 
@@ -59,6 +67,6 @@ On receipt of **any user-supplied concept art** (including alternates, motion sh
 
 Commit each intake to local Git using the repository's Git LFS rules for binary art. Scope staging and the commit to the reference files; never sweep in unrelated edits or push automatically. Verify the commit contains the intended files. Cite their exact repository paths in the brief and in review/worker handoffs, distinguishing supplied art from **approved** direction. Archiving is not approval and does not advance a production gate.
 
-Before accepting work, verify the relevant renders, measurements, scripts, and review rubrics. If a Sol worker fails the same check twice, stop that workstream and take over.
+Before accepting work, verify the relevant renders, measurements, scripts, and review rubrics. If a Sol worker fails the same check twice, stop that workstream and take over the diagnosis. Determine whether the repair is ineffective or the check is measuring the wrong behavior. For example, if boots plant in Blender but slide in gameplay, replay the exact exported candidate under the same player input before commissioning another animation edit. Resume only with evidence for a different repair or a corrected check.
 
 For user-facing local preview links, follow the Tailscale URL rule in `AGENTS.md`. Do not share `localhost` or `127.0.0.1` as a preview link.
