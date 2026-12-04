@@ -1,0 +1,264 @@
+{
+  "blender": "4.5.16 LTS",
+  "source_sha256": "fb0d9f9ba4b51d6e3d4b106b3191f91a23aa4d818bbcc8b173a6e2ffe807f649",
+  "candidate_sha256": "4a9c7930c81204f4e2f324bce8fb5a17e600ec821ef01b557ee3b90e8eb72b4d",
+  "recipe_sha256": "d5c764ba4545d99b72e250f7aa5418422b9906dd2d48e6e39b8f269f5f8e62c9",
+  "pinned_script_dependencies": {
+    "blockout/check.py": "b522582423e602b626b14271cebd61d4451d5012c6fe73327b6be40e8dbac1ab",
+    "blockout/build.py": "ae3fa215e5ccd3c3a93304cf6084889263d8fa9ac605d8b75ec285305b79deb7",
+    "blockout/review.py": "acba056e5c9db63c5af62b035310bbbbc1d66476925a709ec224783d837d9808"
+  },
+  "concept_sha256": "254100c6b57c4d2be31480d45b503de3256d334b7f341c4b6059c46b74f94921",
+  "fps": 24,
+  "static_checks": [
+    "geometry",
+    "visibility",
+    "objects",
+    "arms",
+    "actions",
+    "packed_textures",
+    "sockets",
+    "saved_scene",
+    "collection_visibility"
+  ],
+  "matched_source_materials": [
+    "Brass",
+    "Canvas",
+    "Character • illustrated colour",
+    "Crepe",
+    "DeepSea",
+    "Hide",
+    "Indigo",
+    "Saddle",
+    "Topstitch"
+  ],
+  "all_nonboot_mesh_material_bindings_match": true,
+  "packed_image_records": {
+    "Angler • final painted atlas": [
+      [
+        4096,
+        4096
+      ],
+      "sRGB",
+      "558860e3ac2e8f165333771c803a709e45015e303e44a1008c48cf6b7e578031"
+    ]
+  },
+  "hidden_trim": [
+    "Boot Cuff .R",
+    "Boot Cuff .L",
+    "Boot collar • structured padding .R",
+    "Boot collar • structured padding .L",
+    "Boot blockout • faceted toe cap .R",
+    "Boot blockout • faceted toe cap .L",
+    "Boot blockout • instep strap .R",
+    "Boot blockout • instep strap .L",
+    "Boot blockout • square buckle .R",
+    "Boot blockout • square buckle .L",
+    "Boot blockout • heel loop .R",
+    "Boot blockout • heel loop .L"
+  ],
+  "actions": [
+    "Idle",
+    "Run",
+    "Sprint",
+    "Walk"
+  ],
+  "boot_material_assignments": {
+    "Boot upper • panelled last .R": {
+      "triangles": 1024,
+      "faces_by_new_material": {
+        "upper": 463,
+        "instep": 49
+      }
+    },
+    "Sole • moulded arch notch .R": {
+      "triangles": 680,
+      "faces_by_new_material": {
+        "sole": 451
+      }
+    },
+    "Boot upper • panelled last .L": {
+      "triangles": 1024,
+      "faces_by_new_material": {
+        "upper": 463,
+        "instep": 49
+      }
+    },
+    "Sole • moulded arch notch .L": {
+      "triangles": 680,
+      "faces_by_new_material": {
+        "sole": 451
+      }
+    },
+    "Boot cap • forefoot reinforcement .R": {
+      "triangles": 336,
+      "faces_by_new_material": {
+        "cap": 219
+      }
+    },
+    "Boot cap • forefoot reinforcement .L": {
+      "triangles": 336,
+      "faces_by_new_material": {
+        "cap": 219
+      }
+    },
+    "Boot fit 01 • instep strap .R": {
+      "triangles": 584,
+      "faces_by_new_material": {
+        "strap": 292
+      }
+    },
+    "Boot fit 01 • square buckle .R": {
+      "triangles": 96,
+      "faces_by_new_material": {
+        "buckle": 48
+      }
+    },
+    "Boot fit 01 • instep strap .L": {
+      "triangles": 584,
+      "faces_by_new_material": {
+        "strap": 292
+      }
+    },
+    "Boot fit 01 • square buckle .L": {
+      "triangles": 96,
+      "faces_by_new_material": {
+        "buckle": 48
+      }
+    }
+  },
+  "pose_sha256_original_equals_reopened_preview": {
+    "saved pose": "8b650ffb0df482e376d8cf8eb4dc85981c1ff51502e6115f11cab1a4a76b86ad",
+    "Bind": "72e4e5bd10abdcc15feb2644252d391b3a8deec8bd7ce3ae88764b61756b78ac",
+    "Walk f18": "fb972960b5c43310e8fa3eba1bef970ba5be70a3ffb27406a5de692d3ecd5d21",
+    "Run f2.75": "9dd485199b1201df11d038be70f3f96071c3caa14a00cbedab88287050e99c91",
+    "Run f3": "96a670c5bb995219ea69656451ed894069957ad80a63a202d89017dd639562bf",
+    "Run f3.25": "e3f9f81d07b42f6ca13d4f8d0c20304b6502ff205956e44a0cdbf90532d5a907",
+    "Run f3.5": "7c13d56def57fe7adcab1ff1c200f9fe19325a3cd7246244a53f5b1f89676cad",
+    "Run f3.75": "a7ccbabdc3d2bfad41fac759a6ab2f285f59610c885abe2ba7e3ce5f87d058bb",
+    "Run f4": "451737a76d1fd43526a059603fa6eb6997522d4f6604d227b406a94c5e2f245c",
+    "Run f4.25": "67b11228642b1c79a49074fa6e91b1fc52f9fb691c3cf5f9a60d4b8dcfaa7250",
+    "Run f10.75": "88d43941af4359007521e2675b71e1cdab1f301bb474194ef03a5b52f08556b0",
+    "Run f11": "8b6f174d55ef573ce7d884d63fffa6810b34c3b364b06743dc8505f3a56a36a8",
+    "Run f11.25": "10d742643dd68037e840d51e848ce6d425e43603b2f3e19f395376cef214bc61",
+    "Run f11.5": "d89a9366ed48560e7f0be9cca460713156bbe6368cbc4d8cc260a2839eb90464",
+    "Run f11.75": "6995969a058cd4b6dbe4c300285c7962d915d3774a0b96ee6ca295627dcc239f",
+    "Run f12": "98440ecff3ab797ec5e913af0183daaf4687a7e8cc0e28b1993aaf2138aa0cf0",
+    "Run f12.25": "2b4534ba35ef07faf909677e11b11920ed2fb958fe1d0a7d1909d06c84327e15"
+  },
+  "cameras": {
+    "front": [
+      "Bind",
+      0,
+      [
+        0,
+        -0.075,
+        0.54
+      ],
+      [
+        0,
+        -7,
+        0.28
+      ],
+      650,
+      438,
+      2.56
+    ],
+    "side": [
+      "Bind",
+      0,
+      [
+        0,
+        -0.075,
+        0.54
+      ],
+      [
+        -7,
+        0,
+        0
+      ],
+      650,
+      438,
+      2.56
+    ],
+    "three-quarter": [
+      "Bind",
+      0,
+      [
+        0,
+        -0.075,
+        0.54
+      ],
+      [
+        -4.2,
+        -7,
+        2.2
+      ],
+      650,
+      438,
+      2.56
+    ],
+    "walk": [
+      "Walk",
+      18,
+      [
+        0,
+        0,
+        1.96
+      ],
+      [
+        9.7,
+        6,
+        4.84
+      ],
+      810,
+      630,
+      null
+    ],
+    "portrait": [
+      "Idle",
+      1,
+      [
+        0,
+        0,
+        2.16
+      ],
+      [
+        -4.2,
+        -7,
+        1.45
+      ],
+      650,
+      780,
+      4.92
+    ]
+  },
+  "perspective_vertical_fov_deg": 41,
+  "portrait_render_check": {
+    "resolution": [
+      650,
+      780
+    ],
+    "differing_pixel_bbox_XYXY": [
+      214,
+      594,
+      477,
+      754
+    ],
+    "projected_bbox_XYXY": {
+      "boot": [
+        215,
+        594,
+        476,
+        753
+      ],
+      "character": [
+        163,
+        42,
+        476,
+        753
+      ]
+    },
+    "pixels_identical_outside_projected_boot_rectangle_with_3px_padding": true
+  }
+}
