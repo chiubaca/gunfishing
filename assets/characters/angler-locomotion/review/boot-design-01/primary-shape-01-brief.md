@@ -1,0 +1,15 @@
+# Angler boots — primary shape 01
+
+Direction confirmed: user selected **A — shallow raised** for fastening appearance, not clearance. Reference `fastening-trials/neutral-context.png`, middle column; reproducible trial `fastening-trials/trials.py`. Do not paint, redesign or install hardware in this pass. Run intersections are still open.
+
+Approved next work: first two stages of the user's Boot Geometry Refinement brief only. Source `sole-03/angler-boot-sole-03.blend`, SHA-256 `88398be27120b7e490609ba382a62423a75e8f307fad3847965a779a7acb8511` (relative to this brief). Approved art `concept art/angler-locomotion/angler-boot-design-turnaround-and-material-guide.jpg` (intake `d8b0259`). See `ART-STYLE.md`. Preserve the source; the previously fixed planform is reopened. Role: wearable pair on the locomotion Angler, original units, transforms, facing, ground contacts and character scale. No change to runtime.
+
+Build a connected quad-loop upper for each foot, rounded upright heel, narrower oval ankle, falling instep, broad metatarsal area and rounded-square low toe. Begin with 12–16 vertices around sections; avoid intersecting primitive construction. Build plain sole from a custom closed outline following the upper, slightly proud of sides (~3–5% boot width per side where appropriate), broad rounded front, subtle waist and round heel. Slight toe spring, shallow underside arch, minimal bevel. Establish a tight upper-to-sole junction. Retain the existing rig; provisional bone weights are not deformation approval. Do not remove leg geometry or change clothing, actions or other assets.
+
+Only unstyled upper + sole visible on each boot. Defer collar, toe overlay, tread, strap/buckle, final shaders, animation testing and fishing-rig transfer. Gate: identical neutral front, side, top and 3/4 views of control vs candidate plus gameplay-distance fit with full character. Compare appropriate reference crops; no orthographic top supplied, judge planform from written requirements. Save isolated versioned candidate/evidence under `primary-shape-01/` and stop for human silhouette approval.
+
+## Neutral silhouette checkpoint — pending user decision
+
+Source: `primary-shape-01/angler-boot-primary-shape-01.blend`, SHA-256 f6106f229b2b62884759ced7338d6f63ab4771358f3f5625ab3bf29648263719. Worker ses_dc03238dcffecaiwZaRFPWSwXd; independent art review ses_dc02773a5ffeMBFmbgpe95YWm0. Evidence: `primary-shape-01/neutral-orthos.png` and `primary-shape-01/neutral-gameplay.png`. Art: silhouette 27/30, context 30/30. Keep the narrower heel and inset waist; current toe is slightly lower than the reference with its reinforced overlay. Human choice: preserve bare toe or raise its shoulder slightly without widening sole. Materials and deformation not signed off. No export or demo change.
+
+Final decision: user approved Primary Shape 01 **as shown**, including the low toe, rounded narrow heel and inset waist. Lock the candidate identified above. This accepts the neutral silhouette only, not final deformation or garment clearance.

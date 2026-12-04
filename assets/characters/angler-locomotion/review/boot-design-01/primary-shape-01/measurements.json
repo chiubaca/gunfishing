@@ -1,0 +1,847 @@
+{
+  "control_sha256": "88398be27120b7e490609ba382a62423a75e8f307fad3847965a779a7acb8511",
+  "candidate_sha256": "f6106f229b2b62884759ced7338d6f63ab4771358f3f5625ab3bf29648263719",
+  "script_sha256": "b137606739d7b46d411152e962732c58a2985f053bc574d34a2fc70daa33a1e7",
+  "candidate_mesh_snapshot_sha256": "6e250157f6fa4c9a68cae268ec0ac47588bc71dc0889b4c5a3de28752afc0b75",
+  "blender": "4.5.16 LTS",
+  "saved_verified": true,
+  "rebuild_matches_saved": true,
+  "control": {
+    "R": {
+      "primary_bounds": {
+        "min": [
+          -0.887999951839447,
+          -0.591999888420105,
+          0.003999990876764059
+        ],
+        "max": [
+          -0.19199997186660767,
+          0.4930000305175781,
+          0.591999888420105
+        ],
+        "size": [
+          0.6959999799728394,
+          1.084999918937683,
+          0.5879998975433409
+        ]
+      },
+      "sole_bounds": {
+        "min": [
+          -0.887999951839447,
+          -0.591999888420105,
+          0.003999990876764059
+        ],
+        "max": [
+          -0.19199997186660767,
+          0.4930000305175781,
+          0.20499999821186066
+        ],
+        "size": [
+          0.6959999799728394,
+          1.084999918937683,
+          0.2010000073350966
+        ]
+      },
+      "sole_plan_footprint_BU2": 0.6902600213086082,
+      "bind_contact": {
+        "minimum_Z_BU": 0.003999990876764059,
+        "vertices_at_min": 77,
+        "coplanar_area_BU2": 0.47654908596628787,
+        "contact_Y_extents": [
+          -0.5876559019088745,
+          0.48866403102874756
+        ],
+        "contact_lateral_X_spread_BU": 0.6803999692201614,
+        "contact_world_XYZ_BU": [
+          [
+            -0.8799999356269836,
+            -0.5876559019088745,
+            0.003999990876764059
+          ],
+          [
+            -0.1995999664068222,
+            0.48866403102874756,
+            0.004000007174909115
+          ]
+        ]
+      },
+      "topology": {
+        "Boot upper \u2022 panelled last .R": {
+          "vertices": 343,
+          "faces_by_corner_count": {
+            "4": 234,
+            "3": 180,
+            "19": 2
+          },
+          "triangles": 682,
+          "components": 1,
+          "watertight_contiguous": true,
+          "signed_volume_BU3": 0.13786683231176547,
+          "self_crossing_non_neighbor_pairs": 0,
+          "minimum_triangle_area_BU2": 1.8976114950497447e-06,
+          "maximum_weight_sum_error": 2.9802322387695312e-08,
+          "weight_pattern_count": 132,
+          "fully_weighted_vertex_counts": {
+            "foot.R": 176
+          },
+          "weight_patterns": null
+        },
+        "Sole \u2022 moulded arch notch .R": {
+          "vertices": 333,
+          "faces_by_corner_count": {
+            "3": 352,
+            "5": 20,
+            "4": 121,
+            "6": 2
+          },
+          "triangles": 662,
+          "components": 1,
+          "watertight_contiguous": true,
+          "signed_volume_BU3": 0.11139554844890748,
+          "self_crossing_non_neighbor_pairs": 0,
+          "minimum_triangle_area_BU2": 1.8987419774004358e-05,
+          "maximum_weight_sum_error": 0.0,
+          "weight_pattern_count": 1,
+          "fully_weighted_vertex_counts": {
+            "foot.R": 333
+          },
+          "weight_patterns": [
+            {
+              "weights": {
+                "foot.R": 1.0
+              },
+              "vertices": 333
+            }
+          ]
+        }
+      },
+      "visible_triangles": 1344,
+      "retained_hidden_trim_triangles": 972,
+      "full_decorated_control_bounds": {
+        "min": [
+          -0.887999951839447,
+          -0.593859076499939,
+          0.003999990876764059
+        ],
+        "max": [
+          -0.17918935418128967,
+          0.4930000305175781,
+          0.7289998531341553
+        ],
+        "size": [
+          0.7088105976581573,
+          1.086859107017517,
+          0.7249998622573912
+        ]
+      },
+      "Walk_f18_loaded_contact": {
+        "minimum_Z_BU": -3.129243850708008e-07,
+        "vertices_at_min": 4,
+        "coplanar_area_BU2": 0.0,
+        "contact_Y_extents": [
+          -0.2106202244758606,
+          -0.21062016487121582
+        ],
+        "contact_lateral_X_spread_BU": 0.4290018379688263,
+        "contact_world_XYZ_BU": [
+          [
+            -0.5764994621276855,
+            -0.2106202244758606,
+            -3.129243850708008e-07
+          ],
+          [
+            -0.14749762415885925,
+            -0.21062016487121582,
+            8.940696716308594e-08
+          ]
+        ]
+      }
+    },
+    "L": {
+      "primary_bounds": {
+        "min": [
+          0.19199997186660767,
+          -0.591999888420105,
+          0.003999990876764059
+        ],
+        "max": [
+          0.887999951839447,
+          0.4930000305175781,
+          0.591999888420105
+        ],
+        "size": [
+          0.6959999799728394,
+          1.084999918937683,
+          0.5879998975433409
+        ]
+      },
+      "sole_bounds": {
+        "min": [
+          0.19199997186660767,
+          -0.591999888420105,
+          0.003999990876764059
+        ],
+        "max": [
+          0.887999951839447,
+          0.4930000305175781,
+          0.20499999821186066
+        ],
+        "size": [
+          0.6959999799728394,
+          1.084999918937683,
+          0.2010000073350966
+        ]
+      },
+      "sole_plan_footprint_BU2": 0.6902600213086153,
+      "bind_contact": {
+        "minimum_Z_BU": 0.003999990876764059,
+        "vertices_at_min": 77,
+        "coplanar_area_BU2": 0.47654908596628787,
+        "contact_Y_extents": [
+          -0.5876559019088745,
+          0.48866403102874756
+        ],
+        "contact_lateral_X_spread_BU": 0.6803999692201614,
+        "contact_world_XYZ_BU": [
+          [
+            0.1995999664068222,
+            -0.5876559019088745,
+            0.003999990876764059
+          ],
+          [
+            0.8799999356269836,
+            0.48866403102874756,
+            0.004000007174909115
+          ]
+        ]
+      },
+      "topology": {
+        "Boot upper \u2022 panelled last .L": {
+          "vertices": 343,
+          "faces_by_corner_count": {
+            "4": 234,
+            "3": 180,
+            "19": 2
+          },
+          "triangles": 682,
+          "components": 1,
+          "watertight_contiguous": true,
+          "signed_volume_BU3": 0.13788026065947565,
+          "self_crossing_non_neighbor_pairs": 0,
+          "minimum_triangle_area_BU2": 1.924726148239131e-06,
+          "maximum_weight_sum_error": 2.9802322387695312e-08,
+          "weight_pattern_count": 132,
+          "fully_weighted_vertex_counts": {
+            "foot.L": 176
+          },
+          "weight_patterns": null
+        },
+        "Sole \u2022 moulded arch notch .L": {
+          "vertices": 333,
+          "faces_by_corner_count": {
+            "3": 352,
+            "5": 20,
+            "4": 121,
+            "6": 2
+          },
+          "triangles": 662,
+          "components": 1,
+          "watertight_contiguous": true,
+          "signed_volume_BU3": 0.11139416096523522,
+          "self_crossing_non_neighbor_pairs": 0,
+          "minimum_triangle_area_BU2": 1.8987419774004358e-05,
+          "maximum_weight_sum_error": 0.0,
+          "weight_pattern_count": 1,
+          "fully_weighted_vertex_counts": {
+            "foot.L": 333
+          },
+          "weight_patterns": [
+            {
+              "weights": {
+                "foot.L": 1.0
+              },
+              "vertices": 333
+            }
+          ]
+        }
+      },
+      "visible_triangles": 1344,
+      "retained_hidden_trim_triangles": 972,
+      "full_decorated_control_bounds": {
+        "min": [
+          0.17918935418128967,
+          -0.593859076499939,
+          0.003999990876764059
+        ],
+        "max": [
+          0.887999951839447,
+          0.4930000305175781,
+          0.7289998531341553
+        ],
+        "size": [
+          0.7088105976581573,
+          1.086859107017517,
+          0.7249998622573912
+        ]
+      },
+      "Walk_f18_loaded_contact": {
+        "minimum_Z_BU": -2.9802322387695312e-08,
+        "vertices_at_min": 2,
+        "coplanar_area_BU2": 0.0,
+        "contact_Y_extents": [
+          0.037118494510650635,
+          0.037118494510650635
+        ],
+        "contact_lateral_X_spread_BU": 0.3412512540817261,
+        "contact_world_XYZ_BU": [
+          [
+            0.27137482166290283,
+            0.037118494510650635,
+            -2.9802322387695312e-08
+          ],
+          [
+            0.6126260757446289,
+            0.037118494510650635,
+            1.341104507446289e-07
+          ]
+        ]
+      }
+    }
+  },
+  "candidate": {
+    "R": {
+      "primary_bounds": {
+        "min": [
+          -0.8809638023376465,
+          -0.619999885559082,
+          0.003999990876764059
+        ],
+        "max": [
+          -0.20799998939037323,
+          0.49900001287460327,
+          0.6919625997543335
+        ],
+        "size": [
+          0.6729638129472733,
+          1.1189998984336853,
+          0.6879626088775694
+        ]
+      },
+      "sole_bounds": {
+        "min": [
+          -0.8809638023376465,
+          -0.619999885559082,
+          0.003999990876764059
+        ],
+        "max": [
+          -0.20799998939037323,
+          0.49900001287460327,
+          0.18077455461025238
+        ],
+        "size": [
+          0.6729638129472733,
+          1.1189998984336853,
+          0.17677456373348832
+        ]
+      },
+      "sole_plan_footprint_BU2": 0.5967779843736631,
+      "bind_contact": {
+        "minimum_Z_BU": 0.003999990876764059,
+        "vertices_at_min": 38,
+        "coplanar_area_BU2": 0.39275057322287854,
+        "contact_Y_extents": [
+          -0.5876559019088745,
+          0.48866403102874756
+        ],
+        "contact_lateral_X_spread_BU": 0.6510167270898819,
+        "contact_world_XYZ_BU": [
+          [
+            -0.8709638118743896,
+            -0.5876559019088745,
+            0.003999990876764059
+          ],
+          [
+            -0.21994708478450775,
+            0.48866403102874756,
+            0.004000007174909115
+          ]
+        ]
+      },
+      "topology": {
+        "Boot upper \u2022 panelled last .R": {
+          "vertices": 514,
+          "faces_by_corner_count": {
+            "4": 512
+          },
+          "triangles": 1024,
+          "components": 1,
+          "watertight_contiguous": true,
+          "signed_volume_BU3": 0.15711545965415294,
+          "self_crossing_non_neighbor_pairs": 0,
+          "minimum_triangle_area_BU2": 1.0650205565899074e-05,
+          "maximum_weight_sum_error": 2.9802322387695312e-08,
+          "weight_pattern_count": 5,
+          "fully_weighted_vertex_counts": {
+            "foot.R": 177,
+            "shin.R": 241
+          },
+          "weight_patterns": [
+            {
+              "weights": {
+                "foot.R": 0.25,
+                "shin.R": 0.75
+              },
+              "vertices": 32
+            },
+            {
+              "weights": {
+                "foot.R": 0.6499999761581421,
+                "shin.R": 0.3499999940395355
+              },
+              "vertices": 32
+            },
+            {
+              "weights": {
+                "foot.R": 0.9200000166893005,
+                "shin.R": 0.07999999821186066
+              },
+              "vertices": 32
+            },
+            {
+              "weights": {
+                "foot.R": 1.0
+              },
+              "vertices": 177
+            },
+            {
+              "weights": {
+                "shin.R": 1.0
+              },
+              "vertices": 241
+            }
+          ]
+        },
+        "Sole \u2022 moulded arch notch .R": {
+          "vertices": 264,
+          "faces_by_corner_count": {
+            "4": 260,
+            "3": 4
+          },
+          "triangles": 524,
+          "components": 1,
+          "watertight_contiguous": true,
+          "signed_volume_BU3": 0.08758898542191702,
+          "self_crossing_non_neighbor_pairs": 0,
+          "minimum_triangle_area_BU2": 4.321229731710703e-05,
+          "maximum_weight_sum_error": 0.0,
+          "weight_pattern_count": 1,
+          "fully_weighted_vertex_counts": {
+            "foot.R": 264
+          },
+          "weight_patterns": [
+            {
+              "weights": {
+                "foot.R": 1.0
+              },
+              "vertices": 264
+            }
+          ]
+        }
+      },
+      "junction": {
+        "overhang_sections": {
+          "forefoot": {
+            "Y": -0.321,
+            "upper_junction_width": 0.6004414792649851,
+            "sole_belt_width": 0.6564065935936841,
+            "medial_BU": 0.028121366592515268,
+            "lateral_BU": 0.0278437477361837,
+            "medial_percent": 4.683448356522489,
+            "lateral_percent": 4.637212567370912
+          },
+          "waist": {
+            "Y": 0.037,
+            "upper_junction_width": 0.4726870607393015,
+            "sole_belt_width": 0.5156094786422006,
+            "medial_BU": 0.02291601286141004,
+            "lateral_BU": 0.020006405041489095,
+            "medial_percent": 4.848030497295289,
+            "lateral_percent": 4.232484174666909
+          },
+          "heel": {
+            "Y": 0.348,
+            "upper_junction_width": 0.4507225105434502,
+            "sole_belt_width": 0.4946109953781833,
+            "medial_BU": 0.022551433756468703,
+            "lateral_BU": 0.021337051078264446,
+            "medial_percent": 5.0033963755832245,
+            "lateral_percent": 4.7339661497132015
+          }
+        },
+        "buried_skirt_depth_BU": [
+          0.023999914526939392,
+          0.02413134276866913
+        ]
+      },
+      "toe_spring_tip_rise_BU": 0.02407678100000004,
+      "peak_underside_arch_rise_BU": 0.04765298547670646,
+      "bind_upper_garment_crossings": {
+        "Sock \u2022 short cream rib": {
+          "all_triangle_pairs": 65,
+          "inside_facing_pairs": 65,
+          "other_upper_surface_pairs": 0
+        },
+        "Leg \u2022 knee flex rings": {
+          "all_triangle_pairs": 0,
+          "inside_facing_pairs": 0,
+          "other_upper_surface_pairs": 0
+        },
+        "Turned cream cuff": {
+          "all_triangle_pairs": 0,
+          "inside_facing_pairs": 0,
+          "other_upper_surface_pairs": 0
+        }
+      },
+      "visible_triangles": 1548,
+      "retained_hidden_trim_triangles": 972,
+      "Walk_f18_loaded_contact": {
+        "minimum_Z_BU": -2.1606683731079102e-07,
+        "vertices_at_min": 2,
+        "coplanar_area_BU2": 0.0,
+        "contact_Y_extents": [
+          -0.2106201946735382,
+          -0.2106201946735382
+        ],
+        "contact_lateral_X_spread_BU": 0.18811452388763428,
+        "contact_world_XYZ_BU": [
+          [
+            -0.4352529048919678,
+            -0.2106201946735382,
+            -2.1606683731079102e-07
+          ],
+          [
+            -0.2471383810043335,
+            -0.2106201946735382,
+            -4.470348358154297e-08
+          ]
+        ]
+      }
+    },
+    "L": {
+      "primary_bounds": {
+        "min": [
+          0.20799998939037323,
+          -0.619999885559082,
+          0.003999990876764059
+        ],
+        "max": [
+          0.8809638023376465,
+          0.49900001287460327,
+          0.6919625997543335
+        ],
+        "size": [
+          0.6729638129472733,
+          1.1189998984336853,
+          0.6879626088775694
+        ]
+      },
+      "sole_bounds": {
+        "min": [
+          0.20799998939037323,
+          -0.619999885559082,
+          0.003999990876764059
+        ],
+        "max": [
+          0.8809638023376465,
+          0.49900001287460327,
+          0.18077455461025238
+        ],
+        "size": [
+          0.6729638129472733,
+          1.1189998984336853,
+          0.17677456373348832
+        ]
+      },
+      "sole_plan_footprint_BU2": 0.596777984373664,
+      "bind_contact": {
+        "minimum_Z_BU": 0.003999990876764059,
+        "vertices_at_min": 38,
+        "coplanar_area_BU2": 0.39275057322287854,
+        "contact_Y_extents": [
+          -0.5876559019088745,
+          0.48866403102874756
+        ],
+        "contact_lateral_X_spread_BU": 0.6510167270898819,
+        "contact_world_XYZ_BU": [
+          [
+            0.21994708478450775,
+            -0.5876559019088745,
+            0.003999990876764059
+          ],
+          [
+            0.8709638118743896,
+            0.48866403102874756,
+            0.004000007174909115
+          ]
+        ]
+      },
+      "topology": {
+        "Boot upper \u2022 panelled last .L": {
+          "vertices": 514,
+          "faces_by_corner_count": {
+            "4": 512
+          },
+          "triangles": 1024,
+          "components": 1,
+          "watertight_contiguous": true,
+          "signed_volume_BU3": 0.157115459654153,
+          "self_crossing_non_neighbor_pairs": 0,
+          "minimum_triangle_area_BU2": 1.0650205565899074e-05,
+          "maximum_weight_sum_error": 2.9802322387695312e-08,
+          "weight_pattern_count": 5,
+          "fully_weighted_vertex_counts": {
+            "foot.L": 177,
+            "shin.L": 241
+          },
+          "weight_patterns": [
+            {
+              "weights": {
+                "foot.L": 0.25,
+                "shin.L": 0.75
+              },
+              "vertices": 32
+            },
+            {
+              "weights": {
+                "foot.L": 0.6499999761581421,
+                "shin.L": 0.3499999940395355
+              },
+              "vertices": 32
+            },
+            {
+              "weights": {
+                "foot.L": 0.9200000166893005,
+                "shin.L": 0.07999999821186066
+              },
+              "vertices": 32
+            },
+            {
+              "weights": {
+                "foot.L": 1.0
+              },
+              "vertices": 177
+            },
+            {
+              "weights": {
+                "shin.L": 1.0
+              },
+              "vertices": 241
+            }
+          ]
+        },
+        "Sole \u2022 moulded arch notch .L": {
+          "vertices": 264,
+          "faces_by_corner_count": {
+            "4": 260,
+            "3": 4
+          },
+          "triangles": 524,
+          "components": 1,
+          "watertight_contiguous": true,
+          "signed_volume_BU3": 0.08758898542191704,
+          "self_crossing_non_neighbor_pairs": 0,
+          "minimum_triangle_area_BU2": 4.321229731710703e-05,
+          "maximum_weight_sum_error": 0.0,
+          "weight_pattern_count": 1,
+          "fully_weighted_vertex_counts": {
+            "foot.L": 264
+          },
+          "weight_patterns": [
+            {
+              "weights": {
+                "foot.L": 1.0
+              },
+              "vertices": 264
+            }
+          ]
+        }
+      },
+      "junction": {
+        "overhang_sections": {
+          "forefoot": {
+            "Y": -0.321,
+            "upper_junction_width": 0.6004414792649851,
+            "sole_belt_width": 0.6564065935936841,
+            "medial_BU": 0.028121366592515268,
+            "lateral_BU": 0.0278437477361837,
+            "medial_percent": 4.683448356522489,
+            "lateral_percent": 4.637212567370912
+          },
+          "waist": {
+            "Y": 0.037,
+            "upper_junction_width": 0.4726870607393015,
+            "sole_belt_width": 0.5156094786422006,
+            "medial_BU": 0.02291601286141004,
+            "lateral_BU": 0.020006405041489095,
+            "medial_percent": 4.848030497295289,
+            "lateral_percent": 4.232484174666909
+          },
+          "heel": {
+            "Y": 0.348,
+            "upper_junction_width": 0.4507225105434502,
+            "sole_belt_width": 0.4946109953781833,
+            "medial_BU": 0.022551433756468703,
+            "lateral_BU": 0.021337051078264446,
+            "medial_percent": 5.0033963755832245,
+            "lateral_percent": 4.7339661497132015
+          }
+        },
+        "buried_skirt_depth_BU": [
+          0.023999914526939392,
+          0.02413134276866913
+        ]
+      },
+      "toe_spring_tip_rise_BU": 0.02407678100000004,
+      "peak_underside_arch_rise_BU": 0.04765298547670646,
+      "bind_upper_garment_crossings": {
+        "Sock \u2022 short cream rib": {
+          "all_triangle_pairs": 68,
+          "inside_facing_pairs": 68,
+          "other_upper_surface_pairs": 0
+        },
+        "Leg \u2022 knee flex rings": {
+          "all_triangle_pairs": 0,
+          "inside_facing_pairs": 0,
+          "other_upper_surface_pairs": 0
+        },
+        "Turned cream cuff": {
+          "all_triangle_pairs": 0,
+          "inside_facing_pairs": 0,
+          "other_upper_surface_pairs": 0
+        }
+      },
+      "visible_triangles": 1548,
+      "retained_hidden_trim_triangles": 972,
+      "Walk_f18_loaded_contact": {
+        "minimum_Z_BU": -2.9802322387695312e-08,
+        "vertices_at_min": 2,
+        "coplanar_area_BU2": 0.0,
+        "contact_Y_extents": [
+          0.037118494510650635,
+          0.037118494510650635
+        ],
+        "contact_lateral_X_spread_BU": 0.38732731342315674,
+        "contact_world_XYZ_BU": [
+          [
+            0.2713075876235962,
+            0.037118494510650635,
+            -2.9802322387695312e-08
+          ],
+          [
+            0.6586349010467529,
+            0.037118494510650635,
+            1.4901161193847656e-07
+          ]
+        ]
+      }
+    }
+  },
+  "render_cameras": {
+    "front": [
+      [
+        0,
+        -0.07,
+        0.5
+      ],
+      [
+        0,
+        -7,
+        0
+      ],
+      [
+        660,
+        440
+      ],
+      2.27
+    ],
+    "side": [
+      [
+        0.525,
+        -0.056,
+        0.357
+      ],
+      [
+        7,
+        0,
+        0
+      ],
+      [
+        660,
+        440
+      ],
+      1.52
+    ],
+    "top": [
+      [
+        0.525,
+        -0.056,
+        0.3
+      ],
+      [
+        0,
+        0,
+        7
+      ],
+      [
+        660,
+        590
+      ],
+      1.45
+    ],
+    "three-quarter": [
+      [
+        0,
+        -0.07,
+        0.49
+      ],
+      [
+        -4.2,
+        -7,
+        2.65
+      ],
+      [
+        660,
+        465
+      ],
+      2.28
+    ],
+    "gameplay": [
+      [
+        0,
+        0,
+        1.96
+      ],
+      [
+        -5.7,
+        -9.9,
+        4.84
+      ],
+      [
+        810,
+        630
+      ],
+      null
+    ]
+  },
+  "contact_pose": "Walk f18 at 24 fps, single loaded witness",
+  "matching_saved_snapshots": [
+    "nonboot meshes and objects",
+    "armatures/rest and NLA/action state",
+    "action channels and keys",
+    "sockets",
+    "materials and packed atlas",
+    "scene settings/current frame",
+    "changed-object wrappers",
+    "hidden boot decorations (except hide flags)"
+  ]
+}
